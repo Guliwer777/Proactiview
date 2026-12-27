@@ -80,7 +80,9 @@ struct RootView: View {
             .contentShape(Rectangle())
         }
         .buttonStyle(.plain)
-        .foregroundStyle(selectedTab == title ? Color.accentColor : Color.primary)
+        .foregroundStyle(Color.primary)
+        .fontWeight(selectedTab == title ? .bold : .regular)
+        .underline(selectedTab == title)
         .accessibilityLabel(L(title))
         .accessibilityAddTraits(selectedTab == title ? .isSelected : [])
     }

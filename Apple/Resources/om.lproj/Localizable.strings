@@ -184,7 +184,7 @@
 "openai_api_key" = "Furtuu API";
 "settings.key_use" = "Furtuu kana fayyadami";
 "call.options" = "To’annoo haasawa dabalataa";
-"release_notes" = "Amma sagalee filachuu fi saamuda moodeela sadaffaa dhaggeeffachuu dandeessa. Barbaacha weeb durtii dandeessifama. Sajoo moodeela keessatti dhaamsuu dandeessa.";
+"release_notes" = "Amma tartiiba moodeelotaa filachuu fi dhiyeessaa sadaffaa dabaluu dandeessa. Appichi yeroo walitti hidhamiinsi tokko kufe moodeela itti aanu yaala. Mana, Sajoo fi Gargaarsa bira ga'uuf caancaloota jalaa fayyadami. Sagaleen yeroo argamu afaaniin calalama.";
 "welcome.description" = "Moodeela tokko waliin haasa'ii ibsa waan kaameraan arge dhaga'i. Moodeela irratti hundaa’uun jijjiirama barbaachisaa ta’es osoo hin gaafatin dhaga’uu dandeessu.";
 "call.toggle_microphone" = "Sagalee maaykiroofoonii cufi / Sagalee maaykiroofoonii deebisii bani";
 "call.toggle_camera" = "Kaameeraa ibsi / Kaameeraa cufaa";

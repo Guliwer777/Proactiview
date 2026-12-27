@@ -184,7 +184,7 @@
 "openai_api_key" = "Eochair API";
 "settings.key_use" = "Úsáid an eochair seo";
 "call.options" = "Tuilleadh rialuithe comhrá";
-"release_notes" = "Is féidir leat guth a roghnú anois agus éisteacht le samplaí don tríú múnla. Tá cuardach Gréasáin cumasaithe de réir réamhshocraithe. Is féidir leat é a mhúchadh i socruithe samhla.";
+"release_notes" = "Is féidir leat ord na samhlacha a roghnú anois agus tríú soláthraí a chur leis. Déanann an app iarracht an chéad mhúnla eile nuair a theipeann ar nasc. Úsáid na cluaisíní íochtair chun Baile, Socruithe agus Cabhair a bhaint amach. Déantar guthanna a scagadh de réir teanga nuair atá siad ar fáil.";
 "welcome.description" = "Labhair le mionsamhail agus éisteacht le cur síos ar a bhfeiceann an ceamara. Ag brath ar an tsamhail, is féidir leat a chloisteáil freisin faoi athruithe tábhachtacha gan iarraidh.";
 "call.toggle_microphone" = "Balbhaigh micreafón / Díbhalbhaigh micreafón";
 "call.toggle_camera" = "Cuir an ceamara ar siúl / Múch an ceamara";

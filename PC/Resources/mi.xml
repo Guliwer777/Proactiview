@@ -165,7 +165,7 @@
     <string name="whats_new">He aha te mea hou</string>
     <string name="whats_new_version">He aha nga mea hou i roto i te {0}</string>
     <string name="help_voice_examples">"Whakamutua tenei waea."&#10;"Tangohia he whakaahua inaianei."&#10;"Tangohia he whakaahua ina ko toku mata katoa kei roto i te anga."&#10;“Hopukina he whakaahua o te mata.”&#10;"Korero mai ki ahau ina whiti te mata."&#10;"Rapuhia te paetukutuku mo te waahi ka taea e au te hoko i tetahi mea penei."</string>
-    <string name="release_notes">Ka taea e koe te kowhiri i tetahi reo me te whakarongo ki nga tauira mo te tauira tuatoru. Ka taea te rapu paetukutuku ma te taunoa. Ka taea e koe te whakaweto i roto i nga tautuhinga tauira.</string>
+    <string name="release_notes">Ka taea e koe te whiriwhiri i te raupapa tauira me te taapiri i tetahi kaiwhakarato tuatoru. Ka whakamatau te taupānga i te tauira e whai ake nei ina rahua te hononga. Whakamahia nga ripa o raro kia tae atu ki te Kainga, Tautuhinga me te Awhina. Ka tātarihia nga reo i te wa e waatea ana.</string>
     <string name="call_message">Karere ki te tauira</string>
     <string name="call_message_send">Tukua</string>
     <string name="call_message_error">Kāore i taea te tuku te karere.</string>

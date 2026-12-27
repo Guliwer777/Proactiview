@@ -184,7 +184,7 @@
 "openai_api_key" = "Allwedd API";
 "settings.key_use" = "Defnyddio’r allwedd hon";
 "call.options" = "Mwy o reolaethau sgwrs";
-"release_notes" = "Nawr gallwch chi ddewis llais a gwrando ar samplau ar gyfer y trydydd model. Mae chwiliad gwe wedi'i alluogi yn ddiofyn. Gallwch ei ddiffodd mewn gosodiadau model.";
+"release_notes" = "Nawr gallwch chi ddewis trefn y modelau ac ychwanegu trydydd darparwr. Mae'r app yn ceisio'r model nesaf pan fydd cysylltiad yn methu. Defnyddiwch y tabiau gwaelod i gyrraedd Cartref, Gosodiadau a Help. Mae lleisiau'n cael eu hidlo yn ôl iaith pan fyddant ar gael.";
 "welcome.description" = "Siaradwch â model a chlywed disgrifiadau o'r hyn y mae'r camera yn ei weld. Yn dibynnu ar y model, gallwch hefyd glywed am newidiadau pwysig heb ofyn.";
 "call.toggle_microphone" = "Tewi meicroffon / Dad-dewi meicroffon";
 "call.toggle_camera" = "Trowch y camera ymlaen / Trowch y camera i ffwrdd";

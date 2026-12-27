@@ -11,7 +11,7 @@
     <string name="help_voice">Stemmekommandoer under et opkald</string>
     <string name="help_voice_examples">“Afslut opkaldet.”\n“Tag et billede nu.”\n“Tag et billede, når hele mit ansigt er med på billedet.”\n“Tag et skærmbillede.”\n“Sig til, når skærmen lyser op.”\n“Find ud af på nettet, hvor jeg kan købe noget lignende.”</string>
     <string name="help_voice_light">\"Tænd lommelygten.\"\n\"Sluk lommelygten.\"</string>
-    <string name="release_notes">Du kan nu vælge en stemme og lytte til samples for den tredje model. Websøgning er aktiveret som standard. Du kan slå det fra i modelindstillinger.</string>
+    <string name="release_notes">Du kan nu vælge rækkefølgen af ​​modeller og tilføje en tredje udbyder. Appen prøver den næste model, når en forbindelse mislykkes. Brug de nederste faner til at komme til Hjem, Indstillinger og Hjælp. Stemmer filtreres efter sprog, når de er tilgængelige.</string>
     <string name="call_message_open">Skriv en besked</string>
     <string name="call_message">Besked til modellen</string>
     <string name="call_message_send">Sende</string>

@@ -184,7 +184,7 @@
 "openai_api_key" = "kunci API";
 "settings.key_use" = "Gunakan kunci ini";
 "call.options" = "Lebih banyak kawalan perbualan";
-"release_notes" = "Anda kini boleh memilih suara dan mendengar sampel untuk model ketiga. Carian web didayakan secara lalai. Anda boleh mematikannya dalam tetapan model.";
+"release_notes" = "Anda kini boleh memilih susunan model dan menambah pembekal ketiga. Apl mencuba model seterusnya apabila sambungan gagal. Gunakan tab bawah untuk mencapai Laman Utama, Tetapan dan Bantuan. Suara ditapis mengikut bahasa apabila tersedia.";
 "welcome.description" = "Bercakap dengan model dan dengar penerangan tentang perkara yang kamera lihat. Bergantung pada model, anda juga boleh mendengar tentang perubahan penting tanpa bertanya.";
 "call.toggle_microphone" = "Redam mikrofon / Nyahredam mikrofon";
 "call.toggle_camera" = "Hidupkan kamera / Matikan kamera";

@@ -165,7 +165,7 @@
     <string name="whats_new">X'hemm ġdid</string>
     <string name="whats_new_version">X'hemm ġdid f'{0}</string>
     <string name="help_voice_examples">"Itemm din is-sejħa."&#10;"Ħu ritratt issa."&#10;"Ħu ritratt meta wiċċi kollu jkun fil-qafas."&#10;"Ħu screenshot."&#10;"Għidli meta l-iskrin jixgħel."&#10;"Fittex fuq il-web fejn nista' nixtri xi ħaġa bħal din."</string>
-    <string name="release_notes">Issa tista 'tagħżel vuċi u tisma' kampjuni għat-tielet mudell. It-tfittxija fuq il-web hija attivata awtomatikament. Tista' titfiha fis-settings tal-mudell.</string>
+    <string name="release_notes">Issa tista 'tagħżel l-ordni tal-mudelli u żżid it-tielet fornitur. L-app tipprova l-mudell li jmiss meta konnessjoni tfalli. Uża t-tabs tal-qiegħ biex tilħaq id-Dar, l-Issettjar u l-Għajnuna. Il-vuċijiet huma ffiltrati skont il-lingwa meta disponibbli.</string>
     <string name="call_message">Messaġġ lill-mudell</string>
     <string name="call_message_send">Ibgħat</string>
     <string name="call_message_error">Il-messaġġ ma setax jintbagħat.</string>

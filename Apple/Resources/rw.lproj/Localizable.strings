@@ -184,7 +184,7 @@
 "openai_api_key" = "Urufunguzo rwa API";
 "settings.key_use" = "Koresha uru rufunguzo";
 "call.options" = "Ibiganiro byinshi bigenzura";
-"release_notes" = "Urashobora noneho guhitamo ijwi hanyuma ukumva ingero za moderi ya gatatu. Gushakisha kurubuga bishobotse. Urashobora kuzimya muburyo bw'icyitegererezo.";
+"release_notes" = "Urashobora noneho guhitamo gahunda yicyitegererezo hanyuma ukongeraho uwaguhaye gatatu. Porogaramu igerageza icyitegererezo gikurikira mugihe guhuza byananiranye. Koresha ibisobanuro byo hasi kugirango ugere murugo, Igenamiterere nubufasha. Amajwi yungururwa nururimi iyo ahari.";
 "welcome.description" = "Vugana nicyitegererezo wumve ibisobanuro byibyo kamera ibona. Ukurikije icyitegererezo, urashobora kandi kumva kubyerekeye impinduka zingenzi utabajije.";
 "call.toggle_microphone" = "Zimya mikoro / Ongera ufungure mikoro";
 "call.toggle_camera" = "Fungura kamera / Zimya kamera";

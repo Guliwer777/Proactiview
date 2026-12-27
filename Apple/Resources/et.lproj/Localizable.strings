@@ -184,7 +184,7 @@
 "openai_api_key" = "API võti";
 "settings.key_use" = "Kasuta seda võtit";
 "call.options" = "Rohkem vestluse juhtelemente";
-"release_notes" = "Nüüd saate valida hääle ja kuulata kolmanda mudeli näidiseid. Veebiotsing on vaikimisi lubatud. Saate selle mudeli seadetes välja lülitada.";
+"release_notes" = "Nüüd saate valida mudelite järjekorra ja lisada kolmanda pakkuja. Kui ühendus ebaõnnestub, proovib rakendus järgmist mudelit. Kasutage alumisi vahekaarte avalehe, seadete ja abi avamiseks. Hääled filtreeritakse keele järgi, kui need on saadaval.";
 "welcome.description" = "Rääkige modelliga ja kuulake kirjeldusi selle kohta, mida kaamera näeb. Olenevalt mudelist saad olulistest muudatustest kuulda ka küsimata.";
 "call.toggle_microphone" = "Mikrofoni vaigistamine / Tühista mikrofoni vaigistus";
 "call.toggle_camera" = "Lülitage kaamera sisse / Lülitage kaamera välja";

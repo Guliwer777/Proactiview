@@ -184,7 +184,7 @@
 "openai_api_key" = "API atslēga";
 "settings.key_use" = "Izmantot šo atslēgu";
 "call.options" = "Vairāk sarunu vadīklu";
-"release_notes" = "Tagad varat izvēlēties balsi un klausīties trešā modeļa paraugus. Meklēšana tīmeklī ir iespējota pēc noklusējuma. Varat to izslēgt modeļa iestatījumos.";
+"release_notes" = "Tagad varat izvēlēties modeļu secību un pievienot trešo pakalpojumu sniedzēju. Kad savienojums neizdodas, lietotne izmēģina nākamo modeli. Izmantojiet apakšējās cilnes, lai atvērtu sākumlapu, iestatījumus un palīdzību. Balsis tiek filtrētas pēc valodas, kad tās ir pieejamas.";
 "welcome.description" = "Runājiet ar modeli un klausieties aprakstus par to, ko redz kamera. Atkarībā no modeļa par svarīgām izmaiņām varat dzirdēt arī bez prasīšanas.";
 "call.toggle_microphone" = "Izslēgt mikrofonu / Ieslēgt mikrofona skaņu";
 "call.toggle_camera" = "Ieslēdziet kameru / Izslēdziet kameru";

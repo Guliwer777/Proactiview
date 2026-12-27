@@ -184,7 +184,7 @@
 "openai_api_key" = "Senotlolo sa API";
 "settings.key_use" = "Sebelisa senotlolo sena";
 "call.options" = "Litaolo tse ling tsa moqoqo";
-"release_notes" = "Hona joale u ka khetha lentsoe 'me u mamele lisampole tsa mofuta oa boraro. Patlisiso ea Marang-rang e lumelletsoe ke kamehla. U ka e tima ho li-setting tsa mohlala.";
+"release_notes" = "Hona joale u ka khetha tatellano ea mehlala ebe u eketsa mofani oa boraro. Sesebelisoa se leka mohlala o latelang ha khokahano e hloleha. Sebelisa li-tab tse tlase ho fihla Lehae, Litlhophiso le Thuso. Mantsoe a tlhotloa ka puo ha a fumaneha.";
 "welcome.description" = "Bua le moetsi 'me u utloe litlhaloso tsa seo khamera e se bonang. Ho itšetlehile ka mohlala, u ka boela ua utloa ka liphetoho tsa bohlokoa ntle le ho botsa.";
 "call.toggle_microphone" = "Tlosa microphone / Bulela maekrofono hape";
 "call.toggle_camera" = "Bulela khamera / Tima khamera";

@@ -184,7 +184,7 @@
 "openai_api_key" = "Furaha API";
 "settings.key_use" = "Isticmaal furahan";
 "call.options" = "Koontaroolada wada hadalka oo badan";
-"release_notes" = "Hadda waxaad dooran kartaa cod oo aad dhagaysan kartaa muunadyada moodeelka saddexaad. Raadinta mareegaha waxa loo dajiyay si toos ah. Waxaad ku damin kartaa qaabka qaabka";
+"release_notes" = "Hadda waxaad dooran kartaa nidaamka moodooyinka oo waxaad ku dari kartaa bixiye saddexaad. Appku waxa uu tijaabiyaa qaabka xiga marka xidhiidhku xumaado. Isticmaal tabaha hoose si aad u gaadho Guriga, Settings iyo Help. Codadka waxaa lagu shaandheeyaa luqad marka la heli karo.";
 "welcome.description" = "La hadal moodeel oo maqal sharraxaadaha waxa kamaradu aragto. Iyadoo ku xiran qaabka, waxaad sidoo kale maqli kartaa isbeddellada muhiimka ah adigoon weydiin.";
 "call.toggle_microphone" = "Aamus makarafoonka / Daar makarafoonka mar kale";
 "call.toggle_camera" = "Daar kamarada / Dami kamarada";

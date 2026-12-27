@@ -184,7 +184,7 @@
 "openai_api_key" = "Clav API";
 "settings.key_use" = "Duvrar questa clav";
 "call.options" = "Elements supplementars per diriger il discurs";
-"release_notes" = "Ussa pos ti tscherner ina vusch per il terz model e tadlar exempels. La tschertga en l'internet è activada da standard. Ti pos la deactivar en ils parameters dal model.";
+"release_notes" = "Ti pos ussa definir la successiun dals models ed agiuntar in terz purschider. Sche la connexiun na funcziuna betg, emprova l'app il proxim model. Las tabs sut mainan a la pagina principala, a las opziuns ed a l'agid. Las vuschs vegnan filtradas tenor lingua, sche pussaivel.";
 "welcome.description" = "Discurra cun in model e ta lascha descriver quai che la camera vesa. Tut tenor il model audas ti era da midadas impurtantas senza dumandar.";
 "call.toggle_microphone" = "Deactivar il microfon / Activar il microfon";
 "call.toggle_camera" = "Envidar la camera. / Envidai la camera.";

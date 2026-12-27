@@ -184,7 +184,7 @@
 "openai_api_key" = "cheie API";
 "settings.key_use" = "Folosește această cheie";
 "call.options" = "Mai multe controale pentru conversație";
-"release_notes" = "Acum puteți selecta o voce și puteți asculta mostre pentru al treilea model. Căutarea pe web este activată în mod implicit. Îl puteți dezactiva în setările modelului.";
+"release_notes" = "Acum puteți alege ordinea modelelor și puteți adăuga un al treilea furnizor. Aplicația încearcă următorul model atunci când o conexiune eșuează. Utilizați filele de jos pentru a ajunge la Acasă, Setări și Ajutor. Vocile sunt filtrate în funcție de limbă atunci când sunt disponibile.";
 "welcome.description" = "Vorbește cu un model și auzi descrierea a ceea ce vede camera. În funcție de model, puteți auzi și despre schimbări importante fără să întrebați.";
 "call.toggle_microphone" = "Dezactivați microfonul / Activați microfonul";
 "call.toggle_camera" = "Porniți camera / Opriți camera";

@@ -184,7 +184,7 @@
 "openai_api_key" = "API llave";
 "settings.key_use" = "Kay kichanata llamk’achiy";
 "call.options" = "Aswan rimanakuy kamachiy";
-"release_notes" = "Kunanqa huk kunkata akllayta atikunki chaymanta kimsa kaq modelopaq muestrakunata uyariyta atikunki. Web maskayqa ñawpaqmanta atichisqa kachkan. Modelo churaykunapi wañuchiyta atinki.";
+"release_notes" = "Kunanqa modelokunap ordenninta akllayta atikunki chaymanta kimsa kaq quq yapayta atikunki. App qatiq modelota pruebakun mayk'aq huk tinkiynin mana allinchu. Uraypi kaq tablakunata llamk’achiy Wasiman, Ajustesman chaymanta Yanapakuyman chayanaykipaq. Kunkakunaqa simiwan filtrasqa kanku, kaptin.";
 "welcome.description" = "Huk modelowan rimay hinaspa uyariy descripcionkunata cámarapa qawasqanmanta. Modeloman hinataqmi uyariwaq importante cambiokunamanta mana tapuspalla.";
 "call.toggle_microphone" = "Micrófono upallachiy / Micrófonota mana upallachiy";
 "call.toggle_camera" = "Camarata llank’achiy / Camarata wañuchiy";

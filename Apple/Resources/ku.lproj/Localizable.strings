@@ -184,7 +184,7 @@
 "openai_api_key" = "Mifteya API";
 "settings.key_use" = "Vê kilîlê bi kar bîne";
 "call.options" = "Zêdetir kontrolên danûstendinê";
-"release_notes" = "Naha hûn dikarin dengek hilbijêrin û ji bo modela sêyemîn guh bidin nimûneyan. Lêgerîna Webê ji hêla xwerû ve çalak e. Hûn dikarin wê di mîhengên modelê de vekin.";
+"release_notes" = "Naha hûn dikarin rêza modelan hilbijêrin û pêşkêşkerek sêyemîn lê zêde bikin. Dema ku pêwendiyek têk diçe serîlêdan modela din diceribîne. Tabloyên jêrîn bikar bînin ku bigihîjin Mal, Mîheng û Alîkarî. Dema ku deng hebin li gorî ziman têne fîlter kirin.";
 "welcome.description" = "Bi modelek re bipeyivin û ravekirina tiştên ku kamera dibîne bibihîzin. Bi modelê ve girêdayî, hûn dikarin bêyî pirsê li ser guhertinên girîng jî bibihîzin.";
 "call.toggle_microphone" = "Mîkrofonê qut bike / Mîkrofonê vekin";
 "call.toggle_camera" = "Kamera veke / Kamera vemirînin";

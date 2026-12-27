@@ -184,7 +184,7 @@
 "openai_api_key" = "API kulcs";
 "settings.key_use" = "Kulcs használata";
 "call.options" = "További beszélgetésvezérlők";
-"release_notes" = "Most kiválaszthat egy hangot, és hallgathat mintákat a harmadik modellhez. A webes keresés alapértelmezés szerint engedélyezve van. Kikapcsolhatja a modell beállításaiban.";
+"release_notes" = "Most kiválaszthatja a modellek sorrendjét, és hozzáadhat egy harmadik szolgáltatót. Az alkalmazás megpróbálja a következő modellt, ha a kapcsolat sikertelen. Használja az alsó lapokat a Kezdőlap, a Beállítások és a Súgó eléréséhez. A hangokat a rendszer nyelv szerint szűri, ha elérhető.";
 "welcome.description" = "Beszéljen egy modellel, és hallgassa meg a kamera által látott leírásokat. Modelltől függően kérés nélkül is hallhat fontos változásokról.";
 "call.toggle_microphone" = "Mikrofon némítása / Mikrofon némításának feloldása";
 "call.toggle_camera" = "Kapcsolja be a kamerát / Kapcsolja ki a kamerát";

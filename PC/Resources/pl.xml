@@ -163,7 +163,7 @@
     <string name="whats_new">Co nowego</string>
     <string name="whats_new_version">Co nowego w wersji {0}</string>
     <string name="help_voice_examples">„Zakończ rozmowę”.&#10;„Zrób zdjęcie teraz”.&#10;„Zrób zdjęcie, gdy cała moja twarz będzie w kadrze”.&#10;„Zrób zrzut ekranu”.&#10;„Daj znać, kiedy ekran się rozjaśni”.&#10;„Zobacz w internecie, gdzie mogę kupić coś takiego”.</string>
-    <string name="release_notes">Możesz teraz wybrać głos trzeciego modelu i odsłuchać próbki. Wyszukiwanie w internecie jest domyślnie włączone. Możesz je wyłączyć w ustawieniach modelu.</string>
+    <string name="release_notes">Możesz teraz ustalić kolejność modeli i dodać trzeciego dostawcę. W razie problemu z połączeniem aplikacja próbuje użyć kolejnego modelu. Dolne karty prowadzą do strony głównej, ustawień i pomocy. Lista głosów uwzględnia język interfejsu, gdy są dostępne głosy dla tego języka.</string>
     <string name="call_message">Wiadomość do modelu</string>
     <string name="call_message_send">Wyślij</string>
     <string name="call_message_error">Nie udało się wysłać wiadomości.</string>

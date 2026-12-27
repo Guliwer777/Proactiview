@@ -205,7 +205,7 @@
 "openai_api_key" = "API key";
 "settings.key_use" = "Use this key";
 "call.options" = "More conversation controls";
-"release_notes" = "You can now select a voice and listen to samples for the third model. Web search is enabled by default. You can turn it off in model settings.";
+"release_notes" = "You can now choose the order of models and add a third provider. The app tries the next model when a connection fails. Use the bottom tabs to reach Home, Settings and Help. Voices are filtered by language when available.";
 "welcome.description" = "Talk to a model and hear descriptions of what the camera sees. Depending on the model, you can also hear about important changes without asking.";
 "call.toggle_microphone" = "Toggle microphone";
 "call.toggle_camera" = "Toggle camera";

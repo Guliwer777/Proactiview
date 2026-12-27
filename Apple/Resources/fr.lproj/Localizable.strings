@@ -203,7 +203,7 @@
 "openai_api_key" = "Clé API";
 "settings.key_use" = "Utiliser cette clé";
 "call.options" = "Autres commandes de conversation";
-"release_notes" = "Vous pouvez maintenant sélectionner une voix et écouter des échantillons pour le troisième modèle. La recherche Web est activée par défaut. Vous pouvez le désactiver dans les paramètres du modèle.";
+"release_notes" = "Vous pouvez désormais choisir l'ordre des modèles et ajouter un troisième fournisseur. L'application essaie le modèle suivant lorsqu'une connexion échoue. Utilisez les onglets du bas pour accéder à Accueil, Paramètres et Aide. Les voix sont filtrées par langue lorsqu'elles sont disponibles.";
 "welcome.description" = "Parlez à un modèle et écoutez les descriptions de ce que la caméra voit. Selon le modèle, vous pouvez également être informé des changements importants sans rien demander.";
 "call.toggle_microphone" = "Couper le microphone / Réactiver le microphone";
 "call.toggle_camera" = "Activer la caméra / Désactiver la caméra";

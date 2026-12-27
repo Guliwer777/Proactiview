@@ -165,7 +165,7 @@
     <string name="whats_new">Šta ima novo</string>
     <string name="whats_new_version">Šta je novo u {0}</string>
     <string name="help_voice_examples">"Završi ovaj poziv."&#10;“Uslikaj sada.”&#10;“Fotografiraj kada mi je cijelo lice u kadru.”&#10;"Napravi snimak ekrana."&#10;"Reci mi kada se ekran upali."&#10;“Potražite na webu gdje mogu kupiti ovako nešto.”</string>
-    <string name="release_notes">Sada možete odabrati glas i slušati uzorke za treći model. Web pretraga je podrazumevano omogućena. Možete ga isključiti u postavkama modela.</string>
+    <string name="release_notes">Sada možete odabrati redoslijed modela i dodati trećeg provajdera. Aplikacija pokušava sljedeći model kada veza ne uspije. Koristite donje kartice da dođete do početne stranice, postavki i pomoći. Glasovi se filtriraju prema jeziku kada su dostupni.</string>
     <string name="call_message">Poruka modelu</string>
     <string name="call_message_send">Pošalji</string>
     <string name="call_message_error">Poruka nije mogla biti poslana.</string>

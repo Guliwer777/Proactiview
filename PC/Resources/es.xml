@@ -163,7 +163,7 @@
     <string name="whats_new">Novedades</string>
     <string name="whats_new_version">Novedades de la versión {0}</string>
     <string name="help_voice_examples">«Termina esta llamada».&#10;«Haz una foto ahora».&#10;«Haz una foto cuando aparezca toda mi cara».&#10;«Haz una captura de pantalla».&#10;«Avísame cuando se ilumine la pantalla».&#10;«Busca en Internet dónde puedo comprar algo así».</string>
-    <string name="release_notes">Ahora puedes seleccionar una voz y escuchar muestras para el tercer modelo. La búsqueda web está habilitada de forma predeterminada. Puedes desactivarlo en la configuración del modelo.</string>
+    <string name="release_notes">Ahora puedes elegir el orden de los modelos y agregar un tercer proveedor. La aplicación prueba el siguiente modelo cuando falla la conexión. Utilice las pestañas inferiores para llegar a Inicio, Configuración y Ayuda. Las voces se filtran por idioma cuando están disponibles.</string>
     <string name="call_message">Mensaje a la modelo.</string>
     <string name="call_message_send">Enviar</string>
     <string name="call_message_error">No se pudo enviar el mensaje.</string>

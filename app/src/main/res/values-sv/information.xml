@@ -11,7 +11,7 @@
     <string name="help_voice">Röstkommandon under ett samtal</string>
     <string name="help_voice_examples">”Avsluta samtalet.”\n”Ta ett foto nu.”\n”Ta ett foto när hela mitt ansikte är med i bilden.”\n”Ta en skärmdump.”\n”Säg till när skärmen tänds.”\n”Sök på nätet efter var jag kan köpa något liknande.”</string>
     <string name="help_voice_light">\"Tänd ficklampan.\"\n\"Stäng av ficklampan.\"</string>
-    <string name="release_notes">Du kan nu välja en röst och lyssna på samplingar för den tredje modellen. Webbsökning är aktiverat som standard. Du kan stänga av den i modellinställningarna.</string>
+    <string name="release_notes">Du kan nu välja ordning på modeller och lägga till en tredje leverantör. Appen provar nästa modell när en anslutning misslyckas. Använd de nedre flikarna för att komma till Hem, Inställningar och Hjälp. Röster filtreras efter språk när de är tillgängliga.</string>
     <string name="call_message_open">Skriv ett meddelande</string>
     <string name="call_message">Meddelande till modellen</string>
     <string name="call_message_send">Skicka</string>

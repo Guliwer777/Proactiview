@@ -165,7 +165,7 @@
     <string name="whats_new">O que hai de novo</string>
     <string name="whats_new_version">Novidades en {0}</string>
     <string name="help_voice_examples">"Finalizar esta chamada".&#10;"Saca unha foto agora".&#10;"Sacar unha foto cando todo o meu rostro estea no marco".&#10;"Fai unha captura de pantalla".&#10;"Dime cando se ilumine a pantalla".&#10;"Busca na web onde podo mercar algo así".</string>
-    <string name="release_notes">Agora podes seleccionar unha voz e escoitar mostras para o terceiro modelo. A busca na web está activada por defecto. Podes desactivalo na configuración do modelo.</string>
+    <string name="release_notes">Agora podes escoller a orde dos modelos e engadir un terceiro provedor. A aplicación proba o seguinte modelo cando falla unha conexión. Usa as pestanas inferiores para acceder a Inicio, Configuración e Axuda. As voces fíltranse por idioma cando estean dispoñibles.</string>
     <string name="call_message">Mensaxe ao modelo</string>
     <string name="call_message_send">Enviar</string>
     <string name="call_message_error">Non se puido enviar a mensaxe.</string>

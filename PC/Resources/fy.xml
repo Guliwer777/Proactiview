@@ -165,7 +165,7 @@
     <string name="whats_new">Wat is nij</string>
     <string name="whats_new_version">Wat is nij yn {0}</string>
     <string name="help_voice_examples">"Beëinigje dizze oprop."&#10;"Nim in foto no."&#10;"Nim in foto as myn hiele gesicht yn it frame is."&#10;"Nim in skermôfbylding."&#10;"Fertel my as it skerm opljochtet."&#10;"Sykje op it web wêr't ik sa'n ding kin keapje."</string>
-    <string name="release_notes">Jo kinne no in stim selektearje en harkje nei samples foar it tredde model. Websykjen is standert ynskeakele. Jo kinne it útskeakelje yn modelynstellingen.</string>
+    <string name="release_notes">Jo kinne no de folchoarder fan modellen kieze en in tredde provider tafoegje. De app besiket it folgjende model as in ferbining mislearret. Brûk de ûnderste ljeppers om Thús, Ynstellings en Help te berikken. Stimmen wurde filtere op taal as beskikber.</string>
     <string name="call_message">Berjocht oan it model</string>
     <string name="call_message_send">Stjoere</string>
     <string name="call_message_error">It berjocht koe net ferstjoerd wurde.</string>

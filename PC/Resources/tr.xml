@@ -165,7 +165,7 @@
     <string name="whats_new">Ne var ne yok</string>
     <string name="whats_new_version">{0}'deki yenilikler</string>
     <string name="help_voice_examples">“Bu görüşmeyi bitir.”&#10;“Şimdi bir fotoğraf çek.”&#10;“Yüzümün tamamı kadraja girince fotoğraf çek.”&#10;“Ekran görüntüsü al.”&#10;“Ekran aydınlanınca bana haber ver.”&#10;“Buna benzer bir şeyi nereden alabileceğimi internette ara.”</string>
-    <string name="release_notes">Artık üçüncü model için bir ses seçip örnekleri dinleyebilirsiniz. Web araması varsayılan olarak etkindir. Model ayarlarından kapatabilirsiniz.</string>
+    <string name="release_notes">Artık modellerin sırasını seçebilir ve üçüncü bir sağlayıcı ekleyebilirsiniz. Bağlantı başarısız olduğunda uygulama bir sonraki modeli dener. Ana Sayfa, Ayarlar ve Yardım'a ulaşmak için alt sekmeleri kullanın. Sesler, mevcut olduğunda dile göre filtrelenir.</string>
     <string name="call_message">Modele mesaj</string>
     <string name="call_message_send">Göndermek</string>
     <string name="call_message_error">Mesaj gönderilemedi.</string>

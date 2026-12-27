@@ -166,7 +166,7 @@
     <string name="whats_new">What’s new</string>
     <string name="whats_new_version">What’s new in {0}</string>
     <string name="help_voice_examples">“End this call.”&#10;“Take a photo now.”&#10;“Take a photo when my whole face is in the frame.”&#10;“Take a screenshot.”&#10;“Tell me when the screen lights up.”&#10;“Search the web for where I can buy something like this.”</string>
-    <string name="release_notes">You can now select a voice and listen to samples for the third model. Web search is enabled by default. You can turn it off in model settings.</string>
+    <string name="release_notes">You can now choose the order of models and add a third provider. The app tries the next model when a connection fails. Use the bottom tabs to reach Home, Settings and Help. Voices are filtered by language when available.</string>
     <string name="call_message">Message to the model</string>
     <string name="call_message_send">Send</string>
     <string name="call_message_error">The message could not be sent.</string>

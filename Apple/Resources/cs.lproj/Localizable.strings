@@ -184,7 +184,7 @@
 "openai_api_key" = "API klíč";
 "settings.key_use" = "Použít tento klíč";
 "call.options" = "Více ovládacích prvků konverzace";
-"release_notes" = "Nyní můžete vybrat hlas a poslouchat ukázky pro třetí model. Vyhledávání na webu je ve výchozím nastavení povoleno. Můžete jej vypnout v nastavení modelu.";
+"release_notes" = "Nyní si můžete vybrat pořadí modelů a přidat třetího poskytovatele. Když se připojení nezdaří, aplikace zkusí další model. Pomocí spodních karet přejděte na plochu, Nastavení a Nápověda. Hlasy jsou filtrovány podle jazyka, pokud jsou k dispozici.";
 "welcome.description" = "Promluvte si s modelem a poslouchejte popis toho, co kamera vidí. V závislosti na modelu můžete také bez ptaní slyšet o důležitých změnách.";
 "call.toggle_microphone" = "Ztlumit mikrofon / Zapnout mikrofon";
 "call.toggle_camera" = "Zapněte fotoaparát / Vypněte fotoaparát";

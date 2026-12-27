@@ -165,7 +165,7 @@
     <string name="whats_new">Yeni nə var</string>
     <string name="whats_new_version">{0}-də yeniliklər</string>
     <string name="help_voice_examples">"Bu zəngi bitir."&#10;"İndi şəkil çəkdirin."&#10;“Üzümün hər yeri kadrda görünəndə şəkil çək.”&#10;"Skrinşot çəkin."&#10;"Ekran işıqlananda mənə deyin."&#10;"Belə bir şey ala biləcəyim yer üçün internetdə axtarın."</string>
-    <string name="release_notes">İndi siz səs seçə və üçüncü model üçün nümunələri dinləyə bilərsiniz. Veb axtarışı standart olaraq aktivdir. Siz onu model parametrlərində söndürə bilərsiniz.</string>
+    <string name="release_notes">İndi siz modellərin sırasını seçə və üçüncü provayder əlavə edə bilərsiniz. Bağlantı uğursuz olduqda proqram növbəti modeli sınayır. Əsas səhifə, Parametrlər və Yardıma daxil olmaq üçün aşağı tablardan istifadə edin. Səslər mövcud olduqda dilə görə süzülür.</string>
     <string name="call_message">Modelə mesaj</string>
     <string name="call_message_send">Göndər</string>
     <string name="call_message_error">Mesaj göndərilə bilmədi.</string>

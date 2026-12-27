@@ -11,7 +11,7 @@
     <string name="help_voice">Arama sırasında sesli komutlar</string>
     <string name="help_voice_examples">“Bu görüşmeyi bitir.”\n“Şimdi bir fotoğraf çek.”\n“Yüzümün tamamı kadraja girince fotoğraf çek.”\n“Ekran görüntüsü al.”\n“Ekran aydınlanınca bana haber ver.”\n“Buna benzer bir şeyi nereden alabileceğimi internette ara.”</string>
     <string name="help_voice_light">\"El fenerini aç.\"\n\"El fenerini kapat.\"</string>
-    <string name="release_notes">Artık üçüncü model için bir ses seçip örnekleri dinleyebilirsiniz. Web araması varsayılan olarak etkindir. Model ayarlarından kapatabilirsiniz.</string>
+    <string name="release_notes">Artık modellerin sırasını seçebilir ve üçüncü bir sağlayıcı ekleyebilirsiniz. Bağlantı başarısız olduğunda uygulama bir sonraki modeli dener. Ana Sayfa, Ayarlar ve Yardım\'a ulaşmak için alt sekmeleri kullanın. Sesler, mevcut olduğunda dile göre filtrelenir.</string>
     <string name="call_message_open">Bir mesaj yaz</string>
     <string name="call_message">Modele mesaj</string>
     <string name="call_message_send">Göndermek</string>

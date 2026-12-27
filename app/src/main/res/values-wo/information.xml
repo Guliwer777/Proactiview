@@ -11,7 +11,7 @@
     <string name="help_voice">Komàndu baat ci biir woote</string>
     <string name="help_voice_examples">\"Jeexal woote bii.\"\n\"Defal benn nataal leegi.\"\n\"Defal foto bi sama kanam yépp nekk ci kaadar bi.\"\n\"Jëlal ab nataalu ekraŋ.\"\n\"Wax ma kañ la ekraŋ bi leer.\"\n\"Seetal ci net bi fan laa mëna jëndee lu mel nii.\"</string>
     <string name="help_voice_light">\"Taalal làmp-tors bi.\"\n\"Fay làmp-tors bi.\"</string>
-    <string name="release_notes">Leegi mën nga tànn baat te déglu misaali ñatteelu model bi. Seetug web bi dafay tàmbali. Mën nga ko fay ci jekkal model bi.</string>
+    <string name="release_notes">Mën nga leegi tànn xeetu model yi nga yokk beneen furnisër. App bi dafay jéem model bi ci topp su lëkkaloo bi tasee. Jëfandikool onglet yi ci suuf ngir yegg ci Daara, Jekkal ak Ndimbal. Baat yi dañu leen di segg ci làkk wi suñu ko jàppee.</string>
     <string name="call_message_open">Bindal ab mesaas</string>
     <string name="call_message">mesaas ci model bi</string>
     <string name="call_message_send">Yónnee</string>

@@ -165,7 +165,7 @@
     <string name="whats_new">Wat is nuut</string>
     <string name="whats_new_version">Wat is nuut in {0}</string>
     <string name="help_voice_examples">"Beëindig hierdie oproep."&#10;"Neem nou 'n foto."&#10;"Neem 'n foto wanneer my hele gesig in die raam is."&#10;"Neem 'n skermskoot."&#10;"Sê vir my wanneer die skerm lig."&#10;"Soek op die web waar ek so iets kan koop."</string>
-    <string name="release_notes">Jy kan nou 'n stem kies en luister na voorbeelde vir die derde model. Websoektog is by verstek geaktiveer. Jy kan dit in modelinstellings afskakel.</string>
+    <string name="release_notes">Jy kan nou die volgorde van modelle kies en 'n derde verskaffer byvoeg. Die toepassing probeer die volgende model wanneer 'n verbinding misluk. Gebruik die onderste oortjies om Tuis, Instellings en Hulp te bereik. Stemme word volgens taal gefiltreer wanneer beskikbaar.</string>
     <string name="call_message">Boodskap aan die model</string>
     <string name="call_message_send">Stuur</string>
     <string name="call_message_error">Die boodskap kon nie gestuur word nie.</string>

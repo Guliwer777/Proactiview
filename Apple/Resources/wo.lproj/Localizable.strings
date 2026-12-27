@@ -184,7 +184,7 @@
 "openai_api_key" = "Caabi API";
 "settings.key_use" = "Jëfandikoo caabi bii";
 "call.options" = "Yeneen doxalinu waxtaan";
-"release_notes" = "Leegi mën nga tànn baat te déglu misaali ñatteelu model bi. Seetug web bi dafay tàmbali. Mën nga ko fay ci jekkal model bi.";
+"release_notes" = "Mën nga leegi tànn xeetu model yi nga yokk beneen furnisër. App bi dafay jéem model bi ci topp su lëkkaloo bi tasee. Jëfandikool onglet yi ci suuf ngir yegg ci Daara, Jekkal ak Ndimbal. Baat yi dañu leen di segg ci làkk wi suñu ko jàppee.";
 "welcome.description" = "Waxtaan ak benn model nga déglu li kameraa bi di gis. Su jogee ci model bi, mën nga dégg coppite yu am solo te doo laaj.";
 "call.toggle_microphone" = "Tëjal mikro bi / Ubbiwaat mikro bi";
 "call.toggle_camera" = "Taalal kamera bi / Fatt kamera bi";

@@ -11,7 +11,7 @@
     <string name="help_voice">Perintah suara saat panggilan</string>
     <string name="help_voice_examples">“Akhiri panggilan ini.”\n“Ambil foto sekarang.”\n“Ambil foto saat seluruh wajah saya terlihat.”\n“Ambil tangkapan layar.”\n“Beri tahu saya saat layar menyala.”\n“Cari di internet tempat membeli barang seperti ini.”</string>
     <string name="help_voice_light">“Nyalakan senter.”\n“Matikan senter.”</string>
-    <string name="release_notes">Anda sekarang dapat memilih suara dan mendengarkan sampel untuk model ketiga. Pencarian web diaktifkan secara default. Anda dapat mematikannya di pengaturan model.</string>
+    <string name="release_notes">Anda sekarang dapat memilih urutan model dan menambahkan penyedia ketiga. Aplikasi ini mencoba model berikutnya ketika koneksi gagal. Gunakan tab bawah untuk mencapai Beranda, Pengaturan, dan Bantuan. Suara disaring berdasarkan bahasa bila tersedia.</string>
     <string name="call_message_open">Tulis pesan</string>
     <string name="call_message">Pesan untuk model</string>
     <string name="call_message_send">Kirim</string>

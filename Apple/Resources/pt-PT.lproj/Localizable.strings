@@ -184,7 +184,7 @@
 "openai_api_key" = "Chave API";
 "settings.key_use" = "Utilizar esta chave";
 "call.options" = "Mais controlos de conversa";
-"release_notes" = "Agora pode selecionar uma voz e ouvir amostras do terceiro modelo. A pesquisa na Web está ativada por defeito. Pode desligá-lo nas definições do modelo.";
+"release_notes" = "Agora pode escolher a ordem dos modelos e adicionar um terceiro fornecedor. A aplicação tenta o próximo modelo quando uma ligação falha. Utilize os separadores inferiores para aceder à Página inicial, Configurações e Ajuda. As vozes são filtradas por idioma, quando disponíveis.";
 "welcome.description" = "Fale com um modelo e ouça descrições do que a câmara vê. Dependendo do modelo, também pode ouvir falar de alterações importantes sem perguntar.";
 "call.toggle_microphone" = "Microfone mudo / Ativar microfone";
 "call.toggle_camera" = "Ligue a câmara / Desligue a câmara";

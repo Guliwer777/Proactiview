@@ -165,7 +165,7 @@
     <string name="whats_new">Kaj je novega</string>
     <string name="whats_new_version">Kaj je novega v {0}</string>
     <string name="help_voice_examples">»Končaj klic.«&#10;»Zdaj posnemi fotografijo.«&#10;»Posnemi fotografijo, ko bo moj obraz v celoti v kadru.«&#10;»Zajemi posnetek zaslona.«&#10;»Povej mi, ko zaslon zasveti.«&#10;»Poišči na spletu, kje lahko kupim kaj podobnega.«</string>
-    <string name="release_notes">Zdaj lahko izberete glas in poslušate vzorce za tretji model. Spletno iskanje je privzeto omogočeno. Izklopite ga lahko v nastavitvah modela.</string>
+    <string name="release_notes">Zdaj lahko izberete vrstni red modelov in dodate tretjega ponudnika. Aplikacija poskusi naslednji model, ko povezava ne uspe. S spodnjimi zavihki pojdite na Domov, Nastavitve in Pomoč. Glasovi so filtrirani po jeziku, ko so na voljo.</string>
     <string name="call_message">Sporočilo modelu</string>
     <string name="call_message_send">Pošlji</string>
     <string name="call_message_error">Sporočila ni bilo mogoče poslati.</string>

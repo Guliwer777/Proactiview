@@ -1,5 +1,7 @@
-## Proactiview 5.2.1
+## Proactiview 5.2
 
-- Choose from 56 voices for Qwen Omni in Settings and listen to a sample before starting a conversation. The app uses your Alibaba Cloud credentials to generate samples in the selected interface language when supported.
-- Web search for Qwen Omni is enabled by default, including for users upgrading from 5.2. You can turn it off in the model settings.
-- Backups include the selected voice. The model setup screen now explains the difference between a regular and a temporary API key.
+- Choose the order of your models in Settings. If the first connection fails, Proactiview tries each remaining configured model in order. You can also switch models during a call.
+- Connect to Alibaba Cloud Qwen Omni with a Singapore workspace ID and a temporary API key.
+- Use the bottom tabs to reach Home, Settings, and Help and contact. Find usage tips and release notes in Help.
+- The GPT-Live voice picker shows voices for the selected language when available and the full list otherwise.
+- On Windows, use Shift+Up and Shift+Down to reorder models. On Android, iPhone, iPad and Mac, select a model to move it up or down.

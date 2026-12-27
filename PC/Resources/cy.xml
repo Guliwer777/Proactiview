@@ -165,7 +165,7 @@
     <string name="whats_new">Beth sy'n newydd</string>
     <string name="whats_new_version">Beth sy'n newydd yn {0}</string>
     <string name="help_voice_examples">“Dod â’r alwad hon i ben.”&#10;“Tynnwch lun nawr.”&#10;“Tynnwch lun pan fydd fy wyneb cyfan yn y ffrâm.”&#10;“Cymerwch sgrinlun.”&#10;“Dywedwch wrthyf pan fydd y sgrin yn goleuo.”&#10;“Chwiliwch ar y we am le alla i brynu rhywbeth fel hyn.”</string>
-    <string name="release_notes">Nawr gallwch chi ddewis llais a gwrando ar samplau ar gyfer y trydydd model. Mae chwiliad gwe wedi'i alluogi yn ddiofyn. Gallwch ei ddiffodd mewn gosodiadau model.</string>
+    <string name="release_notes">Nawr gallwch chi ddewis trefn y modelau ac ychwanegu trydydd darparwr. Mae'r app yn ceisio'r model nesaf pan fydd cysylltiad yn methu. Defnyddiwch y tabiau gwaelod i gyrraedd Cartref, Gosodiadau a Help. Mae lleisiau'n cael eu hidlo yn ôl iaith pan fyddant ar gael.</string>
     <string name="call_message">Neges i'r model</string>
     <string name="call_message_send">Anfon</string>
     <string name="call_message_error">Nid oedd modd anfon y neges.</string>

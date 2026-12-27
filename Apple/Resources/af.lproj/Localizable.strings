@@ -184,7 +184,7 @@
 "openai_api_key" = "API sleutel";
 "settings.key_use" = "Gebruik hierdie sleutel";
 "call.options" = "Meer gesprekkontroles";
-"release_notes" = "Jy kan nou 'n stem kies en luister na voorbeelde vir die derde model. Websoektog is by verstek geaktiveer. Jy kan dit in modelinstellings afskakel.";
+"release_notes" = "Jy kan nou die volgorde van modelle kies en 'n derde verskaffer byvoeg. Die toepassing probeer die volgende model wanneer 'n verbinding misluk. Gebruik die onderste oortjies om Tuis, Instellings en Hulp te bereik. Stemme word volgens taal gefiltreer wanneer beskikbaar.";
 "welcome.description" = "Praat met 'n model en hoor beskrywings van wat die kamera sien. Afhangende van die model, kan jy ook hoor van belangrike veranderinge sonder om te vra.";
 "call.toggle_microphone" = "Demp mikrofoon / Ontdemp mikrofoon";
 "call.toggle_camera" = "Skakel kamera aan / Skakel kamera af";

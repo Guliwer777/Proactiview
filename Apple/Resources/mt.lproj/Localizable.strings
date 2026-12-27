@@ -184,7 +184,7 @@
 "openai_api_key" = "Ċavetta API";
 "settings.key_use" = "Uża din iċ-ċavetta";
 "call.options" = "Aktar kontrolli tal-konversazzjoni";
-"release_notes" = "Issa tista 'tagħżel vuċi u tisma' kampjuni għat-tielet mudell. It-tfittxija fuq il-web hija attivata awtomatikament. Tista' titfiha fis-settings tal-mudell.";
+"release_notes" = "Issa tista 'tagħżel l-ordni tal-mudelli u żżid it-tielet fornitur. L-app tipprova l-mudell li jmiss meta konnessjoni tfalli. Uża t-tabs tal-qiegħ biex tilħaq id-Dar, l-Issettjar u l-Għajnuna. Il-vuċijiet huma ffiltrati skont il-lingwa meta disponibbli.";
 "welcome.description" = "Kellem ma' mudell u isma' deskrizzjonijiet ta' dak li tara l-kamera. Skont il-mudell, tista 'wkoll tisma' dwar bidliet importanti mingħajr ma tistaqsi.";
 "call.toggle_microphone" = "Mikrofonu mute / Attiva l-mikrofonu";
 "call.toggle_camera" = "Ixgħel il-kamera / Itfi l-kamera";

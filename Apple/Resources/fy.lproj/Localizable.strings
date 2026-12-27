@@ -184,7 +184,7 @@
 "openai_api_key" = "API kaai";
 "settings.key_use" = "Brûk dizze kaai";
 "call.options" = "Mear konversaasjekontrôles";
-"release_notes" = "Jo kinne no in stim selektearje en harkje nei samples foar it tredde model. Websykjen is standert ynskeakele. Jo kinne it útskeakelje yn modelynstellingen.";
+"release_notes" = "Jo kinne no de folchoarder fan modellen kieze en in tredde provider tafoegje. De app besiket it folgjende model as in ferbining mislearret. Brûk de ûnderste ljeppers om Thús, Ynstellings en Help te berikken. Stimmen wurde filtere op taal as beskikber.";
 "welcome.description" = "Praat mei in model en hear beskriuwingen fan wat de kamera sjocht. Ofhinklik fan it model kinne jo ek hearre oer wichtige feroarings sûnder te freegjen.";
 "call.toggle_microphone" = "Dempe mikrofoan / Skeakelje de mikrofoan wer yn";
 "call.toggle_camera" = "Kamera oansette / Kamera útsette";

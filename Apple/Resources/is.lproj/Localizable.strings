@@ -184,7 +184,7 @@
 "openai_api_key" = "API lykill";
 "settings.key_use" = "Nota þennan lykil";
 "call.options" = "Fleiri samtalsstýringar";
-"release_notes" = "Þú getur nú valið rödd og hlustað á sýnishorn fyrir þriðju gerðin. Vefleit er sjálfgefið virkjuð. Þú getur slökkt á því í módelstillingum.";
+"release_notes" = "Þú getur nú valið röð gerða og bætt við þriðja þjónustuaðilanum. Forritið prófar næstu gerð þegar tenging mistekst. Notaðu neðstu flipana til að ná í Home, Settings og Help. Raddir eru síaðar eftir tungumáli þegar þær eru tiltækar.";
 "welcome.description" = "Talaðu við fyrirsætu og heyrðu lýsingar á því sem myndavélin sér. Það fer eftir líkaninu, þú getur líka heyrt um mikilvægar breytingar án þess að spyrja.";
 "call.toggle_microphone" = "Slökkva á hljóðnema / Kveikja á hljóðnema";
 "call.toggle_camera" = "Kveiktu á myndavélinni / Slökktu á myndavélinni";

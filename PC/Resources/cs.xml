@@ -165,7 +165,7 @@
     <string name="whats_new">Co je nového</string>
     <string name="whats_new_version">Co je nového v {0}</string>
     <string name="help_voice_examples">„Ukonči hovor.“&#10;„Vyfoť to teď.“&#10;„Pořiď fotku, až bude celý můj obličej v záběru.“&#10;„Pořiď snímek obrazovky.“&#10;„Dej mi vědět, až se rozsvítí obrazovka.“&#10;„Najdi na internetu, kde se dá koupit něco podobného.“</string>
-    <string name="release_notes">Nyní můžete vybrat hlas a poslouchat ukázky pro třetí model. Vyhledávání na webu je ve výchozím nastavení povoleno. Můžete jej vypnout v nastavení modelu.</string>
+    <string name="release_notes">Nyní si můžete vybrat pořadí modelů a přidat třetího poskytovatele. Když se připojení nezdaří, aplikace zkusí další model. Pomocí spodních karet přejděte na plochu, Nastavení a Nápověda. Hlasy jsou filtrovány podle jazyka, pokud jsou k dispozici.</string>
     <string name="call_message">Zpráva pro modelku</string>
     <string name="call_message_send">Poslat</string>
     <string name="call_message_error">Zprávu nebylo možné odeslat.</string>

@@ -11,7 +11,7 @@
     <string name="help_voice">Polecenia głosowe podczas rozmowy</string>
     <string name="help_voice_examples">„Zakończ rozmowę”.\n„Zrób zdjęcie teraz”.\n„Zrób zdjęcie, gdy cała moja twarz będzie w kadrze”.\n„Zrób zrzut ekranu”.\n„Daj znać, kiedy ekran się rozjaśni”.\n„Zobacz w internecie, gdzie mogę kupić coś takiego”.</string>
     <string name="help_voice_light">„Włącz latarkę”.\n„Wyłącz latarkę”.</string>
-    <string name="release_notes">Możesz teraz wybrać głos trzeciego modelu i odsłuchać próbki. Wyszukiwanie w internecie jest domyślnie włączone. Możesz je wyłączyć w ustawieniach modelu.</string>
+    <string name="release_notes">Możesz teraz ustalić kolejność modeli i dodać trzeciego dostawcę. W razie problemu z połączeniem aplikacja próbuje użyć kolejnego modelu. Dolne karty prowadzą do strony głównej, ustawień i pomocy. Lista głosów uwzględnia język interfejsu, gdy są dostępne głosy dla tego języka.</string>
     <string name="call_message_open">Napisz wiadomość</string>
     <string name="call_message">Wiadomość do modelu</string>
     <string name="call_message_send">Wyślij</string>

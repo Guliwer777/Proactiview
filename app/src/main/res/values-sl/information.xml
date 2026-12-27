@@ -11,7 +11,7 @@
     <string name="help_voice">Glasovni ukazi med klicem</string>
     <string name="help_voice_examples">»Končaj klic.«\n»Zdaj posnemi fotografijo.«\n»Posnemi fotografijo, ko bo moj obraz v celoti v kadru.«\n»Zajemi posnetek zaslona.«\n»Povej mi, ko zaslon zasveti.«\n»Poišči na spletu, kje lahko kupim kaj podobnega.«</string>
     <string name="help_voice_light">\"Vklopi svetilko.\"\n\"Izklopi svetilko.\"</string>
-    <string name="release_notes">Zdaj lahko izberete glas in poslušate vzorce za tretji model. Spletno iskanje je privzeto omogočeno. Izklopite ga lahko v nastavitvah modela.</string>
+    <string name="release_notes">Zdaj lahko izberete vrstni red modelov in dodate tretjega ponudnika. Aplikacija poskusi naslednji model, ko povezava ne uspe. S spodnjimi zavihki pojdite na Domov, Nastavitve in Pomoč. Glasovi so filtrirani po jeziku, ko so na voljo.</string>
     <string name="call_message_open">Napišite sporočilo</string>
     <string name="call_message">Sporočilo modelu</string>
     <string name="call_message_send">Pošlji</string>

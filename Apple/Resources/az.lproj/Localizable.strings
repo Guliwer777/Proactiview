@@ -184,7 +184,7 @@
 "openai_api_key" = "API açarı";
 "settings.key_use" = "Bu açardan istifadə et";
 "call.options" = "Daha çox söhbət nəzarəti";
-"release_notes" = "İndi siz səs seçə və üçüncü model üçün nümunələri dinləyə bilərsiniz. Veb axtarışı standart olaraq aktivdir. Siz onu model parametrlərində söndürə bilərsiniz.";
+"release_notes" = "İndi siz modellərin sırasını seçə və üçüncü provayder əlavə edə bilərsiniz. Bağlantı uğursuz olduqda proqram növbəti modeli sınayır. Əsas səhifə, Parametrlər və Yardıma daxil olmaq üçün aşağı tablardan istifadə edin. Səslər mövcud olduqda dilə görə süzülür.";
 "welcome.description" = "Modellə danışın və kameranın gördüklərinin təsvirini eşidin. Modeldən asılı olaraq, vacib dəyişiklikləri soruşmadan da eşidə bilərsiniz.";
 "call.toggle_microphone" = "Mikrofonu susdur / Mikrofonun səsini açın";
 "call.toggle_camera" = "Kameranı yandırın / Kameranı söndürün";

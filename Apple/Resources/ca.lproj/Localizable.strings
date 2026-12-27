@@ -184,7 +184,7 @@
 "openai_api_key" = "Clau de l'API";
 "settings.key_use" = "Fes servir aquesta clau";
 "call.options" = "Més controls de conversa";
-"release_notes" = "Ara podeu seleccionar una veu i escoltar mostres per al tercer model. La cerca web està activada per defecte. Podeu desactivar-lo a la configuració del model.";
+"release_notes" = "Ara podeu triar l'ordre dels models i afegir un tercer proveïdor. L'aplicació prova el següent model quan falla una connexió. Utilitzeu les pestanyes inferiors per accedir a Inici, Configuració i Ajuda. Les veus es filtren per idioma quan estiguin disponibles.";
 "welcome.description" = "Parla amb un model i escolta descripcions del que veu la càmera. Depenent del model, també podeu escoltar canvis importants sense demanar-los.";
 "call.toggle_microphone" = "Silencia el micròfon / Activa el micròfon";
 "call.toggle_camera" = "Enceneu la càmera / Apagueu la càmera";

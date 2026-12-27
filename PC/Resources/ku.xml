@@ -165,7 +165,7 @@
     <string name="whats_new">Çi nû ye</string>
     <string name="whats_new_version">Di {0} de çi nû ye</string>
     <string name="help_voice_examples">"Dawî li vê bangê bînin."&#10;"Niha wêneyek bikişînin."&#10;"Gava ku tevahiya rûyê min di çarçoveyê de ye wêneyek bigire."&#10;"Screenshotek bikişîne."&#10;"Kengî ekran ronî bibe ji min re bêje."&#10;"Ji bo ku ez dikarim tiştek bi vî rengî bikirim li tevnê bigerim."</string>
-    <string name="release_notes">Naha hûn dikarin dengek hilbijêrin û ji bo modela sêyemîn guh bidin nimûneyan. Lêgerîna Webê ji hêla xwerû ve çalak e. Hûn dikarin wê di mîhengên modelê de vekin.</string>
+    <string name="release_notes">Naha hûn dikarin rêza modelan hilbijêrin û pêşkêşkerek sêyemîn lê zêde bikin. Dema ku pêwendiyek têk diçe serîlêdan modela din diceribîne. Tabloyên jêrîn bikar bînin ku bigihîjin Mal, Mîheng û Alîkarî. Dema ku deng hebin li gorî ziman têne fîlter kirin.</string>
     <string name="call_message">Peyam ji modelê re</string>
     <string name="call_message_send">Şandin</string>
     <string name="call_message_error">Peyam nehat şandin.</string>

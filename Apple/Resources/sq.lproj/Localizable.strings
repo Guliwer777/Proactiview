@@ -184,7 +184,7 @@
 "openai_api_key" = "Tasti API";
 "settings.key_use" = "Përdor këtë çelës";
 "call.options" = "Më shumë kontrolle bisedash";
-"release_notes" = "Tani mund të zgjidhni një zë dhe të dëgjoni mostra për modelin e tretë. Kërkimi në ueb është aktivizuar si parazgjedhje. Mund ta çaktivizoni te cilësimet e modelit.";
+"release_notes" = "Tani mund të zgjidhni rendin e modeleve dhe të shtoni një ofrues të tretë. Aplikacioni provon modelin tjetër kur një lidhje dështon. Përdorni skedat e poshtme për të arritur tek Faqja kryesore, Cilësimet dhe Ndihma. Zërat filtrohen sipas gjuhës kur disponohen.";
 "welcome.description" = "Flisni me një modele dhe dëgjoni përshkrimet e asaj që shikon kamera. Në varësi të modelit, mund të dëgjoni edhe për ndryshime të rëndësishme pa pyetur.";
 "call.toggle_microphone" = "Çaktivizo mikrofonin / Riaktivizo mikrofonin";
 "call.toggle_camera" = "Aktivizo kamerën / Fike kamerën";

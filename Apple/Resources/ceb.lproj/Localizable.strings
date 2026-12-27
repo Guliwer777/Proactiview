@@ -184,7 +184,7 @@
 "openai_api_key" = "yawe sa API";
 "settings.key_use" = "Gamita kini nga yawe";
 "call.options" = "Dugang nga kontrol sa panag-istoryahanay";
-"release_notes" = "Makapili ka na karon og tingog ug maminaw sa mga sample para sa ikatulo nga modelo. Ang pagpangita sa web gipalihok pinaagi sa default. Mahimo nimong i-off kini sa mga setting sa modelo.";
+"release_notes" = "Mahimo nimong pilion ang han-ay sa mga modelo ug makadugang usa ka ikatulo nga tighatag. Gisulayan sa app ang sunod nga modelo kung napakyas ang usa ka koneksyon. Gamita ang ubos nga mga tab aron makaabot sa Panimalay, Mga Setting ug Tabang. Ang mga tingog gisala sa pinulongan kon anaa.";
 "welcome.description" = "Pakigsulti sa usa ka modelo ug paminawa ang mga paghulagway kung unsa ang nakita sa camera. Depende sa modelo, makadungog ka usab bahin sa hinungdanon nga mga pagbag-o nga wala’y pangutana.";
 "call.toggle_microphone" = "Ihilum ang mikropono / I-unmute ang mikropono";
 "call.toggle_camera" = "I-on ang camera / I-off ang camera";

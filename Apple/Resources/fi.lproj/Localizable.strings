@@ -184,7 +184,7 @@
 "openai_api_key" = "API-avain";
 "settings.key_use" = "Käytä tätä avainta";
 "call.options" = "Lisää keskustelun ohjausta";
-"release_notes" = "Voit nyt valita äänen ja kuunnella näytteitä kolmannelle mallille. Verkkohaku on oletuksena käytössä. Voit kytkeä sen pois päältä malliasetuksista.";
+"release_notes" = "Voit nyt valita mallien järjestyksen ja lisätä kolmannen palveluntarjoajan. Sovellus yrittää seuraavaa mallia, kun yhteys epäonnistuu. Käytä alhaisia ​​välilehtiä siirtyäksesi Etusivulle, Asetukset ja Ohje. Äänet suodatetaan kielen mukaan, kun niitä on saatavilla.";
 "welcome.description" = "Keskustele mallin kanssa ja kuule kuvauksia siitä, mitä kamera näkee. Mallista riippuen voit kuulla tärkeistä muutoksista myös kysymättä.";
 "call.toggle_microphone" = "Mykistä mikrofoni / Poista mikrofonin mykistys";
 "call.toggle_camera" = "Kytke kamera päälle / Sammuta kamera";

@@ -184,7 +184,7 @@
 "openai_api_key" = "API key";
 "settings.key_use" = "Gamitin ang susi na ito";
 "call.options" = "Higit pang mga kontrol sa pag-uusap";
-"release_notes" = "Maaari ka na ngayong pumili ng boses at makinig sa mga sample para sa ikatlong modelo. Ang paghahanap sa web ay pinagana bilang default. Maaari mo itong i-off sa mga setting ng modelo.";
+"release_notes" = "Maaari mo na ngayong piliin ang pagkakasunud-sunod ng mga modelo at magdagdag ng ikatlong provider. Sinusubukan ng app ang susunod na modelo kapag nabigo ang isang koneksyon. Gamitin ang mga tab sa ibaba upang maabot ang Home, Mga Setting at Tulong. Ang mga boses ay sinasala ayon sa wika kapag available.";
 "welcome.description" = "Makipag-usap sa isang modelo at marinig ang mga paglalarawan ng kung ano ang nakikita ng camera. Depende sa modelo, maaari mo ring marinig ang tungkol sa mahahalagang pagbabago nang hindi nagtatanong.";
 "call.toggle_microphone" = "I-mute ang mikropono / I-unmute ang mikropono";
 "call.toggle_camera" = "I-on ang camera / I-off ang camera";

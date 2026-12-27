@@ -165,7 +165,7 @@
     <string name="whats_new">Čo je nové</string>
     <string name="whats_new_version">Čo je nové v {0}</string>
     <string name="help_voice_examples">„Ukonči hovor.“&#10;„Odfoť to teraz.“&#10;„Urob fotku, keď bude celá moja tvár v zábere.“&#10;„Urob snímku obrazovky.“&#10;„Daj mi vedieť, keď sa rozsvieti obrazovka.“&#10;„Nájdi na internete, kde sa dá kúpiť niečo podobné.“</string>
-    <string name="release_notes">Teraz si môžete vybrať poradie modelov a pridať tretieho poskytovateľa. Keď pripojenie zlyhá, aplikácia vyskúša ďalší model. Pomocou spodných kariet prejdite na Domov, Nastavenia a Pomocník. Hlasy sa filtrujú podľa jazyka, ak sú k dispozícii.</string>
+    <string name="release_notes">Teraz si môžete vybrať hlas a počúvať ukážky pre tretí model. Vyhľadávanie na webe je predvolene povolené. Môžete ho vypnúť v nastaveniach modelu.</string>
     <string name="call_message">Správa pre modelku</string>
     <string name="call_message_send">Odoslať</string>
     <string name="call_message_error">Správu nebolo možné odoslať.</string>
@@ -190,5 +190,7 @@
     <string name="help_contact">Pomoc a kontakt</string>
     <string name="tips">Tipy na použitie</string>
     <string name="workspace_id">ID pracovného priestoru</string>
-    <string name="workspace_info">Použite pracovný priestor Singapur a dočasný kľúč API. Platnosť kľúča je až 30 minút.</string>
+    <string name="workspace_info">Použite ID pracovného priestoru a kľúč API z regiónu Singapur. Platnosť dočasného kľúča vyprší najviac po 30 minútach.</string>
+    <string name="voice_language_unavailable">Tento model neponúka hlasové ukážky vo vybranom jazyku.</string>
+    <string name="voice_key_required">Ak si chcete vypočuť ukážku, zadajte kľúč API a ID pracovného priestoru.</string>
 </resources>

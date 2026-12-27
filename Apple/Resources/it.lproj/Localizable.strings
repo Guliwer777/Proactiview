@@ -184,7 +184,7 @@
 "openai_api_key" = "Chiave API";
 "settings.key_use" = "Usa questa chiave";
 "call.options" = "Più controlli di conversazione";
-"release_notes" = "Ora puoi scegliere l'ordine dei modelli e aggiungere un terzo fornitore. L'app prova il modello successivo quando la connessione fallisce. Utilizza le schede in basso per raggiungere Home, Impostazioni e Guida. Le voci vengono filtrate per lingua, quando disponibili.";
+"release_notes" = "Ora puoi selezionare una voce e ascoltare i campioni per il terzo modello. La ricerca sul Web è abilitata per impostazione predefinita. Puoi disattivarlo nelle impostazioni del modello.";
 "welcome.description" = "Parla con un modello e ascolta le descrizioni di ciò che vede la telecamera. A seconda del modello potrete anche venire a conoscenza di modifiche importanti senza chiedere nulla.";
 "call.toggle_microphone" = "Microfono muto / Attiva il microfono";
 "call.toggle_camera" = "Accendi la fotocamera / Spegni la fotocamera";
@@ -226,4 +226,6 @@
 "help_contact" = "Aiuto e contatto";
 "tips" = "Consigli per l'uso";
 "workspace_id" = "ID dell'area di lavoro";
-"workspace_info" = "Utilizza un'area di lavoro Singapore e una chiave API temporanea. La chiave è valida per un massimo di 30 minuti.";
+"workspace_info" = "Utilizza un ID area di lavoro e una chiave API della regione di Singapore. Una chiave temporanea scade dopo al massimo 30 minuti.";
+"voice_language_unavailable" = "Questo modello non offre campioni vocali nella lingua selezionata.";
+"voice_key_required" = "Inserisci la chiave API e l'ID dell'area di lavoro per ascoltare un esempio.";

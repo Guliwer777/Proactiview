@@ -174,6 +174,10 @@ internal sealed class VoicePreview : IDisposable
             token => useDemo ? Http.GetByteArrayAsync(url, token) : GeminiVoices.SampleAsync(key, voice, text, token));
     }
 
+    public Task<bool> PlayQwenAsync(string voice, string key, string workspace, string text) =>
+        PlaySampleAsync($"sample:qwen3.8:{voice}\n{text}", true,
+            token => QwenLive.SampleAsync(key, workspace, voice, text, token));
+
     public Task<bool> PlayOpenAiAsync(string voice, string key, string text) =>
         PlaySampleAsync($"sample:{OpenAiLiveProtocol.Model}:v4:{voice}\n{text}",
             OpenAiVoiceSample.HasDemo(voice) || key.Length != 0, async token =>

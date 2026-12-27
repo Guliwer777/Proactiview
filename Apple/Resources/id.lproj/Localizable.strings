@@ -203,7 +203,7 @@
 "openai_api_key" = "Kunci API";
 "settings.key_use" = "Gunakan kunci ini";
 "call.options" = "Kontrol percakapan lainnya";
-"release_notes" = "Anda sekarang dapat memilih urutan model dan menambahkan penyedia ketiga. Aplikasi ini mencoba model berikutnya ketika koneksi gagal. Gunakan tab bawah untuk mencapai Beranda, Pengaturan, dan Bantuan. Suara disaring berdasarkan bahasa bila tersedia.";
+"release_notes" = "Anda sekarang dapat memilih suara dan mendengarkan sampel untuk model ketiga. Pencarian web diaktifkan secara default. Anda dapat mematikannya di pengaturan model.";
 "welcome.description" = "Bicaralah dengan model dan dengarkan deskripsi tentang apa yang dilihat kamera. Tergantung pada modelnya, Anda juga dapat mendengar perubahan penting tanpa bertanya.";
 "call.toggle_microphone" = "Bisukan mikrofon / Aktifkan mikrofon";
 "call.toggle_camera" = "Aktifkan kamera / Nonaktifkan kamera";
@@ -245,4 +245,6 @@
 "help_contact" = "Bantuan dan kontak";
 "tips" = "Kiat penggunaan";
 "workspace_id" = "ID Ruang Kerja";
-"workspace_info" = "Gunakan ruang kerja Singapura dan kunci API sementara. Kuncinya valid hingga 30 menit.";
+"workspace_info" = "Gunakan ID ruang kerja dan kunci API dari wilayah Singapura. Kunci sementara akan habis masa berlakunya setelah paling lama 30 menit.";
+"voice_language_unavailable" = "Model ini tidak menawarkan sampel suara dalam bahasa yang dipilih.";
+"voice_key_required" = "Masukkan kunci API dan ID ruang kerja untuk mendengarkan sampel.";

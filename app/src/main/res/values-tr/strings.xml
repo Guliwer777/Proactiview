@@ -190,6 +190,8 @@
     <string name="help_contact">Yardım ve iletişim</string>
     <string name="tips">Kullanım ipuçları</string>
     <string name="workspace_id">Çalışma Alanı Kimliği</string>
-    <string name="workspace_info">Singapur çalışma alanı ve geçici bir API anahtarı kullanın. Anahtar 30 dakikaya kadar geçerlidir.</string>
+    <string name="workspace_info">Singapur bölgesinden bir çalışma alanı kimliği ve API anahtarı kullanın. Geçici anahtarın süresi en fazla 30 dakika sonra dolar.</string>
     <string name="speaker_gemini">Modeli</string>
+    <string name="voice_language_unavailable">Bu model seçilen dilde ses örnekleri sunmuyor.</string>
+    <string name="voice_key_required">Bir örneği dinlemek için API anahtarını ve çalışma alanı kimliğini girin.</string>
 </resources>

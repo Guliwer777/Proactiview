@@ -165,7 +165,7 @@
     <string name="whats_new">Ano ang bago</string>
     <string name="whats_new_version">Ano ang bago sa {0}</string>
     <string name="help_voice_examples">"Tapusin mo ang tawag na ito."&#10;"Kumuha ng litrato ngayon."&#10;"Kumuha ng larawan kapag ang buong mukha ko ay nasa frame."&#10;"Kumuha ng screenshot."&#10;"Sabihin mo sa akin kapag umilaw ang screen."&#10;"Hanapin sa web kung saan ako makakabili ng ganito."</string>
-    <string name="release_notes">Maaari mo na ngayong piliin ang pagkakasunud-sunod ng mga modelo at magdagdag ng ikatlong provider. Sinusubukan ng app ang susunod na modelo kapag nabigo ang isang koneksyon. Gamitin ang mga tab sa ibaba upang maabot ang Home, Mga Setting at Tulong. Ang mga boses ay sinasala ayon sa wika kapag available.</string>
+    <string name="release_notes">Maaari ka na ngayong pumili ng boses at makinig sa mga sample para sa ikatlong modelo. Ang paghahanap sa web ay pinagana bilang default. Maaari mo itong i-off sa mga setting ng modelo.</string>
     <string name="call_message">Mensahe sa modelo</string>
     <string name="call_message_send">Ipadala</string>
     <string name="call_message_error">Hindi maipadala ang mensahe.</string>
@@ -190,5 +190,7 @@
     <string name="help_contact">Tulong at makipag-ugnayan</string>
     <string name="tips">Mga tip sa paggamit</string>
     <string name="workspace_id">Workspace ID</string>
-    <string name="workspace_info">Gumamit ng workspace sa Singapore at pansamantalang API key. Ang susi ay may bisa hanggang 30 minuto.</string>
+    <string name="workspace_info">Gumamit ng workspace ID at API key mula sa rehiyon ng Singapore. Mag-e-expire ang isang pansamantalang key pagkalipas ng hindi hihigit sa 30 minuto.</string>
+    <string name="voice_language_unavailable">Ang modelong ito ay hindi nag-aalok ng mga sample ng boses sa napiling wika.</string>
+    <string name="voice_key_required">Ilagay ang API key at workspace ID para makarinig ng sample.</string>
 </resources>

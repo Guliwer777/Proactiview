@@ -26,11 +26,11 @@ GPT-Live-1.2 is available on Android, Windows, iPhone, iPad, and Mac. It takes l
 
 In **Settings > Models and API key configuration > Model order**, put your preferred model first. Select a model to move it up or down. On Windows, focus the list and use **Shift+Up** or **Shift+Down**, then save Settings. Proactiview skips models without credentials and tries the next configured model if a connection fails or the provider reports a quota limit. **Switch model** moves to the next configured model during a call and passes recent messages as context.
 
-Open the voice picker in **Settings** to choose a GPT-Live voice and play a preview. The app uses your OpenAI API key to generate previews. On Windows, it can also play OpenAI’s published recordings for Vesper, Ripple, Willow, Brise, Nira, and Harema. The app remembers a voice and a web search setting for each provider. OpenAI web search starts off.
+Open the voice picker in **Settings** to choose a GPT-Live voice and play a preview. The app uses your OpenAI API key to generate previews. On Windows, it can also play OpenAI’s published recordings for Vesper, Ripple, Willow, Brise, Nira, and Harema. The app remembers a voice and a web search setting for each provider.
 
 ## Use Qwen Omni
 
-Enter your Singapore workspace ID and an Alibaba Cloud Model Studio temporary API key in the model configuration. The key expires after at most 30 minutes. Replace it before starting a new session when it expires. Qwen Omni uses the Tina voice, accepts microphone audio and camera or shared screen frames, and supports optional web search. [Realtime API](https://www.alibabacloud.com/help/en/model-studio/omni-realtime-websocket-access) [Temporary keys](https://www.alibabacloud.com/help/en/model-studio/generate-temporary-api-key)
+Enter your Singapore workspace ID and an Alibaba Cloud Model Studio API key in the model configuration. A temporary key expires after at most 30 minutes. Choose a voice in the model settings. Proactiview uses the configured key to generate a sample in the interface language when supported. Qwen Omni accepts microphone audio and camera or shared screen frames. Web search is on by default and can be turned off in Settings. [Realtime API](https://www.alibabacloud.com/help/en/model-studio/omni-realtime-websocket-access) [Temporary keys](https://www.alibabacloud.com/help/en/model-studio/generate-temporary-api-key)
 
 ## Conversation controls
 
@@ -83,7 +83,7 @@ During a call, the app sends microphone audio and frames from the active video s
 
 The data file is UTF-8 JSON, up to 32 MiB. Its top-level fields are `format` (`"Proactiview"`), `version` (`1`), `settings`, and `conversations`.
 
-- `settings` contains preferences such as `modelOrder`, `qwenWorkspace`, `voice` for Gemini, `openAiVoice` for GPT-Live, and `language`. The `prompts` object maps language tags to system instructions. An export with credentials can contain `apiKey` for Gemini, `openAiApiKey` for OpenAI and `qwenApiKey` for Alibaba Cloud.
+- `settings` contains preferences such as `modelOrder`, `qwenWorkspace`, `voice` for Gemini, `openAiVoice` for GPT-Live, `qwenVoice` for Qwen Omni, and `language`. The `prompts` object maps language tags to system instructions. An export with credentials can contain `apiKey` for Gemini, `openAiApiKey` for OpenAI and `qwenApiKey` for Alibaba Cloud.
 - Mobile exports can also contain `callShortcutsMobile`. It stores both shortcut assignments and preset messages. Windows and Mac preserve it when importing and exporting the file.
 - Each conversation contains `id` (UUID), `updatedAt` (Unix milliseconds), `name`, `favorite`, and `transcript`. Each transcript entry has `gemini` and `text`. Entries are stored in conversation order.
 

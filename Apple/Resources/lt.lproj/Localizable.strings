@@ -184,7 +184,7 @@
 "openai_api_key" = "API raktas";
 "settings.key_use" = "Naudoti šį raktą";
 "call.options" = "Daugiau pokalbio valdiklių";
-"release_notes" = "Dabar galite pasirinkti modelių tvarką ir pridėti trečiąjį teikėją. Programa bando kitą modelį, kai nepavyksta prisijungti. Naudokite apatinius skirtukus, kad pasiektumėte pagrindinį puslapį, nustatymus ir žinyną. Balsai filtruojami pagal kalbą, kai yra.";
+"release_notes" = "Dabar galite pasirinkti balsą ir klausytis trečiojo modelio pavyzdžių. Žiniatinklio paieška įjungta pagal numatytuosius nustatymus. Galite jį išjungti modelio nustatymuose.";
 "welcome.description" = "Pasikalbėkite su modeliu ir išgirskite aprašymus, ką mato fotoaparatas. Priklausomai nuo modelio, be klausimo galite išgirsti apie svarbius pakeitimus.";
 "call.toggle_microphone" = "Nutildyti mikrofoną / Įjungti mikrofono garsą";
 "call.toggle_camera" = "Įjunkite fotoaparatą / Išjunkite fotoaparatą";
@@ -226,4 +226,6 @@
 "help_contact" = "Pagalba ir susisiekite";
 "tips" = "Naudojimo patarimai";
 "workspace_id" = "Darbo srities ID";
-"workspace_info" = "Naudokite Singapūro darbo sritį ir laikiną API raktą. Raktas galioja iki 30 minučių.";
+"workspace_info" = "Naudokite darbo srities ID ir API raktą iš Singapūro regiono. Laikinojo rakto galiojimo laikas baigiasi ne vėliau kaip po 30 minučių.";
+"voice_language_unavailable" = "Šis modelis nepasiūlo balso pavyzdžių pasirinkta kalba.";
+"voice_key_required" = "Įveskite API raktą ir darbo srities ID, kad išgirstumėte pavyzdį.";

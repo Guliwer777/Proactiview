@@ -165,7 +165,7 @@
     <string name="whats_new">Täzelik</string>
     <string name="whats_new_version">{0}-de täzelik</string>
     <string name="help_voice_examples">"Bu jaňy bes ediň."&#10;"Indi surata düşüň"&#10;"Faceüzüm çarçuwada bolanda surata düşüň."&#10;"Skrinshot alyň."&#10;"Ekranyň ýakylanda aýdyň."&#10;"Şuňa meňzeş zady satyn alyp boljak ýerimi internetden gözläň."</string>
-    <string name="release_notes">Indi modelleriň tertibini saýlap, üçünji üpjün edijini goşup bilersiňiz. Baglanyşyk şowsuz bolanda programma indiki modeli synap görýär. Öý, Sazlamalar we Kömek üçin aşaky bellikleri ulanyň. Sesler elýeterli bolanda dil boýunça süzülýär.</string>
+    <string name="release_notes">Indi ses saýlap, üçünji model üçin nusgalary diňläp bilersiňiz. Web gözlegi adaty ýagdaýda işledilýär. Model sazlamalarynda öçürip bilersiňiz.</string>
     <string name="call_message">Modeliň habary</string>
     <string name="call_message_send">Iber</string>
     <string name="call_message_error">Habar iberilip bilinmedi</string>
@@ -190,5 +190,7 @@
     <string name="help_contact">Kömek we habarlaşyň</string>
     <string name="tips">Ulanyş maslahatlary</string>
     <string name="workspace_id">Iş ýeriniň belgisi</string>
-    <string name="workspace_info">Singapuryň iş ýerini we wagtlaýyn API açaryny ulanyň. Açar 30 minuda çenli hereket edýär.</string>
+    <string name="workspace_info">Singapur sebitinden iş meýdançasynyň ID-sini we API açaryny ulanyň. Wagtlaýyn açar iň köp 30 minutdan soň gutarýar.</string>
+    <string name="voice_language_unavailable">Bu model saýlanan dilde ses nusgalaryny teklip etmeýär.</string>
+    <string name="voice_key_required">Mysal eşitmek üçin API açaryny we iş meýdançasynyň ID-sini giriziň.</string>
 </resources>

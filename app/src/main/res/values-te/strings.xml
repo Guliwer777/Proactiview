@@ -190,6 +190,8 @@
     <string name="help_contact">సహాయం మరియు సంప్రదించండి</string>
     <string name="tips">వినియోగ చిట్కాలు</string>
     <string name="workspace_id">కార్యస్థలం ID</string>
-    <string name="workspace_info">సింగపూర్ వర్క్‌స్పేస్ మరియు తాత్కాలిక API కీని ఉపయోగించండి. కీ 30 నిమిషాల వరకు చెల్లుబాటు అవుతుంది.</string>
+    <string name="workspace_info">సింగపూర్ ప్రాంతం నుండి వర్క్‌స్పేస్ ID మరియు API కీని ఉపయోగించండి. గరిష్టంగా 30 నిమిషాల తర్వాత తాత్కాలిక కీ గడువు ముగుస్తుంది.</string>
     <string name="speaker_gemini">మోడల్</string>
+    <string name="voice_language_unavailable">ఈ మోడల్ ఎంచుకున్న భాషలో వాయిస్ నమూనాలను అందించదు.</string>
+    <string name="voice_key_required">నమూనాను వినడానికి API కీ మరియు వర్క్‌స్పేస్ IDని నమోదు చేయండి.</string>
 </resources>

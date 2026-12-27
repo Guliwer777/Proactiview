@@ -190,6 +190,8 @@
     <string name="help_contact">المساعدة والاتصال</string>
     <string name="tips">نصائح الاستخدام</string>
     <string name="workspace_id">معرف مساحة العمل</string>
-    <string name="workspace_info">استخدم مساحة عمل سنغافورة ومفتاح API مؤقت. المفتاح صالح لمدة تصل إلى 30 دقيقة.</string>
+    <string name="workspace_info">استخدم معرف مساحة العمل ومفتاح API من منطقة سنغافورة. تنتهي صلاحية المفتاح المؤقت بعد 30 دقيقة على الأكثر.</string>
     <string name="speaker_gemini">نموذج</string>
+    <string name="voice_language_unavailable">لا يقدم هذا النموذج عينات صوتية باللغة المحددة.</string>
+    <string name="voice_key_required">أدخل مفتاح API ومعرف مساحة العمل لسماع عينة.</string>
 </resources>

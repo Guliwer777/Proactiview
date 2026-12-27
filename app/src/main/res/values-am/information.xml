@@ -11,7 +11,7 @@
     <string name="help_voice">በጥሪ ጊዜ የድምፅ ትዕዛዞች</string>
     <string name="help_voice_examples">\"ይህን ጥሪ ጨርስ።\"\n\"አሁን ፎቶ አንሳ\"\n\"ፊቴ በሙሉ ፍሬም ውስጥ ሲሆን ፎቶ አንሳ።\"\n\"ቅጽበታዊ ገጽ እይታ ያንሱ።\"\n\"ስክሪኑ ሲበራ ንገረኝ\"\n\"እንዲህ ያለ ነገር የት እንደምገዛ ድሩን ፈልግ።\"</string>
     <string name="help_voice_light">\"የባትሪ መብራቱን አብራ።\"\n\"የባትሪ መብራቱን ያጥፉ።\"</string>
-    <string name="release_notes">አሁን የሞዴሎችን ቅደም ተከተል መምረጥ እና ሶስተኛ አቅራቢ ማከል ይችላሉ. ግንኙነቱ ሲቋረጥ መተግበሪያው ቀጣዩን ሞዴል ይሞክራል። ቤት፣ መቼት እና እገዛ ለመድረስ የታችኛውን ትሮች ይጠቀሙ። ድምጾች ሲገኙ በቋንቋ ይጣራሉ።</string>
+    <string name="release_notes">አሁን ድምጽን መምረጥ እና ለሦስተኛው ሞዴል ናሙናዎችን ማዳመጥ ይችላሉ. የድር ፍለጋ በነባሪነት ነቅቷል። በሞዴል ቅንጅቶች ውስጥ ማጥፋት ይችላሉ.</string>
     <string name="call_message_open">መልእክት ጻፍ</string>
     <string name="call_message">ለአምሳያው መልእክት</string>
     <string name="call_message_send">ላክ</string>

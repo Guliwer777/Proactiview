@@ -165,7 +165,7 @@
     <string name="whats_new">Tge è nov?</string>
     <string name="whats_new_version">Tge è nov tar {0}?</string>
     <string name="help_voice_examples">«Terminescha quest discurs.»&#10;«Fa ussa ina fotografia.»&#10;«Fa ina fotografia cur che mia fatscha è dal tuttafatg visibla en il maletg.»&#10;«Fa in maletg dal visur.»&#10;«Di a mai cur ch’il visur s’envida.»&#10;«Tschertga en l’internet nua che jau poss cumprar insatge sumegliant.»</string>
-    <string name="release_notes">Ti pos ussa definir la successiun dals models ed agiuntar in terz purschider. Sche la connexiun na funcziuna betg, emprova l'app il proxim model. Las tabs sut mainan a la pagina principala, a las opziuns ed a l'agid. Las vuschs vegnan filtradas tenor lingua, sche pussaivel.</string>
+    <string name="release_notes">Ussa pos ti tscherner ina vusch per il terz model e tadlar exempels. La tschertga en l'internet è activada da standard. Ti pos la deactivar en ils parameters dal model.</string>
     <string name="call_message">Messadi al model</string>
     <string name="call_message_send">Emissiuns</string>
     <string name="call_message_error">Il messadi n’è betg vegnì emess.</string>
@@ -190,5 +190,7 @@
     <string name="help_contact">Agid e contact</string>
     <string name="tips">Cussegls d'utilisaziun</string>
     <string name="workspace_id">ID da l'ambient da lavur</string>
-    <string name="workspace_info">Utilisescha in ambient da lavur a Singapur ed ina clav API temporara. La clav vala fin a 30 minutas.</string>
+    <string name="workspace_info">Utilisescha l'ID da l'ambient da lavur ed ina clav API da la regiun Singapur. Ina clav temporara scada suenter maximalmain 30 minutas.</string>
+    <string name="voice_language_unavailable">Quest model na porscha nagins exempels da vusch en la lingua tschernida.</string>
+    <string name="voice_key_required">Endatescha la clav API e l'ID da l'ambient da lavur per tadlar in exempel.</string>
 </resources>

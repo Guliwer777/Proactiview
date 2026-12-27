@@ -123,13 +123,23 @@ enum GeminiVoiceService {
         throw GeminiVoiceError.missingAudio
     }
 
-    private static func livePreview(voiceID: String, apiKey: String, sampleText: String) async throws -> Data {
+    static func qwenPreview(voiceID: String, apiKey: String, workspace: String, sampleText: String) async throws -> Data {
+        let cacheID = "qwen3.8-" + voiceID
+        if let cached = try? cachedPreview(voiceID: cacheID, sampleText: sampleText) { return cached }
+        let audio = try await livePreview(voiceID: voiceID, apiKey: apiKey, sampleText: sampleText, qwenWorkspace: workspace)
+        try? savePreview(audio, voiceID: cacheID, sampleText: sampleText)
+        return audio
+    }
+
+    private static func livePreview(voiceID: String, apiKey: String, sampleText: String,
+                                    qwenWorkspace: String? = nil) async throws -> Data {
         let transport = GeminiLiveTransport()
         let stream = await transport.eventStream()
         let configuration = GeminiLiveConfiguration(
-            instruction: "Wypowiedz dokładnie tekst użytkownika, bez dodawania żadnych słów.",
+            instruction: "Read the following sentence exactly once in its original language. Do not translate it or add any words.",
             voiceName: voiceID,
-            history: []
+            history: [],
+            qwenWorkspace: qwenWorkspace
         )
         try await transport.connect(apiKey: apiKey, configuration: configuration)
         defer { Task { await transport.close() } }

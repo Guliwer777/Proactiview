@@ -184,7 +184,7 @@
 "openai_api_key" = "API key";
 "settings.key_use" = "Gamitin ang susi na ito";
 "call.options" = "Higit pang mga kontrol sa pag-uusap";
-"release_notes" = "Maaari mo na ngayong piliin ang pagkakasunud-sunod ng mga modelo at magdagdag ng ikatlong provider. Sinusubukan ng app ang susunod na modelo kapag nabigo ang isang koneksyon. Gamitin ang mga tab sa ibaba upang maabot ang Home, Mga Setting at Tulong. Ang mga boses ay sinasala ayon sa wika kapag available.";
+"release_notes" = "Maaari ka na ngayong pumili ng boses at makinig sa mga sample para sa ikatlong modelo. Ang paghahanap sa web ay pinagana bilang default. Maaari mo itong i-off sa mga setting ng modelo.";
 "welcome.description" = "Makipag-usap sa isang modelo at marinig ang mga paglalarawan ng kung ano ang nakikita ng camera. Depende sa modelo, maaari mo ring marinig ang tungkol sa mahahalagang pagbabago nang hindi nagtatanong.";
 "call.toggle_microphone" = "I-mute ang mikropono / I-unmute ang mikropono";
 "call.toggle_camera" = "I-on ang camera / I-off ang camera";
@@ -226,4 +226,6 @@
 "help_contact" = "Tulong at makipag-ugnayan";
 "tips" = "Mga tip sa paggamit";
 "workspace_id" = "Workspace ID";
-"workspace_info" = "Gumamit ng workspace sa Singapore at pansamantalang API key. Ang susi ay may bisa hanggang 30 minuto.";
+"workspace_info" = "Gumamit ng workspace ID at API key mula sa rehiyon ng Singapore. Mag-e-expire ang isang pansamantalang key pagkalipas ng hindi hihigit sa 30 minuto.";
+"voice_language_unavailable" = "Ang modelong ito ay hindi nag-aalok ng mga sample ng boses sa napiling wika.";
+"voice_key_required" = "Ilagay ang API key at workspace ID para makarinig ng sample.";

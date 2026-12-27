@@ -11,7 +11,7 @@
     <string name="help_voice">Komandat zanore gjatë një telefonate</string>
     <string name="help_voice_examples">\"Përfundoni këtë telefonatë.\"\n\"Bëni një foto tani.\"\n\"Bëni një foto kur e gjithë fytyra ime është në kornizë.\"\n\"Bëni një pamje nga ekrani.\"\n\"Më thuaj kur të ndizet ekrani.\"\n\"Kërko në ueb se ku mund të blej diçka të tillë.\"</string>
     <string name="help_voice_light">\"Ndizni elektrik dore.\"\n\"Fike elektrik dore.\"</string>
-    <string name="release_notes">Tani mund të zgjidhni rendin e modeleve dhe të shtoni një ofrues të tretë. Aplikacioni provon modelin tjetër kur një lidhje dështon. Përdorni skedat e poshtme për të arritur tek Faqja kryesore, Cilësimet dhe Ndihma. Zërat filtrohen sipas gjuhës kur disponohen.</string>
+    <string name="release_notes">Tani mund të zgjidhni një zë dhe të dëgjoni mostra për modelin e tretë. Kërkimi në ueb është aktivizuar si parazgjedhje. Mund ta çaktivizoni te cilësimet e modelit.</string>
     <string name="call_message_open">Shkruani një mesazh</string>
     <string name="call_message">Mesazh modeles</string>
     <string name="call_message_send">Dërgo</string>

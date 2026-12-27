@@ -205,7 +205,7 @@
 "openai_api_key" = "Klucz API";
 "settings.key_use" = "Użyj tego klucza";
 "call.options" = "Więcej opcji sterowania rozmową";
-"release_notes" = "Możesz teraz ustalić kolejność modeli i dodać trzeciego dostawcę. W razie problemu z połączeniem aplikacja próbuje użyć kolejnego modelu. Dolne karty prowadzą do strony głównej, ustawień i pomocy. Lista głosów uwzględnia język interfejsu, gdy są dostępne głosy dla tego języka.";
+"release_notes" = "Możesz teraz wybrać głos trzeciego modelu i odsłuchać próbki. Wyszukiwanie w internecie jest domyślnie włączone. Możesz je wyłączyć w ustawieniach modelu.";
 "welcome.description" = "Rozmawiaj z modelem i słuchaj opisów tego, co widzi kamera. Zależnie od modelu możesz też usłyszeć o istotnych zmianach bez zadawania pytań.";
 "call.toggle_microphone" = "Przełącz mikrofon";
 "call.toggle_camera" = "Przełącz kamerę";
@@ -247,4 +247,6 @@
 "help_contact" = "Pomoc i kontakt";
 "tips" = "Porady na temat użytkowania";
 "workspace_id" = "Identyfikator obszaru roboczego";
-"workspace_info" = "Użyj obszaru roboczego w Singapurze i tymczasowego klucza API. Klucz jest ważny do 30 minut.";
+"workspace_info" = "Użyj identyfikatora obszaru roboczego i klucza API z regionu Singapur. Klucz tymczasowy wygasa najpóźniej po 30 minutach.";
+"voice_language_unavailable" = "Ten model nie oferuje próbek głosów w wybranym języku.";
+"voice_key_required" = "Aby odsłuchać próbkę, wpisz klucz API i identyfikator obszaru roboczego.";

@@ -184,7 +184,7 @@
 "openai_api_key" = "Allwedd API";
 "settings.key_use" = "Defnyddio’r allwedd hon";
 "call.options" = "Mwy o reolaethau sgwrs";
-"release_notes" = "Nawr gallwch chi ddewis trefn y modelau ac ychwanegu trydydd darparwr. Mae'r app yn ceisio'r model nesaf pan fydd cysylltiad yn methu. Defnyddiwch y tabiau gwaelod i gyrraedd Cartref, Gosodiadau a Help. Mae lleisiau'n cael eu hidlo yn ôl iaith pan fyddant ar gael.";
+"release_notes" = "Nawr gallwch chi ddewis llais a gwrando ar samplau ar gyfer y trydydd model. Mae chwiliad gwe wedi'i alluogi yn ddiofyn. Gallwch ei ddiffodd mewn gosodiadau model.";
 "welcome.description" = "Siaradwch â model a chlywed disgrifiadau o'r hyn y mae'r camera yn ei weld. Yn dibynnu ar y model, gallwch hefyd glywed am newidiadau pwysig heb ofyn.";
 "call.toggle_microphone" = "Tewi meicroffon / Dad-dewi meicroffon";
 "call.toggle_camera" = "Trowch y camera ymlaen / Trowch y camera i ffwrdd";
@@ -226,4 +226,6 @@
 "help_contact" = "Help a chyswllt";
 "tips" = "Awgrymiadau defnydd";
 "workspace_id" = "ID gweithle";
-"workspace_info" = "Defnyddiwch weithle Singapôr ac allwedd API dros dro. Mae'r allwedd yn ddilys am hyd at 30 munud.";
+"workspace_info" = "Defnyddiwch ID gweithle ac allwedd API o ranbarth Singapore. Mae allwedd dros dro yn dod i ben ar ôl 30 munud ar y mwyaf.";
+"voice_language_unavailable" = "Nid yw'r model hwn yn cynnig samplau llais yn yr iaith a ddewiswyd.";
+"voice_key_required" = "Rhowch yr allwedd API a'r ID man gwaith i glywed sampl.";

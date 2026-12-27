@@ -5,8 +5,20 @@ using System.Text.RegularExpressions;
 
 namespace Proactiview;
 
-internal sealed class QwenLive(string key, string workspace, string instruction, TranscriptLine[] history, bool search) : ILiveSession
+internal sealed class QwenLive(string key, string workspace, string instruction, TranscriptLine[] history, bool search, string? voice = null) : ILiveSession
 {
+    private sealed record Catalog(string[] Voices, string[] Languages);
+    private static readonly Catalog Available = ReadCatalog();
+    internal static IReadOnlyList<string> Voices => Available.Voices;
+    internal static bool Supports(string language) => Available.Languages.Contains(language.Split('-')[0]);
+
+    private static Catalog ReadCatalog()
+    {
+        using var stream = typeof(QwenLive).Assembly.GetManifestResourceStream("Proactiview.Resources.QwenVoices.json")!;
+        return JsonSerializer.Deserialize<Catalog>(stream, new JsonSerializerOptions { PropertyNamingPolicy = JsonNamingPolicy.CamelCase })!;
+    }
+
+    internal static string Voice(string? id) => id != null && Voices.Contains(id) ? id : "Tina";
     internal const string Name = "Qwen Omni (Alibaba)";
     internal static bool ValidWorkspace(string? id) =>
         id != null && Regex.IsMatch(id, @"\A[A-Za-z0-9](?:[A-Za-z0-9-]{0,61}[A-Za-z0-9])?\z");
@@ -28,6 +40,20 @@ internal sealed class QwenLive(string key, string workspace, string instruction,
     private long lastFrame;
     private bool pendingText, restorePrompt;
     private string prompt = "";
+
+    internal static async Task<byte[]> SampleAsync(string key, string workspace, string voice, string text, CancellationToken token)
+    {
+        using var lifetime = CancellationTokenSource.CreateLinkedTokenSource(token);
+        lifetime.CancelAfter(TimeSpan.FromSeconds(20));
+        using var pcm = new System.IO.MemoryStream();
+        var session = new QwenLive(key, workspace, "Read the following sentence exactly once in its original language. Do not translate it or add any words: " + text, [], false, voice);
+        session.Ready += () => session.outgoing.Writer.TryWrite(new(new { type = "response.create" }));
+        session.Audio += bytes => pcm.Write(bytes);
+        session.TurnComplete += lifetime.Cancel;
+        await session.RunAsync(lifetime.Token);
+        token.ThrowIfCancellationRequested();
+        return PreviewWave.FromPcm(pcm.ToArray());
+    }
 
     public int ReplaceMicrophone() => Interlocked.Increment(ref microphone);
     public int ReplaceCamera() => Interlocked.Increment(ref camera);
@@ -134,7 +160,7 @@ internal sealed class QwenLive(string key, string workspace, string instruction,
                             audio = new
                             {
                                 input = new { format = new { type = "pcm", sample_rate = 16000 } },
-                                output = new { voice = "Tina", format = new { type = "pcm", sample_rate = 24000 } }
+                                output = new { voice = Voice(voice), format = new { type = "pcm", sample_rate = 24000 } }
                             }
                         }
                     }), lifetime.Token);

@@ -184,7 +184,7 @@
 "openai_api_key" = "API anahtarı";
 "settings.key_use" = "Bu anahtarı kullan";
 "call.options" = "Daha fazla konuşma kontrolü";
-"release_notes" = "Artık modellerin sırasını seçebilir ve üçüncü bir sağlayıcı ekleyebilirsiniz. Bağlantı başarısız olduğunda uygulama bir sonraki modeli dener. Ana Sayfa, Ayarlar ve Yardım'a ulaşmak için alt sekmeleri kullanın. Sesler, mevcut olduğunda dile göre filtrelenir.";
+"release_notes" = "Artık üçüncü model için bir ses seçip örnekleri dinleyebilirsiniz. Web araması varsayılan olarak etkindir. Model ayarlarından kapatabilirsiniz.";
 "welcome.description" = "Bir modelle konuşun ve kameranın gördüklerinin açıklamalarını dinleyin. Modele bağlı olarak önemli değişiklikleri sormadan da duyabilirsiniz.";
 "call.toggle_microphone" = "Mikrofonun sesini kapat / Mikrofonun sesini aç";
 "call.toggle_camera" = "Kamerayı aç / Kamerayı kapat";
@@ -226,4 +226,6 @@
 "help_contact" = "Yardım ve iletişim";
 "tips" = "Kullanım ipuçları";
 "workspace_id" = "Çalışma Alanı Kimliği";
-"workspace_info" = "Singapur çalışma alanı ve geçici bir API anahtarı kullanın. Anahtar 30 dakikaya kadar geçerlidir.";
+"workspace_info" = "Singapur bölgesinden bir çalışma alanı kimliği ve API anahtarı kullanın. Geçici anahtarın süresi en fazla 30 dakika sonra dolar.";
+"voice_language_unavailable" = "Bu model seçilen dilde ses örnekleri sunmuyor.";
+"voice_key_required" = "Bir örneği dinlemek için API anahtarını ve çalışma alanı kimliğini girin.";

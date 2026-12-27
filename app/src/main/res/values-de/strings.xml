@@ -190,6 +190,8 @@
     <string name="help_contact">Hilfe und Kontakt</string>
     <string name="tips">Anwendungstipps</string>
     <string name="workspace_id">Arbeitsbereichs-ID</string>
-    <string name="workspace_info">Verwenden Sie einen Singapur-Arbeitsbereich und einen temporären API-Schlüssel. Der Schlüssel ist bis zu 30 Minuten gültig.</string>
+    <string name="workspace_info">Verwenden Sie eine Workspace-ID und einen API-Schlüssel aus der Region Singapur. Ein temporärer Schlüssel läuft spätestens nach 30 Minuten ab.</string>
     <string name="speaker_gemini">Modell</string>
+    <string name="voice_language_unavailable">Dieses Modell bietet keine Sprachproben in der ausgewählten Sprache.</string>
+    <string name="voice_key_required">Geben Sie den API-Schlüssel und die Workspace-ID ein, um ein Beispiel zu hören.</string>
 </resources>

@@ -203,7 +203,7 @@
 "openai_api_key" = "clave API";
 "settings.key_use" = "Usar esta clave";
 "call.options" = "Más controles de conversación";
-"release_notes" = "Ahora puedes elegir el orden de los modelos y agregar un tercer proveedor. La aplicación prueba el siguiente modelo cuando falla la conexión. Utilice las pestañas inferiores para llegar a Inicio, Configuración y Ayuda. Las voces se filtran por idioma cuando están disponibles.";
+"release_notes" = "Ahora puedes seleccionar una voz y escuchar muestras para el tercer modelo. La búsqueda web está habilitada de forma predeterminada. Puedes desactivarlo en la configuración del modelo.";
 "welcome.description" = "Habla con un modelo y escucha descripciones de lo que ve la cámara. Dependiendo del modelo, también podrás enterarte de cambios importantes sin necesidad de preguntar.";
 "call.toggle_microphone" = "Silenciar micrófono / Activar micrófono";
 "call.toggle_camera" = "Activar cámara / Desactivar cámara";
@@ -245,4 +245,6 @@
 "help_contact" = "Ayuda y contacto";
 "tips" = "Consejos de uso";
 "workspace_id" = "ID del espacio de trabajo";
-"workspace_info" = "Utilice un espacio de trabajo de Singapur y una clave API temporal. La clave es válida por hasta 30 minutos.";
+"workspace_info" = "Utilice un ID de espacio de trabajo y una clave API de la región de Singapur. Una clave temporal caduca después de 30 minutos como máximo.";
+"voice_language_unavailable" = "Este modelo no ofrece muestras de voz en el idioma seleccionado.";
+"voice_key_required" = "Ingrese la clave API y el ID del espacio de trabajo para escuchar una muestra.";

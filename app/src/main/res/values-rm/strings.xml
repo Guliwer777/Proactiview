@@ -190,6 +190,8 @@
     <string name="help_contact">Agid e contact</string>
     <string name="tips">Cussegls d\'utilisaziun</string>
     <string name="workspace_id">ID da l\'ambient da lavur</string>
-    <string name="workspace_info">Utilisescha in ambient da lavur a Singapur ed ina clav API temporara. La clav vala fin a 30 minutas.</string>
+    <string name="workspace_info">Utilisescha l\'ID da l\'ambient da lavur ed ina clav API da la regiun Singapur. Ina clav temporara scada suenter maximalmain 30 minutas.</string>
     <string name="speaker_gemini">Modello</string>
+    <string name="voice_language_unavailable">Quest model na porscha nagins exempels da vusch en la lingua tschernida.</string>
+    <string name="voice_key_required">Endatescha la clav API e l\'ID da l\'ambient da lavur per tadlar in exempel.</string>
 </resources>

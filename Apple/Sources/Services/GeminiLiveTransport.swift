@@ -2,6 +2,24 @@ import Foundation
 
 enum QwenProtocol {
     static let name = "Qwen Omni (Alibaba)"
+    private struct Catalog: Decodable {
+        let voices: [String]
+        let languages: [String]
+    }
+
+    private static let catalog: Catalog = {
+        guard let url = Bundle.main.url(forResource: "QwenVoices", withExtension: "json"),
+              let data = try? Data(contentsOf: url),
+              let catalog = try? JSONDecoder().decode(Catalog.self, from: data) else {
+            return Catalog(voices: ["Tina"], languages: [])
+        }
+        return catalog
+    }()
+
+    static var voices: [String] { catalog.voices }
+    static func supports(_ language: String) -> Bool {
+        catalog.languages.contains(language.components(separatedBy: "-")[0])
+    }
     static func validWorkspace(_ id: String) -> Bool {
         id.range(of: #"\A[A-Za-z0-9](?:[A-Za-z0-9-]{0,61}[A-Za-z0-9])?\z"#, options: .regularExpression) != nil
     }
@@ -253,7 +271,7 @@ actor GeminiLiveTransport {
                         "turn_detection": ["type": "semantic_vad"],
                         "audio": [
                             "input": ["format": ["type": "pcm", "sample_rate": 16000] as [String: Any]],
-                            "output": ["voice": "Tina", "format": ["type": "pcm", "sample_rate": 24000] as [String: Any]] as [String: Any]
+                            "output": ["voice": configuration?.voiceName ?? "Tina", "format": ["type": "pcm", "sample_rate": 24000] as [String: Any]] as [String: Any]
                         ]
                     ]
                     try await send(QwenProtocol.message("session.update", fields: ["session": session]))

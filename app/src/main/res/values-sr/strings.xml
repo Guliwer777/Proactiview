@@ -190,6 +190,8 @@
     <string name="help_contact">Помоћ и контакт</string>
     <string name="tips">Савети за употребу</string>
     <string name="workspace_id">ИД радног простора</string>
-    <string name="workspace_info">Користите сингапурски радни простор и привремени АПИ кључ. Кључ важи до 30 минута.</string>
+    <string name="workspace_info">Користите ИД радног простора и АПИ кључ из региона Сингапура. Привремени кључ истиче након највише 30 минута.</string>
     <string name="speaker_gemini">Модел</string>
+    <string name="voice_language_unavailable">Овај модел не нуди гласовне узорке на изабраном језику.</string>
+    <string name="voice_key_required">Унесите АПИ кључ и ИД радног простора да бисте чули узорак.</string>
 </resources>

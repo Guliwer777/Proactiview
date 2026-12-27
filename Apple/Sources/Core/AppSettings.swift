@@ -58,7 +58,9 @@ struct AppSettings: Codable, Equatable, Sendable {
     var liveProvider = "gemini"
     var qwenWorkspace = ""
     var qwenSystemInstruction: String
-    var allowQwenSearch = false
+    var allowQwenSearch = true
+    var qwenSearchDefaultMigrated = false
+    var qwenVoice = "Tina"
 
     static func normalizedOrder(_ order: [String]?, preferred: String = "gemini") -> [String] {
         let supported = ["gemini", "openai", "qwen"]
@@ -107,7 +109,7 @@ struct AppSettings: Codable, Equatable, Sendable {
         case globalMicrophoneShortcut, globalCameraShortcut, globalScreenShortcut, globalDisableMediaShortcut
         case globalHangUpShortcut
         case globalPhotoShortcut
-        case modelOrder, qwenWorkspace, qwenSystemInstruction, allowQwenSearch
+        case modelOrder, qwenWorkspace, qwenSystemInstruction, allowQwenSearch, qwenVoice, qwenSearchDefaultMigrated
         case liveProvider, openAiVoice, openAiSystemInstruction, allowOpenAiSearch, openAiSearchDefaultMigrated,
              welcomeCompleted
         case firstCallShortcut, secondCallShortcut, firstCallShortcutMessage, secondCallShortcutMessage
@@ -140,7 +142,10 @@ struct AppSettings: Codable, Equatable, Sendable {
         liveProvider = modelOrder[0]
         qwenWorkspace = try values.decodeIfPresent(String.self, forKey: .qwenWorkspace) ?? ""
         qwenSystemInstruction = try values.decodeIfPresent(String.self, forKey: .qwenSystemInstruction) ?? systemInstruction
-        allowQwenSearch = try values.decodeIfPresent(Bool.self, forKey: .allowQwenSearch) ?? false
+        allowQwenSearch = try values.decodeIfPresent(Bool.self, forKey: .allowQwenSearch) ?? true
+        qwenSearchDefaultMigrated = try values.decodeIfPresent(Bool.self, forKey: .qwenSearchDefaultMigrated) ?? false
+        let savedVoice = try values.decodeIfPresent(String.self, forKey: .qwenVoice) ?? "Tina"
+        qwenVoice = QwenProtocol.voices.contains(savedVoice) ? savedVoice : "Tina"
         openAiVoice = try values.decodeIfPresent(String.self, forKey: .openAiVoice) ?? "marin"
         allowOpenAiSearch = try values.decodeIfPresent(Bool.self, forKey: .allowOpenAiSearch) ?? true
         openAiSearchDefaultMigrated = try values.decodeIfPresent(Bool.self, forKey: .openAiSearchDefaultMigrated) ?? false

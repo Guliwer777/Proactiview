@@ -190,6 +190,8 @@
     <string name="help_contact">ヘルプと連絡先</string>
     <string name="tips">使い方のヒント</string>
     <string name="workspace_id">ワークスペースID</string>
-    <string name="workspace_info">シンガポールのワークスペースと一時 API キーを使用します。キーは最大 30 分間有効です。</string>
+    <string name="workspace_info">シンガポール リージョンのワークスペース ID と API キーを使用します。一時キーは最大 30 分後に期限切れになります。</string>
     <string name="speaker_gemini">モデル</string>
+    <string name="voice_language_unavailable">このモデルでは、選択した言語の音声サンプルは提供されません。</string>
+    <string name="voice_key_required">API キーとワークスペース ID を入力してサンプルを聞いてください。</string>
 </resources>

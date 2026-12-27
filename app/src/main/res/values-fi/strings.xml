@@ -190,6 +190,8 @@
     <string name="help_contact">Apua ja yhteydenotto</string>
     <string name="tips">Käyttövinkkejä</string>
     <string name="workspace_id">Työtilan tunnus</string>
-    <string name="workspace_info">Käytä Singaporen työtilaa ja väliaikaista API-avainta. Avain on voimassa enintään 30 minuuttia.</string>
+    <string name="workspace_info">Käytä Singaporen alueen työtilan tunnusta ja API-avainta. Väliaikainen avain vanhenee enintään 30 minuutin kuluttua.</string>
     <string name="speaker_gemini">Malli</string>
+    <string name="voice_language_unavailable">Tämä malli ei tarjoa ääninäytteitä valitulla kielellä.</string>
+    <string name="voice_key_required">Anna API-avain ja työtilan tunnus kuullaksesi näytteen.</string>
 </resources>

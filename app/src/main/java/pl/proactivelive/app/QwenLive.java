@@ -6,6 +6,8 @@ import android.os.SystemClock;
 import android.util.Base64;
 
 import java.util.List;
+import java.io.ByteArrayOutputStream;
+import java.util.function.Consumer;
 import java.util.concurrent.TimeUnit;
 import java.util.regex.Pattern;
 
@@ -27,6 +29,8 @@ final class QwenLive extends LiveSession {
     private final GeminiLive.Listener listener;
     private final ActiveCall.Model model;
     private final String instructions;
+    private Consumer<byte[]> sampleFinished;
+    private final ByteArrayOutputStream sampleAudio = new ByteArrayOutputStream();
     private final Runnable timeout = () -> fail(R.string.call_timeout);
     private WebSocket socket;
     private boolean ready;
@@ -51,9 +55,17 @@ final class QwenLive extends LiveSession {
         instructions = context.toString();
     }
 
+    static QwenLive sample(String voice, String workspace, String text, Consumer<byte[]> finished) {
+        String prompt = "Read the following sentence exactly once in its original language. Do not translate it or add any words: " + text;
+        QwenLive session = new QwenLive(new ActiveCall.Model("qwen", "", voice, false, prompt, workspace), List.of(), null);
+        session.sampleFinished = finished;
+        return session;
+    }
+
     @Override synchronized void start(String key) {
         if (!validWorkspace(model.workspace())) {
-            listener.onEnded(R.string.call_api_error);
+            if (sampleFinished != null) sampleFinished.accept(null);
+            else listener.onEnded(R.string.call_api_error);
             return;
         }
         String endpoint = "wss://" + model.workspace()
@@ -82,7 +94,18 @@ final class QwenLive extends LiveSession {
     }
 
     private synchronized void handle(JSONObject event) throws JSONException {
-        switch (event.getString("type")) {
+        String type = event.getString("type");
+        if (sampleFinished != null && ready && !type.equals("error")) {
+            if (type.equals("response.audio.delta")) {
+                byte[] bytes = Base64.decode(event.getString("delta"), Base64.DEFAULT);
+                sampleAudio.write(bytes, 0, bytes.length);
+            } else if (type.equals("response.done")) {
+                close();
+                sampleFinished.accept(sampleAudio.size() > 0 ? OpenAiVoiceSample.wave(sampleAudio.toByteArray()) : null);
+            }
+            return;
+        }
+        switch (type) {
             case "session.created" -> send("session.update", "session", new JSONObject()
                     .put("modalities", new JSONArray(List.of("text", "audio")))
                     .put("instructions", instructions).put("enable_search", model.webSearch())
@@ -90,12 +113,15 @@ final class QwenLive extends LiveSession {
                     .put("turn_detection", new JSONObject().put("type", "semantic_vad"))
                     .put("audio", new JSONObject()
                             .put("input", new JSONObject().put("format", format(16000)))
-                            .put("output", new JSONObject().put("voice", "Tina").put("format", format(24000)))));
+                            .put("output", new JSONObject().put("voice", model.voice()).put("format", format(24000)))));
             case "session.updated" -> {
                 if (!ready) {
                     ready = true;
                     main.removeCallbacks(timeout);
-                    listener.onConnected();
+                    if (sampleFinished != null) {
+                        main.postDelayed(timeout, 20000);
+                        send("response.create", null, null);
+                    } else listener.onConnected();
                 } else if (pendingText) {
                     pendingText = false;
                     restorePrompt = true;
@@ -166,7 +192,8 @@ final class QwenLive extends LiveSession {
     private synchronized void fail(int status) {
         if (socket == null) return;
         close();
-        listener.onEnded(status);
+        if (sampleFinished != null) sampleFinished.accept(null);
+        else listener.onEnded(status);
     }
     @Override synchronized void close() {
         main.removeCallbacks(timeout);

@@ -161,6 +161,16 @@ internal sealed partial class MainWindow
         var openAiEditor = AddProviderKey(openAiPanel, true, originalOpenAiKey);
         var qwenEditor = AddQwenKey(qwenPanel, out var workspace);
         var originalQwen = NormalizeKey(qwenEditor.Text);
+        var promptStrings = strings;
+        var qwenVoice = QwenLive.Voice(settings.QwenVoice);
+        Button qwenVoiceButton = null!;
+        qwenVoiceButton = Button("voice_heading", () => ShowVoiceList(
+            NormalizeKey(qwenEditor.Text), promptStrings, qwenVoice, false, choice =>
+            {
+                qwenVoice = choice.Value;
+                SetButtonText(qwenVoiceButton, strings.Format("voice_button", choice.Label));
+            }, workspace.Text.Trim()));
+        qwenPanel.Children.Add(qwenVoiceButton);
         var qwenSearch = new CheckBox { Content = strings["allow_google_search"], IsChecked = settings.AllowQwenSearch };
         qwenPanel.Children.Add(qwenSearch);
         var qwenPrompt = settings.QwenSystemInstruction ?? strings["assistant_instruction"];
@@ -168,7 +178,6 @@ internal sealed partial class MainWindow
         string OpenAiKey() => NormalizeKey(openAiEditor.Text);
         var geminiVoice = settings.Voice;
         var openAiVoice = settings.OpenAiVoice ?? "";
-        var promptStrings = strings;
         Button geminiVoiceButton = null!;
         Button openAiVoiceButton = null!;
         geminiVoiceButton = Button("voice_heading", () => ChooseVoice(false, geminiVoiceButton));
@@ -416,7 +425,7 @@ internal sealed partial class MainWindow
             {
                 ApiKey = geminiKey, Voice = geminiVoice,
                 WindowsLiveProvider = order[0], ModelOrder = order.ToArray(),
-                QwenWorkspace = workspace.Text.Trim(), AllowQwenSearch = qwenSearch.IsChecked == true,
+                QwenVoice = qwenVoice, QwenWorkspace = workspace.Text.Trim(), AllowQwenSearch = qwenSearch.IsChecked == true,
                 QwenSystemInstruction = qwenPrompt.Trim() == promptStrings["assistant_instruction"].Trim() ? null : qwenPrompt.Trim(),
                 OpenAiVoice = openAiVoice.Length == 0 ? null : openAiVoice,
                 OpenAiSystemInstruction = openAiInstruction.Trim() == promptStrings["assistant_instruction"].Trim()
@@ -435,7 +444,7 @@ internal sealed partial class MainWindow
             var oldShortcuts = saved.CallShortcuts ?? CallShortcuts.Defaults;
             return draft.ApiKey != saved.ApiKey || draft.Voice != saved.Voice || draft.Language != saved.Language
                 || !draft.Order.SequenceEqual(saved.Order) || draft.QwenWorkspace != saved.QwenWorkspace
-                || draft.QwenSystemInstruction != saved.QwenSystemInstruction || draft.AllowQwenSearch != saved.AllowQwenSearch
+                || draft.QwenVoice != saved.QwenVoice || draft.QwenSystemInstruction != saved.QwenSystemInstruction || draft.AllowQwenSearch != saved.AllowQwenSearch
                 || NormalizeKey(qwenEditor.Text) != originalQwen || draft.OpenAiVoice != saved.OpenAiVoice
                 || draft.OpenAiSystemInstruction != saved.OpenAiSystemInstruction
                 || OpenAiKey() != originalOpenAiKey || draft.AllowOpenAiSearch != saved.AllowOpenAiSearch
@@ -505,6 +514,7 @@ internal sealed partial class MainWindow
 
         void ShowProvider()
         {
+            SetButtonText(qwenVoiceButton, strings.Format("voice_button", qwenVoice));
             SetButtonText(geminiVoiceButton, strings.Format("voice_button", VoiceLabel(geminiVoice)));
             SetButtonText(openAiVoiceButton, strings.Format("voice_button",
                 OpenAiLiveProtocol.VoiceLabel(OpenAiLiveProtocol.Voice(openAiVoice))));
@@ -665,7 +675,7 @@ internal sealed partial class MainWindow
 
     private string VoiceLabel(string voice) => voice.Length == 0 ? strings["voice_default"] : voice;
 
-    private void ShowVoiceList(string key, Strings voiceStrings, string selected, bool openAi, Action<Choice> select)
+    private void ShowVoiceList(string key, Strings voiceStrings, string selected, bool openAi, Action<Choice> select, string? qwenWorkspace = null)
     {
         var window = new Window
         {
@@ -706,6 +716,11 @@ internal sealed partial class MainWindow
         window.ContentRendered += async (_, _) =>
         {
             list.Focus();
+            if (qwenWorkspace != null)
+            {
+                Populate(QwenLive.Voices.Select(name => new Choice(name, name)).ToList());
+                return;
+            }
             if (openAi)
             {
                 Populate(OpenAiLiveProtocol.VoicesFor(voiceStrings.Language)
@@ -767,12 +782,20 @@ internal sealed partial class MainWindow
             var number = ++sampleNumber;
             preview.Stop();
             Report("");
+            if (qwenWorkspace != null && (!QwenLive.Supports(voiceStrings.Language) || !validKey || !QwenLive.ValidWorkspace(qwenWorkspace)))
+            {
+                stop.IsEnabled = false;
+                Report(QwenLive.Supports(voiceStrings.Language) ? "voice_key_required" : "voice_language_unavailable");
+                return;
+            }
             var useDemo = choice.Value.Length == 0 || (standard && VoicePreview.Voices.Contains(choice.Value));
             stop.IsEnabled = true;
             try
             {
                 var sample = voiceStrings["voice_sample_text"];
-                var played = openAi
+                var played = qwenWorkspace != null
+                    ? await preview.PlayQwenAsync(choice.Value, validKey ? key : "", qwenWorkspace, sample)
+                    : openAi
                     ? await preview.PlayOpenAiAsync(choice.Value, validKey ? key : "", sample)
                     : await preview.PlayAsync(choice.Value, validKey ? key : "", sample, useDemo);
                 if (!played && !cancellation.IsCancellationRequested && sampleNumber == number) Report("key_missing");

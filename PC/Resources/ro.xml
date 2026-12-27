@@ -165,7 +165,7 @@
     <string name="whats_new">Ce este nou</string>
     <string name="whats_new_version">Ce este nou în {0}</string>
     <string name="help_voice_examples">„Încheie apelul.”&#10;„Fă o fotografie acum.”&#10;„Fă o fotografie când toată fața mea este în cadru.”&#10;„Fă o captură de ecran.”&#10;„Spune-mi când se aprinde ecranul.”&#10;„Caută pe internet unde pot cumpăra ceva asemănător.”</string>
-    <string name="release_notes">Acum puteți alege ordinea modelelor și puteți adăuga un al treilea furnizor. Aplicația încearcă următorul model atunci când o conexiune eșuează. Utilizați filele de jos pentru a ajunge la Acasă, Setări și Ajutor. Vocile sunt filtrate în funcție de limbă atunci când sunt disponibile.</string>
+    <string name="release_notes">Acum puteți selecta o voce și puteți asculta mostre pentru al treilea model. Căutarea pe web este activată în mod implicit. Îl puteți dezactiva în setările modelului.</string>
     <string name="call_message">Mesaj pentru model</string>
     <string name="call_message_send">Trimite</string>
     <string name="call_message_error">Mesajul nu a putut fi trimis.</string>
@@ -190,5 +190,7 @@
     <string name="help_contact">Ajutor si contact</string>
     <string name="tips">Sfaturi de utilizare</string>
     <string name="workspace_id">ID spațiu de lucru</string>
-    <string name="workspace_info">Utilizați un spațiu de lucru Singapore și o cheie API temporară. Cheia este valabilă până la 30 de minute.</string>
+    <string name="workspace_info">Utilizați un ID de spațiu de lucru și o cheie API din regiunea Singapore. O cheie temporară expiră după cel mult 30 de minute.</string>
+    <string name="voice_language_unavailable">Acest model nu oferă mostre de voce în limba selectată.</string>
+    <string name="voice_key_required">Introduceți cheia API și ID-ul spațiului de lucru pentru a asculta o mostră.</string>
 </resources>

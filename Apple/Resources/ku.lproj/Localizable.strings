@@ -184,7 +184,7 @@
 "openai_api_key" = "Mifteya API";
 "settings.key_use" = "Vê kilîlê bi kar bîne";
 "call.options" = "Zêdetir kontrolên danûstendinê";
-"release_notes" = "Naha hûn dikarin rêza modelan hilbijêrin û pêşkêşkerek sêyemîn lê zêde bikin. Dema ku pêwendiyek têk diçe serîlêdan modela din diceribîne. Tabloyên jêrîn bikar bînin ku bigihîjin Mal, Mîheng û Alîkarî. Dema ku deng hebin li gorî ziman têne fîlter kirin.";
+"release_notes" = "Naha hûn dikarin dengek hilbijêrin û ji bo modela sêyemîn guh bidin nimûneyan. Lêgerîna Webê ji hêla xwerû ve çalak e. Hûn dikarin wê di mîhengên modelê de vekin.";
 "welcome.description" = "Bi modelek re bipeyivin û ravekirina tiştên ku kamera dibîne bibihîzin. Bi modelê ve girêdayî, hûn dikarin bêyî pirsê li ser guhertinên girîng jî bibihîzin.";
 "call.toggle_microphone" = "Mîkrofonê qut bike / Mîkrofonê vekin";
 "call.toggle_camera" = "Kamera veke / Kamera vemirînin";
@@ -226,4 +226,6 @@
 "help_contact" = "Alîkarî û têkilî";
 "tips" = "Serişteyên Bikaranîna";
 "workspace_id" = "Nasnameya qada xebatê";
-"workspace_info" = "Cihek xebatê ya Singapore û mifteyek API-ya demkî bikar bînin. Mifteya heta 30 deqîqeyan derbasdar e.";
+"workspace_info" = "Nasnameyek cîhê xebatê û mifteyek API-ê ji herêma Singapore bikar bînin. Mifteyek demkî herî zêde piştî 30 hûrdeman diqede.";
+"voice_language_unavailable" = "Ev model bi zimanê hilbijartî nimûneyên deng pêşkêş nake.";
+"voice_key_required" = "Bişkojka API û nasnameya cîhê xebatê têkevin da ku nimûneyek bibihîzin.";

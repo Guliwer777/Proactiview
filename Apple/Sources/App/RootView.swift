@@ -384,7 +384,7 @@ private struct WhatsNewView: View {
 }
 
 private var installedAppVersion: String {
-    Bundle.main.object(forInfoDictionaryKey: "CFBundleShortVersionString") as? String ?? "5.2"
+    Bundle.main.object(forInfoDictionaryKey: "CFBundleShortVersionString") as? String ?? "5.2.1"
 }
 
 private struct HomeNavigationLabel: View {
@@ -1489,6 +1489,7 @@ private struct ModelSettingsView: View {
     @State private var didLoadKeys = false
     @State private var showsGeminiVoicePicker = false
     @State private var showsOpenAiVoicePicker = false
+    @State private var showsQwenVoicePicker = false
     @State private var selectedSettingsProvider = "gemini"
 
     var body: some View {
@@ -1555,6 +1556,11 @@ private struct ModelSettingsView: View {
             VoicePickerView(selection: $draft.voiceName, useOpenAi: false, apiKey: normalKey(geminiKey))
                 .environmentObject(model)
         }
+        .sheet(isPresented: $showsQwenVoicePicker) {
+            VoicePickerView(selection: $draft.qwenVoice, useOpenAi: false, apiKey: normalKey(qwenKey),
+                            qwenWorkspace: draft.qwenWorkspace)
+                .environmentObject(model)
+        }
         .sheet(isPresented: $showsOpenAiVoicePicker) {
             VoicePickerView(selection: $draft.openAiVoice, useOpenAi: true, apiKey: normalKey(openAiKey))
                 .environmentObject(model)
@@ -1567,6 +1573,7 @@ private struct ModelSettingsView: View {
             TextField(L("workspace_id"), text: $draft.qwenWorkspace)
             ProviderKeyField(title: L("settings.api_key") + " (Alibaba)", key: $qwenKey, openAi: false, qwen: true,
                              didPaste: saveQwenKey, removeKey: { deletingQwen = true })
+            Button("\(L("settings.voice")) Alibaba: \(draft.qwenVoice)") { showsQwenVoicePicker = true }
             Toggle(L("settings.allow_google_search"), isOn: $draft.allowQwenSearch)
             systemInstruction($draft.qwenSystemInstruction, provider: "Alibaba")
         }
@@ -1782,6 +1789,7 @@ private struct VoicePickerView: View {
     @Binding var selection: String
     let useOpenAi: Bool
     let apiKey: String
+    var qwenWorkspace: String? = nil
     @State private var previewTask: Task<Void, Never>?
 
     var body: some View {
@@ -1790,12 +1798,17 @@ private struct VoicePickerView: View {
                 if model.previewingVoiceID != nil {
                     ProgressView(L("settings.voice_preview_progress"))
                 }
-                ForEach(model.assistantVoices) { voice in
+                let choices = qwenWorkspace == nil ? model.assistantVoices :
+                    QwenProtocol.voices.map { GeminiVoiceOption(id: $0, name: $0, usesDemo: false) }
+                ForEach(choices) { voice in
                     Button {
                         selection = voice.id
                         previewTask?.cancel()
                         model.stopVoicePreview()
-                        previewTask = Task { await model.previewAssistantVoice(id: voice.id, useOpenAi: useOpenAi, draftKey: apiKey) }
+                        previewTask = Task {
+                            await model.previewAssistantVoice(id: voice.id, useOpenAi: useOpenAi, draftKey: apiKey,
+                                                              qwenWorkspace: qwenWorkspace)
+                        }
                     } label: {
                         HStack {
                             Text(voice.id.isEmpty ? L("settings.voice_auto") : voice.name)

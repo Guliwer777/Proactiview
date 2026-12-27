@@ -11,7 +11,7 @@
     <string name="help_voice">Comandos de voz durante a chamada</string>
     <string name="help_voice_examples">«Encerre esta chamada.»\n«Tire uma foto agora.»\n«Tire uma foto quando todo o meu rosto estiver no quadro.»\n«Faça uma captura de tela.»\n«Avise quando a tela se iluminar.»\n«Pesquise na internet onde posso comprar algo assim.»</string>
     <string name="help_voice_light">«Ligue a lanterna.»\n«Desligue a lanterna.»</string>
-    <string name="release_notes">Agora você pode escolher a ordem dos modelos e adicionar um terceiro fornecedor. O aplicativo tenta o próximo modelo quando uma conexão falha. Use as guias inferiores para acessar Página inicial, Configurações e Ajuda. As vozes são filtradas por idioma, quando disponíveis.</string>
+    <string name="release_notes">Agora você pode selecionar uma voz e ouvir amostras do terceiro modelo. A pesquisa na Web está habilitada por padrão. Você pode desligá-lo nas configurações do modelo.</string>
     <string name="call_message_open">Escrever uma mensagem</string>
     <string name="call_message">Mensagem para o modelo</string>
     <string name="call_message_send">Enviar</string>

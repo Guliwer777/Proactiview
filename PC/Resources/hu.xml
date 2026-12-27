@@ -165,7 +165,7 @@
     <string name="whats_new">Újdonságok</string>
     <string name="whats_new_version">A {0} újdonságai</string>
     <string name="help_voice_examples">„Fejezd be a hívást.”&#10;„Most készíts egy fotót.”&#10;„Készíts fotót, amikor az egész arcom látszik a képen.”&#10;„Készíts képernyőképet.”&#10;„Szólj, amikor felvillan a képernyő.”&#10;„Keresd meg az interneten, hol vehetek ilyesmit.”</string>
-    <string name="release_notes">Most kiválaszthatja a modellek sorrendjét, és hozzáadhat egy harmadik szolgáltatót. Az alkalmazás megpróbálja a következő modellt, ha a kapcsolat sikertelen. Használja az alsó lapokat a Kezdőlap, a Beállítások és a Súgó eléréséhez. A hangokat a rendszer nyelv szerint szűri, ha elérhető.</string>
+    <string name="release_notes">Most kiválaszthat egy hangot, és hallgathat mintákat a harmadik modellhez. A webes keresés alapértelmezés szerint engedélyezve van. Kikapcsolhatja a modell beállításaiban.</string>
     <string name="call_message">Üzenet a modellnek</string>
     <string name="call_message_send">Elküld</string>
     <string name="call_message_error">Az üzenetet nem sikerült elküldeni.</string>
@@ -190,5 +190,7 @@
     <string name="help_contact">Segítség és kapcsolatfelvétel</string>
     <string name="tips">Használati tippek</string>
     <string name="workspace_id">Munkaterület azonosítója</string>
-    <string name="workspace_info">Használjon szingapúri munkaterületet és ideiglenes API-kulcsot. A kulcs legfeljebb 30 percig érvényes.</string>
+    <string name="workspace_info">Használjon munkaterület-azonosítót és API-kulcsot a szingapúri régióból. Az ideiglenes kulcs legfeljebb 30 perc múlva jár le.</string>
+    <string name="voice_language_unavailable">Ez a modell nem kínál hangmintákat a kiválasztott nyelven.</string>
+    <string name="voice_key_required">Írja be az API-kulcsot és a munkaterület-azonosítót a minta meghallgatásához.</string>
 </resources>

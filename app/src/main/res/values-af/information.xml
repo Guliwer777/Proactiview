@@ -11,7 +11,7 @@
     <string name="help_voice">Stemopdragte tydens \'n oproep</string>
     <string name="help_voice_examples">\"Beëindig hierdie oproep.\"\n\"Neem nou \'n foto.\"\n\"Neem \'n foto wanneer my hele gesig in die raam is.\"\n\"Neem \'n skermskoot.\"\n\"Sê vir my wanneer die skerm lig.\"\n\"Soek op die web waar ek so iets kan koop.\"</string>
     <string name="help_voice_light">“Skakel die flitslig aan.”\n“Skakel die flitslig af.”</string>
-    <string name="release_notes">Jy kan nou die volgorde van modelle kies en \'n derde verskaffer byvoeg. Die toepassing probeer die volgende model wanneer \'n verbinding misluk. Gebruik die onderste oortjies om Tuis, Instellings en Hulp te bereik. Stemme word volgens taal gefiltreer wanneer beskikbaar.</string>
+    <string name="release_notes">Jy kan nou \'n stem kies en luister na voorbeelde vir die derde model. Websoektog is by verstek geaktiveer. Jy kan dit in modelinstellings afskakel.</string>
     <string name="call_message_open">Skryf \'n boodskap</string>
     <string name="call_message">Boodskap aan die model</string>
     <string name="call_message_send">Stuur</string>

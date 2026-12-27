@@ -190,6 +190,8 @@
     <string name="help_contact">সহায় আৰু যোগাযোগ কৰক</string>
     <string name="tips">ব্যৱহাৰৰ টিপছ</string>
     <string name="workspace_id">কাৰ্য্যস্থান আইডি</string>
-    <string name="workspace_info">এটা ছিংগাপুৰ কাৰ্য্যস্থান আৰু এটা অস্থায়ী API কি ব্যৱহাৰ কৰক। চাবিটো ৩০ মিনিটলৈকে বৈধ।</string>
+    <string name="workspace_info">ছিংগাপুৰ অঞ্চলৰ পৰা এটা কাৰ্য্যস্থান ID আৰু এটা API কি ব্যৱহাৰ কৰক। এটা অস্থায়ী চাবিৰ ম্যাদ সৰ্বাধিক ৩০ মিনিটৰ পিছত শেষ হয়।</string>
     <string name="speaker_gemini">মডেল</string>
+    <string name="voice_language_unavailable">এই মডেলে নিৰ্বাচিত ভাষাত কণ্ঠৰ নমুনা প্ৰদান নকৰে।</string>
+    <string name="voice_key_required">এটা নমুনা শুনিবলৈ API চাবি আৰু কাৰ্য্যস্থান ID সুমুৱাওক।</string>
 </resources>

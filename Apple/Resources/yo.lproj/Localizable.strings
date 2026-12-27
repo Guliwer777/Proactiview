@@ -184,7 +184,7 @@
 "openai_api_key" = "API bọtini";
 "settings.key_use" = "Lo kọ́kọ́rọ́ yìí";
 "call.options" = "Awọn iṣakoso ibaraẹnisọrọ diẹ sii";
-"release_notes" = "O le yan aṣẹ ti awọn awoṣe ki o ṣafikun olupese kẹta. Ìfilọlẹ naa gbiyanju awoṣe atẹle nigbati asopọ ba kuna. Lo awọn taabu isalẹ lati de Ile, Eto ati Iranlọwọ. Awọn ohun ti wa ni sisẹ nipasẹ ede nigba ti o wa.";
+"release_notes" = "O le yan ohun kan ki o tẹtisi awọn ayẹwo fun awoṣe kẹta. Wiwa wẹẹbu ti ṣiṣẹ nipasẹ aiyipada. O le pa a ni awọn eto awoṣe.";
 "welcome.description" = "Sọrọ si awoṣe ki o gbọ awọn apejuwe ti ohun ti kamẹra rii. Ti o da lori awoṣe, o tun le gbọ nipa awọn ayipada pataki lai beere.";
 "call.toggle_microphone" = "Pa gbohungbohun dakẹ / Tan gbohungbohun padà";
 "call.toggle_camera" = "Tan kamẹra / Pa kamẹra kuro";
@@ -226,4 +226,6 @@
 "help_contact" = "Iranlọwọ ati olubasọrọ";
 "tips" = "Awọn imọran lilo";
 "workspace_id" = "ID aaye iṣẹ";
-"workspace_info" = "Lo aaye iṣẹ Singapore ati bọtini API igba diẹ. Bọtini naa wulo fun to iṣẹju 30.";
+"workspace_info" = "Lo ID aaye iṣẹ ati bọtini API lati agbegbe Singapore. Bọtini igba diẹ dopin lẹhin iṣẹju 30 julọ.";
+"voice_language_unavailable" = "Awoṣe yii ko funni ni awọn ayẹwo ohun ni ede ti o yan.";
+"voice_key_required" = "Tẹ bọtini API ati ID aaye iṣẹ lati gbọ ayẹwo kan.";

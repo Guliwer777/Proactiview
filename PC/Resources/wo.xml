@@ -165,7 +165,7 @@
     <string name="whats_new">Lu bees</string>
     <string name="whats_new_version">Lu bees ci {0}</string>
     <string name="help_voice_examples">"Jeexal woote bii."&#10;"Defal benn nataal leegi."&#10;"Defal foto bi sama kanam yépp nekk ci kaadar bi."&#10;"Jëlal ab nataalu ekraŋ."&#10;"Wax ma kañ la ekraŋ bi leer."&#10;"Seetal ci net bi fan laa mëna jëndee lu mel nii."</string>
-    <string name="release_notes">Mën nga leegi tànn xeetu model yi nga yokk beneen furnisër. App bi dafay jéem model bi ci topp su lëkkaloo bi tasee. Jëfandikool onglet yi ci suuf ngir yegg ci Daara, Jekkal ak Ndimbal. Baat yi dañu leen di segg ci làkk wi suñu ko jàppee.</string>
+    <string name="release_notes">Leegi mën nga tànn baat te déglu misaali ñatteelu model bi. Seetug web bi dafay tàmbali. Mën nga ko fay ci jekkal model bi.</string>
     <string name="call_message">mesaas ci model bi</string>
     <string name="call_message_send">Yónnee</string>
     <string name="call_message_error">Mënu ñu yónnee mesaas bi.</string>
@@ -190,5 +190,7 @@
     <string name="help_contact">Ndimbal ak jokkoo</string>
     <string name="tips">Tegtal ci jëfandikoo gi</string>
     <string name="workspace_id">ID barabu liggéey</string>
-    <string name="workspace_info">Jëfandikool barabu liggéey bu Singapore ak caabi API budul yàgg. Caabi gi mën na dox 30 simili.</string>
+    <string name="workspace_info">Jëfandikool ID barabu liggéey ak caabi API bu bawoo ci diwaanu Singapore. Caabi bu yàgg bi dafay jeex ginaaw 30 simili.</string>
+    <string name="voice_language_unavailable">Modèle bii du joxe misaali baat ci làkk wiñ tànn.</string>
+    <string name="voice_key_required">Bindal caabi API bi ak ID barabu liggéey bi ngir dégg misaal.</string>
 </resources>

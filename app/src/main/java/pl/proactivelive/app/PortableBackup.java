@@ -23,14 +23,14 @@ record PortableBackup(String apiKey, String voice, boolean echoProtection, Strin
         Boolean friendlyCaptureNames, Boolean captureNameDateTime, Boolean allowGoogleSearch,
         String openAiApiKey, String liveProvider, String openAiVoice, Boolean allowOpenAiSearch,
         CallShortcuts callShortcutsMobile, String openAiSystemInstruction, List<String> modelOrder,
-        String qwenWorkspace, String qwenApiKey, String qwenSystemInstruction, Boolean allowQwenSearch) {
+        String qwenWorkspace, String qwenApiKey, String qwenSystemInstruction, Boolean allowQwenSearch, String qwenVoice) {
     record CallShortcuts(String firstAction, String secondAction, String firstMessage, String secondMessage) {}
 
     PortableBackup(String apiKey, String voice, boolean echoProtection, String language,
             String windowsCameraId, Map<String, String> prompts, List<SavedConversation> conversations,
             Boolean friendlyCaptureNames, Boolean captureNameDateTime, Boolean allowGoogleSearch) {
         this(apiKey, voice, echoProtection, language, windowsCameraId, prompts, conversations,
-                friendlyCaptureNames, captureNameDateTime, allowGoogleSearch, null, null, null, null, null, null, null, null, null, null, null);
+                friendlyCaptureNames, captureNameDateTime, allowGoogleSearch, null, null, null, null, null, null, null, null, null, null, null, null);
     }
     private static final String FORMAT = "Proactiview";
     private static final int MAX_BYTES = 32 * 1024 * 1024;
@@ -60,6 +60,7 @@ record PortableBackup(String apiKey, String voice, boolean echoProtection, Strin
         if (qwenWorkspace != null) settings.put("qwenWorkspace", qwenWorkspace);
         if (qwenApiKey != null) settings.put("qwenApiKey", qwenApiKey);
         if (qwenSystemInstruction != null) settings.put("qwenSystemInstruction", qwenSystemInstruction);
+        if (qwenVoice != null) settings.put("qwenVoice", qwenVoice);
         if (allowQwenSearch != null) settings.put("allowQwenSearch", allowQwenSearch);
         if (openAiSystemInstruction != null) settings.put("openAiSystemInstruction", openAiSystemInstruction);
         if (friendlyCaptureNames != null) settings.put("friendlyCaptureNames", friendlyCaptureNames);
@@ -148,7 +149,8 @@ record PortableBackup(String apiKey, String voice, boolean echoProtection, Strin
                 settings.has("qwenWorkspace") ? string(settings, "qwenWorkspace") : null,
                 settings.has("qwenApiKey") ? string(settings, "qwenApiKey") : null,
                 settings.has("qwenSystemInstruction") ? string(settings, "qwenSystemInstruction") : null,
-                settings.has("allowQwenSearch") ? bool(settings, "allowQwenSearch") : null);
+                settings.has("allowQwenSearch") ? bool(settings, "allowQwenSearch") : null,
+                settings.has("qwenVoice") ? string(settings, "qwenVoice") : null);
     }
 
     private static List<String> readOrder(JSONArray array) throws JSONException {

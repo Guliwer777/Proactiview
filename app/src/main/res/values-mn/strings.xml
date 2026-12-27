@@ -190,6 +190,8 @@
     <string name="help_contact">Тусламж, холбоо барина уу</string>
     <string name="tips">Хэрэглэх зөвлөмжүүд</string>
     <string name="workspace_id">Ажлын талбарын ID</string>
-    <string name="workspace_info">Сингапурын ажлын талбар болон түр зуурын API түлхүүрийг ашиглана уу. Түлхүүр нь 30 минут хүртэл хүчинтэй.</string>
+    <string name="workspace_info">Сингапурын бүсээс ажлын талбарын ID болон API түлхүүрийг ашиглана уу. Түр түлхүүрийн хугацаа хамгийн ихдээ 30 минутын дараа дуусна.</string>
     <string name="speaker_gemini">Загвар</string>
+    <string name="voice_language_unavailable">Энэ загвар нь сонгосон хэл дээр дуу хоолойны жишээг санал болгодоггүй.</string>
+    <string name="voice_key_required">Жишээ сонсохын тулд API түлхүүр болон ажлын талбарын ID-г оруулна уу.</string>
 </resources>

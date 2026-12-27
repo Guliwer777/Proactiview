@@ -190,6 +190,8 @@
     <string name="help_contact">Mmoa ne nkitahodi</string>
     <string name="tips">Afotu a ɛfa sɛnea wɔde bedi dwuma ho</string>
     <string name="workspace_id">Adwumayɛbea ID</string>
-    <string name="workspace_info">Fa Singapore adwumayɛbea ne bere tiaa mu API safoa di dwuma. Safoa no di dwuma kosi simma 30.</string>
+    <string name="workspace_info">Fa adwumayɛbea ID ne API safoa a efi Singapore mantam mu di dwuma. Bere tiaa mu safe bi twam wɔ anyɛ yiye koraa no simma 30 akyi.</string>
     <string name="speaker_gemini">Nhwɛsoɔ</string>
+    <string name="voice_language_unavailable">Saa nhwɛsoɔ yi mfa nne nhwɛsoɔ mma wɔ kasa a wɔapaw no mu.</string>
+    <string name="voice_key_required">Hyehyɛ API safoa ne adwumayɛbea ID no mu na te nhwɛsode bi.</string>
 </resources>

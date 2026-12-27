@@ -190,6 +190,8 @@
     <string name="help_contact">Gufasha no kuvugana</string>
     <string name="tips">Inama zikoreshwa</string>
     <string name="workspace_id">Indangamuntu y\'akazi</string>
-    <string name="workspace_info">Koresha ikibanza cya Singapore nurufunguzo rwigihe gito API. Urufunguzo rufite agaciro kuminota 30.</string>
+    <string name="workspace_info">Koresha indangamuntu yumurimo nurufunguzo rwa API kuva mukarere ka Singapore. Urufunguzo rwigihe gito rurangira nyuma yiminota 30.</string>
     <string name="speaker_gemini">Icyitegererezo</string>
+    <string name="voice_language_unavailable">Iyi moderi ntabwo itanga amajwi yintangarugero mururimi rwatoranijwe.</string>
+    <string name="voice_key_required">Injira urufunguzo rwa API nakazi ka ID kugirango wumve icyitegererezo.</string>
 </resources>

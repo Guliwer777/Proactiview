@@ -190,6 +190,8 @@
     <string name="help_contact">Ajuda e contato</string>
     <string name="tips">Dicas de uso</string>
     <string name="workspace_id">ID do espaço de trabalho</string>
-    <string name="workspace_info">Utilize um espaço de trabalho de Singapura e uma chave de API temporária. A chave é válida por até 30 minutos.</string>
+    <string name="workspace_info">Use um ID do workspace e uma chave de API da região de Singapura. Uma chave temporária expira após no máximo 30 minutos.</string>
     <string name="speaker_gemini">Modelo</string>
+    <string name="voice_language_unavailable">Este modelo não oferece amostras de voz no idioma selecionado.</string>
+    <string name="voice_key_required">Insira a chave de API e o ID do espaço de trabalho para ouvir um exemplo.</string>
 </resources>

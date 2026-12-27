@@ -190,6 +190,8 @@
     <string name="help_contact">ਮਦਦ ਅਤੇ ਸੰਪਰਕ ਕਰੋ</string>
     <string name="tips">ਵਰਤੋਂ ਦੇ ਸੁਝਾਅ</string>
     <string name="workspace_id">ਵਰਕਸਪੇਸ ਆਈ.ਡੀ</string>
-    <string name="workspace_info">ਇੱਕ ਸਿੰਗਾਪੁਰ ਵਰਕਸਪੇਸ ਅਤੇ ਇੱਕ ਅਸਥਾਈ API ਕੁੰਜੀ ਦੀ ਵਰਤੋਂ ਕਰੋ। ਕੁੰਜੀ 30 ਮਿੰਟਾਂ ਤੱਕ ਵੈਧ ਹੈ।</string>
+    <string name="workspace_info">ਸਿੰਗਾਪੁਰ ਖੇਤਰ ਤੋਂ ਇੱਕ ਵਰਕਸਪੇਸ ਆਈਡੀ ਅਤੇ ਇੱਕ API ਕੁੰਜੀ ਦੀ ਵਰਤੋਂ ਕਰੋ। ਇੱਕ ਅਸਥਾਈ ਕੁੰਜੀ ਵੱਧ ਤੋਂ ਵੱਧ 30 ਮਿੰਟਾਂ ਬਾਅਦ ਸਮਾਪਤ ਹੋ ਜਾਂਦੀ ਹੈ।</string>
     <string name="speaker_gemini">ਮਾਡਲ</string>
+    <string name="voice_language_unavailable">ਇਹ ਮਾਡਲ ਚੁਣੀ ਗਈ ਭਾਸ਼ਾ ਵਿੱਚ ਆਵਾਜ਼ ਦੇ ਨਮੂਨੇ ਪੇਸ਼ ਨਹੀਂ ਕਰਦਾ ਹੈ।</string>
+    <string name="voice_key_required">ਨਮੂਨਾ ਸੁਣਨ ਲਈ API ਕੁੰਜੀ ਅਤੇ ਵਰਕਸਪੇਸ ID ਦਾਖਲ ਕਰੋ।</string>
 </resources>

@@ -190,6 +190,8 @@
     <string name="help_contact">Помош и контакт</string>
     <string name="tips">Совети за употреба</string>
     <string name="workspace_id">ID на работен простор</string>
-    <string name="workspace_info">Користете работен простор во Сингапур и привремен клуч API. Клучот важи до 30 минути.</string>
+    <string name="workspace_info">Користете ID на работен простор и клуч API од регионот на Сингапур. Привремениот клуч истекува по најмногу 30 минути.</string>
     <string name="speaker_gemini">Модел</string>
+    <string name="voice_language_unavailable">Овој модел не нуди гласовни примероци на избраниот јазик.</string>
+    <string name="voice_key_required">Внесете го клучот API и ID на работниот простор за да слушнете примерок.</string>
 </resources>

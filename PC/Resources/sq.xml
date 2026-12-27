@@ -165,7 +165,7 @@
     <string name="whats_new">Çfarë ka të re</string>
     <string name="whats_new_version">Çfarë ka të re në {0}</string>
     <string name="help_voice_examples">"Përfundoni këtë telefonatë."&#10;"Bëni një foto tani."&#10;"Bëni një foto kur e gjithë fytyra ime është në kornizë."&#10;"Bëni një pamje nga ekrani."&#10;"Më thuaj kur të ndizet ekrani."&#10;"Kërko në ueb se ku mund të blej diçka të tillë."</string>
-    <string name="release_notes">Tani mund të zgjidhni rendin e modeleve dhe të shtoni një ofrues të tretë. Aplikacioni provon modelin tjetër kur një lidhje dështon. Përdorni skedat e poshtme për të arritur tek Faqja kryesore, Cilësimet dhe Ndihma. Zërat filtrohen sipas gjuhës kur disponohen.</string>
+    <string name="release_notes">Tani mund të zgjidhni një zë dhe të dëgjoni mostra për modelin e tretë. Kërkimi në ueb është aktivizuar si parazgjedhje. Mund ta çaktivizoni te cilësimet e modelit.</string>
     <string name="call_message">Mesazh modeles</string>
     <string name="call_message_send">Dërgo</string>
     <string name="call_message_error">Mesazhi nuk mund të dërgohej.</string>
@@ -190,5 +190,7 @@
     <string name="help_contact">Ndihmë dhe kontakt</string>
     <string name="tips">Këshilla për përdorimin</string>
     <string name="workspace_id">ID e hapësirës së punës</string>
-    <string name="workspace_info">Përdorni një hapësirë ​​pune në Singapor dhe një çelës të përkohshëm API. Çelësi është i vlefshëm deri në 30 minuta.</string>
+    <string name="workspace_info">Përdorni një ID të hapësirës së punës dhe një çelës API nga rajoni i Singaporit. Një çelës i përkohshëm skadon pas maksimumi 30 minutash.</string>
+    <string name="voice_language_unavailable">Ky model nuk ofron mostra zëri në gjuhën e zgjedhur.</string>
+    <string name="voice_key_required">Fut çelësin API dhe ID-në e hapësirës së punës për të dëgjuar një mostër.</string>
 </resources>

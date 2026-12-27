@@ -11,7 +11,7 @@
     <string name="help_voice">Spraakopdrachten tijdens een gesprek</string>
     <string name="help_voice_examples">“Beëindig dit gesprek.”\n“Maak nu een foto.”\n“Maak een foto zodra mijn hele gezicht in beeld is.”\n“Maak een schermafbeelding.”\n“Laat het me weten als het scherm oplicht.”\n“Zoek op internet waar ik zoiets kan kopen.”</string>
     <string name="help_voice_light">‘Doe de zaklamp aan.’\n‘Doe de zaklamp uit.’</string>
-    <string name="release_notes">U kunt nu de volgorde van de modellen kiezen en een derde aanbieder toevoegen. De app probeert het volgende model wanneer een verbinding mislukt. Gebruik de onderste tabbladen om naar Home, Instellingen en Help te gaan. Stemmen worden, indien beschikbaar, gefilterd op taal.</string>
+    <string name="release_notes">Je kunt nu een stem selecteren en naar samples voor het derde model luisteren. Zoeken op internet is standaard ingeschakeld. Je kunt dit uitschakelen in de modelinstellingen.</string>
     <string name="call_message_open">Schrijf een bericht</string>
     <string name="call_message">Bericht aan het model</string>
     <string name="call_message_send">Versturen</string>

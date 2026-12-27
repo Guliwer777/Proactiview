@@ -190,6 +190,8 @@
     <string name="help_contact">مدد اور رابطہ کریں۔</string>
     <string name="tips">استعمال کی تجاویز</string>
     <string name="workspace_id">ورک اسپیس ID</string>
-    <string name="workspace_info">سنگاپور ورک اسپیس اور ایک عارضی API کلید استعمال کریں۔ کلید 30 منٹ تک کارآمد ہے۔</string>
+    <string name="workspace_info">سنگاپور کے علاقے سے ورک اسپیس ID اور API کلید استعمال کریں۔ ایک عارضی کلید زیادہ سے زیادہ 30 منٹ کے بعد ختم ہو جاتی ہے۔</string>
     <string name="speaker_gemini">ماڈل</string>
+    <string name="voice_language_unavailable">یہ ماڈل منتخب زبان میں آواز کے نمونے پیش نہیں کرتا ہے۔</string>
+    <string name="voice_key_required">نمونہ سننے کے لیے API کلید اور ورک اسپیس ID درج کریں۔</string>
 </resources>

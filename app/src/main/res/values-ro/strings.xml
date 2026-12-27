@@ -190,6 +190,8 @@
     <string name="help_contact">Ajutor si contact</string>
     <string name="tips">Sfaturi de utilizare</string>
     <string name="workspace_id">ID spațiu de lucru</string>
-    <string name="workspace_info">Utilizați un spațiu de lucru Singapore și o cheie API temporară. Cheia este valabilă până la 30 de minute.</string>
+    <string name="workspace_info">Utilizați un ID de spațiu de lucru și o cheie API din regiunea Singapore. O cheie temporară expiră după cel mult 30 de minute.</string>
     <string name="speaker_gemini">Model</string>
+    <string name="voice_language_unavailable">Acest model nu oferă mostre de voce în limba selectată.</string>
+    <string name="voice_key_required">Introduceți cheia API și ID-ul spațiului de lucru pentru a asculta o mostră.</string>
 </resources>

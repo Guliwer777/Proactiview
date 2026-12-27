@@ -184,7 +184,7 @@
 "openai_api_key" = "Kī API";
 "settings.key_use" = "Whakamahia tēnei kī";
 "call.options" = "He maha atu nga mana whakahaere korero";
-"release_notes" = "Ka taea e koe te whiriwhiri i te raupapa tauira me te taapiri i tetahi kaiwhakarato tuatoru. Ka whakamatau te taupānga i te tauira e whai ake nei ina rahua te hononga. Whakamahia nga ripa o raro kia tae atu ki te Kainga, Tautuhinga me te Awhina. Ka tātarihia nga reo i te wa e waatea ana.";
+"release_notes" = "Ka taea e koe te kowhiri i tetahi reo me te whakarongo ki nga tauira mo te tauira tuatoru. Ka taea te rapu paetukutuku ma te taunoa. Ka taea e koe te whakaweto i roto i nga tautuhinga tauira.";
 "welcome.description" = "Korero ki tetahi tauira me te whakarongo ki nga korero mo nga mea e kitea ana e te kamera. I runga i te tauira, ka rongo ano koe mo nga huringa nui me te kore patai.";
 "call.toggle_microphone" = "Wahangu hopuoro / Whakakā anō i te hopuoro";
 "call.toggle_camera" = "Whakakāhia te kāmera / Whakawetohia te kamera";
@@ -226,4 +226,6 @@
 "help_contact" = "Awhina me te whakapā";
 "tips" = "Nga tohutohu whakamahi";
 "workspace_id" = "ID Mokowāmahi";
-"workspace_info" = "Whakamahia he mokowāmahi Singapore me te kī API rangitahi. Ka whai mana te matua mo te 30 meneti.";
+"workspace_info" = "Whakamahia he TT mokowāmahi me te kī API mai i te rohe o Singapore. Ka pau te kī rangitahi i muri i te nuinga o te 30 meneti.";
+"voice_language_unavailable" = "Kaore tenei tauira e tuku tauira reo i roto i te reo kua tohua.";
+"voice_key_required" = "Tāuruhia te kī API me te ID mokowāmahi hei whakarongo ki tētahi tauira.";

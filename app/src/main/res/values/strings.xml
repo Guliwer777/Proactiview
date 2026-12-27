@@ -190,5 +190,7 @@
     <string name="help_contact">Help and contact</string>
     <string name="tips">Usage tips</string>
     <string name="workspace_id">Workspace ID</string>
-    <string name="workspace_info">Use a Singapore workspace and a temporary API key. The key is valid for up to 30 minutes.</string>
+    <string name="workspace_info">Use a workspace ID and an API key from the Singapore region. A temporary key expires after at most 30 minutes.</string>
+    <string name="voice_language_unavailable">This model does not offer voice samples in the selected language.</string>
+    <string name="voice_key_required">Enter the API key and workspace ID to hear a sample.</string>
 </resources>

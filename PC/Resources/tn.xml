@@ -165,7 +165,7 @@
     <string name="whats_new">Ke eng se sesha</string>
     <string name="whats_new_version">Ke eng se sesha mo {0}</string>
     <string name="help_voice_examples">“Fedisa pitso ena.”&#10;“Tsaya senepe jaanong.”&#10;“Tsaya senepe fa sefatlhego sa me sotlhe se le mo foreimeng.”&#10;“Tsaya senepe sa sekerini.”&#10;“Mpolelele gore sekerini se bonesa leng.”&#10;“Batla mo webong gore nka reka kae sengwe se se tshwanang le seno.”</string>
-    <string name="release_notes">Jaanong o ka tlhopha tatelano ya dikai mme wa tsenya moabi wa boraro. App e leka sekai se se latelang fa kgolagano e palelwa. Dirisa dithebo tse di kwa tlase go fitlha kwa Gae, Diseting le Thuso. Mantswe a sefiwa ka puo ha a le teng.</string>
+    <string name="release_notes">Jaanong o ka tlhopha lentswe le go reetsa disampole tsa sekao sa boraro. Patlo ya webo e kgontshitswe ka thulaganyetsoruri. O ka e tima mo dipeakanyong tsa sekao.</string>
     <string name="call_message">Molaetsa go sekao</string>
     <string name="call_message_send">Romela</string>
     <string name="call_message_error">Molaetsa ga o a kgona go romelwa.</string>
@@ -190,5 +190,7 @@
     <string name="help_contact">Thuso le go ikgolaganya le</string>
     <string name="tips">Dikeletso tsa tiriso</string>
     <string name="workspace_id">ID ya Lefelotiro</string>
-    <string name="workspace_info">Dirisa lefelotiro la Singapore le selotlolo sa API sa nakwana. Senotlolo se dira go fitlha go metsotso e le 30.</string>
+    <string name="workspace_info">Dirisa ID ya lefelo la tiro le selotlolo sa API go tswa kwa kgaolong ya Singapore. Senotlolo sa nakwana se felelwa ke nako morago ga bontsi jwa metsotso e le 30.</string>
+    <string name="voice_language_unavailable">Mofuta ona ha o fane ka disampole tsa lentswe ka puo e kgethilweng.</string>
+    <string name="voice_key_required">Tsenya senotlolo sa API le ID ya lefelo la tiro go utlwa sampole.</string>
 </resources>

@@ -190,6 +190,8 @@
     <string name="help_contact">Caawin iyo xiriir</string>
     <string name="tips">Tilmaamaha isticmaalka</string>
     <string name="workspace_id">Aqoonsiga goobta shaqada</string>
-    <string name="workspace_info">Isticmaal goobta shaqada ee Singapore iyo furaha API ku meel gaadhka ah. Furaha waxa uu shaqaynayaa ilaa 30 daqiiqo.</string>
+    <string name="workspace_info">Isticmaal aqoonsiga goobta shaqada iyo furaha API ee gobolka Singapore. Furaha ku meel gaadhka ahi waxa uu dhacaa ugu badnaan 30 daqiiqo ka dib.</string>
     <string name="speaker_gemini">Qaabka</string>
+    <string name="voice_language_unavailable">Qaabkani kuma bixiyo muunadaha codka ee luqadda la doortay.</string>
+    <string name="voice_key_required">Geli furaha API iyo aqoonsiga goobta shaqada si aad muunad u maqasho.</string>
 </resources>

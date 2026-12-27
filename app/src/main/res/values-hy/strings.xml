@@ -190,6 +190,8 @@
     <string name="help_contact">Օգնություն և կապ</string>
     <string name="tips">Օգտագործման խորհուրդներ</string>
     <string name="workspace_id">Աշխատանքային տարածքի ID</string>
-    <string name="workspace_info">Օգտագործեք Սինգապուրի աշխատանքային տարածք և ժամանակավոր API բանալի: Բանալին ուժի մեջ է մինչև 30 րոպե:</string>
+    <string name="workspace_info">Օգտագործեք աշխատանքային տարածքի ID և API բանալի Սինգապուրի տարածաշրջանից: Ժամանակավոր բանալին սպառվում է առավելագույնը 30 րոպե հետո:</string>
     <string name="speaker_gemini">Մոդել</string>
+    <string name="voice_language_unavailable">Այս մոդելը չի ​​առաջարկում ձայնի նմուշներ ընտրված լեզվով:</string>
+    <string name="voice_key_required">Նմուշը լսելու համար մուտքագրեք API ստեղնը և աշխատանքային տարածքի ID-ն:</string>
 </resources>

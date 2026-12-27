@@ -190,6 +190,8 @@
     <string name="help_contact">დახმარება და დაკავშირება</string>
     <string name="tips">გამოყენების რჩევები</string>
     <string name="workspace_id">სამუშაო სივრცის ID</string>
-    <string name="workspace_info">გამოიყენეთ სინგაპურის სამუშაო ადგილი და დროებითი API გასაღები. გასაღები მოქმედებს 30 წუთამდე.</string>
+    <string name="workspace_info">გამოიყენეთ სამუშაო სივრცის ID და API გასაღები სინგაპურის რეგიონიდან. დროებითი გასაღები იწურება მაქსიმუმ 30 წუთის შემდეგ.</string>
     <string name="speaker_gemini">მოდელი</string>
+    <string name="voice_language_unavailable">ეს მოდელი არ გთავაზობთ ხმის ნიმუშებს არჩეულ ენაზე.</string>
+    <string name="voice_key_required">ნიმუშის მოსასმენად შეიყვანეთ API გასაღები და სამუშაო სივრცის ID.</string>
 </resources>

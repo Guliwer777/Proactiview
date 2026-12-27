@@ -190,6 +190,8 @@
     <string name="help_contact">Дапамога і кантакт</string>
     <string name="tips">Парады па выкарыстанні</string>
     <string name="workspace_id">Ідэнтыфікатар працоўнай вобласці</string>
-    <string name="workspace_info">Выкарыстоўвайце працоўную вобласць Сінгапура і часовы ключ API. Тэрмін дзеяння ключа да 30 хвілін.</string>
+    <string name="workspace_info">Выкарыстоўвайце ідэнтыфікатар працоўнай прасторы і ключ API з рэгіёна Сінгапура. Тэрмін дзеяння часовага ключа заканчваецца не больш чым праз 30 хвілін.</string>
     <string name="speaker_gemini">мадэль</string>
+    <string name="voice_language_unavailable">Гэтая мадэль не прапануе галасавыя ўзоры на выбранай мове.</string>
+    <string name="voice_key_required">Каб праслухаць узор, увядзіце ключ API і ідэнтыфікатар працоўнай вобласці.</string>
 </resources>

@@ -190,6 +190,8 @@
     <string name="help_contact">Axuda e contacto</string>
     <string name="tips">Consellos de uso</string>
     <string name="workspace_id">ID do espazo de traballo</string>
-    <string name="workspace_info">Usa un espazo de traballo de Singapur e unha clave de API temporal. A chave ten unha validez de ata 30 minutos.</string>
+    <string name="workspace_info">Usa un ID de espazo de traballo e unha clave de API da rexión de Singapur. Unha chave temporal caduca despois de como máximo 30 minutos.</string>
     <string name="speaker_gemini">Modelo</string>
+    <string name="voice_language_unavailable">Este modelo non ofrece mostras de voz no idioma seleccionado.</string>
+    <string name="voice_key_required">Introduza a clave da API e o ID do espazo de traballo para escoitar unha mostra.</string>
 </resources>

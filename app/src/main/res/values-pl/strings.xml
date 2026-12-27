@@ -188,6 +188,8 @@
     <string name="help_contact">Pomoc i kontakt</string>
     <string name="tips">Porady na temat użytkowania</string>
     <string name="workspace_id">Identyfikator obszaru roboczego</string>
-    <string name="workspace_info">Użyj obszaru roboczego w Singapurze i tymczasowego klucza API. Klucz jest ważny do 30 minut.</string>
+    <string name="workspace_info">Użyj identyfikatora obszaru roboczego i klucza API z regionu Singapur. Klucz tymczasowy wygasa najpóźniej po 30 minutach.</string>
     <string name="speaker_gemini">Odpowiedź modelu</string>
+    <string name="voice_language_unavailable">Ten model nie oferuje próbek głosów w wybranym języku.</string>
+    <string name="voice_key_required">Aby odsłuchać próbkę, wpisz klucz API i identyfikator obszaru roboczego.</string>
 </resources>

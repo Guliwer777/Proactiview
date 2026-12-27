@@ -205,7 +205,7 @@
 "openai_api_key" = "API key";
 "settings.key_use" = "Use this key";
 "call.options" = "More conversation controls";
-"release_notes" = "You can now choose the order of models and add a third provider. The app tries the next model when a connection fails. Use the bottom tabs to reach Home, Settings and Help. Voices are filtered by language when available.";
+"release_notes" = "You can now select a voice and listen to samples for the third model. Web search is enabled by default. You can turn it off in model settings.";
 "welcome.description" = "Talk to a model and hear descriptions of what the camera sees. Depending on the model, you can also hear about important changes without asking.";
 "call.toggle_microphone" = "Toggle microphone";
 "call.toggle_camera" = "Toggle camera";
@@ -247,4 +247,6 @@
 "help_contact" = "Help and contact";
 "tips" = "Usage tips";
 "workspace_id" = "Workspace ID";
-"workspace_info" = "Use a Singapore workspace and a temporary API key. The key is valid for up to 30 minutes.";
+"workspace_info" = "Use a workspace ID and an API key from the Singapore region. A temporary key expires after at most 30 minutes.";
+"voice_language_unavailable" = "This model does not offer voice samples in the selected language.";
+"voice_key_required" = "Enter the API key and workspace ID to hear a sample.";

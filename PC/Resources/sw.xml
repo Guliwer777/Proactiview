@@ -165,7 +165,7 @@
     <string name="whats_new">Nini kipya</string>
     <string name="whats_new_version">Nini kipya katika {0}</string>
     <string name="help_voice_examples">“Katisha simu hii.”&#10;"Piga picha sasa."&#10;"Piga picha uso wangu wote ukiwa kwenye fremu."&#10;"Piga picha ya skrini."&#10;"Niambie wakati skrini inawaka."&#10;"Tafuta kwenye wavuti mahali naweza kununua kitu kama hiki."</string>
-    <string name="release_notes">Sasa unaweza kuchagua mpangilio wa mifano na kuongeza mtoa huduma wa tatu. Programu inajaribu mtindo unaofuata wakati muunganisho unashindwa. Tumia vichupo vya chini kufikia Nyumbani, Mipangilio na Usaidizi. Sauti huchujwa kulingana na lugha inapopatikana.</string>
+    <string name="release_notes">Sasa unaweza kuchagua sauti na kusikiliza sampuli za muundo wa tatu. Utafutaji wa wavuti umewezeshwa kwa chaguo-msingi. Unaweza kuizima katika mipangilio ya mfano.</string>
     <string name="call_message">Ujumbe kwa mfano</string>
     <string name="call_message_send">Tuma</string>
     <string name="call_message_error">Ujumbe haukuweza kutumwa.</string>
@@ -190,5 +190,7 @@
     <string name="help_contact">Msaada na mawasiliano</string>
     <string name="tips">Vidokezo vya matumizi</string>
     <string name="workspace_id">Kitambulisho cha nafasi ya kazi</string>
-    <string name="workspace_info">Tumia nafasi ya kazi ya Singapore na ufunguo wa API wa muda. Ufunguo ni halali kwa hadi dakika 30.</string>
+    <string name="workspace_info">Tumia kitambulisho cha nafasi ya kazi na ufunguo wa API kutoka eneo la Singapore. Ufunguo wa muda unaisha baada ya angalau dakika 30.</string>
+    <string name="voice_language_unavailable">Muundo huu hautoi sampuli za sauti katika lugha iliyochaguliwa.</string>
+    <string name="voice_key_required">Weka ufunguo wa API na kitambulisho cha nafasi ya kazi ili usikie sampuli.</string>
 </resources>

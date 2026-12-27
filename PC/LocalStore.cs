@@ -28,7 +28,10 @@ internal sealed record Settings
     public string[]? ModelOrder { get; init; }
     public string? QwenWorkspace { get; init; }
     public string? QwenSystemInstruction { get; init; }
-    public bool AllowQwenSearch { get; init; }
+    public bool AllowQwenSearch { get; init; } = true;
+    public string? QwenVoice { get; init; }
+    [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingDefault)]
+    public bool QwenSearchMigrated { get; init; }
     public string? ProtectedQwenKey { get; init; }
     [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)] public string? QwenApiKey { get; init; }
     [JsonIgnore] public bool UsesQwen => WindowsLiveProvider == "qwen";
@@ -172,7 +175,7 @@ internal sealed class LocalStore
                 {
                     CaptureFolder = null, LastRunVersion = null, ProtectedOpenAiKey = null,
                     WindowsLiveProvider = data.Settings.Order[0], ModelOrder = data.Settings.Order,
-                    ProtectedQwenKey = null,
+                    ProtectedQwenKey = null, QwenSearchMigrated = false,
                     QwenApiKey = includeApiKey ? OpenAiCredential.Read(data.Settings.ProtectedQwenKey) : null,
                     OpenAiApiKey = includeApiKey && data.Settings.KeyFor(true) is { Length: > 0 } key ? key : null
                 } };
@@ -205,6 +208,9 @@ internal sealed class LocalStore
                     ? OpenAiCredential.Protect(openAiKey) : current.Settings.ProtectedOpenAiKey,
                 OpenAiApiKey = null, QwenApiKey = null,
                 ModelOrder = incoming.Settings.ModelOrder ?? (incoming.Settings.WindowsLiveProvider is null ? current.Settings.Order : incoming.Settings.Order),
+                QwenVoice = QwenLive.Voices.Contains(incoming.Settings.QwenVoice ?? "")
+                    ? incoming.Settings.QwenVoice : current.Settings.QwenVoice,
+                QwenSearchMigrated = true,
                 QwenWorkspace = incoming.Settings.QwenWorkspace ?? current.Settings.QwenWorkspace,
                 QwenSystemInstruction = incoming.Settings.QwenSystemInstruction ?? current.Settings.QwenSystemInstruction,
                 AllowQwenSearch = importedSettings.TryGetProperty("allowQwenSearch", out _)

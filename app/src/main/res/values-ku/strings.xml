@@ -190,6 +190,8 @@
     <string name="help_contact">Alîkarî û têkilî</string>
     <string name="tips">Serişteyên Bikaranîna</string>
     <string name="workspace_id">Nasnameya qada xebatê</string>
-    <string name="workspace_info">Cihek xebatê ya Singapore û mifteyek API-ya demkî bikar bînin. Mifteya heta 30 deqîqeyan derbasdar e.</string>
+    <string name="workspace_info">Nasnameyek cîhê xebatê û mifteyek API-ê ji herêma Singapore bikar bînin. Mifteyek demkî herî zêde piştî 30 hûrdeman diqede.</string>
     <string name="speaker_gemini">Cins</string>
+    <string name="voice_language_unavailable">Ev model bi zimanê hilbijartî nimûneyên deng pêşkêş nake.</string>
+    <string name="voice_key_required">Bişkojka API û nasnameya cîhê xebatê têkevin da ku nimûneyek bibihîzin.</string>
 </resources>

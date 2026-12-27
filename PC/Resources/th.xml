@@ -165,7 +165,7 @@
     <string name="whats_new">มีอะไรใหม่</string>
     <string name="whats_new_version">มีอะไรใหม่ใน {0}</string>
     <string name="help_voice_examples">“วางสายนี้”&#10;“ถ่ายรูปตอนนี้เลย”&#10;“ถ่ายภาพโดยที่ใบหน้าของฉันอยู่ในกรอบทั้งหมด”&#10;“จับภาพหน้าจอ”&#10;“บอกฉันเมื่อหน้าจอสว่างขึ้น”&#10;“ค้นหาเว็บว่าฉันสามารถซื้อของแบบนี้ได้ที่ไหน”</string>
-    <string name="release_notes">ตอนนี้คุณสามารถเลือกลำดับรุ่นและเพิ่มผู้ให้บริการรายที่สามได้แล้ว แอปจะลองใช้รุ่นถัดไปเมื่อการเชื่อมต่อล้มเหลว ใช้แท็บด้านล่างเพื่อไปที่หน้าแรก การตั้งค่า และวิธีใช้ เสียงจะถูกกรองตามภาษาเมื่อมี</string>
+    <string name="release_notes">ตอนนี้คุณสามารถเลือกเสียงและฟังตัวอย่างสำหรับรุ่นที่สามได้แล้ว การค้นหาเว็บถูกเปิดใช้งานตามค่าเริ่มต้น คุณสามารถปิดได้ในการตั้งค่าโมเดล</string>
     <string name="call_message">ข้อความถึงนางแบบ</string>
     <string name="call_message_send">ส่ง</string>
     <string name="call_message_error">ไม่สามารถส่งข้อความได้</string>
@@ -190,5 +190,7 @@
     <string name="help_contact">ช่วยเหลือและติดต่อ</string>
     <string name="tips">เคล็ดลับการใช้งาน</string>
     <string name="workspace_id">รหัสพื้นที่ทำงาน</string>
-    <string name="workspace_info">ใช้พื้นที่ทำงานของสิงคโปร์และคีย์ API ชั่วคราว กุญแจมีอายุการใช้งานสูงสุด 30 นาที</string>
+    <string name="workspace_info">ใช้รหัสพื้นที่ทำงานและคีย์ API จากภูมิภาคสิงคโปร์ คีย์ชั่วคราวจะหมดอายุหลังจากผ่านไปไม่เกิน 30 นาที</string>
+    <string name="voice_language_unavailable">โมเดลนี้ไม่มีตัวอย่างเสียงในภาษาที่เลือก</string>
+    <string name="voice_key_required">ป้อนคีย์ API และรหัสพื้นที่ทำงานเพื่อฟังตัวอย่าง</string>
 </resources>

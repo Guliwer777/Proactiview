@@ -190,6 +190,8 @@
     <string name="help_contact">Көмек және байланыс</string>
     <string name="tips">Қолдану бойынша кеңестер</string>
     <string name="workspace_id">Жұмыс кеңістігі идентификаторы</string>
-    <string name="workspace_info">Сингапур жұмыс кеңістігін және уақытша API кілтін пайдаланыңыз. Кілт 30 минутқа дейін жарамды.</string>
+    <string name="workspace_info">Сингапур аймағындағы жұмыс кеңістігі идентификаторын және API кілтін пайдаланыңыз. Уақытша кілттің мерзімі 30 минуттан кейін бітеді.</string>
     <string name="speaker_gemini">Үлгі</string>
+    <string name="voice_language_unavailable">Бұл модель таңдалған тілдегі дауыс үлгілерін ұсынбайды.</string>
+    <string name="voice_key_required">Үлгіні тыңдау үшін API кілтін және жұмыс кеңістігінің идентификаторын енгізіңіз.</string>
 </resources>

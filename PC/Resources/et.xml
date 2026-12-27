@@ -165,7 +165,7 @@
     <string name="whats_new">Mis on uut</string>
     <string name="whats_new_version">Mis on {0} uut?</string>
     <string name="help_voice_examples">„Lõpeta kõne.“&#10;„Tee kohe foto.“&#10;„Tee foto, kui kogu mu nägu on kaadris.“&#10;„Tee ekraanipilt.“&#10;„Anna teada, kui ekraan süttib.“&#10;„Otsi veebist, kust ma saaksin midagi sarnast osta.“</string>
-    <string name="release_notes">Nüüd saate valida mudelite järjekorra ja lisada kolmanda pakkuja. Kui ühendus ebaõnnestub, proovib rakendus järgmist mudelit. Kasutage alumisi vahekaarte avalehe, seadete ja abi avamiseks. Hääled filtreeritakse keele järgi, kui need on saadaval.</string>
+    <string name="release_notes">Nüüd saate valida hääle ja kuulata kolmanda mudeli näidiseid. Veebiotsing on vaikimisi lubatud. Saate selle mudeli seadetes välja lülitada.</string>
     <string name="call_message">Sõnum modellile</string>
     <string name="call_message_send">Saada</string>
     <string name="call_message_error">Sõnumit ei saanud saata.</string>
@@ -190,5 +190,7 @@
     <string name="help_contact">Abi ja kontakt</string>
     <string name="tips">Kasutusnõuanded</string>
     <string name="workspace_id">Tööruumi ID</string>
-    <string name="workspace_info">Kasutage Singapuri tööruumi ja ajutist API-võtit. Võti kehtib kuni 30 minutit.</string>
+    <string name="workspace_info">Kasutage Singapuri piirkonna tööruumi ID-d ja API-võtit. Ajutine võti aegub maksimaalselt 30 minuti pärast.</string>
+    <string name="voice_language_unavailable">See mudel ei paku häälenäidiseid valitud keeles.</string>
+    <string name="voice_key_required">Näidise kuulamiseks sisestage API võti ja tööruumi ID.</string>
 </resources>

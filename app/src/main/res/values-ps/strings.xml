@@ -190,6 +190,8 @@
     <string name="help_contact">مرسته او اړیکه</string>
     <string name="tips">د کارولو لارښوونې</string>
     <string name="workspace_id">د کار ځای ID</string>
-    <string name="workspace_info">د سینګاپور کاري ځای او لنډمهاله API کیلي وکاروئ. کیلي تر 30 دقیقو پورې اعتبار لري.</string>
+    <string name="workspace_info">د کار ځای ID او د سینګاپور سیمې څخه د API کیلي وکاروئ. یوه لنډمهاله کیلي د 30 دقیقو وروسته پای ته رسیږي.</string>
     <string name="speaker_gemini">ماډل</string>
+    <string name="voice_language_unavailable">دا ماډل په ټاکل شوې ژبه کې د غږ نمونې نه وړاندې کوي.</string>
+    <string name="voice_key_required">د نمونې اوریدلو لپاره د API کیلي او کاري ځای ID دننه کړئ.</string>
 </resources>

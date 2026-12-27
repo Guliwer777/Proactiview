@@ -11,7 +11,7 @@
     <string name="help_voice">Glasovne komande tokom poziva</string>
     <string name="help_voice_examples">\"Završi ovaj poziv.\"\n“Uslikaj sada.”\n“Fotografiraj kada mi je cijelo lice u kadru.”\n\"Napravi snimak ekrana.\"\n\"Reci mi kada se ekran upali.\"\n“Potražite na webu gdje mogu kupiti ovako nešto.”</string>
     <string name="help_voice_light">\"Upali baterijsku lampu.\"\n\"Ugasi baterijsku lampu.\"</string>
-    <string name="release_notes">Sada možete odabrati redoslijed modela i dodati trećeg provajdera. Aplikacija pokušava sljedeći model kada veza ne uspije. Koristite donje kartice da dođete do početne stranice, postavki i pomoći. Glasovi se filtriraju prema jeziku kada su dostupni.</string>
+    <string name="release_notes">Sada možete odabrati glas i slušati uzorke za treći model. Web pretraga je podrazumevano omogućena. Možete ga isključiti u postavkama modela.</string>
     <string name="call_message_open">Napišite poruku</string>
     <string name="call_message">Poruka modelu</string>
     <string name="call_message_send">Pošalji</string>

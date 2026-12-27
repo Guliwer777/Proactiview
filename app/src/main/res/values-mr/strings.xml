@@ -190,6 +190,8 @@
     <string name="help_contact">मदत आणि संपर्क</string>
     <string name="tips">वापर टिपा</string>
     <string name="workspace_id">कार्यस्थान आयडी</string>
-    <string name="workspace_info">सिंगापूर वर्कस्पेस आणि तात्पुरती API की वापरा. की 30 मिनिटांपर्यंत वैध आहे.</string>
+    <string name="workspace_info">सिंगापूर प्रदेशातील वर्कस्पेस आयडी आणि API की वापरा. तात्पुरती की जास्तीत जास्त 30 मिनिटांनंतर कालबाह्य होते.</string>
     <string name="speaker_gemini">मॉडेल</string>
+    <string name="voice_language_unavailable">हे मॉडेल निवडलेल्या भाषेत आवाजाचे नमुने देत नाही.</string>
+    <string name="voice_key_required">नमुना ऐकण्यासाठी API की आणि वर्कस्पेस आयडी एंटर करा.</string>
 </resources>

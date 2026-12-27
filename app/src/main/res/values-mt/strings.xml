@@ -190,6 +190,8 @@
     <string name="help_contact">Għajnuna u kuntatt</string>
     <string name="tips">Suġġerimenti dwar l-użu</string>
     <string name="workspace_id">ID tal-ispazju tax-xogħol</string>
-    <string name="workspace_info">Uża spazju tax-xogħol Singapor u ċavetta API temporanja. Iċ-ċavetta hija valida sa 30 minuta.</string>
+    <string name="workspace_info">Uża ID tal-ispazju tax-xogħol u ċavetta API mir-reġjun ta\' Singapor. Ċavetta temporanja tiskadi wara mhux aktar minn 30 minuta.</string>
     <string name="speaker_gemini">Mudell</string>
+    <string name="voice_language_unavailable">Dan il-mudell ma joffrix kampjuni tal-vuċi fil-lingwa magħżula.</string>
+    <string name="voice_key_required">Daħħal iċ-ċavetta API u l-ID tal-ispazju tax-xogħol biex tisma\' kampjun.</string>
 </resources>

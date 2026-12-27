@@ -163,7 +163,7 @@
     <string name="whats_new">Neuigkeiten</string>
     <string name="whats_new_version">Neu in Version {0}</string>
     <string name="help_voice_examples">„Beende das Gespräch.“&#10;„Mach jetzt ein Foto.“&#10;„Mach ein Foto, sobald mein ganzes Gesicht im Bild ist.“&#10;„Mach einen Screenshot.“&#10;„Sag mir Bescheid, sobald der Bildschirm heller wird.“&#10;„Suche im Internet, wo ich so etwas kaufen kann.“</string>
-    <string name="release_notes">Sie können nun die Reihenfolge der Modelle wählen und einen dritten Anbieter hinzufügen. Wenn eine Verbindung fehlschlägt, versucht die App das nächste Modell. Über die unteren Registerkarten gelangen Sie zu „Startseite“, „Einstellungen“ und „Hilfe“. Stimmen werden nach Sprache gefiltert, sofern verfügbar.</string>
+    <string name="release_notes">Sie können nun eine Stimme auswählen und Samples für das dritte Modell anhören. Die Websuche ist standardmäßig aktiviert. Sie können es in den Modelleinstellungen deaktivieren.</string>
     <string name="call_message">Nachricht an das Modell</string>
     <string name="call_message_send">Senden</string>
     <string name="call_message_error">Die Nachricht konnte nicht gesendet werden.</string>
@@ -191,5 +191,7 @@
     <string name="help_contact">Hilfe und Kontakt</string>
     <string name="tips">Anwendungstipps</string>
     <string name="workspace_id">Arbeitsbereichs-ID</string>
-    <string name="workspace_info">Verwenden Sie einen Singapur-Arbeitsbereich und einen temporären API-Schlüssel. Der Schlüssel ist bis zu 30 Minuten gültig.</string>
+    <string name="workspace_info">Verwenden Sie eine Workspace-ID und einen API-Schlüssel aus der Region Singapur. Ein temporärer Schlüssel läuft spätestens nach 30 Minuten ab.</string>
+    <string name="voice_language_unavailable">Dieses Modell bietet keine Sprachproben in der ausgewählten Sprache.</string>
+    <string name="voice_key_required">Geben Sie den API-Schlüssel und die Workspace-ID ein, um ein Beispiel zu hören.</string>
 </resources>

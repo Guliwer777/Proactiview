@@ -190,6 +190,8 @@
     <string name="help_contact">Кӯмак ва тамос</string>
     <string name="tips">Маслиҳатҳои истифода</string>
     <string name="workspace_id">ID фазои корӣ</string>
-    <string name="workspace_info">Фазои кории Сингапур ва калиди муваққатии API-ро истифода баред. Калид то 30 дақиқа эътибор дорад.</string>
+    <string name="workspace_info">ID-и фазои корӣ ва калиди API аз минтақаи Сингапурро истифода баред. Мӯҳлати калиди муваққатӣ пас аз ҳадди аксар 30 дақиқа тамом мешавад.</string>
     <string name="speaker_gemini">Модели</string>
+    <string name="voice_language_unavailable">Ин модел намунаҳои овозиро бо забони интихобшуда пешниҳод намекунад.</string>
+    <string name="voice_key_required">Барои шунидани намуна калиди API ва ID-и фазои корро ворид кунед.</string>
 </resources>

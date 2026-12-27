@@ -166,6 +166,11 @@ final class AppModel: ObservableObject {
         do {
             conversations = try await store.load().sorted { $0.updatedAt > $1.updatedAt }
             var loadedSettings = try await settingsStore.load()
+            if !loadedSettings.qwenSearchDefaultMigrated {
+                loadedSettings.allowQwenSearch = true
+                loadedSettings.qwenSearchDefaultMigrated = true
+                try await settingsStore.save(loadedSettings)
+            }
             if !loadedSettings.openAiSearchDefaultMigrated {
                 loadedSettings.allowOpenAiSearch = true
                 loadedSettings.openAiSearchDefaultMigrated = true
@@ -213,6 +218,7 @@ final class AppModel: ObservableObject {
                 allowGoogleSearch: settings.allowGoogleSearch,
                 prompts: [settings.languageCode: settings.systemInstruction],
                 modelOrder: settings.modelOrder,
+                qwenVoice: settings.qwenVoice,
                 qwenApiKey: includeAPIKey ? try qwenKeyStore.read() : nil,
                 qwenWorkspace: settings.qwenWorkspace,
                 qwenSystemInstruction: settings.qwenSystemInstruction,
@@ -248,6 +254,9 @@ final class AppModel: ObservableObject {
                 importedSettings.modelOrder = AppSettings.normalizedOrder(archive.settings.modelOrder,
                     preferred: archive.settings.liveProvider ?? "gemini")
                 importedSettings.liveProvider = importedSettings.modelOrder[0]
+            }
+            if let voice = archive.settings.qwenVoice, QwenProtocol.voices.contains(voice) {
+                importedSettings.qwenVoice = voice
             }
             importedSettings.qwenWorkspace = archive.settings.qwenWorkspace ?? importedSettings.qwenWorkspace
             importedSettings.qwenSystemInstruction = archive.settings.qwenSystemInstruction ?? importedSettings.qwenSystemInstruction
@@ -336,12 +345,15 @@ final class AppModel: ObservableObject {
         }
     }
 
-    func previewAssistantVoice(id: String, useOpenAi: Bool = false, draftKey: String? = nil) async {
+    func previewAssistantVoice(id: String, useOpenAi: Bool = false, draftKey: String? = nil,
+                               qwenWorkspace: String? = nil) async {
         if let current = previewingVoiceID {
             stopVoicePreview()
             if current == id { return }
         }
-        guard let voice = assistantVoices.first(where: { $0.id == id }) else { return }
+        let voice = qwenWorkspace == nil ? assistantVoices.first(where: { $0.id == id })
+            : GeminiVoiceOption(id: id, name: id, usesDemo: false)
+        guard let voice else { return }
         let generation = UUID()
         voicePreviewGeneration = generation
         previewingVoiceID = id
@@ -356,7 +368,18 @@ final class AppModel: ObservableObject {
             let key = try draftKey ?? credentialStore.read() ?? ""
             let sample = L("settings.voice_sample_text")
             let data: Data
-            if useOpenAi {
+            if let workspace = qwenWorkspace {
+                guard QwenProtocol.supports(settings.languageCode) else {
+                    presentedError = L("voice_language_unavailable")
+                    return
+                }
+                guard !key.isEmpty, QwenProtocol.validWorkspace(workspace) else {
+                    presentedError = L("voice_key_required")
+                    return
+                }
+                data = try await GeminiVoiceService.qwenPreview(voiceID: voice.id, apiKey: key,
+                                                               workspace: workspace, sampleText: sample)
+            } else if useOpenAi {
                 data = try await OpenAiVoiceSample.download(key: key, voice: voice.id, text: sample)
             } else {
                 data = try await GeminiVoiceService.preview(voice: voice, apiKey: key, sampleText: sample)
@@ -509,7 +532,7 @@ final class AppModel: ObservableObject {
                 instruction: instruction.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty
                     ? AppSettings.defaultSystemInstruction(for: settings.languageCode)
                     : instruction,
-                voiceName: usesOpenAi ? settings.openAiVoice : settings.voiceName,
+                voiceName: activeProvider == "qwen" ? settings.qwenVoice : usesOpenAi ? settings.openAiVoice : settings.voiceName,
                 history: conversation?.transcript ?? [],
                 videoEnabled: shouldStartCameraForSession || Self.screenSharingIsAvailable,
                 lightControlEnabled: shouldStartCameraForSession && camera.hasTorch,

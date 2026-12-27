@@ -155,6 +155,10 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
     private static final String WORKSPACE = "qwenWorkspace";
     private static final String ORDER = "modelOrder";
     private static final String QWEN_PROMPT = "qwenSystemInstruction";
+    private static final String QWEN_VOICE = "qwenVoice";
+    private static final String QWEN_SEARCH_MIGRATED = "qwen_search_default_enabled_v1";
+    private final List<String> qwenVoices = new ArrayList<>();
+    private final List<String> qwenLanguages = new ArrayList<>();
     private static final String QWEN_SEARCH = "allowQwenSearch";
     private static final List<String> PROVIDERS = List.of("gemini", "openai", "qwen");
 
@@ -279,6 +283,7 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
         voicePreview = new VoicePreview(voiceCache, voiceRequests);
         contentReports = new ContentReportClient(main);
         preferences = keys.preferences();
+        loadQwenCatalog();
         migrateSettings();
         readInstalledVersion();
         ProactiviewApp app = (ProactiviewApp) getApplication();
@@ -333,7 +338,26 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
         showInitialPage(0);
     }
 
+    private void loadQwenCatalog() {
+        try (var stream = getAssets().open("QwenVoices.json");
+             var reader = new java.io.BufferedReader(new java.io.InputStreamReader(stream, java.nio.charset.StandardCharsets.UTF_8))) {
+            StringBuilder data = new StringBuilder();
+            String line;
+            while ((line = reader.readLine()) != null) data.append(line);
+            var catalog = new org.json.JSONObject(data.toString());
+            var voices = catalog.getJSONArray("voices");
+            var languages = catalog.getJSONArray("languages");
+            for (int i = 0; i < voices.length(); i++) qwenVoices.add(voices.getString(i));
+            for (int i = 0; i < languages.length(); i++) qwenLanguages.add(languages.getString(i));
+        } catch (IOException | org.json.JSONException error) {
+            qwenVoices.add("Tina");
+        }
+    }
+
     private void migrateSettings() {
+        if (!preferences.getBoolean(QWEN_SEARCH_MIGRATED, false)) {
+            preferences.edit().putBoolean(QWEN_SEARCH, true).putBoolean(QWEN_SEARCH_MIGRATED, true).apply();
+        }
         if (!preferences.getBoolean(OPEN_AI_SEARCH_DEFAULT_MIGRATED, false)) {
             preferences.edit()
                     .putBoolean(OPEN_AI_SEARCH, true)
@@ -895,7 +919,7 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
         Button openAiVoice = button(0, ButtonStyle.SECONDARY, null);
         setVoiceChoice(openAiVoice, preferences.getString(OPEN_AI_VOICE, "marin"));
         openAiVoice.setOnClickListener(view ->
-                showVoicePicker(openAiVoice, normalizeKey(openAiKey.getText()), List.of(), true));
+                showVoicePicker(openAiVoice, normalizeKey(openAiKey.getText()), List.of(), true, null));
         add(content, openAiVoice, 8);
         settingsSwitch(R.string.allow_openai_search, OPEN_AI_SEARCH, true, 8);
         addSystemPrompt(true);
@@ -907,7 +931,12 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
         Button qwenPaste = addKeyActions(qwen, "qwen");
         Button removeQwen = button(R.string.key_remove, ButtonStyle.SECONDARY, null);
         add(content, removeQwen, 4);
-        settingsSwitch(R.string.allow_google_search, QWEN_SEARCH, false, 8);
+        Button qwenVoice = button(0, ButtonStyle.SECONDARY, null);
+        setVoiceChoice(qwenVoice, preferences.getString(QWEN_VOICE, "Tina"));
+        qwenVoice.setOnClickListener(view -> showVoicePicker(qwenVoice, normalizeKey(qwen.getText()), List.of(), false,
+                normalizeKey(workspace.getText())));
+        add(content, qwenVoice, 8);
+        settingsSwitch(R.string.allow_google_search, QWEN_SEARCH, true, 8);
         addSystemPrompt(QWEN_PROMPT, "Alibaba");
         bindSettingsKey(qwen, qwenPaste, removeQwen, null, qwenKeys);
         bindSettingsKey(key, paste, remove, geminiVoice, keys);
@@ -1417,7 +1446,7 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
                         preferences.getString(CallShortcut.messageKey(false), "")),
                 preferences.getString(OPEN_AI_SYSTEM_INSTRUCTION, null), modelOrder(),
                 preferences.getString(WORKSPACE, ""), includeApiKey ? qwenKeys.read() : null,
-                preferences.getString(QWEN_PROMPT, null), preferences.getBoolean(QWEN_SEARCH, false));
+                preferences.getString(QWEN_PROMPT, null), preferences.getBoolean(QWEN_SEARCH, true), preferences.getString(QWEN_VOICE, "Tina"));
     }
 
     private void importBackup(PortableBackup backup) throws Exception {
@@ -1442,6 +1471,7 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
         if (backup.qwenWorkspace() != null) editor.putString(WORKSPACE, backup.qwenWorkspace());
         if (backup.qwenApiKey() != null) qwenKeys.update(editor, backup.qwenApiKey());
         if (backup.qwenSystemInstruction() != null) editor.putString(QWEN_PROMPT, backup.qwenSystemInstruction());
+        if (qwenVoices.contains(backup.qwenVoice())) editor.putString(QWEN_VOICE, backup.qwenVoice());
         if (backup.allowQwenSearch() != null) editor.putBoolean(QWEN_SEARCH, backup.allowQwenSearch());
         if (backup.allowOpenAiSearch() != null) editor.putBoolean(OPEN_AI_SEARCH, backup.allowOpenAiSearch());
         if (backup.openAiSystemInstruction() != null)
@@ -1504,21 +1534,23 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
             button.setEnabled(true);
             if (visible && !backupBusy && !leavingSettings) {
                 setNotice(!apiKey.isEmpty() && voices.isEmpty() ? R.string.voice_catalog_empty : 0);
-                showVoicePicker(button, apiKey, voices, false);
+                showVoicePicker(button, apiKey, voices, false, null);
             } else if (notice.getText().equals(getText(R.string.voice_catalog_loading))) setNotice(0);
         }, () -> {
             button.setEnabled(true);
             if (visible && !backupBusy && !leavingSettings) {
                 setNotice(R.string.voice_catalog_error);
-                showVoicePicker(button, apiKey, Collections.emptyList(), false);
+                showVoicePicker(button, apiKey, Collections.emptyList(), false, null);
             } else if (notice.getText().equals(getText(R.string.voice_catalog_loading))) setNotice(0);
         });
     }
 
-    private void showVoicePicker(Button button, String key, List<GeminiVoices.Voice> voices, boolean openAi) {
+    private void showVoicePicker(Button button, String key, List<GeminiVoices.Voice> voices, boolean openAi, String qwenWorkspace) {
         String current = (String) button.getTag();
         Map<String, String> options = new LinkedHashMap<>();
-        if (openAi) {
+        if (qwenWorkspace != null) {
+            for (String id : qwenVoices) options.put(id, id);
+        } else if (openAi) {
             for (String id : OpenAiLive.voicesFor(getString(R.string.prompt_language))) options.put(id, voiceLabel(id));
         } else if (voices.isEmpty()) {
             options.put("", getString(R.string.voice_default));
@@ -1527,7 +1559,7 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
             options.put("", getString(R.string.voice_default));
             for (GeminiVoices.Voice voice : voices) options.put(voice.id(), voice.label());
         }
-        if (!openAi) options.putIfAbsent(current, voiceLabel(current));
+        if (!openAi && qwenWorkspace == null) options.putIfAbsent(current, voiceLabel(current));
         List<String> ids = new ArrayList<>(options.keySet());
         List<String> choices = new ArrayList<>(options.values());
         int selected = ids.indexOf(current);
@@ -1552,11 +1584,19 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
         list.setOnItemClickListener((parent, row, index, itemId) -> {
             String id = ids.get(index);
             setVoiceChoice(button, id, choices.get(index));
-            preferences.edit().putString(openAi ? OPEN_AI_VOICE : VOICE_PREFERENCE, id).apply();
+            preferences.edit().putString(qwenWorkspace != null ? QWEN_VOICE : openAi ? OPEN_AI_VOICE : VOICE_PREFERENCE, id).apply();
             voicePreview.stop();
+            if (qwenWorkspace != null) {
+                boolean supported = qwenLanguages.contains(getString(R.string.prompt_language).split("-")[0]);
+                if (!supported || !KEY_FORMAT.matcher(key).matches() || !QwenLive.validWorkspace(qwenWorkspace)) {
+                    Toast.makeText(this, supported ? R.string.voice_key_required : R.string.voice_language_unavailable,
+                            Toast.LENGTH_LONG).show();
+                    return;
+                }
+            }
             boolean useDemo = id.isEmpty() || (voices.isEmpty() && VOICE_DEMOS.contains(id));
             stop.setEnabled(true);
-            voicePreview.play(id, key, getString(R.string.voice_sample_text), useDemo, openAi, message -> {
+            voicePreview.play(id, key, getString(R.string.voice_sample_text), useDemo, openAi, qwenWorkspace, message -> {
                 stop.setEnabled(false);
                 if (message != 0) Toast.makeText(this, message, Toast.LENGTH_LONG).show();
             });
@@ -1659,7 +1699,7 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
                 models.add(switch (id) {
                     case "openai" -> new ActiveCall.Model(id, key, preferences.getString(OPEN_AI_VOICE, "marin"),
                             preferences.getBoolean(OPEN_AI_SEARCH, true), preferences.getString(OPEN_AI_SYSTEM_INSTRUCTION, prompt), "");
-                    case "qwen" -> new ActiveCall.Model(id, key, "Tina", preferences.getBoolean(QWEN_SEARCH, false),
+                    case "qwen" -> new ActiveCall.Model(id, key, preferences.getString(QWEN_VOICE, "Tina"), preferences.getBoolean(QWEN_SEARCH, true),
                             preferences.getString(QWEN_PROMPT, prompt), space);
                     default -> new ActiveCall.Model(id, key, preferences.getString(VOICE_PREFERENCE, ""),
                             preferences.getBoolean(ALLOW_GOOGLE_SEARCH, true), preferences.getString(systemPromptKey(), prompt), "");

@@ -184,7 +184,7 @@
 "openai_api_key" = "API金鑰";
 "settings.key_use" = "使用此金鑰";
 "call.options" = "更多對話控制";
-"release_notes" = "現在您可以選擇模型的順序並新增第三個提供者。連線失敗時，應用程式會嘗試下一個模型。使用底部選項卡存取“主頁”、“設定”和“幫助”。如果可用的話，語音會依照語言進行過濾。";
+"release_notes" = "現在可以為第三個模型選擇聲音並試聽範例。預設啟用網路搜尋。您可以在模型設定中將其關閉。";
 "welcome.description" = "與模特兒交談並聽取相機所見內容的描述。根據型號的不同，您無需詢問也可以獲悉重要的變更。";
 "call.toggle_microphone" = "麥克風靜音 / 取消麥克風靜音";
 "call.toggle_camera" = "開啟相機 / 關閉相機";
@@ -226,4 +226,6 @@
 "help_contact" = "幫助和聯繫方式";
 "tips" = "使用技巧";
 "workspace_id" = "工作區ID";
-"workspace_info" = "使用新加坡工作區和臨時 API 金鑰。密鑰的有效期限最長為 30 分鐘。";
+"workspace_info" = "請使用新加坡地區的工作空間 ID 和 API 金鑰。臨時金鑰最長有效期為 30 分鐘。";
+"voice_language_unavailable" = "此型號不提供所選語言的語音樣本。";
+"voice_key_required" = "輸入 API 金鑰和工作區 ID 以收聽範例。";

@@ -184,7 +184,7 @@
 "openai_api_key" = "API nøgle";
 "settings.key_use" = "Brug denne nøgle";
 "call.options" = "Flere samtalekontroller";
-"release_notes" = "Du kan nu vælge rækkefølgen af ​​modeller og tilføje en tredje udbyder. Appen prøver den næste model, når en forbindelse mislykkes. Brug de nederste faner til at komme til Hjem, Indstillinger og Hjælp. Stemmer filtreres efter sprog, når de er tilgængelige.";
+"release_notes" = "Du kan nu vælge en stemme og lytte til samples for den tredje model. Websøgning er aktiveret som standard. Du kan slå det fra i modelindstillinger.";
 "welcome.description" = "Tal med en model og hør beskrivelser af, hvad kameraet ser. Afhængigt af modellen kan du også høre om vigtige ændringer uden at spørge.";
 "call.toggle_microphone" = "Slå mikrofon fra / Slå mikrofonen til";
 "call.toggle_camera" = "Tænd kameraet / Sluk kameraet";
@@ -226,4 +226,6 @@
 "help_contact" = "Hjælp og kontakt";
 "tips" = "Brugstips";
 "workspace_id" = "Arbejdsområde-id";
-"workspace_info" = "Brug et Singapore-arbejdsområde og en midlertidig API-nøgle. Nøglen er gyldig i op til 30 minutter.";
+"workspace_info" = "Brug et arbejdsområde-id og en API-nøgle fra Singapore-regionen. En midlertidig nøgle udløber efter højst 30 minutter.";
+"voice_language_unavailable" = "Denne model tilbyder ikke stemmeeksempler på det valgte sprog.";
+"voice_key_required" = "Indtast API-nøglen og arbejdsområde-id'et for at høre et eksempel.";

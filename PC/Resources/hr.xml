@@ -165,7 +165,7 @@
     <string name="whats_new">Što je novo</string>
     <string name="whats_new_version">Što je novo u {0}</string>
     <string name="help_voice_examples">„Završi poziv.”&#10;„Fotografiraj sada.”&#10;„Fotografiraj kad mi cijelo lice bude u kadru.”&#10;„Napravi snimku zaslona.”&#10;„Javi mi kad se zaslon upali.”&#10;„Potraži na internetu gdje mogu kupiti nešto slično.”</string>
-    <string name="release_notes">Sada možete odabrati redoslijed modela i dodati trećeg pružatelja usluga. Aplikacija pokušava sa sljedećim modelom kada veza ne uspije. Upotrijebite donje kartice za pristup početnoj stranici, postavkama i pomoći. Glasovi se filtriraju prema jeziku kada su dostupni.</string>
+    <string name="release_notes">Sada možete odabrati glas i slušati uzorke za treći model. Web pretraživanje je omogućeno prema zadanim postavkama. Možete ga isključiti u postavkama modela.</string>
     <string name="call_message">Poruka modelu</string>
     <string name="call_message_send">Poslati</string>
     <string name="call_message_error">Poruka nije mogla biti poslana.</string>
@@ -190,5 +190,7 @@
     <string name="help_contact">Pomoć i kontakt</string>
     <string name="tips">Savjeti za korištenje</string>
     <string name="workspace_id">ID radnog prostora</string>
-    <string name="workspace_info">Koristite singapurski radni prostor i privremeni API ključ. Ključ vrijedi do 30 minuta.</string>
+    <string name="workspace_info">Koristite ID radnog prostora i API ključ iz singapurske regije. Privremeni ključ istječe nakon najviše 30 minuta.</string>
+    <string name="voice_language_unavailable">Ovaj model ne nudi glasovne uzorke na odabranom jeziku.</string>
+    <string name="voice_key_required">Unesite API ključ i ID radnog prostora da biste čuli uzorak.</string>
 </resources>

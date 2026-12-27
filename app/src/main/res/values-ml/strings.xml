@@ -190,6 +190,8 @@
     <string name="help_contact">സഹായിക്കുകയും ബന്ധപ്പെടുകയും ചെയ്യുക</string>
     <string name="tips">ഉപയോഗ നുറുങ്ങുകൾ</string>
     <string name="workspace_id">വർക്ക്‌സ്‌പെയ്‌സ് ഐഡി</string>
-    <string name="workspace_info">സിംഗപ്പൂർ വർക്ക്‌സ്‌പെയ്‌സും ഒരു താൽക്കാലിക API കീയും ഉപയോഗിക്കുക. കീ 30 മിനിറ്റ് വരെ സാധുതയുള്ളതാണ്.</string>
+    <string name="workspace_info">സിംഗപ്പൂർ മേഖലയിൽ നിന്നുള്ള ഒരു വർക്ക്‌സ്‌പേസ് ഐഡിയും API കീയും ഉപയോഗിക്കുക. ഒരു താൽക്കാലിക കീ പരമാവധി 30 മിനിറ്റിന് ശേഷം കാലഹരണപ്പെടും.</string>
     <string name="speaker_gemini">മോഡൽ</string>
+    <string name="voice_language_unavailable">തിരഞ്ഞെടുത്ത ഭാഷയിൽ ഈ മോഡൽ ശബ്ദ സാമ്പിളുകൾ നൽകുന്നില്ല.</string>
+    <string name="voice_key_required">ഒരു സാമ്പിൾ കേൾക്കാൻ API കീയും വർക്ക്‌സ്‌പെയ്‌സ് ഐഡിയും നൽകുക.</string>
 </resources>

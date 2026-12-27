@@ -190,6 +190,8 @@
     <string name="help_contact">Abi ja kontakt</string>
     <string name="tips">Kasutusnõuanded</string>
     <string name="workspace_id">Tööruumi ID</string>
-    <string name="workspace_info">Kasutage Singapuri tööruumi ja ajutist API-võtit. Võti kehtib kuni 30 minutit.</string>
+    <string name="workspace_info">Kasutage Singapuri piirkonna tööruumi ID-d ja API-võtit. Ajutine võti aegub maksimaalselt 30 minuti pärast.</string>
     <string name="speaker_gemini">Mudel</string>
+    <string name="voice_language_unavailable">See mudel ei paku häälenäidiseid valitud keeles.</string>
+    <string name="voice_key_required">Näidise kuulamiseks sisestage API võti ja tööruumi ID.</string>
 </resources>

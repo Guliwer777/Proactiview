@@ -190,6 +190,8 @@
     <string name="help_contact">Cabhair agus teagmháil</string>
     <string name="tips">Leideanna úsáide</string>
     <string name="workspace_id">ID spás oibre</string>
-    <string name="workspace_info">Úsáid spás oibre Singeapór agus eochair API sealadach. Tá an eochair bailí ar feadh suas le 30 nóiméad.</string>
+    <string name="workspace_info">Úsáid ID spás oibre agus eochair API ó réigiún Shingeapór. Téann eochair shealadach in éag tar éis 30 nóiméad ar a mhéad.</string>
     <string name="speaker_gemini">Múnla</string>
+    <string name="voice_language_unavailable">Ní thairgeann an tsamhail seo samplaí gutha sa teanga roghnaithe.</string>
+    <string name="voice_key_required">Cuir isteach an eochair API agus ID spás oibre chun sampla a chloisteáil.</string>
 </resources>

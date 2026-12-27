@@ -55,7 +55,15 @@ internal sealed partial class MainWindow : Window
     {
         this.store = store ?? new LocalStore();
         var readFailed = false;
-        try { settings = this.store.ReadSettings(); }
+        try
+        {
+            settings = this.store.ReadSettings();
+            if (!settings.QwenSearchMigrated)
+            {
+                settings = settings with { AllowQwenSearch = true, QwenSearchMigrated = true };
+                if (this.store.HasLocalData) this.store.SaveSettings(settings);
+            }
+        }
         catch (Exception ex) when (LocalStore.IsStorageError(ex)) { readFailed = true; }
         strings = new Strings(settings.Language);
         Title = "Proactiview";

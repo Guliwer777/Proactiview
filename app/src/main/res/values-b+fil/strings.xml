@@ -190,6 +190,8 @@
     <string name="help_contact">Tulong at makipag-ugnayan</string>
     <string name="tips">Mga tip sa paggamit</string>
     <string name="workspace_id">Workspace ID</string>
-    <string name="workspace_info">Gumamit ng workspace sa Singapore at pansamantalang API key. Ang susi ay may bisa hanggang 30 minuto.</string>
+    <string name="workspace_info">Gumamit ng workspace ID at API key mula sa rehiyon ng Singapore. Mag-e-expire ang isang pansamantalang key pagkalipas ng hindi hihigit sa 30 minuto.</string>
     <string name="speaker_gemini">Modelo</string>
+    <string name="voice_language_unavailable">Ang modelong ito ay hindi nag-aalok ng mga sample ng boses sa napiling wika.</string>
+    <string name="voice_key_required">Ilagay ang API key at workspace ID para makarinig ng sample.</string>
 </resources>

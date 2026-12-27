@@ -11,7 +11,7 @@
     <string name="help_voice">Talekommandoer under en samtale</string>
     <string name="help_voice_examples">“Avslutt samtalen.”\n“Ta et bilde nå.”\n“Ta et bilde når hele ansiktet mitt er med i bildet.”\n“Ta et skjermbilde.”\n“Si fra når skjermen lyser opp.”\n“Søk på nettet etter hvor jeg kan kjøpe noe lignende.”</string>
     <string name="help_voice_light">\"Slå på lommelykten.\"\n\"Slå av lommelykten.\"</string>
-    <string name="release_notes">Du kan nå velge rekkefølgen på modeller og legge til en tredje leverandør. Appen prøver neste modell når en tilkobling mislykkes. Bruk de nederste fanene for å komme til Hjem, Innstillinger og Hjelp. Stemmer filtreres etter språk når de er tilgjengelige.</string>
+    <string name="release_notes">Du kan nå velge en stemme og lytte til eksempler for den tredje modellen. Nettsøk er aktivert som standard. Du kan slå den av i modellinnstillingene.</string>
     <string name="call_message_open">Skriv en melding</string>
     <string name="call_message">Melding til modellen</string>
     <string name="call_message_send">Sende</string>

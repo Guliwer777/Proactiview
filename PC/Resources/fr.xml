@@ -163,7 +163,7 @@
     <string name="whats_new">Nouveautés</string>
     <string name="whats_new_version">Nouveautés de la version {0}</string>
     <string name="help_voice_examples">« Termine cet appel. »&#10;« Prends une photo maintenant. »&#10;« Prends une photo quand tout mon visage est dans le cadre. »&#10;« Fais une capture d’écran. »&#10;« Préviens-moi quand l’écran s’allume. »&#10;« Cherche sur Internet où je peux acheter quelque chose comme ça. »</string>
-    <string name="release_notes">Vous pouvez désormais choisir l'ordre des modèles et ajouter un troisième fournisseur. L'application essaie le modèle suivant lorsqu'une connexion échoue. Utilisez les onglets du bas pour accéder à Accueil, Paramètres et Aide. Les voix sont filtrées par langue lorsqu'elles sont disponibles.</string>
+    <string name="release_notes">Vous pouvez maintenant sélectionner une voix et écouter des échantillons pour le troisième modèle. La recherche Web est activée par défaut. Vous pouvez le désactiver dans les paramètres du modèle.</string>
     <string name="call_message">Message au modèle</string>
     <string name="call_message_send">Envoyer</string>
     <string name="call_message_error">Impossible d’envoyer le message.</string>
@@ -191,5 +191,7 @@
     <string name="help_contact">Aide et contact</string>
     <string name="tips">Conseils d'utilisation</string>
     <string name="workspace_id">ID de l'espace de travail</string>
-    <string name="workspace_info">Utilisez un espace de travail de Singapour et une clé API temporaire. La clé est valable jusqu'à 30 minutes.</string>
+    <string name="workspace_info">Utilisez un ID d'espace de travail et une clé API de la région de Singapour. Une clé temporaire expire après 30 minutes maximum.</string>
+    <string name="voice_language_unavailable">Ce modèle ne propose pas d'échantillons vocaux dans la langue sélectionnée.</string>
+    <string name="voice_key_required">Saisissez la clé API et l'ID de l'espace de travail pour entendre un extrait.</string>
 </resources>

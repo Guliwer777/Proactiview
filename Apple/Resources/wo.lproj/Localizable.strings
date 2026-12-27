@@ -184,7 +184,7 @@
 "openai_api_key" = "Caabi API";
 "settings.key_use" = "Jëfandikoo caabi bii";
 "call.options" = "Yeneen doxalinu waxtaan";
-"release_notes" = "Mën nga leegi tànn xeetu model yi nga yokk beneen furnisër. App bi dafay jéem model bi ci topp su lëkkaloo bi tasee. Jëfandikool onglet yi ci suuf ngir yegg ci Daara, Jekkal ak Ndimbal. Baat yi dañu leen di segg ci làkk wi suñu ko jàppee.";
+"release_notes" = "Leegi mën nga tànn baat te déglu misaali ñatteelu model bi. Seetug web bi dafay tàmbali. Mën nga ko fay ci jekkal model bi.";
 "welcome.description" = "Waxtaan ak benn model nga déglu li kameraa bi di gis. Su jogee ci model bi, mën nga dégg coppite yu am solo te doo laaj.";
 "call.toggle_microphone" = "Tëjal mikro bi / Ubbiwaat mikro bi";
 "call.toggle_camera" = "Taalal kamera bi / Fatt kamera bi";
@@ -226,4 +226,6 @@
 "help_contact" = "Ndimbal ak jokkoo";
 "tips" = "Tegtal ci jëfandikoo gi";
 "workspace_id" = "ID barabu liggéey";
-"workspace_info" = "Jëfandikool barabu liggéey bu Singapore ak caabi API budul yàgg. Caabi gi mën na dox 30 simili.";
+"workspace_info" = "Jëfandikool ID barabu liggéey ak caabi API bu bawoo ci diwaanu Singapore. Caabi bu yàgg bi dafay jeex ginaaw 30 simili.";
+"voice_language_unavailable" = "Modèle bii du joxe misaali baat ci làkk wiñ tànn.";
+"voice_key_required" = "Bindal caabi API bi ak ID barabu liggéey bi ngir dégg misaal.";

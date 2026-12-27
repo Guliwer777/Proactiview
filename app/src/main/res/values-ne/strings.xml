@@ -190,6 +190,8 @@
     <string name="help_contact">मद्दत र सम्पर्क गर्नुहोस्</string>
     <string name="tips">प्रयोग सुझावहरू</string>
     <string name="workspace_id">कार्यस्थान ID</string>
-    <string name="workspace_info">सिंगापुर कार्यस्थान र अस्थायी API कुञ्जी प्रयोग गर्नुहोस्। कुञ्जी 30 मिनेट सम्म मान्य छ।</string>
+    <string name="workspace_info">सिंगापुर क्षेत्रबाट कार्यस्थान ID र API कुञ्जी प्रयोग गर्नुहोस्। एउटा अस्थायी कुञ्जीको म्याद बढीमा ३० मिनेट पछि समाप्त हुन्छ।</string>
     <string name="speaker_gemini">मोडेल</string>
+    <string name="voice_language_unavailable">यो मोडेलले चयन गरिएको भाषामा आवाज नमूनाहरू प्रदान गर्दैन।</string>
+    <string name="voice_key_required">नमूना सुन्न API कुञ्जी र कार्यस्थान ID प्रविष्ट गर्नुहोस्।</string>
 </resources>

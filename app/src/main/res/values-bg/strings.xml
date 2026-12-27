@@ -190,6 +190,8 @@
     <string name="help_contact">Помощ и контакт</string>
     <string name="tips">Съвети за употреба</string>
     <string name="workspace_id">ID на работното пространство</string>
-    <string name="workspace_info">Използвайте работно пространство в Сингапур и временен API ключ. Ключът е валиден до 30 минути.</string>
+    <string name="workspace_info">Използвайте ID на работното пространство и API ключ от региона на Сингапур. Временният ключ изтича след най-много 30 минути.</string>
     <string name="speaker_gemini">Модел</string>
+    <string name="voice_language_unavailable">Този модел не предлага гласови проби на избрания език.</string>
+    <string name="voice_key_required">Въведете API ключа и ID на работното пространство, за да чуете проба.</string>
 </resources>

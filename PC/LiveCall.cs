@@ -96,7 +96,7 @@ internal sealed class LiveCall
         var transcript = Conversation.Transcript.ToArray();
         if (settings.UsesQwen)
         {
-            live = new QwenLive(apiKey, settings.QwenWorkspace!, instruction, transcript, settings.AllowQwenSearch);
+            live = new QwenLive(apiKey, settings.QwenWorkspace!, instruction, transcript, settings.AllowQwenSearch, settings.QwenVoice);
         }
         else if (settings.UsesOpenAi)
         {

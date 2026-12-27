@@ -165,7 +165,7 @@
     <string name="whats_new">Vad är nytt</string>
     <string name="whats_new_version">Vad är nytt i {0}</string>
     <string name="help_voice_examples">”Avsluta samtalet.”&#10;”Ta ett foto nu.”&#10;”Ta ett foto när hela mitt ansikte är med i bilden.”&#10;”Ta en skärmdump.”&#10;”Säg till när skärmen tänds.”&#10;”Sök på nätet efter var jag kan köpa något liknande.”</string>
-    <string name="release_notes">Du kan nu välja ordning på modeller och lägga till en tredje leverantör. Appen provar nästa modell när en anslutning misslyckas. Använd de nedre flikarna för att komma till Hem, Inställningar och Hjälp. Röster filtreras efter språk när de är tillgängliga.</string>
+    <string name="release_notes">Du kan nu välja en röst och lyssna på samplingar för den tredje modellen. Webbsökning är aktiverat som standard. Du kan stänga av den i modellinställningarna.</string>
     <string name="call_message">Meddelande till modellen</string>
     <string name="call_message_send">Skicka</string>
     <string name="call_message_error">Meddelandet kunde inte skickas.</string>
@@ -190,5 +190,7 @@
     <string name="help_contact">Hjälp och kontakt</string>
     <string name="tips">Användningstips</string>
     <string name="workspace_id">Arbetsyta ID</string>
-    <string name="workspace_info">Använd en Singapore-arbetsyta och en tillfällig API-nyckel. Nyckeln är giltig i upp till 30 minuter.</string>
+    <string name="workspace_info">Använd ett arbetsyte-ID och en API-nyckel från Singapore-regionen. En tillfällig nyckel upphör att gälla efter högst 30 minuter.</string>
+    <string name="voice_language_unavailable">Denna modell erbjuder inte röstprover på det valda språket.</string>
+    <string name="voice_key_required">Ange API-nyckeln och arbetsytans ID för att höra ett prov.</string>
 </resources>

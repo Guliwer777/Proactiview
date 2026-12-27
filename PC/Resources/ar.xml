@@ -163,7 +163,7 @@
     <string name="whats_new">ما الجديد</string>
     <string name="whats_new_version">ما الجديد في الإصدار {0}</string>
     <string name="help_voice_examples">«أنهِ هذه المكالمة».&#10;«التقط صورة الآن».&#10;«التقط صورة عندما يظهر وجهي بالكامل».&#10;«التقط لقطة شاشة».&#10;«أخبرني عندما تضيء الشاشة».&#10;«ابحث في الإنترنت عن مكان شراء شيء كهذا».</string>
-    <string name="release_notes">يمكنك الآن اختيار ترتيب النماذج وإضافة مزود ثالث. يحاول التطبيق النموذج التالي عند فشل الاتصال. استخدم علامات التبويب السفلية للوصول إلى الصفحة الرئيسية والإعدادات والمساعدة. تتم تصفية الأصوات حسب اللغة عندما تكون متاحة.</string>
+    <string name="release_notes">يمكنك الآن تحديد صوت والاستماع إلى عينات للنموذج الثالث. يتم تمكين بحث الويب بشكل افتراضي. يمكنك إيقاف تشغيله في إعدادات النموذج.</string>
     <string name="call_message">رسالة إلى النموذج</string>
     <string name="call_message_send">إرسال</string>
     <string name="call_message_error">تعذر إرسال الرسالة.</string>
@@ -191,5 +191,7 @@
     <string name="help_contact">المساعدة والاتصال</string>
     <string name="tips">نصائح الاستخدام</string>
     <string name="workspace_id">معرف مساحة العمل</string>
-    <string name="workspace_info">استخدم مساحة عمل سنغافورة ومفتاح API مؤقت. المفتاح صالح لمدة تصل إلى 30 دقيقة.</string>
+    <string name="workspace_info">استخدم معرف مساحة العمل ومفتاح API من منطقة سنغافورة. تنتهي صلاحية المفتاح المؤقت بعد 30 دقيقة على الأكثر.</string>
+    <string name="voice_language_unavailable">لا يقدم هذا النموذج عينات صوتية باللغة المحددة.</string>
+    <string name="voice_key_required">أدخل مفتاح API ومعرف مساحة العمل لسماع عينة.</string>
 </resources>

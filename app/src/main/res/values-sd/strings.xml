@@ -190,6 +190,8 @@
     <string name="help_contact">مدد ۽ رابطو ڪريو</string>
     <string name="tips">استعمال جون صلاحون</string>
     <string name="workspace_id">ڪم اسپيس ID</string>
-    <string name="workspace_info">هڪ سنگاپور ڪم اسپيس ۽ هڪ عارضي API چيڪ استعمال ڪريو. چيڪ 30 منٽن تائين صحيح آهي.</string>
+    <string name="workspace_info">هڪ ڪم اسپيس ID ۽ هڪ API چيڪ استعمال ڪريو سنگاپور علائقي مان. هڪ عارضي ڪنجي وڌ ۾ وڌ 30 منٽن کان پوءِ ختم ٿي ويندي آهي.</string>
     <string name="speaker_gemini">ماڊل</string>
+    <string name="voice_language_unavailable">هي ماڊل چونڊيل ٻولي ۾ آواز جو نمونو پيش نٿو ڪري.</string>
+    <string name="voice_key_required">ھڪڙو نمونو ٻڌڻ لاءِ API ڪي ۽ ورڪ اسپيس ID داخل ڪريو.</string>
 </resources>

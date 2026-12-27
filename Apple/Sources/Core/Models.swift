@@ -53,6 +53,7 @@ struct PortableSettings: Codable, Equatable, Sendable {
 
     var apiKey: String?
     var modelOrder: [String]?
+    var qwenVoice: String?
     var qwenApiKey: String?
     var qwenWorkspace: String?
     var qwenSystemInstruction: String?
@@ -81,6 +82,7 @@ struct PortableSettings: Codable, Equatable, Sendable {
         allowGoogleSearch: Bool? = nil,
         prompts: [String: String]? = nil,
         modelOrder: [String]? = nil,
+        qwenVoice: String? = nil,
         qwenApiKey: String? = nil,
         qwenWorkspace: String? = nil,
         qwenSystemInstruction: String? = nil,
@@ -96,6 +98,7 @@ struct PortableSettings: Codable, Equatable, Sendable {
     ) {
         self.apiKey = apiKey
         self.modelOrder = modelOrder
+        self.qwenVoice = qwenVoice
         self.qwenApiKey = qwenApiKey
         self.qwenWorkspace = qwenWorkspace
         self.qwenSystemInstruction = qwenSystemInstruction

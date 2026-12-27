@@ -184,7 +184,7 @@
 "openai_api_key" = "API atslēga";
 "settings.key_use" = "Izmantot šo atslēgu";
 "call.options" = "Vairāk sarunu vadīklu";
-"release_notes" = "Tagad varat izvēlēties modeļu secību un pievienot trešo pakalpojumu sniedzēju. Kad savienojums neizdodas, lietotne izmēģina nākamo modeli. Izmantojiet apakšējās cilnes, lai atvērtu sākumlapu, iestatījumus un palīdzību. Balsis tiek filtrētas pēc valodas, kad tās ir pieejamas.";
+"release_notes" = "Tagad varat izvēlēties balsi un klausīties trešā modeļa paraugus. Meklēšana tīmeklī ir iespējota pēc noklusējuma. Varat to izslēgt modeļa iestatījumos.";
 "welcome.description" = "Runājiet ar modeli un klausieties aprakstus par to, ko redz kamera. Atkarībā no modeļa par svarīgām izmaiņām varat dzirdēt arī bez prasīšanas.";
 "call.toggle_microphone" = "Izslēgt mikrofonu / Ieslēgt mikrofona skaņu";
 "call.toggle_camera" = "Ieslēdziet kameru / Izslēdziet kameru";
@@ -226,4 +226,6 @@
 "help_contact" = "Palīdzība un sazināšanās";
 "tips" = "Lietošanas padomi";
 "workspace_id" = "Darbvietas ID";
-"workspace_info" = "Izmantojiet Singapūras darbvietu un pagaidu API atslēgu. Atslēga ir derīga līdz 30 minūtēm.";
+"workspace_info" = "Izmantojiet darbvietas ID un API atslēgu no Singapūras reģiona. Pagaidu atslēgas derīguma termiņš beidzas ne vēlāk kā pēc 30 minūtēm.";
+"voice_language_unavailable" = "Šis modelis nepiedāvā balss paraugus atlasītajā valodā.";
+"voice_key_required" = "Ievadiet API atslēgu un darbvietas ID, lai dzirdētu paraugu.";

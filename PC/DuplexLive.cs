@@ -10,7 +10,7 @@ internal sealed class DuplexLive(string key, string instruction, TranscriptLine[
     private static readonly Uri Endpoint = new("wss://generativelanguage.googleapis.com/v1beta/interactions/live");
 
     public event Action? Ready;
-    public event Action? Reconnecting { add { } remove { } }
+    public event Action? Reconnecting;
     public event Action<int>? FirstAudioSent;
     public event Action<int>? FirstVideoSent;
     public event Action<byte[]>? Audio;
@@ -24,11 +24,18 @@ internal sealed class DuplexLive(string key, string instruction, TranscriptLine[
     private int microphone = 1, camera = 1;
     private volatile bool ready;
     private long lastFrame, lastAudio;
+    private int audioDevice;
+    private string? interactionId;
+    private readonly Dictionary<string, (bool Model, System.Text.StringBuilder Text)> transcripts = new();
 
     private object Setup()
     {
         var gemini = new GeminiLive(key, instruction, "", history, allowGoogleSearch: false);
         var setup = JsonSerializer.SerializeToElement(gemini.Setup(null, false)).GetProperty("setup");
+        var prompt = setup.GetProperty("systemInstruction").GetProperty("parts")[0].GetProperty("text").GetString();
+        if (history.Length != 0)
+            prompt += "\nPrevious conversation for context only:\n" + string.Join("\n", history.TakeLast(12)
+                .Select(line => (line.Gemini ? "Assistant: " : "User: ") + line.Text));
         var tools = new List<object>();
         foreach (var declaration in setup.GetProperty("tools")[0].GetProperty("functionDeclarations").EnumerateArray())
         {
@@ -46,7 +53,7 @@ internal sealed class DuplexLive(string key, string instruction, TranscriptLine[
         return new
         {
             event_type = "interaction.create", model = "gemini-live-duplex-1", store = false,
-            system_instruction = setup.GetProperty("systemInstruction").GetProperty("parts")[0].GetProperty("text").GetString(),
+            system_instruction = prompt,
             generation_config = config, tools
         };
     }
@@ -82,20 +89,36 @@ internal sealed class DuplexLive(string key, string instruction, TranscriptLine[
 
     public async Task<string> RunAsync(CancellationToken cancellation)
     {
+        while (!cancellation.IsCancellationRequested)
+        {
+            var result = await ConnectAsync(cancellation);
+            if (result != "reconnect") return result;
+            Reconnecting?.Invoke();
+        }
+        return "call_ended";
+    }
+
+    private async Task<string> ConnectAsync(CancellationToken cancellation)
+    {
         using var socket = new ClientWebSocket();
+        var reconnect = false;
         using var lifetime = CancellationTokenSource.CreateLinkedTokenSource(cancellation);
         lifetime.CancelAfter(TimeSpan.FromSeconds(25));
         socket.Options.SetRequestHeader("x-goog-api-key", key);
         try
         {
             await socket.ConnectAsync(Endpoint, lifetime.Token);
-            await outgoing.Writer.WriteAsync(new(Setup()), lifetime.Token);
+            object opening = interactionId is null ? Setup() : new { event_type = "interaction.connect", id = interactionId };
+            await outgoing.Writer.WriteAsync(new(opening), lifetime.Token);
             var keepAlive = KeepAliveAsync(lifetime.Token);
             var sender = SendAsync(socket, lifetime.Token);
             var receiver = ReceiveAsync(socket, lifetime);
             var completed = await Task.WhenAny(sender, receiver, keepAlive);
             await completed;
-            return completed == receiver ? await receiver : "call_network_error";
+            if (completed != receiver) return "call_network_error";
+            var status = await receiver;
+            reconnect = status == "reconnect";
+            return status;
         }
         catch (OperationCanceledException) { return cancellation.IsCancellationRequested ? "call_ended" : "call_timeout"; }
         catch (WebSocketException) { return "call_network_error"; }
@@ -107,13 +130,14 @@ internal sealed class DuplexLive(string key, string instruction, TranscriptLine[
         {
             ready = false;
             lifetime.Cancel();
-            outgoing.Writer.TryComplete();
+            while (outgoing.Reader.TryRead(out _)) { }
+            if (!reconnect) outgoing.Writer.TryComplete();
             if (socket.State == WebSocketState.Open)
             {
                 using var deadline = new CancellationTokenSource(1000);
                 try
                 {
-                    await socket.SendAsync(JsonSerializer.SerializeToUtf8Bytes(new { event_type = "interaction.complete" }),
+                    await socket.SendAsync(JsonSerializer.SerializeToUtf8Bytes(new { event_type = reconnect ? "interaction.disconnect" : "interaction.complete" }),
                         WebSocketMessageType.Text, true, deadline.Token);
                     await socket.CloseOutputAsync(WebSocketCloseStatus.NormalClosure, "", deadline.Token);
                 }
@@ -130,6 +154,7 @@ internal sealed class DuplexLive(string key, string instruction, TranscriptLine[
             await socket.SendAsync(JsonSerializer.SerializeToUtf8Bytes(packet.Data), WebSocketMessageType.Text, true, token);
             if (packet.Audio != 0)
             {
+                audioDevice = packet.Audio;
                 Interlocked.Exchange(ref lastAudio, Environment.TickCount64);
                 FirstAudioSent?.Invoke(packet.Audio);
             }
@@ -157,22 +182,32 @@ internal sealed class DuplexLive(string key, string instruction, TranscriptLine[
                 case "interaction.created":
                 case "interaction.connected":
                     if (ready) break;
+                    if (Field("interaction_id") is { Length: > 0 } id) interactionId = id;
                     ready = true;
                     lifetime.CancelAfter(Timeout.InfiniteTimeSpan);
                     Ready?.Invoke();
                     break;
-                case "output.transcript.delta":
-                    if (Field("transcription_type") != "interim")
-                        Transcript?.Invoke(Field("source") == "model", Field("text"));
+                case "output.transcript.start":
+                    transcripts[Field("transcript_id")] = (Field("source") == "model", new());
                     break;
-                case "output.transcript.stop": TurnComplete?.Invoke(); break;
+                case "output.transcript.delta":
+                    if (Field("transcription_type") != "interim" && transcripts.TryGetValue(Field("transcript_id"), out var text))
+                        text.Text.Append(Field("text"));
+                    break;
+                case "output.transcript.stop":
+                    if (transcripts.Remove(Field("transcript_id"), out var completed) && completed.Text.Length > 0)
+                    {
+                        Transcript?.Invoke(completed.Model, completed.Text.ToString());
+                        TurnComplete?.Invoke();
+                    }
+                    break;
                 case "output.audio.append": Audio?.Invoke(Convert.FromBase64String(Field("data"))); break;
                 case "interaction.completed":
                 case "interaction.cancelled": return "call_ended";
-                case "interaction.requires_reconnection": return "call_network_error";
+                case "interaction.requires_reconnection": return interactionId is null ? "call_network_error" : "reconnect";
                 case "function_call":
                     var name = Field("name");
-                    var allowed = name == "end_call" && microphone > 1;
+                    var allowed = name == "end_call" && audioDevice != 0 && microphone == audioDevice;
                     object payload = new { error = "Unavailable" };
                     if (allowed) payload = new { ended = true };
                     else if (name is "take_photo" or "take_screenshot" && CaptureRequested is { } capture)
@@ -193,7 +228,7 @@ internal sealed class DuplexLive(string key, string instruction, TranscriptLine[
                     break;
                 case "error":
                     var error = root.ToString().ToLowerInvariant();
-                    return error.Contains("quota") || error.Contains("balance") ? "call_quota_error" : "call_api_error";
+                    return error.Contains("quota") || error.Contains("rate_limit") || error.Contains("balance") ? "call_quota_error" : "call_api_error";
             }
         }
     }

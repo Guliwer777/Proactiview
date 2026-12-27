@@ -48,6 +48,8 @@ enum DuplexProtocol {
 }
 
 actor GeminiLiveTransport {
+    private var duplexID: String?
+    private var duplexTranscripts: [String: (model: Bool, text: String)] = [:]
     private var lastDuplexAudio = Date.distantPast
     private var duplexKeepAlive: Task<Void, Never>?
     private var duplexLastFrame = Date.distantPast
@@ -119,6 +121,8 @@ actor GeminiLiveTransport {
         seededHistory = false
         reconnectAttempts = 0
         closed = false
+        duplexID = nil
+        duplexTranscripts.removeAll()
         if configuration.useDuplex {
             try await openDuplexSocket(key: normalizedKey, configuration: configuration)
             return
@@ -252,7 +256,11 @@ actor GeminiLiveTransport {
         duplexLastFrame = .distantPast
         lastDuplexAudio = .distantPast
         task.resume()
-        try await send(DuplexProtocol.setup(configuration))
+        if let duplexID {
+            try await send(DuplexProtocol.message("interaction.connect", fields: ["id": duplexID]))
+        } else {
+            try await send(DuplexProtocol.setup(configuration))
+        }
         duplexTimeout = Task { [weak self] in
             try? await Task.sleep(for: .seconds(25))
             guard !Task.isCancelled else { return }
@@ -277,6 +285,7 @@ actor GeminiLiveTransport {
                 case "interaction.created", "interaction.connected":
                     guard !ready else { continue }
                     ready = true
+                    duplexID = event["interaction_id"] as? String ?? duplexID
                     duplexTimeout?.cancel()
                     continuation?.yield(.connected)
                     duplexKeepAlive = Task { [weak self] in
@@ -286,12 +295,19 @@ actor GeminiLiveTransport {
                             await self?.sendDuplexSilence()
                         }
                     }
+                case "output.transcript.start":
+                    guard let id = event["transcript_id"] as? String else { continue }
+                    duplexTranscripts[id] = (event["source"] as? String == "model", "")
                 case "output.transcript.delta":
                     guard event["transcription_type"] as? String != "interim",
+                          let id = event["transcript_id"] as? String,
                           let delta = event["text"] as? String else { continue }
-                    if event["source"] as? String == "model" { continuation?.yield(.outputTranscript(delta)) }
-                    else { continuation?.yield(.inputTranscript(delta)) }
-                case "output.transcript.stop": continuation?.yield(.turnComplete)
+                    duplexTranscripts[id]?.text.append(delta)
+                case "output.transcript.stop":
+                    guard let id = event["transcript_id"] as? String,
+                          let entry = duplexTranscripts.removeValue(forKey: id), !entry.text.isEmpty else { continue }
+                    continuation?.yield(entry.model ? .outputTranscript(entry.text) : .inputTranscript(entry.text))
+                    continuation?.yield(.turnComplete)
                 case "output.audio.append":
                     if let chunk = event["data"] as? String, let data = Data(base64Encoded: chunk) {
                         continuation?.yield(.audio(data))
@@ -304,10 +320,19 @@ actor GeminiLiveTransport {
                 case "interaction.completed", "interaction.cancelled":
                     continuation?.yield(.ended)
                     return
-                case "interaction.requires_reconnection": throw GeminiLiveError.disconnected
+                case "interaction.requires_reconnection":
+                    guard duplexID != nil, let apiKey, let configuration else { throw GeminiLiveError.disconnected }
+                    ready = false
+                    duplexKeepAlive?.cancel()
+                    clearMediaQueue()
+                    continuation?.yield(.reconnecting)
+                    try await send(DuplexProtocol.message("interaction.disconnect"))
+                    task.cancel(with: .normalClosure, reason: nil)
+                    try await openDuplexSocket(key: apiKey, configuration: configuration)
+                    return
                 case "error":
                     let code = ((event["error"] as? [String: Any])?["code"] as? String ?? "").lowercased()
-                    if code.contains("quota") || code.contains("balance") {
+                    if code.contains("quota") || code.contains("rate_limit") || code.contains("balance") {
                         throw GeminiLiveError.service(code: 429, status: "", message: "")
                     }
                     throw GeminiLiveError.invalidResponse

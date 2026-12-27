@@ -616,7 +616,7 @@ private struct CallView: View {
             Button(echoProtectionActionLabel) {
             model.toggleCallEchoProtection()
             AccessibilityAnnouncer.announce(echoProtectionActionLabel)
-        }
+        }.disabled(model.usesDuplex)
         }
     }
 
@@ -764,7 +764,7 @@ private struct CallView: View {
             Toggle(L("settings.echo_protection"), isOn: Binding(
                 get: { model.callEchoProtection },
                 set: { if $0 != model.callEchoProtection { model.toggleCallEchoProtection() } }
-            ))
+            )).disabled(model.usesDuplex)
         }
     }
 }

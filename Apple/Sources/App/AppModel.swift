@@ -936,6 +936,10 @@ final class AppModel: ObservableObject {
     private func handle(_ event: GeminiLiveTransport.Event) async {
         switch event {
         case .connected:
+            if usesDuplex && sessionReady && callState == .reconnecting {
+                callState = .connected
+                return
+            }
             sessionReady = true
             attempts = 1
             diagnostic("połączono")

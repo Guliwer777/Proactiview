@@ -27,6 +27,10 @@ final class DuplexLive extends LiveSession {
     private final String instructions;
     private final Runnable timeout = () -> fail(R.string.call_timeout);
     private WebSocket socket;
+    private String apiKey;
+    private String interactionId;
+    private record Caption(boolean model, StringBuilder text) {}
+    private final java.util.Map<String, Caption> transcripts = new java.util.HashMap<>();
     private boolean ready;
     private int microphone;
     private int camera;
@@ -45,6 +49,7 @@ final class DuplexLive extends LiveSession {
     }
 
     @Override synchronized void start(String key) {
+        apiKey = key;
         Request request = new Request.Builder()
                 .url("wss://generativelanguage.googleapis.com/v1beta/interactions/live")
                 .header("x-goog-api-key", key).build();
@@ -53,7 +58,11 @@ final class DuplexLive extends LiveSession {
             @Override public void onOpen(WebSocket ws, Response response) {
                 main.post(() -> {
                     if (socket != ws) return;
-                    try { ws.send(setup().toString()); }
+                    try {
+                        JSONObject request = interactionId == null ? setup()
+                                : new JSONObject().put("event_type", "interaction.connect").put("id", interactionId);
+                        ws.send(request.toString());
+                    }
                     catch (JSONException e) { fail(R.string.call_api_error); }
                 });
             }
@@ -68,12 +77,14 @@ final class DuplexLive extends LiveSession {
 
             @Override public void onFailure(WebSocket ws, Throwable error, Response response) {
                 int code = response == null ? 0 : response.code();
-                main.post(() -> fail(code == 429 || code == 402 ? R.string.call_quota_error
-                        : code >= 400 && code < 500 ? R.string.call_api_error : R.string.call_network_error));
+                main.post(() -> {
+                    if (socket == ws) fail(code == 429 || code == 402 ? R.string.call_quota_error
+                            : code >= 400 && code < 500 ? R.string.call_api_error : R.string.call_network_error);
+                });
             }
 
             @Override public void onClosing(WebSocket ws, int code, String reason) {
-                main.post(() -> fail(R.string.call_closed));
+                main.post(() -> { if (socket == ws) fail(R.string.call_closed); });
             }
         });
     }
@@ -118,23 +129,42 @@ final class DuplexLive extends LiveSession {
         switch (event.getString("event_type")) {
             case "interaction.created", "interaction.connected" -> {
                 if (ready) return;
+                interactionId = event.optString("interaction_id", interactionId);
                 ready = true;
                 main.removeCallbacks(timeout);
                 main.post(silence);
                 listener.onConnected();
             }
+            case "output.transcript.start" -> transcripts.put(event.getString("transcript_id"),
+                    new Caption("model".equals(event.optString("source")), new StringBuilder()));
             case "output.transcript.delta" -> {
-                if (!"interim".equals(event.optString("transcription_type")))
-                    listener.onTranscript("model".equals(event.optString("source")), event.optString("text"));
+                Caption caption = transcripts.get(event.getString("transcript_id"));
+                if (caption != null && !"interim".equals(event.optString("transcription_type")))
+                    caption.text().append(event.optString("text"));
             }
-            case "output.transcript.stop" -> listener.onTurnComplete();
+            case "output.transcript.stop" -> {
+                Caption caption = transcripts.remove(event.getString("transcript_id"));
+                if (caption != null && caption.text().length() > 0) {
+                    listener.onTranscript(caption.model(), caption.text().toString());
+                    listener.onTurnComplete();
+                }
+            }
             case "output.audio.append" -> listener.onAudio(Base64.decode(event.getString("data"), Base64.DEFAULT));
             case "function_call" -> respond(event);
             case "interaction.completed", "interaction.cancelled" -> fail(R.string.call_ended);
-            case "interaction.requires_reconnection" -> fail(R.string.call_network_error);
+            case "interaction.requires_reconnection" -> {
+                if (interactionId == null) { fail(R.string.call_network_error); return; }
+                ready = false;
+                main.removeCallbacks(silence);
+                socket.send("{\"event_type\":\"interaction.disconnect\"}");
+                socket.close(1000, null);
+                socket = null;
+                listener.onReconnecting();
+                start(apiKey);
+            }
             case "error" -> {
                 String code = event.getJSONObject("error").optString("code").toLowerCase(java.util.Locale.ROOT);
-                fail(code.contains("quota") || code.contains("balance") ? R.string.call_quota_error : R.string.call_api_error);
+                fail(code.contains("quota") || code.contains("rate_limit") || code.contains("balance") ? R.string.call_quota_error : R.string.call_api_error);
             }
         }
     }

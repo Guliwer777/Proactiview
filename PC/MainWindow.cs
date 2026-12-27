@@ -409,7 +409,7 @@ internal sealed partial class MainWindow : Window
             Margin = new Thickness(0, 4, 0, 4) };
         echoProtection.Checked += (_, _) => call.EchoProtection = true;
         echoProtection.Unchecked += (_, _) => call.EchoProtection = false;
-        controls.Children.Add(echoProtection);
+        if (call.Provider != "duplex") controls.Children.Add(echoProtection);
         var devices = new ComboBox { Margin = new Thickness(0, 4, 0, 12), MinHeight = 34, MaxDropDownHeight = 300 };
         AutomationProperties.SetName(devices, strings["camera_device"]);
         controls.Children.Add(devices);

@@ -863,7 +863,7 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
 
         Button geminiVoice = button(0, ButtonStyle.SECONDARY, null);
         setVoiceChoice(geminiVoice, preferences.getString(VOICE_PREFERENCE, ""));
-        geminiVoice.setOnClickListener(view -> chooseVoice(geminiVoice, normalizeKey(key.getText())));
+        geminiVoice.setOnClickListener(view -> chooseVoice(geminiVoice, normalizeKey(key.getText()), false));
         add(content, geminiVoice, 8);
         settingsSwitch(R.string.allow_google_search, ALLOW_GOOGLE_SEARCH, true, 8);
         addSystemPrompt(false);
@@ -896,9 +896,8 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
         Button removeDuplex = button(R.string.key_remove, ButtonStyle.SECONDARY, null);
         add(content, removeDuplex, 4);
         Button duplexVoice = button(0, ButtonStyle.SECONDARY, null);
-        duplexVoiceButton = duplexVoice;
         setVoiceChoice(duplexVoice, preferences.getString(DUPLEX_VOICE, ""));
-        duplexVoice.setOnClickListener(view -> chooseVoice(duplexVoice, normalizeKey(duplex.getText())));
+        duplexVoice.setOnClickListener(view -> chooseVoice(duplexVoice, normalizeKey(duplex.getText()), true));
         add(content, duplexVoice, 8);
         settingsSwitch(R.string.allow_google_search, DUPLEX_SEARCH, true, 8);
         addSystemPrompt(DUPLEX_PROMPT, "Gemini Live Duplex 1");
@@ -1495,8 +1494,7 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
         return value == null ? "" : KEY_BOUNDARY.matcher(value).replaceAll("");
     }
 
-    private Button duplexVoiceButton;
-    private void chooseVoice(Button button, String key) {
+    private void chooseVoice(Button button, String key, boolean duplex) {
         String apiKey = KEY_FORMAT.matcher(key).matches() ? key : "";
         button.setEnabled(false);
         if (!apiKey.isEmpty()) setNotice(R.string.voice_catalog_loading);
@@ -1505,13 +1503,13 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
             button.setEnabled(true);
             if (visible && !backupBusy && !leavingSettings) {
                 setNotice(!apiKey.isEmpty() && voices.isEmpty() ? R.string.voice_catalog_empty : 0);
-                showVoicePicker(button, apiKey, voices, false, button == duplexVoiceButton);
+                showVoicePicker(button, apiKey, voices, false, duplex);
             } else if (notice.getText().equals(getText(R.string.voice_catalog_loading))) setNotice(0);
         }, () -> {
             button.setEnabled(true);
             if (visible && !backupBusy && !leavingSettings) {
                 setNotice(R.string.voice_catalog_error);
-                showVoicePicker(button, apiKey, Collections.emptyList(), false, button == duplexVoiceButton);
+                showVoicePicker(button, apiKey, Collections.emptyList(), false, duplex);
             } else if (notice.getText().equals(getText(R.string.voice_catalog_loading))) setNotice(0);
         });
     }

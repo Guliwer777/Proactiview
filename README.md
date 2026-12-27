@@ -77,13 +77,13 @@ A sound confirms that the image was saved. On Android and Windows, photo filenam
 
 ## Move data between devices
 
-Use **Export history and settings** and **Import history and settings** in Settings. Select **Include API keys** to put both keys in the export. Clear it to create a copy without keys. Importing that copy preserves the keys saved on the destination device. Import replaces the settings included in the file and adds conversations that are missing on the device. Conversations with matching IDs keep their local content.
+Use **Export history and settings** and **Import history and settings** in Settings. Select **Include API keys** to include the configured keys in the export. Clear it to create a copy without keys. Importing that copy preserves the keys saved on the destination device. Import replaces the settings included in the file and adds conversations that are missing on the device. Conversations with matching IDs keep their local content.
 
 During a call, the app sends microphone audio and frames from the active video source to the selected provider. The app keeps conversation transcripts locally. Exports contain readable transcripts and can include readable API keys.
 
 The data file is UTF-8 JSON, up to 32 MiB. Its top-level fields are `format` (`"Proactiview"`), `version` (`1`), `settings`, and `conversations`.
 
-- `settings` contains preferences such as `modelOrder`, `qwenWorkspace`, `voice` for Gemini, `openAiVoice` for GPT-Live, and `language`. The `prompts` object maps language tags to system instructions. An export with credentials can contain `apiKey` for Gemini `openAiApiKey` for OpenAI and `qwenApiKey` for Alibaba Cloud.
+- `settings` contains preferences such as `modelOrder`, `qwenWorkspace`, `voice` for Gemini, `openAiVoice` for GPT-Live, and `language`. The `prompts` object maps language tags to system instructions. An export with credentials can contain `apiKey` for Gemini, `openAiApiKey` for OpenAI and `qwenApiKey` for Alibaba Cloud.
 - Mobile exports can also contain `callShortcutsMobile`. It stores both shortcut assignments and preset messages. Windows and Mac preserve it when importing and exporting the file.
 - Each conversation contains `id` (UUID), `updatedAt` (Unix milliseconds), `name`, `favorite`, and `transcript`. Each transcript entry has `gemini` and `text`. Entries are stored in conversation order.
 

@@ -1011,7 +1011,7 @@ final class AppModel: ObservableObject {
             }
             await playResponseAudio(data)
         case .interrupted:
-            diagnostic("PRZERWANIE OD GEMINI")
+            diagnostic("PRZERWANIE OD MODELU")
             audio.interruptPlayback()
             preConnectionResponseAudio.removeAll(keepingCapacity: true)
             activeTranscriptSpeaker = nil
@@ -1023,7 +1023,7 @@ final class AppModel: ObservableObject {
         case let .mediaSent(kind, count):
             diagnostic("wysłano media typ=\(kind) liczba=\(count)")
             if kind == "audio" {
-                microphoneTechnicalState = "Działa; audio jest wysyłane do Gemini"
+                microphoneTechnicalState = "Działa; audio jest wysyłane do modelu"
                 if callState == .connecting || callState == .reconnecting {
                     callState = .connected
                 }

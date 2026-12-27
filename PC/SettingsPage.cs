@@ -36,10 +36,12 @@ internal sealed partial class MainWindow
         panel.Children.Add(new TextBlock { Text = strings["workspace_info"], TextWrapping = TextWrapping.Wrap });
         workspace = KeyEditor();
         workspace.Text = settings.QwenWorkspace ?? "";
+        AutomationProperties.SetName(workspace, strings["workspace_id"]);
         panel.Children.Add(FieldLabel(strings["workspace_id"], workspace));
         panel.Children.Add(workspace);
         var key = KeyEditor();
         key.Text = OpenAiCredential.Read(settings.ProtectedQwenKey);
+        AutomationProperties.SetName(key, strings["key_field"] + " (Alibaba)");
         panel.Children.Add(FieldLabel(strings["key_field"] + " (Alibaba)", key));
         panel.Children.Add(key);
         var get = Button("get_api_key", () => OpenUrl("https://www.alibabacloud.com/help/en/model-studio/generate-temporary-api-key"));
@@ -117,6 +119,8 @@ internal sealed partial class MainWindow
         var modelContent = Column();
         var order = settings.Order.ToList();
         var info = new TextBlock { Text = strings["order_info"], TextWrapping = TextWrapping.Wrap, Focusable = true };
+        KeyboardNavigation.SetIsTabStop(info, true);
+        AutomationProperties.SetName(info, info.Text);
         modelContent.Children.Add(info);
         var orderList = new ListBox { Margin = new Thickness(0, 6, 0, 8) };
         AutomationProperties.SetName(orderList, strings["model_order"] + ". " + strings["order_keys"]);

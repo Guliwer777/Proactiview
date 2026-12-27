@@ -85,7 +85,7 @@ final class AccessibilityAuditTests: XCTestCase {
 
         app.navigationBars.buttons.firstMatch.tap()
         XCTAssertTrue(configuration.waitForExistence(timeout: 3))
-        app.buttons["Strona g\u0142\u00f3wna"].tap()
+        app.buttons["Strona główna"].tap()
         dismissNotificationBannerIfNeeded()
         historia.tap()
         XCTAssertTrue(app.navigationBars["Historia rozmów"].waitForExistence(timeout: 3))

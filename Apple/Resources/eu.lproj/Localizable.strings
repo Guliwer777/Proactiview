@@ -184,7 +184,7 @@
 "openai_api_key" = "API gakoa";
 "settings.key_use" = "Erabili gako hau";
 "call.options" = "Elkarrizketa-kontrol gehiago";
-"release_notes" = "Orain ereduen ordena aukeratu eta hirugarren hornitzaile bat gehi dezakezu. Aplikazioak hurrengo eredua probatzen du konexio batek huts egiten duenean. Erabili beheko fitxak Hasierara, Ezarpenak eta Laguntzara iristeko. Ahotsak hizkuntzaren arabera iragazten dira erabilgarri daudenean.";
+"release_notes" = "Gemini Live Duplex 1. Erabili Gemini 4 Live-ren ezarpenak.";
 "welcome.description" = "Hitz egin modelo batekin eta entzun kamerak ikusten duenaren deskribapenak. Ereduaren arabera, aldaketa garrantzitsuen berri ere entzun dezakezu galdetu gabe.";
 "call.toggle_microphone" = "Isilarazi mikrofonoa / Aktibatu mikrofonoa berriro";
 "call.toggle_camera" = "Piztu kamera / Itzali kamera";
@@ -225,7 +225,4 @@
 "home_tab" = "Hasiera";
 "help_contact" = "Laguntza eta kontaktua";
 "tips" = "Erabilerarako aholkuak";
-"workspace_id" = "Laneko IDa";
-"workspace_info" = "Erabili lan-eremuaren ID bat eta Singapurreko eskualdeko API gako bat. Aldi baterako giltza gehienez 30 minutu igaro ondoren iraungiko da.";
-"voice_language_unavailable" = "Eredu honek ez ditu ahots-laginak eskaintzen hautatutako hizkuntzan.";
-"voice_key_required" = "Idatzi API gakoa eta lan-eremuaren IDa lagin bat entzuteko.";
+"duplex_shared" = "Erabili Gemini 4 Live-ren ezarpenak";

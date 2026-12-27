@@ -184,7 +184,7 @@
 "openai_api_key" = "Senotlolo sa API";
 "settings.key_use" = "Dirisa senotlolo seno";
 "call.options" = "Ditaolo tse dingwe tsa motlotlo";
-"release_notes" = "Jaanong o ka tlhopha tatelano ya dikai mme wa tsenya moabi wa boraro. App e leka sekai se se latelang fa kgolagano e palelwa. Dirisa dithebo tse di kwa tlase go fitlha kwa Gae, Diseting le Thuso. Mantswe a sefiwa ka puo ha a le teng.";
+"release_notes" = "Gemini Live Duplex 1. Dirisa dipeakanyo tsa Gemini 4 Live.";
 "welcome.description" = "Bua le sekao mme o utlwe ditlhaloso tsa se khamera e se bonang. Go ikaegile ka sekao, o ka utlwa gape ka diphetogo tsa botlhokwa ntle le go botsa.";
 "call.toggle_microphone" = "Didimatsa maekerofouno / Busetsa modumo wa maekerofouno";
 "call.toggle_camera" = "Tobetsa khamera / Tima khamera";
@@ -225,7 +225,4 @@
 "home_tab" = "Gae";
 "help_contact" = "Thuso le go ikgolaganya le";
 "tips" = "Dikeletso tsa tiriso";
-"workspace_id" = "ID ya Lefelotiro";
-"workspace_info" = "Dirisa ID ya lefelo la tiro le selotlolo sa API go tswa kwa kgaolong ya Singapore. Senotlolo sa nakwana se felelwa ke nako morago ga bontsi jwa metsotso e le 30.";
-"voice_language_unavailable" = "Mofuta ona ha o fane ka disampole tsa lentswe ka puo e kgethilweng.";
-"voice_key_required" = "Tsenya senotlolo sa API le ID ya lefelo la tiro go utlwa sampole.";
+"duplex_shared" = "Dirisa dipeakanyo tsa Gemini 4 Live";

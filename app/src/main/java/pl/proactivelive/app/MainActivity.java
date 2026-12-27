@@ -151,16 +151,13 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
 
     private ApiKeyStore keys;
     private ApiKeyStore openAiKeys;
-    private ApiKeyStore qwenKeys;
-    private static final String WORKSPACE = "qwenWorkspace";
+    private ApiKeyStore duplexKeys;
+    private static final String SHARED = "duplexUseGemini";
     private static final String ORDER = "modelOrder";
-    private static final String QWEN_PROMPT = "qwenSystemInstruction";
-    private static final String QWEN_VOICE = "qwenVoice";
-    private static final String QWEN_SEARCH_MIGRATED = "qwen_search_default_enabled_v1";
-    private final List<String> qwenVoices = new ArrayList<>();
-    private final List<String> qwenLanguages = new ArrayList<>();
-    private static final String QWEN_SEARCH = "allowQwenSearch";
-    private static final List<String> PROVIDERS = List.of("gemini", "openai", "qwen");
+    private static final String DUPLEX_PROMPT = "duplexSystemInstruction";
+    private static final String DUPLEX_VOICE = "duplexVoice";
+    private static final String DUPLEX_SEARCH = "allowDuplexSearch";
+    private static final List<String> PROVIDERS = List.of("gemini", "openai", "duplex");
 
     private List<String> modelOrder() {
         String stored = preferences.getString(ORDER, preferences.getString(LIVE_PROVIDER, "gemini"));
@@ -173,7 +170,7 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
     private String providerName(String id) {
         return switch (id) {
             case "openai" -> OpenAiLive.NAME;
-            case "qwen" -> QwenLive.NAME;
+            case "duplex" -> DuplexLive.NAME;
             default -> "Gemini 4 Live";
         };
     }
@@ -183,7 +180,7 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
     }
 
     private boolean hasKeys() {
-        return keys.hasKey() || openAiKeys.hasKey() || qwenKeys.hasKey() && QwenLive.validWorkspace(preferences.getString(WORKSPACE, ""));
+        return keys.hasKey() || openAiKeys.hasKey() || !preferences.getBoolean(SHARED, true) && duplexKeys.hasKey();
     }
     private SharedPreferences preferences;
     private HistoryStore history;
@@ -278,12 +275,11 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
         super.onCreate(state);
         keys = new ApiKeyStore(this);
         openAiKeys = new ApiKeyStore(this, true);
-        qwenKeys = new ApiKeyStore(this, "qwen");
+        duplexKeys = new ApiKeyStore(this, "duplex");
         voiceCache = new VoiceCache(new File(getCacheDir(), "voices"));
         voicePreview = new VoicePreview(voiceCache, voiceRequests);
         contentReports = new ContentReportClient(main);
         preferences = keys.preferences();
-        loadQwenCatalog();
         migrateSettings();
         readInstalledVersion();
         ProactiviewApp app = (ProactiviewApp) getApplication();
@@ -338,26 +334,7 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
         showInitialPage(0);
     }
 
-    private void loadQwenCatalog() {
-        try (var stream = getAssets().open("QwenVoices.json");
-             var reader = new java.io.BufferedReader(new java.io.InputStreamReader(stream, java.nio.charset.StandardCharsets.UTF_8))) {
-            StringBuilder data = new StringBuilder();
-            String line;
-            while ((line = reader.readLine()) != null) data.append(line);
-            var catalog = new org.json.JSONObject(data.toString());
-            var voices = catalog.getJSONArray("voices");
-            var languages = catalog.getJSONArray("languages");
-            for (int i = 0; i < voices.length(); i++) qwenVoices.add(voices.getString(i));
-            for (int i = 0; i < languages.length(); i++) qwenLanguages.add(languages.getString(i));
-        } catch (IOException | org.json.JSONException error) {
-            qwenVoices.add("Tina");
-        }
-    }
-
     private void migrateSettings() {
-        if (!preferences.getBoolean(QWEN_SEARCH_MIGRATED, false)) {
-            preferences.edit().putBoolean(QWEN_SEARCH, true).putBoolean(QWEN_SEARCH_MIGRATED, true).apply();
-        }
         if (!preferences.getBoolean(OPEN_AI_SEARCH_DEFAULT_MIGRATED, false)) {
             preferences.edit()
                     .putBoolean(OPEN_AI_SEARCH, true)
@@ -643,18 +620,9 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
         return providers;
     }
 
-    private EditText addWorkspace() {
+    private EditText addDuplexKey() {
         EditText field = keyEditor();
-        field.setHint(R.string.workspace_id);
-        field.setText(preferences.getString(WORKSPACE, ""));
-        add(content, label(R.string.workspace_info, 16), 8);
-        add(content, field, 4);
-        return field;
-    }
-
-    private EditText addQwenKey() {
-        EditText field = keyEditor();
-        field.setHint(getString(R.string.key_field) + " (Alibaba)");
+        field.setHint(getString(R.string.key_field) + " (Gemini Live Duplex 1)");
         add(content, field, 4);
         return field;
     }
@@ -688,20 +656,14 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
         add(content, key, 18);
         addKeyActions(key, false);
         EditText openAiKey = addOpenAiEditor();
-        EditText workspace = addWorkspace();
-        EditText qwenKey = addQwenKey();
-        addKeyActions(qwenKey, "qwen");
         Button useKey = button(R.string.use_api_key, ButtonStyle.PRIMARY, null);
         useKey.setOnClickListener(view -> {
             if (backupBusy) return;
             String value = normalizeKey(key.getText());
             String valueOpenAi = normalizeKey(openAiKey.getText());
             String chosen = (String) providers.findViewById(providers.getCheckedRadioButtonId()).getTag();
-            String qwen = normalizeKey(qwenKey.getText());
-            String space = normalizeKey(workspace.getText());
-            EditText primary = chosen.equals("qwen") ? qwenKey : chosen.equals("openai") ? openAiKey : key;
+            EditText primary = chosen.equals("openai") ? openAiKey : key;
             EditText invalid = !validOptionalKey(value) ? key : !validOptionalKey(valueOpenAi) ? openAiKey
-                    : !validOptionalKey(qwen) ? qwenKey : !qwen.isEmpty() && !QwenLive.validWorkspace(space) ? workspace
                     : normalizeKey(primary.getText()).isEmpty() ? primary : null;
             if (invalid != null) {
                 invalid.setError(getText(invalid.length() == 0 ? R.string.key_missing : R.string.key_invalid));
@@ -715,8 +677,6 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
                 order.remove(chosen);
                 order.add(0, chosen);
                 editor.putString(ORDER, String.join(",", order)).putString(LIVE_PROVIDER, chosen);
-                editor.putString(WORKSPACE, space);
-                qwenKeys.update(editor, qwen);
                 keys.update(editor, value);
                 openAiKeys.update(editor, valueOpenAi);
                 if (!editor.commit()) throw new IOException("Could not save credentials");
@@ -919,26 +879,37 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
         Button openAiVoice = button(0, ButtonStyle.SECONDARY, null);
         setVoiceChoice(openAiVoice, preferences.getString(OPEN_AI_VOICE, "marin"));
         openAiVoice.setOnClickListener(view ->
-                showVoicePicker(openAiVoice, normalizeKey(openAiKey.getText()), List.of(), true, null));
+                showVoicePicker(openAiVoice, normalizeKey(openAiKey.getText()), List.of(), true, false));
         add(content, openAiVoice, 8);
         settingsSwitch(R.string.allow_openai_search, OPEN_AI_SEARCH, true, 8);
         addSystemPrompt(true);
 
-        add(content, heading("Alibaba", 20), 20);
-        EditText workspace = addWorkspace();
-        watchText(workspace, () -> preferences.edit().putString(WORKSPACE, normalizeKey(workspace.getText())).apply());
-        EditText qwen = addQwenKey();
-        Button qwenPaste = addKeyActions(qwen, "qwen");
-        Button removeQwen = button(R.string.key_remove, ButtonStyle.SECONDARY, null);
-        add(content, removeQwen, 4);
-        Button qwenVoice = button(0, ButtonStyle.SECONDARY, null);
-        setVoiceChoice(qwenVoice, preferences.getString(QWEN_VOICE, "Tina"));
-        qwenVoice.setOnClickListener(view -> showVoicePicker(qwenVoice, normalizeKey(qwen.getText()), List.of(), false,
-                normalizeKey(workspace.getText())));
-        add(content, qwenVoice, 8);
-        settingsSwitch(R.string.allow_google_search, QWEN_SEARCH, true, 8);
-        addSystemPrompt(QWEN_PROMPT, "Alibaba");
-        bindSettingsKey(qwen, qwenPaste, removeQwen, null, qwenKeys);
+        add(content, heading("Gemini Live Duplex 1", 20), 20);
+        Switch shared = settingsSwitch(R.string.duplex_shared, preferences.getBoolean(SHARED, true), 8);
+        LinearLayout outer = content;
+        LinearLayout custom = new LinearLayout(this);
+        custom.setOrientation(LinearLayout.VERTICAL);
+        add(outer, custom, 0);
+        content = custom;
+        EditText duplex = addDuplexKey();
+        Button duplexPaste = addKeyActions(duplex, "duplex");
+        Button removeDuplex = button(R.string.key_remove, ButtonStyle.SECONDARY, null);
+        add(content, removeDuplex, 4);
+        Button duplexVoice = button(0, ButtonStyle.SECONDARY, null);
+        duplexVoiceButton = duplexVoice;
+        setVoiceChoice(duplexVoice, preferences.getString(DUPLEX_VOICE, ""));
+        duplexVoice.setOnClickListener(view -> chooseVoice(duplexVoice, normalizeKey(duplex.getText())));
+        add(content, duplexVoice, 8);
+        settingsSwitch(R.string.allow_google_search, DUPLEX_SEARCH, true, 8);
+        addSystemPrompt(DUPLEX_PROMPT, "Gemini Live Duplex 1");
+        content = outer;
+        Runnable update = () -> custom.setVisibility(shared.isChecked() ? View.GONE : View.VISIBLE);
+        shared.setOnCheckedChangeListener((view, checked) -> {
+            preferences.edit().putBoolean(SHARED, checked).apply();
+            update.run();
+        });
+        update.run();
+        bindSettingsKey(duplex, duplexPaste, removeDuplex, null, duplexKeys);
         bindSettingsKey(key, paste, remove, geminiVoice, keys);
         bindSettingsKey(openAiKey, openAiPaste, removeOpenAi, openAiVoice, openAiKeys);
     }
@@ -1123,15 +1094,14 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
 
     private Button addKeyActions(EditText key, String provider) {
         boolean openAi = provider.equals("openai");
-        boolean qwen = provider.equals("qwen");
         LinearLayout row = new LinearLayout(this);
         row.setLayoutDirection(View.LAYOUT_DIRECTION_LTR);
         row.setBaselineAligned(false);
         Button paste = button(R.string.key_paste, ButtonStyle.SECONDARY, () -> pasteKey(key));
         Button getKey = button(R.string.get_api_key, ButtonStyle.SECONDARY,
-                () -> openInBrowser(qwen ? "https://www.alibabacloud.com/help/en/model-studio/generate-temporary-api-key" : openAi ? "https://platform.openai.com/api-keys" : "https://aistudio.google.com/apikey"));
+                () -> openInBrowser(openAi ? "https://platform.openai.com/api-keys" : "https://aistudio.google.com/apikey"));
         Button billing = button(R.string.open_billing, ButtonStyle.SECONDARY,
-                () -> openInBrowser(qwen ? "https://billing-cost.alibabacloud.com/" : openAi ? "https://platform.openai.com/settings/organization/billing/overview"
+                () -> openInBrowser(openAi ? "https://platform.openai.com/settings/organization/billing/overview"
                         : "https://aistudio.google.com/billing"));
         String suffix = " (" + providerName(provider) + ")";
         paste.setText(getString(R.string.key_paste) + suffix);
@@ -1445,14 +1415,14 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
                         preferences.getString(CallShortcut.messageKey(true), ""),
                         preferences.getString(CallShortcut.messageKey(false), "")),
                 preferences.getString(OPEN_AI_SYSTEM_INSTRUCTION, null), modelOrder(),
-                preferences.getString(WORKSPACE, ""), includeApiKey ? qwenKeys.read() : null,
-                preferences.getString(QWEN_PROMPT, null), preferences.getBoolean(QWEN_SEARCH, true), preferences.getString(QWEN_VOICE, "Tina"));
+                preferences.getBoolean(SHARED, true), includeApiKey ? duplexKeys.read() : null,
+                preferences.getString(DUPLEX_PROMPT, null), preferences.getBoolean(DUPLEX_SEARCH, true), preferences.getString(DUPLEX_VOICE, ""));
     }
 
     private void importBackup(PortableBackup backup) throws Exception {
         String key = backup.apiKey();
         String openAiKey = backup.openAiApiKey();
-        if (backup.qwenApiKey() != null && !validOptionalKey(backup.qwenApiKey())) throw new IOException("Invalid key");
+        if (backup.duplexApiKey() != null && !validOptionalKey(backup.duplexApiKey())) throw new IOException("Invalid key");
         if (openAiKey != null && !validOptionalKey(openAiKey)) throw new IOException("Invalid key");
         if ((key != null && !key.isEmpty() && !KEY_FORMAT.matcher(key).matches())
                 || !GeminiVoices.validVoiceId(backup.voice())) throw new IOException("Invalid settings");
@@ -1468,11 +1438,11 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
         if (backup.allowGoogleSearch() != null) editor.putBoolean(ALLOW_GOOGLE_SEARCH, backup.allowGoogleSearch());
         if (backup.modelOrder() != null) editor.putString(ORDER, String.join(",", backup.modelOrder()));
         else if (backup.liveProvider() != null) editor.remove(ORDER);
-        if (backup.qwenWorkspace() != null) editor.putString(WORKSPACE, backup.qwenWorkspace());
-        if (backup.qwenApiKey() != null) qwenKeys.update(editor, backup.qwenApiKey());
-        if (backup.qwenSystemInstruction() != null) editor.putString(QWEN_PROMPT, backup.qwenSystemInstruction());
-        if (qwenVoices.contains(backup.qwenVoice())) editor.putString(QWEN_VOICE, backup.qwenVoice());
-        if (backup.allowQwenSearch() != null) editor.putBoolean(QWEN_SEARCH, backup.allowQwenSearch());
+        if (backup.duplexUseGemini() != null) editor.putBoolean(SHARED, backup.duplexUseGemini());
+        if (backup.duplexApiKey() != null) duplexKeys.update(editor, backup.duplexApiKey());
+        if (backup.duplexSystemInstruction() != null) editor.putString(DUPLEX_PROMPT, backup.duplexSystemInstruction());
+        if (backup.duplexVoice() != null) editor.putString(DUPLEX_VOICE, backup.duplexVoice());
+        if (backup.allowDuplexSearch() != null) editor.putBoolean(DUPLEX_SEARCH, backup.allowDuplexSearch());
         if (backup.allowOpenAiSearch() != null) editor.putBoolean(OPEN_AI_SEARCH, backup.allowOpenAiSearch());
         if (backup.openAiSystemInstruction() != null)
             editor.putString(OPEN_AI_SYSTEM_INSTRUCTION, backup.openAiSystemInstruction());
@@ -1525,6 +1495,7 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
         return value == null ? "" : KEY_BOUNDARY.matcher(value).replaceAll("");
     }
 
+    private Button duplexVoiceButton;
     private void chooseVoice(Button button, String key) {
         String apiKey = KEY_FORMAT.matcher(key).matches() ? key : "";
         button.setEnabled(false);
@@ -1534,23 +1505,21 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
             button.setEnabled(true);
             if (visible && !backupBusy && !leavingSettings) {
                 setNotice(!apiKey.isEmpty() && voices.isEmpty() ? R.string.voice_catalog_empty : 0);
-                showVoicePicker(button, apiKey, voices, false, null);
+                showVoicePicker(button, apiKey, voices, false, button == duplexVoiceButton);
             } else if (notice.getText().equals(getText(R.string.voice_catalog_loading))) setNotice(0);
         }, () -> {
             button.setEnabled(true);
             if (visible && !backupBusy && !leavingSettings) {
                 setNotice(R.string.voice_catalog_error);
-                showVoicePicker(button, apiKey, Collections.emptyList(), false, null);
+                showVoicePicker(button, apiKey, Collections.emptyList(), false, button == duplexVoiceButton);
             } else if (notice.getText().equals(getText(R.string.voice_catalog_loading))) setNotice(0);
         });
     }
 
-    private void showVoicePicker(Button button, String key, List<GeminiVoices.Voice> voices, boolean openAi, String qwenWorkspace) {
+    private void showVoicePicker(Button button, String key, List<GeminiVoices.Voice> voices, boolean openAi, boolean duplex) {
         String current = (String) button.getTag();
         Map<String, String> options = new LinkedHashMap<>();
-        if (qwenWorkspace != null) {
-            for (String id : qwenVoices) options.put(id, id);
-        } else if (openAi) {
+        if (openAi) {
             for (String id : OpenAiLive.voicesFor(getString(R.string.prompt_language))) options.put(id, voiceLabel(id));
         } else if (voices.isEmpty()) {
             options.put("", getString(R.string.voice_default));
@@ -1559,7 +1528,7 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
             options.put("", getString(R.string.voice_default));
             for (GeminiVoices.Voice voice : voices) options.put(voice.id(), voice.label());
         }
-        if (!openAi && qwenWorkspace == null) options.putIfAbsent(current, voiceLabel(current));
+        if (!openAi) options.putIfAbsent(current, voiceLabel(current));
         List<String> ids = new ArrayList<>(options.keySet());
         List<String> choices = new ArrayList<>(options.values());
         int selected = ids.indexOf(current);
@@ -1584,19 +1553,11 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
         list.setOnItemClickListener((parent, row, index, itemId) -> {
             String id = ids.get(index);
             setVoiceChoice(button, id, choices.get(index));
-            preferences.edit().putString(qwenWorkspace != null ? QWEN_VOICE : openAi ? OPEN_AI_VOICE : VOICE_PREFERENCE, id).apply();
+            preferences.edit().putString(duplex ? DUPLEX_VOICE : openAi ? OPEN_AI_VOICE : VOICE_PREFERENCE, id).apply();
             voicePreview.stop();
-            if (qwenWorkspace != null) {
-                boolean supported = qwenLanguages.contains(getString(R.string.prompt_language).split("-")[0]);
-                if (!supported || !KEY_FORMAT.matcher(key).matches() || !QwenLive.validWorkspace(qwenWorkspace)) {
-                    Toast.makeText(this, supported ? R.string.voice_key_required : R.string.voice_language_unavailable,
-                            Toast.LENGTH_LONG).show();
-                    return;
-                }
-            }
             boolean useDemo = id.isEmpty() || (voices.isEmpty() && VOICE_DEMOS.contains(id));
             stop.setEnabled(true);
-            voicePreview.play(id, key, getString(R.string.voice_sample_text), useDemo, openAi, qwenWorkspace, message -> {
+            voicePreview.play(id, key, getString(R.string.voice_sample_text), useDemo, openAi, message -> {
                 stop.setEnabled(false);
                 if (message != 0) Toast.makeText(this, message, Toast.LENGTH_LONG).show();
             });
@@ -1691,18 +1652,17 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
             for (String id : modelOrder()) {
                 String key = switch (id) {
                     case "openai" -> openAiKeys.read();
-                    case "qwen" -> qwenKeys.read();
+                    case "duplex" -> preferences.getBoolean(SHARED, true) ? keys.read() : duplexKeys.read();
                     default -> keys.read();
                 };
-                String space = preferences.getString(WORKSPACE, "");
-                if (key == null || key.isEmpty() || id.equals("qwen") && !QwenLive.validWorkspace(space)) continue;
+                if (key == null || key.isEmpty()) continue;
+                boolean custom = id.equals("duplex") && !preferences.getBoolean(SHARED, true);
                 models.add(switch (id) {
                     case "openai" -> new ActiveCall.Model(id, key, preferences.getString(OPEN_AI_VOICE, "marin"),
-                            preferences.getBoolean(OPEN_AI_SEARCH, true), preferences.getString(OPEN_AI_SYSTEM_INSTRUCTION, prompt), "");
-                    case "qwen" -> new ActiveCall.Model(id, key, preferences.getString(QWEN_VOICE, "Tina"), preferences.getBoolean(QWEN_SEARCH, true),
-                            preferences.getString(QWEN_PROMPT, prompt), space);
-                    default -> new ActiveCall.Model(id, key, preferences.getString(VOICE_PREFERENCE, ""),
-                            preferences.getBoolean(ALLOW_GOOGLE_SEARCH, true), preferences.getString(systemPromptKey(), prompt), "");
+                            preferences.getBoolean(OPEN_AI_SEARCH, true), preferences.getString(OPEN_AI_SYSTEM_INSTRUCTION, prompt));
+                    default -> new ActiveCall.Model(id, key, preferences.getString(custom ? DUPLEX_VOICE : VOICE_PREFERENCE, ""),
+                            preferences.getBoolean(custom ? DUPLEX_SEARCH : ALLOW_GOOGLE_SEARCH, true),
+                            preferences.getString(custom ? DUPLEX_PROMPT : systemPromptKey(), prompt));
                 });
             }
             return models;
@@ -1875,6 +1835,11 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
                 }),
                 new CallOption(R.id.call_option_echo_protection, R.string.echo_protection, R.string.echo_protection,
                         true, this::toggleCallEchoProtection)));
+        if (call.usesDuplex()) {
+            options.removeIf(option -> option.id() == R.id.call_option_message
+                    || option.id() == R.id.call_option_prepared_message
+                    || option.id() == R.id.call_option_echo_protection);
+        }
         if (call.canSwitchModel()) options.add(new CallOption(R.id.call_option_model, R.string.switch_model,
                 R.string.switch_model, true, () -> {
                     if (callControlsMenu != null) callControlsMenu.dismiss();
@@ -2113,7 +2078,7 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
 
     private void showMessageComposer(String draft) {
         ActiveCall source = call;
-        if (source == null || messageComposer != null || destroyed) return;
+        if (source == null || source.usesDuplex() || messageComposer != null || destroyed) return;
         if (callControlsMenu != null) callControlsMenu.dismiss();
         EditText field = new EditText(this);
         field.setSingleLine(true);

@@ -165,7 +165,7 @@
     <string name="whats_new">Có gì mới</string>
     <string name="whats_new_version">Có gì mới trong {0}</string>
     <string name="help_voice_examples">“Kết thúc cuộc gọi này.”&#10;“Chụp ảnh ngay bây giờ.”&#10;“Chụp ảnh khi cả khuôn mặt tôi nằm trong khung hình.”&#10;“Chụp ảnh màn hình.”&#10;“Báo cho tôi khi màn hình sáng lên.”&#10;“Tìm trên mạng xem tôi có thể mua đồ tương tự ở đâu.”</string>
-    <string name="release_notes">Bây giờ bạn có thể chọn thứ tự các mô hình và thêm nhà cung cấp thứ ba. Ứng dụng sẽ thử mô hình tiếp theo khi kết nối không thành công. Sử dụng các tab dưới cùng để đến Trang chủ, Cài đặt và Trợ giúp. Giọng nói được lọc theo ngôn ngữ khi có sẵn.</string>
+    <string name="release_notes">Gemini Live Duplex 1. Dùng cài đặt của Gemini 4 Live.</string>
     <string name="call_message">Tin nhắn cho người mẫu</string>
     <string name="call_message_send">Gửi</string>
     <string name="call_message_error">Tin nhắn không thể được gửi đi.</string>
@@ -189,8 +189,5 @@
     <string name="home_tab">Trang chủ</string>
     <string name="help_contact">Trợ giúp và liên hệ</string>
     <string name="tips">Mẹo sử dụng</string>
-    <string name="workspace_id">ID không gian làm việc</string>
-    <string name="workspace_info">Sử dụng ID không gian làm việc và khóa API từ khu vực Singapore. Khóa tạm thời sẽ hết hạn sau tối đa 30 phút.</string>
-    <string name="voice_language_unavailable">Mô hình này không cung cấp mẫu giọng nói bằng ngôn ngữ đã chọn.</string>
-    <string name="voice_key_required">Nhập khóa API và ID không gian làm việc để nghe mẫu.</string>
+    <string name="duplex_shared">Dùng cài đặt của Gemini 4 Live</string>
 </resources>

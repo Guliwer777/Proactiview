@@ -165,7 +165,7 @@
     <string name="whats_new">X'hemm ġdid</string>
     <string name="whats_new_version">X'hemm ġdid f'{0}</string>
     <string name="help_voice_examples">"Itemm din is-sejħa."&#10;"Ħu ritratt issa."&#10;"Ħu ritratt meta wiċċi kollu jkun fil-qafas."&#10;"Ħu screenshot."&#10;"Għidli meta l-iskrin jixgħel."&#10;"Fittex fuq il-web fejn nista' nixtri xi ħaġa bħal din."</string>
-    <string name="release_notes">Issa tista 'tagħżel l-ordni tal-mudelli u żżid it-tielet fornitur. L-app tipprova l-mudell li jmiss meta konnessjoni tfalli. Uża t-tabs tal-qiegħ biex tilħaq id-Dar, l-Issettjar u l-Għajnuna. Il-vuċijiet huma ffiltrati skont il-lingwa meta disponibbli.</string>
+    <string name="release_notes">Gemini Live Duplex 1. Uża s-settings ta’ Gemini 4 Live.</string>
     <string name="call_message">Messaġġ lill-mudell</string>
     <string name="call_message_send">Ibgħat</string>
     <string name="call_message_error">Il-messaġġ ma setax jintbagħat.</string>
@@ -189,8 +189,5 @@
     <string name="home_tab">Dar</string>
     <string name="help_contact">Għajnuna u kuntatt</string>
     <string name="tips">Suġġerimenti dwar l-użu</string>
-    <string name="workspace_id">ID tal-ispazju tax-xogħol</string>
-    <string name="workspace_info">Uża ID tal-ispazju tax-xogħol u ċavetta API mir-reġjun ta' Singapor. Ċavetta temporanja tiskadi wara mhux aktar minn 30 minuta.</string>
-    <string name="voice_language_unavailable">Dan il-mudell ma joffrix kampjuni tal-vuċi fil-lingwa magħżula.</string>
-    <string name="voice_key_required">Daħħal iċ-ċavetta API u l-ID tal-ispazju tax-xogħol biex tisma' kampjun.</string>
+    <string name="duplex_shared">Uża s-settings ta’ Gemini 4 Live</string>
 </resources>

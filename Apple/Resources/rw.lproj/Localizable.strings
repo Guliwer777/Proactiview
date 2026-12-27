@@ -184,7 +184,7 @@
 "openai_api_key" = "Urufunguzo rwa API";
 "settings.key_use" = "Koresha uru rufunguzo";
 "call.options" = "Ibiganiro byinshi bigenzura";
-"release_notes" = "Urashobora noneho guhitamo gahunda yicyitegererezo hanyuma ukongeraho uwaguhaye gatatu. Porogaramu igerageza icyitegererezo gikurikira mugihe guhuza byananiranye. Koresha ibisobanuro byo hasi kugirango ugere murugo, Igenamiterere nubufasha. Amajwi yungururwa nururimi iyo ahari.";
+"release_notes" = "Gemini Live Duplex 1. Koresha igenamiterere rya Gemini 4 Live.";
 "welcome.description" = "Vugana nicyitegererezo wumve ibisobanuro byibyo kamera ibona. Ukurikije icyitegererezo, urashobora kandi kumva kubyerekeye impinduka zingenzi utabajije.";
 "call.toggle_microphone" = "Zimya mikoro / Ongera ufungure mikoro";
 "call.toggle_camera" = "Fungura kamera / Zimya kamera";
@@ -225,7 +225,4 @@
 "home_tab" = "Murugo";
 "help_contact" = "Gufasha no kuvugana";
 "tips" = "Inama zikoreshwa";
-"workspace_id" = "Indangamuntu y'akazi";
-"workspace_info" = "Koresha indangamuntu yumurimo nurufunguzo rwa API kuva mukarere ka Singapore. Urufunguzo rwigihe gito rurangira nyuma yiminota 30.";
-"voice_language_unavailable" = "Iyi moderi ntabwo itanga amajwi yintangarugero mururimi rwatoranijwe.";
-"voice_key_required" = "Injira urufunguzo rwa API nakazi ka ID kugirango wumve icyitegererezo.";
+"duplex_shared" = "Koresha igenamiterere rya Gemini 4 Live";

@@ -189,9 +189,6 @@
     <string name="home_tab">Cartref</string>
     <string name="help_contact">Help a chyswllt</string>
     <string name="tips">Awgrymiadau defnydd</string>
-    <string name="workspace_id">ID gweithle</string>
-    <string name="workspace_info">Defnyddiwch ID gweithle ac allwedd API o ranbarth Singapore. Mae allwedd dros dro yn dod i ben ar ôl 30 munud ar y mwyaf.</string>
     <string name="speaker_gemini">Model</string>
-    <string name="voice_language_unavailable">Nid yw\'r model hwn yn cynnig samplau llais yn yr iaith a ddewiswyd.</string>
-    <string name="voice_key_required">Rhowch yr allwedd API a\'r ID man gwaith i glywed sampl.</string>
+    <string name="duplex_shared">Defnyddio gosodiadau Gemini 4 Live</string>
 </resources>

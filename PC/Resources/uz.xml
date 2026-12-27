@@ -165,7 +165,7 @@
     <string name="whats_new">Nima yangiliklar</string>
     <string name="whats_new_version">{0}-da nima yangiliklar</string>
     <string name="help_voice_examples">"Ushbu qo'ng'iroqni tugating."&#10;"Hozir suratga oling."&#10;"Mening butun yuzim ramkada bo'lganda suratga oling."&#10;"Skrinshot oling."&#10;"Ekran qachon yonadi, menga ayting."&#10;"Shunday narsalarni qaerdan sotib olishim mumkinligini Internetda qidiring."</string>
-    <string name="release_notes">Endi siz modellar tartibini tanlashingiz va uchinchi provayderni qo'shishingiz mumkin. Ulanish muvaffaqiyatsiz bo'lganda ilova keyingi modelni sinab ko'radi. Bosh sahifa, Sozlamalar va Yordamga kirish uchun pastki varaqlardan foydalaning. Mavjud bo'lsa, ovozlar til bo'yicha filtrlanadi.</string>
+    <string name="release_notes">Gemini Live Duplex 1. Gemini 4 Live sozlamalaridan foydalanish.</string>
     <string name="call_message">Modelga xabar</string>
     <string name="call_message_send">Yuborish</string>
     <string name="call_message_error">Xabarni jo‘natib bo‘lmadi.</string>
@@ -189,8 +189,5 @@
     <string name="home_tab">Uy</string>
     <string name="help_contact">Yordam va aloqa</string>
     <string name="tips">Foydalanish bo'yicha maslahatlar</string>
-    <string name="workspace_id">Ish maydoni identifikatori</string>
-    <string name="workspace_info">Singapur mintaqasidagi ish maydoni identifikatori va API kalitidan foydalaning. Vaqtinchalik kalitning amal qilish muddati ko'pi bilan 30 daqiqadan so'ng tugaydi.</string>
-    <string name="voice_language_unavailable">Ushbu model tanlangan tilda ovoz namunalarini taklif qilmaydi.</string>
-    <string name="voice_key_required">Namunani eshitish uchun API kaliti va ish maydoni identifikatorini kiriting.</string>
+    <string name="duplex_shared">Gemini 4 Live sozlamalaridan foydalanish</string>
 </resources>

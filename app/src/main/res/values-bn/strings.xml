@@ -189,9 +189,6 @@
     <string name="home_tab">বাড়ি</string>
     <string name="help_contact">সাহায্য এবং যোগাযোগ করুন</string>
     <string name="tips">ব্যবহারের টিপস</string>
-    <string name="workspace_id">ওয়ার্কস্পেস আইডি</string>
-    <string name="workspace_info">সিঙ্গাপুর অঞ্চল থেকে একটি ওয়ার্কস্পেস আইডি এবং একটি API কী ব্যবহার করুন৷ একটি অস্থায়ী কী সর্বাধিক 30 মিনিট পরে মেয়াদ শেষ হয়।</string>
     <string name="speaker_gemini">মডেল</string>
-    <string name="voice_language_unavailable">এই মডেলটি নির্বাচিত ভাষায় ভয়েস নমুনা অফার করে না।</string>
-    <string name="voice_key_required">একটি নমুনা শুনতে API কী এবং ওয়ার্কস্পেস আইডি লিখুন।</string>
+    <string name="duplex_shared">Gemini 4 Live-এর সেটিংস ব্যবহার করুন</string>
 </resources>

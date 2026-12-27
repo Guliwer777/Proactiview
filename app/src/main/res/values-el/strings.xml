@@ -189,9 +189,6 @@
     <string name="home_tab">Σπίτι</string>
     <string name="help_contact">Βοήθεια και επικοινωνία</string>
     <string name="tips">Συμβουλές χρήσης</string>
-    <string name="workspace_id">Αναγνωριστικό χώρου εργασίας</string>
-    <string name="workspace_info">Χρησιμοποιήστε ένα αναγνωριστικό χώρου εργασίας και ένα κλειδί API από την περιοχή της Σιγκαπούρης. Ένα προσωρινό κλειδί λήγει μετά από 30 λεπτά το πολύ.</string>
     <string name="speaker_gemini">Μοντέλο</string>
-    <string name="voice_language_unavailable">Αυτό το μοντέλο δεν προσφέρει δείγματα φωνής στην επιλεγμένη γλώσσα.</string>
-    <string name="voice_key_required">Εισαγάγετε το κλειδί API και το αναγνωριστικό χώρου εργασίας για να ακούσετε ένα δείγμα.</string>
+    <string name="duplex_shared">Χρήση των ρυθμίσεων του Gemini 4 Live</string>
 </resources>

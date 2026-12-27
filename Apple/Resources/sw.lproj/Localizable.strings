@@ -184,7 +184,7 @@
 "openai_api_key" = "Kitufe cha API";
 "settings.key_use" = "Tumia ufunguo huu";
 "call.options" = "Vidhibiti zaidi vya mazungumzo";
-"release_notes" = "Sasa unaweza kuchagua mpangilio wa mifano na kuongeza mtoa huduma wa tatu. Programu inajaribu mtindo unaofuata wakati muunganisho unashindwa. Tumia vichupo vya chini kufikia Nyumbani, Mipangilio na Usaidizi. Sauti huchujwa kulingana na lugha inapopatikana.";
+"release_notes" = "Gemini Live Duplex 1. Tumia mipangilio ya Gemini 4 Live.";
 "welcome.description" = "Zungumza na mwanamitindo na usikie maelezo ya kile kamera inachokiona. Kulingana na mfano, unaweza pia kusikia kuhusu mabadiliko muhimu bila kuuliza.";
 "call.toggle_microphone" = "Zima maikrofoni / Washa maikrofoni";
 "call.toggle_camera" = "Washa kamera / Zima kamera";
@@ -225,7 +225,4 @@
 "home_tab" = "Nyumbani";
 "help_contact" = "Msaada na mawasiliano";
 "tips" = "Vidokezo vya matumizi";
-"workspace_id" = "Kitambulisho cha nafasi ya kazi";
-"workspace_info" = "Tumia kitambulisho cha nafasi ya kazi na ufunguo wa API kutoka eneo la Singapore. Ufunguo wa muda unaisha baada ya angalau dakika 30.";
-"voice_language_unavailable" = "Muundo huu hautoi sampuli za sauti katika lugha iliyochaguliwa.";
-"voice_key_required" = "Weka ufunguo wa API na kitambulisho cha nafasi ya kazi ili usikie sampuli.";
+"duplex_shared" = "Tumia mipangilio ya Gemini 4 Live";

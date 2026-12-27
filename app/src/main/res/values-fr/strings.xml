@@ -189,9 +189,6 @@
     <string name="home_tab">Maison</string>
     <string name="help_contact">Aide et contact</string>
     <string name="tips">Conseils d\'utilisation</string>
-    <string name="workspace_id">ID de l\'espace de travail</string>
-    <string name="workspace_info">Utilisez un ID d\'espace de travail et une clé API de la région de Singapour. Une clé temporaire expire après 30 minutes maximum.</string>
     <string name="speaker_gemini">Modèle</string>
-    <string name="voice_language_unavailable">Ce modèle ne propose pas d\'échantillons vocaux dans la langue sélectionnée.</string>
-    <string name="voice_key_required">Saisissez la clé API et l\'ID de l\'espace de travail pour entendre un extrait.</string>
+    <string name="duplex_shared">Utiliser les paramètres de Gemini 4 Live</string>
 </resources>

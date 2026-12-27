@@ -184,7 +184,7 @@
 "openai_api_key" = "API lykill";
 "settings.key_use" = "Nota þennan lykil";
 "call.options" = "Fleiri samtalsstýringar";
-"release_notes" = "Þú getur nú valið röð gerða og bætt við þriðja þjónustuaðilanum. Forritið prófar næstu gerð þegar tenging mistekst. Notaðu neðstu flipana til að ná í Home, Settings og Help. Raddir eru síaðar eftir tungumáli þegar þær eru tiltækar.";
+"release_notes" = "Gemini Live Duplex 1. Nota stillingar Gemini 4 Live.";
 "welcome.description" = "Talaðu við fyrirsætu og heyrðu lýsingar á því sem myndavélin sér. Það fer eftir líkaninu, þú getur líka heyrt um mikilvægar breytingar án þess að spyrja.";
 "call.toggle_microphone" = "Slökkva á hljóðnema / Kveikja á hljóðnema";
 "call.toggle_camera" = "Kveiktu á myndavélinni / Slökktu á myndavélinni";
@@ -225,7 +225,4 @@
 "home_tab" = "Heim";
 "help_contact" = "Hjálp og samband";
 "tips" = "Notkunarráð";
-"workspace_id" = "Auðkenni vinnusvæðis";
-"workspace_info" = "Notaðu vinnusvæðisauðkenni og API lykil frá Singapore svæðinu. Bráðabirgðalykill rennur út eftir að hámarki 30 mínútur.";
-"voice_language_unavailable" = "Þetta líkan býður ekki upp á raddsýni á völdu tungumáli.";
-"voice_key_required" = "Sláðu inn API lykil og vinnusvæðiskenni til að heyra sýnishorn.";
+"duplex_shared" = "Nota stillingar Gemini 4 Live";

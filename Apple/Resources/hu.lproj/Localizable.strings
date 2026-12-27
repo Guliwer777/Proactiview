@@ -184,7 +184,7 @@
 "openai_api_key" = "API kulcs";
 "settings.key_use" = "Kulcs használata";
 "call.options" = "További beszélgetésvezérlők";
-"release_notes" = "Most kiválaszthatja a modellek sorrendjét, és hozzáadhat egy harmadik szolgáltatót. Az alkalmazás megpróbálja a következő modellt, ha a kapcsolat sikertelen. Használja az alsó lapokat a Kezdőlap, a Beállítások és a Súgó eléréséhez. A hangokat a rendszer nyelv szerint szűri, ha elérhető.";
+"release_notes" = "Gemini Live Duplex 1. A Gemini 4 Live beállításainak használata.";
 "welcome.description" = "Beszéljen egy modellel, és hallgassa meg a kamera által látott leírásokat. Modelltől függően kérés nélkül is hallhat fontos változásokról.";
 "call.toggle_microphone" = "Mikrofon némítása / Mikrofon némításának feloldása";
 "call.toggle_camera" = "Kapcsolja be a kamerát / Kapcsolja ki a kamerát";
@@ -225,7 +225,4 @@
 "home_tab" = "Otthon";
 "help_contact" = "Segítség és kapcsolatfelvétel";
 "tips" = "Használati tippek";
-"workspace_id" = "Munkaterület azonosítója";
-"workspace_info" = "Használjon munkaterület-azonosítót és API-kulcsot a szingapúri régióból. Az ideiglenes kulcs legfeljebb 30 perc múlva jár le.";
-"voice_language_unavailable" = "Ez a modell nem kínál hangmintákat a kiválasztott nyelven.";
-"voice_key_required" = "Írja be az API-kulcsot és a munkaterület-azonosítót a minta meghallgatásához.";
+"duplex_shared" = "A Gemini 4 Live beállításainak használata";

@@ -189,9 +189,6 @@
     <string name="home_tab">Ile</string>
     <string name="help_contact">Iranlọwọ ati olubasọrọ</string>
     <string name="tips">Awọn imọran lilo</string>
-    <string name="workspace_id">ID aaye iṣẹ</string>
-    <string name="workspace_info">Lo ID aaye iṣẹ ati bọtini API lati agbegbe Singapore. Bọtini igba diẹ dopin lẹhin iṣẹju 30 julọ.</string>
     <string name="speaker_gemini">Awoṣe</string>
-    <string name="voice_language_unavailable">Awoṣe yii ko funni ni awọn ayẹwo ohun ni ede ti o yan.</string>
-    <string name="voice_key_required">Tẹ bọtini API ati ID aaye iṣẹ lati gbọ ayẹwo kan.</string>
+    <string name="duplex_shared">Lo àwọn ètò Gemini 4 Live</string>
 </resources>

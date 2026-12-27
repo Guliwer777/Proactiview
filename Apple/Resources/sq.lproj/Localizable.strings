@@ -184,7 +184,7 @@
 "openai_api_key" = "Tasti API";
 "settings.key_use" = "Përdor këtë çelës";
 "call.options" = "Më shumë kontrolle bisedash";
-"release_notes" = "Tani mund të zgjidhni rendin e modeleve dhe të shtoni një ofrues të tretë. Aplikacioni provon modelin tjetër kur një lidhje dështon. Përdorni skedat e poshtme për të arritur tek Faqja kryesore, Cilësimet dhe Ndihma. Zërat filtrohen sipas gjuhës kur disponohen.";
+"release_notes" = "Gemini Live Duplex 1. Përdor cilësimet e Gemini 4 Live.";
 "welcome.description" = "Flisni me një modele dhe dëgjoni përshkrimet e asaj që shikon kamera. Në varësi të modelit, mund të dëgjoni edhe për ndryshime të rëndësishme pa pyetur.";
 "call.toggle_microphone" = "Çaktivizo mikrofonin / Riaktivizo mikrofonin";
 "call.toggle_camera" = "Aktivizo kamerën / Fike kamerën";
@@ -225,7 +225,4 @@
 "home_tab" = "Shtëpi";
 "help_contact" = "Ndihmë dhe kontakt";
 "tips" = "Këshilla për përdorimin";
-"workspace_id" = "ID e hapësirës së punës";
-"workspace_info" = "Përdorni një ID të hapësirës së punës dhe një çelës API nga rajoni i Singaporit. Një çelës i përkohshëm skadon pas maksimumi 30 minutash.";
-"voice_language_unavailable" = "Ky model nuk ofron mostra zëri në gjuhën e zgjedhur.";
-"voice_key_required" = "Fut çelësin API dhe ID-në e hapësirës së punës për të dëgjuar një mostër.";
+"duplex_shared" = "Përdor cilësimet e Gemini 4 Live";

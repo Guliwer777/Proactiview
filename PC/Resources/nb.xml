@@ -165,7 +165,7 @@
     <string name="whats_new">Hva er nytt</string>
     <string name="whats_new_version">Hva er nytt i {0}</string>
     <string name="help_voice_examples">“Avslutt samtalen.”&#10;“Ta et bilde nå.”&#10;“Ta et bilde når hele ansiktet mitt er med i bildet.”&#10;“Ta et skjermbilde.”&#10;“Si fra når skjermen lyser opp.”&#10;“Søk på nettet etter hvor jeg kan kjøpe noe lignende.”</string>
-    <string name="release_notes">Du kan nå velge rekkefølgen på modeller og legge til en tredje leverandør. Appen prøver neste modell når en tilkobling mislykkes. Bruk de nederste fanene for å komme til Hjem, Innstillinger og Hjelp. Stemmer filtreres etter språk når de er tilgjengelige.</string>
+    <string name="release_notes">Gemini Live Duplex 1. Bruk innstillingene for Gemini 4 Live.</string>
     <string name="call_message">Melding til modellen</string>
     <string name="call_message_send">Sende</string>
     <string name="call_message_error">Meldingen kunne ikke sendes.</string>
@@ -189,8 +189,5 @@
     <string name="home_tab">Hjem</string>
     <string name="help_contact">Hjelp og kontakt</string>
     <string name="tips">Brukstips</string>
-    <string name="workspace_id">Arbeidsområde-ID</string>
-    <string name="workspace_info">Bruk en arbeidsområde-ID og en API-nøkkel fra Singapore-regionen. En midlertidig nøkkel utløper etter maksimalt 30 minutter.</string>
-    <string name="voice_language_unavailable">Denne modellen tilbyr ikke stemmeprøver på det valgte språket.</string>
-    <string name="voice_key_required">Skriv inn API-nøkkelen og arbeidsområde-IDen for å høre et eksempel.</string>
+    <string name="duplex_shared">Bruk innstillingene for Gemini 4 Live</string>
 </resources>

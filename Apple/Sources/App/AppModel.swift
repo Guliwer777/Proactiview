@@ -34,7 +34,7 @@ final class AppModel: ObservableObject {
 
     let store: ConversationStore
     let keyStore: APIKeyStore
-    let qwenKeyStore = APIKeyStore(qwen: true)
+    let duplexKeyStore = APIKeyStore(duplex: true)
     let openAiKeyStore = APIKeyStore(openAi: true)
     let settingsStore: AppSettingsStore
     private let transport = GeminiLiveTransport()
@@ -51,6 +51,7 @@ final class AppModel: ObservableObject {
     private var callID = UUID()
     private var usesOpenAi = false
     private var activeProvider = "gemini"
+    var usesDuplex: Bool { activeProvider == "duplex" }
     private var attempts = 1
     private var sessionReady = false
     private var availableProviders: [String] = []
@@ -166,11 +167,6 @@ final class AppModel: ObservableObject {
         do {
             conversations = try await store.load().sorted { $0.updatedAt > $1.updatedAt }
             var loadedSettings = try await settingsStore.load()
-            if !loadedSettings.qwenSearchDefaultMigrated {
-                loadedSettings.allowQwenSearch = true
-                loadedSettings.qwenSearchDefaultMigrated = true
-                try await settingsStore.save(loadedSettings)
-            }
             if !loadedSettings.openAiSearchDefaultMigrated {
                 loadedSettings.allowOpenAiSearch = true
                 loadedSettings.openAiSearchDefaultMigrated = true
@@ -218,11 +214,11 @@ final class AppModel: ObservableObject {
                 allowGoogleSearch: settings.allowGoogleSearch,
                 prompts: [settings.languageCode: settings.systemInstruction],
                 modelOrder: settings.modelOrder,
-                qwenVoice: settings.qwenVoice,
-                qwenApiKey: includeAPIKey ? try qwenKeyStore.read() : nil,
-                qwenWorkspace: settings.qwenWorkspace,
-                qwenSystemInstruction: settings.qwenSystemInstruction,
-                allowQwenSearch: settings.allowQwenSearch,
+                duplexVoice: settings.duplexVoice,
+                duplexApiKey: includeAPIKey ? try duplexKeyStore.read() : nil,
+                duplexUseGemini: settings.duplexUseGemini,
+                duplexSystemInstruction: settings.duplexSystemInstruction,
+                allowDuplexSearch: settings.allowDuplexSearch,
                 openAiApiKey: includeAPIKey ? try openAiKeyStore.read() : nil,
                 liveProvider: settings.liveProvider, openAiVoice: settings.openAiVoice,
                 allowOpenAiSearch: settings.allowOpenAiSearch,
@@ -245,7 +241,7 @@ final class AppModel: ObservableObject {
         do {
             let archive = try await store.importArchive(data)
             if let key = archive.settings.apiKey, !key.isEmpty { try keyStore.save(key) }
-            if let key = archive.settings.qwenApiKey, !key.isEmpty { try qwenKeyStore.save(key) }
+            if let key = archive.settings.duplexApiKey, !key.isEmpty { try duplexKeyStore.save(key) }
             if let key = archive.settings.openAiApiKey, !key.isEmpty { try openAiKeyStore.save(key) }
             var importedSettings = settings
             importedSettings.welcomeCompleted = true
@@ -255,12 +251,12 @@ final class AppModel: ObservableObject {
                     preferred: archive.settings.liveProvider ?? "gemini")
                 importedSettings.liveProvider = importedSettings.modelOrder[0]
             }
-            if let voice = archive.settings.qwenVoice, QwenProtocol.voices.contains(voice) {
-                importedSettings.qwenVoice = voice
+            if let voice = archive.settings.duplexVoice {
+                importedSettings.duplexVoice = voice
             }
-            importedSettings.qwenWorkspace = archive.settings.qwenWorkspace ?? importedSettings.qwenWorkspace
-            importedSettings.qwenSystemInstruction = archive.settings.qwenSystemInstruction ?? importedSettings.qwenSystemInstruction
-            importedSettings.allowQwenSearch = archive.settings.allowQwenSearch ?? importedSettings.allowQwenSearch
+            importedSettings.duplexUseGemini = archive.settings.duplexUseGemini ?? importedSettings.duplexUseGemini
+            importedSettings.duplexSystemInstruction = archive.settings.duplexSystemInstruction ?? importedSettings.duplexSystemInstruction
+            importedSettings.allowDuplexSearch = archive.settings.allowDuplexSearch ?? importedSettings.allowDuplexSearch
             if let voice = archive.settings.openAiVoice, OpenAiLiveTransport.voices.contains(voice) {
                 importedSettings.openAiVoice = voice
             }
@@ -301,7 +297,6 @@ final class AppModel: ObservableObject {
 
     func refreshKeys() {
         availableProviders = settings.modelOrder.filter { provider in
-            if provider == "qwen" && !QwenProtocol.validWorkspace(settings.qwenWorkspace) { return false }
             return (try? credentials(for: provider).read())?.isEmpty == false
         }
         hasCredentials = !availableProviders.isEmpty
@@ -310,13 +305,13 @@ final class AppModel: ObservableObject {
 
     private func credentials(for provider: String) -> APIKeyStore {
         switch provider {
-        case "qwen": qwenKeyStore
+        case "duplex": settings.duplexUseGemini ? keyStore : duplexKeyStore
         case "openai": openAiKeyStore
         default: keyStore
         }
     }
 
-    func loadAssistantVoices(languageCode: String? = nil, useOpenAi: Bool = false) async {
+    func loadAssistantVoices(languageCode: String? = nil, useOpenAi: Bool = false, draftKey: String? = nil) async {
         if useOpenAi {
             assistantVoices = OpenAiLiveTransport.voicesFor(languageCode ?? settings.languageCode).map {
                 GeminiVoiceOption(id: $0, name: $0.capitalized, usesDemo: false)
@@ -331,7 +326,7 @@ final class AppModel: ObservableObject {
                 GeminiVoiceOption(id: $0, name: $0, usesDemo: true)
             }
             assistantVoices = standard
-            guard let key = try keyStore.read(), !key.isEmpty else { return }
+            guard let key = try draftKey ?? keyStore.read(), !key.isEmpty else { return }
             let code = languageCode ?? settings.languageCode
             let remote = try await GeminiVoiceService.voices(apiKey: key, locale: Locale(identifier: code))
             assistantVoices = standard + remote.filter { candidate in
@@ -345,14 +340,12 @@ final class AppModel: ObservableObject {
         }
     }
 
-    func previewAssistantVoice(id: String, useOpenAi: Bool = false, draftKey: String? = nil,
-                               qwenWorkspace: String? = nil) async {
+    func previewAssistantVoice(id: String, useOpenAi: Bool = false, draftKey: String? = nil) async {
         if let current = previewingVoiceID {
             stopVoicePreview()
             if current == id { return }
         }
-        let voice = qwenWorkspace == nil ? assistantVoices.first(where: { $0.id == id })
-            : GeminiVoiceOption(id: id, name: id, usesDemo: false)
+        let voice = assistantVoices.first(where: { $0.id == id })
         guard let voice else { return }
         let generation = UUID()
         voicePreviewGeneration = generation
@@ -368,18 +361,7 @@ final class AppModel: ObservableObject {
             let key = try draftKey ?? credentialStore.read() ?? ""
             let sample = L("settings.voice_sample_text")
             let data: Data
-            if let workspace = qwenWorkspace {
-                guard QwenProtocol.supports(settings.languageCode) else {
-                    presentedError = L("voice_language_unavailable")
-                    return
-                }
-                guard !key.isEmpty, QwenProtocol.validWorkspace(workspace) else {
-                    presentedError = L("voice_key_required")
-                    return
-                }
-                data = try await GeminiVoiceService.qwenPreview(voiceID: voice.id, apiKey: key,
-                                                               workspace: workspace, sampleText: sample)
-            } else if useOpenAi {
+            if useOpenAi {
                 data = try await OpenAiVoiceSample.download(key: key, voice: voice.id, text: sample)
             } else {
                 data = try await GeminiVoiceService.preview(voice: voice, apiKey: key, sampleText: sample)
@@ -447,7 +429,7 @@ final class AppModel: ObservableObject {
 
     func renameConversation(_ id: UUID, name: String) async {
         let normalized = name.trimmingCharacters(in: .whitespacesAndNewlines)
-        guard !normalized.isEmpty,
+        guard !usesDuplex, !normalized.isEmpty,
               let index = conversations.firstIndex(where: { $0.id == id }) else { return }
         conversations[index].name = normalized
         conversations[index].updatedAt = Int64(Date().timeIntervalSince1970 * 1_000)
@@ -526,21 +508,22 @@ final class AppModel: ObservableObject {
                     await self.finishWithError(error)
                 }
             }
-            let instruction = activeProvider == "qwen" ? settings.qwenSystemInstruction
+            let customDuplex = activeProvider == "duplex" && !settings.duplexUseGemini
+            let instruction = customDuplex ? settings.duplexSystemInstruction
                 : usesOpenAi ? settings.openAiSystemInstruction : settings.systemInstruction
             let configuration = GeminiLiveConfiguration(
                 instruction: instruction.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty
                     ? AppSettings.defaultSystemInstruction(for: settings.languageCode)
                     : instruction,
-                voiceName: activeProvider == "qwen" ? settings.qwenVoice : usesOpenAi ? settings.openAiVoice : settings.voiceName,
+                voiceName: customDuplex ? settings.duplexVoice : usesOpenAi ? settings.openAiVoice : settings.voiceName,
                 history: conversation?.transcript ?? [],
                 videoEnabled: shouldStartCameraForSession || Self.screenSharingIsAvailable,
                 lightControlEnabled: shouldStartCameraForSession && camera.hasTorch,
                 screenSharingAvailable: Self.screenSharingIsAvailable,
                 photoCaptureAvailable: shouldStartCameraForSession,
-                allowGoogleSearch: activeProvider == "qwen" ? settings.allowQwenSearch : usesOpenAi ? settings.allowOpenAiSearch : settings.allowGoogleSearch,
+                allowGoogleSearch: customDuplex ? settings.allowDuplexSearch : usesOpenAi ? settings.allowOpenAiSearch : settings.allowGoogleSearch,
                 useOpenAi: usesOpenAi,
-                qwenWorkspace: activeProvider == "qwen" ? settings.qwenWorkspace : nil
+                useDuplex: activeProvider == "duplex"
             )
             try await transport.connect(apiKey: key, configuration: configuration)
             return true
@@ -670,7 +653,7 @@ final class AppModel: ObservableObject {
     }
 
     private func updateAudioCapture() {
-        audio.setCaptureEnabled(isMicrophoneEnabled && !(callEchoProtection && responsePlaybackActive))
+        audio.setCaptureEnabled(isMicrophoneEnabled && !(activeProvider != "duplex" && callEchoProtection && responsePlaybackActive))
     }
 
     #if os(iOS)
@@ -732,7 +715,7 @@ final class AppModel: ObservableObject {
 
     func sendTextMessage(_ text: String) async -> Bool {
         let normalized = text.trimmingCharacters(in: .whitespacesAndNewlines)
-        guard !normalized.isEmpty,
+        guard !usesDuplex, !normalized.isEmpty,
               callState == .connected || callState == .reconnecting else { return false }
         do {
             try await transport.sendText(normalized)

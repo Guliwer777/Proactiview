@@ -165,7 +165,7 @@
     <string name="whats_new">Cosa c'è di nuovo</string>
     <string name="whats_new_version">Novità in {0}</string>
     <string name="help_voice_examples">«Termina la chiamata.»&#10;«Scatta una foto adesso.»&#10;«Scatta una foto quando il mio viso è interamente nell’inquadratura.»&#10;«Fai uno screenshot.»&#10;«Avvisami quando si accende lo schermo.»&#10;«Cerca su Internet dove posso comprare qualcosa del genere.»</string>
-    <string name="release_notes">Ora puoi scegliere l'ordine dei modelli e aggiungere un terzo fornitore. L'app prova il modello successivo quando la connessione fallisce. Utilizza le schede in basso per raggiungere Home, Impostazioni e Guida. Le voci vengono filtrate per lingua, quando disponibili.</string>
+    <string name="release_notes">Gemini Live Duplex 1. Usa le impostazioni di Gemini 4 Live.</string>
     <string name="call_message">Messaggio al modello</string>
     <string name="call_message_send">Inviare</string>
     <string name="call_message_error">Impossibile inviare il messaggio.</string>
@@ -189,8 +189,5 @@
     <string name="home_tab">Casa</string>
     <string name="help_contact">Aiuto e contatto</string>
     <string name="tips">Consigli per l'uso</string>
-    <string name="workspace_id">ID dell'area di lavoro</string>
-    <string name="workspace_info">Utilizza un ID area di lavoro e una chiave API della regione di Singapore. Una chiave temporanea scade dopo al massimo 30 minuti.</string>
-    <string name="voice_language_unavailable">Questo modello non offre campioni vocali nella lingua selezionata.</string>
-    <string name="voice_key_required">Inserisci la chiave API e l'ID dell'area di lavoro per ascoltare un esempio.</string>
+    <string name="duplex_shared">Usa le impostazioni di Gemini 4 Live</string>
 </resources>

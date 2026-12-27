@@ -165,7 +165,7 @@
     <string name="whats_new">Zer berri</string>
     <string name="whats_new_version">Zer berri dago {0}-n</string>
     <string name="help_voice_examples">"Amaitu dei hau".&#10;"Atera argazki bat orain".&#10;"Atera argazki bat nire aurpegi osoa markoan dagoenean".&#10;"Hartu pantaila-argazkia".&#10;"Esadazu pantaila noiz pizten den".&#10;"Bilatu sarean non erosi dezakedan horrelako zerbait".</string>
-    <string name="release_notes">Orain ereduen ordena aukeratu eta hirugarren hornitzaile bat gehi dezakezu. Aplikazioak hurrengo eredua probatzen du konexio batek huts egiten duenean. Erabili beheko fitxak Hasierara, Ezarpenak eta Laguntzara iristeko. Ahotsak hizkuntzaren arabera iragazten dira erabilgarri daudenean.</string>
+    <string name="release_notes">Gemini Live Duplex 1. Erabili Gemini 4 Live-ren ezarpenak.</string>
     <string name="call_message">Mezua ereduari</string>
     <string name="call_message_send">Bidali</string>
     <string name="call_message_error">Ezin izan da mezua bidali.</string>
@@ -189,8 +189,5 @@
     <string name="home_tab">Hasiera</string>
     <string name="help_contact">Laguntza eta kontaktua</string>
     <string name="tips">Erabilerarako aholkuak</string>
-    <string name="workspace_id">Laneko IDa</string>
-    <string name="workspace_info">Erabili lan-eremuaren ID bat eta Singapurreko eskualdeko API gako bat. Aldi baterako giltza gehienez 30 minutu igaro ondoren iraungiko da.</string>
-    <string name="voice_language_unavailable">Eredu honek ez ditu ahots-laginak eskaintzen hautatutako hizkuntzan.</string>
-    <string name="voice_key_required">Idatzi API gakoa eta lan-eremuaren IDa lagin bat entzuteko.</string>
+    <string name="duplex_shared">Erabili Gemini 4 Live-ren ezarpenak</string>
 </resources>

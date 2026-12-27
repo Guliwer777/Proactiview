@@ -23,7 +23,7 @@ record PortableBackup(String apiKey, String voice, boolean echoProtection, Strin
         Boolean friendlyCaptureNames, Boolean captureNameDateTime, Boolean allowGoogleSearch,
         String openAiApiKey, String liveProvider, String openAiVoice, Boolean allowOpenAiSearch,
         CallShortcuts callShortcutsMobile, String openAiSystemInstruction, List<String> modelOrder,
-        String qwenWorkspace, String qwenApiKey, String qwenSystemInstruction, Boolean allowQwenSearch, String qwenVoice) {
+        Boolean duplexUseGemini, String duplexApiKey, String duplexSystemInstruction, Boolean allowDuplexSearch, String duplexVoice) {
     record CallShortcuts(String firstAction, String secondAction, String firstMessage, String secondMessage) {}
 
     PortableBackup(String apiKey, String voice, boolean echoProtection, String language,
@@ -57,11 +57,11 @@ record PortableBackup(String apiKey, String voice, boolean echoProtection, Strin
         if (openAiVoice != null) settings.put("openAiVoice", openAiVoice);
         if (allowOpenAiSearch != null) settings.put("allowOpenAiSearch", allowOpenAiSearch);
         if (modelOrder != null) settings.put("modelOrder", new JSONArray(modelOrder));
-        if (qwenWorkspace != null) settings.put("qwenWorkspace", qwenWorkspace);
-        if (qwenApiKey != null) settings.put("qwenApiKey", qwenApiKey);
-        if (qwenSystemInstruction != null) settings.put("qwenSystemInstruction", qwenSystemInstruction);
-        if (qwenVoice != null) settings.put("qwenVoice", qwenVoice);
-        if (allowQwenSearch != null) settings.put("allowQwenSearch", allowQwenSearch);
+        if (duplexUseGemini != null) settings.put("duplexUseGemini", duplexUseGemini);
+        if (duplexApiKey != null) settings.put("duplexApiKey", duplexApiKey);
+        if (duplexSystemInstruction != null) settings.put("duplexSystemInstruction", duplexSystemInstruction);
+        if (duplexVoice != null) settings.put("duplexVoice", duplexVoice);
+        if (allowDuplexSearch != null) settings.put("allowDuplexSearch", allowDuplexSearch);
         if (openAiSystemInstruction != null) settings.put("openAiSystemInstruction", openAiSystemInstruction);
         if (friendlyCaptureNames != null) settings.put("friendlyCaptureNames", friendlyCaptureNames);
         if (captureNameDateTime != null) settings.put("captureNameDateTime", captureNameDateTime);
@@ -146,11 +146,11 @@ record PortableBackup(String apiKey, String voice, boolean echoProtection, Strin
                 readCallShortcuts(settings.optJSONObject("callShortcutsMobile")),
                 settings.has("openAiSystemInstruction") ? string(settings, "openAiSystemInstruction") : null,
                 readOrder(settings.optJSONArray("modelOrder")),
-                settings.has("qwenWorkspace") ? string(settings, "qwenWorkspace") : null,
-                settings.has("qwenApiKey") ? string(settings, "qwenApiKey") : null,
-                settings.has("qwenSystemInstruction") ? string(settings, "qwenSystemInstruction") : null,
-                settings.has("allowQwenSearch") ? bool(settings, "allowQwenSearch") : null,
-                settings.has("qwenVoice") ? string(settings, "qwenVoice") : null);
+                settings.has("duplexUseGemini") ? bool(settings, "duplexUseGemini") : null,
+                settings.has("duplexApiKey") ? string(settings, "duplexApiKey") : null,
+                settings.has("duplexSystemInstruction") ? string(settings, "duplexSystemInstruction") : null,
+                settings.has("allowDuplexSearch") ? bool(settings, "allowDuplexSearch") : null,
+                settings.has("duplexVoice") ? string(settings, "duplexVoice") : null);
     }
 
     private static List<String> readOrder(JSONArray array) throws JSONException {
@@ -158,7 +158,7 @@ record PortableBackup(String apiKey, String voice, boolean echoProtection, Strin
         List<String> result = new ArrayList<>();
         for (int i = 0; i < array.length(); i++) {
             String id = array.getString(i);
-            if (List.of("gemini", "openai", "qwen").contains(id) && !result.contains(id)) result.add(id);
+            if (List.of("gemini", "openai", "duplex").contains(id) && !result.contains(id)) result.add(id);
         }
         return result;
     }

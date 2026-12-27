@@ -165,7 +165,7 @@
     <string name="whats_new">چه چیزی جدید است</string>
     <string name="whats_new_version">آنچه در {0} جدید است</string>
     <string name="help_voice_examples">«این تماس را تمام کن.»&#10;«الان عکس بگیر.»&#10;«وقتی تمام صورتم در کادر بود، عکس بگیر.»&#10;«از صفحه عکس بگیر.»&#10;«وقتی صفحه روشن شد، به من خبر بده.»&#10;«در اینترنت بگرد و ببین از کجا می‌توانم چیزی شبیه این بخرم.»</string>
-    <string name="release_notes">اکنون می توانید ترتیب مدل ها را انتخاب کرده و ارائه دهنده سومی را اضافه کنید. این برنامه در صورت عدم موفقیت در اتصال، مدل بعدی را امتحان می کند. از برگه‌های پایین برای دسترسی به صفحه اصلی، تنظیمات و راهنما استفاده کنید. صداها در صورت موجود بودن بر اساس زبان فیلتر می شوند.</string>
+    <string name="release_notes">Gemini Live Duplex 1. استفاده از تنظیمات Gemini 4 Live.</string>
     <string name="call_message">پیام به مدل</string>
     <string name="call_message_send">ارسال کنید</string>
     <string name="call_message_error">پیام ارسال نشد.</string>
@@ -189,8 +189,5 @@
     <string name="home_tab">صفحه اصلی</string>
     <string name="help_contact">کمک و تماس بگیرید</string>
     <string name="tips">نکات استفاده</string>
-    <string name="workspace_id">شناسه فضای کاری</string>
-    <string name="workspace_info">از یک شناسه فضای کاری و یک کلید API از منطقه سنگاپور استفاده کنید. یک کلید موقت حداکثر پس از 30 دقیقه منقضی می شود.</string>
-    <string name="voice_language_unavailable">این مدل نمونه های صوتی را به زبان انتخابی ارائه نمی دهد.</string>
-    <string name="voice_key_required">برای شنیدن نمونه، کلید API و شناسه فضای کاری را وارد کنید.</string>
+    <string name="duplex_shared">استفاده از تنظیمات Gemini 4 Live</string>
 </resources>

@@ -1,6 +1,6 @@
 # Proactiview
 
-Proactiview is an Android, Windows, iPhone, iPad, and Mac app for live voice conversations with Gemini 4 Live, GPT-Live-1.2 and Alibaba Cloud Qwen Omni. It is designed for blind and low-vision users. With Proactive Video, Gemini can speak when it notices a useful change in the camera view. It can describe where something is and suggest how to reposition the camera when it needs a clearer view. [Gemini Live API documentation](https://aistudio.google.com/docs/live-api/capabilities#proactive-video) · [GPT-Live-1.2](https://developers.openai.com/api/docs/models/gpt-live-1.2)
+Proactiview is an Android, Windows, iPhone, iPad, and Mac app for live voice conversations with Gemini 4 Live, GPT-Live-1.2 and Gemini Live Duplex 1. It is designed for blind and low-vision users. With Proactive Video, Gemini can speak when it notices a useful change in the camera view. It can describe where something is and suggest how to reposition the camera when it needs a clearer view. [Gemini Live API documentation](https://aistudio.google.com/docs/live-api/capabilities#proactive-video) · [GPT-Live-1.2](https://developers.openai.com/api/docs/models/gpt-live-1.2)
 
 ## Download
 
@@ -28,9 +28,9 @@ In **Settings > Models and API key configuration > Model order**, put your prefe
 
 Open the voice picker in **Settings** to choose a GPT-Live voice and play a preview. The app uses your OpenAI API key to generate previews. On Windows, it can also play OpenAI’s published recordings for Vesper, Ripple, Willow, Brise, Nira, and Harema. The app remembers a voice and a web search setting for each provider.
 
-## Use Qwen Omni
+## Use Gemini Live Duplex 1
 
-Enter your Singapore workspace ID and an Alibaba Cloud Model Studio API key in the model configuration. A temporary key expires after at most 30 minutes. Choose a voice in the model settings. Proactiview uses the configured key to generate a sample in the interface language when supported. Qwen Omni accepts microphone audio and camera or shared screen frames. Web search is on by default and can be turned off in Settings. [Realtime API](https://www.alibabacloud.com/help/en/model-studio/omni-realtime-websocket-access) [Temporary keys](https://www.alibabacloud.com/help/en/model-studio/generate-temporary-api-key)
+Gemini Live Duplex 1 is experimental. It listens and watches while speaking. It uses the Gemini 4 Live API key, system instruction, voice and Google Search preference by default. In model configuration, clear “Use Gemini 4 Live settings” to configure them separately. Duplex requires a paid Gemini API key. Google optimizes this model for English. During a call, use voice input. The WebSocket streams digital silence while the microphone is muted, which counts toward session time. [Live Interactions API](https://aistudio.google.com/docs/live-api/live-interactions)
 
 ## Conversation controls
 
@@ -83,7 +83,7 @@ During a call, the app sends microphone audio and frames from the active video s
 
 The data file is UTF-8 JSON, up to 32 MiB. Its top-level fields are `format` (`"Proactiview"`), `version` (`1`), `settings`, and `conversations`.
 
-- `settings` contains preferences such as `modelOrder`, `qwenWorkspace`, `voice` for Gemini, `openAiVoice` for GPT-Live, `qwenVoice` for Qwen Omni, and `language`. The `prompts` object maps language tags to system instructions. An export with credentials can contain `apiKey` for Gemini, `openAiApiKey` for OpenAI and `qwenApiKey` for Alibaba Cloud.
+- `settings` contains preferences such as `modelOrder`, `duplexUseGemini`, `voice` for Gemini, `openAiVoice` for GPT-Live, `duplexVoice` for Gemini Live Duplex 1, and `language`. The `prompts` object maps language tags to system instructions. An export with credentials can contain `apiKey` for Gemini, `openAiApiKey` for OpenAI and `duplexApiKey` for Gemini Live Duplex 1.
 - Mobile exports can also contain `callShortcutsMobile`. It stores both shortcut assignments and preset messages. Windows and Mac preserve it when importing and exporting the file.
 - Each conversation contains `id` (UUID), `updatedAt` (Unix milliseconds), `name`, `favorite`, and `transcript`. Each transcript entry has `gemini` and `text`. Entries are stored in conversation order.
 

@@ -11,7 +11,7 @@
     <string name="help_voice">Hlasové príkazy počas hovoru</string>
     <string name="help_voice_examples">„Ukonči hovor.“\n„Odfoť to teraz.“\n„Urob fotku, keď bude celá moja tvár v zábere.“\n„Urob snímku obrazovky.“\n„Daj mi vedieť, keď sa rozsvieti obrazovka.“\n„Nájdi na internete, kde sa dá kúpiť niečo podobné.“</string>
     <string name="help_voice_light">\"Zapni baterku.\"\n\"Vypni baterku.\"</string>
-    <string name="release_notes">Teraz si môžete vybrať poradie modelov a pridať tretieho poskytovateľa. Keď pripojenie zlyhá, aplikácia vyskúša ďalší model. Pomocou spodných kariet prejdite na Domov, Nastavenia a Pomocník. Hlasy sa filtrujú podľa jazyka, ak sú k dispozícii.</string>
+    <string name="release_notes">Gemini Live Duplex 1. Použiť nastavenia modelu Gemini 4 Live.</string>
     <string name="call_message_open">Napíšte správu</string>
     <string name="call_message">Správa pre modelku</string>
     <string name="call_message_send">Odoslať</string>

@@ -189,9 +189,6 @@
     <string name="home_tab">家</string>
     <string name="help_contact">幫助和聯繫方式</string>
     <string name="tips">使用技巧</string>
-    <string name="workspace_id">工作區ID</string>
-    <string name="workspace_info">請使用新加坡地區的工作空間 ID 和 API 金鑰。臨時金鑰最長有效期為 30 分鐘。</string>
     <string name="speaker_gemini">模型</string>
-    <string name="voice_language_unavailable">此型號不提供所選語言的語音樣本。</string>
-    <string name="voice_key_required">輸入 API 金鑰和工作區 ID 以收聽範例。</string>
+    <string name="duplex_shared">使用 Gemini 4 Live 的設定</string>
 </resources>

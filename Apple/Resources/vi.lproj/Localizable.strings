@@ -184,7 +184,7 @@
 "openai_api_key" = "Khóa API";
 "settings.key_use" = "Dùng khóa này";
 "call.options" = "Nhiều điều khiển cuộc trò chuyện hơn";
-"release_notes" = "Bây giờ bạn có thể chọn thứ tự các mô hình và thêm nhà cung cấp thứ ba. Ứng dụng sẽ thử mô hình tiếp theo khi kết nối không thành công. Sử dụng các tab dưới cùng để đến Trang chủ, Cài đặt và Trợ giúp. Giọng nói được lọc theo ngôn ngữ khi có sẵn.";
+"release_notes" = "Gemini Live Duplex 1. Dùng cài đặt của Gemini 4 Live.";
 "welcome.description" = "Nói chuyện với người mẫu và nghe mô tả về những gì camera nhìn thấy. Tùy thuộc vào kiểu máy, bạn cũng có thể nghe về những thay đổi quan trọng mà không cần hỏi.";
 "call.toggle_microphone" = "Tắt tiếng micrô / Bật tiếng micrô";
 "call.toggle_camera" = "Bật máy ảnh / Tắt máy ảnh";
@@ -225,7 +225,4 @@
 "home_tab" = "Trang chủ";
 "help_contact" = "Trợ giúp và liên hệ";
 "tips" = "Mẹo sử dụng";
-"workspace_id" = "ID không gian làm việc";
-"workspace_info" = "Sử dụng ID không gian làm việc và khóa API từ khu vực Singapore. Khóa tạm thời sẽ hết hạn sau tối đa 30 phút.";
-"voice_language_unavailable" = "Mô hình này không cung cấp mẫu giọng nói bằng ngôn ngữ đã chọn.";
-"voice_key_required" = "Nhập khóa API và ID không gian làm việc để nghe mẫu.";
+"duplex_shared" = "Dùng cài đặt của Gemini 4 Live";

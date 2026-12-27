@@ -165,7 +165,7 @@
     <string name="whats_new">Maxaa cusub</string>
     <string name="whats_new_version">Maxaa ka cusub {0}</string>
     <string name="help_voice_examples">"Dhamee wicitaankan."&#10;"Hadda sawir qaad."&#10;"Sawir ka qaad marka wejigayga oo dhan uu ku dhex jiro qaabka."&#10;“Ka qaad sawir shaashadda.”&#10;"Ii sheeg marka ay shaashadu iftiimiso."&#10;"Ka raadi shabakada meesha aan ka iibsan karo wax sidan oo kale ah."</string>
-    <string name="release_notes">Hadda waxaad dooran kartaa nidaamka moodooyinka oo waxaad ku dari kartaa bixiye saddexaad. Appku waxa uu tijaabiyaa qaabka xiga marka xidhiidhku xumaado. Isticmaal tabaha hoose si aad u gaadho Guriga, Settings iyo Help. Codadka waxaa lagu shaandheeyaa luqad marka la heli karo.</string>
+    <string name="release_notes">Gemini Live Duplex 1. Adeegso dejimaha Gemini 4 Live.</string>
     <string name="call_message">Fariinta ku socota qaabka</string>
     <string name="call_message_send">Dir</string>
     <string name="call_message_error">Fariinta waa la diri waayay</string>
@@ -189,8 +189,5 @@
     <string name="home_tab">Guriga</string>
     <string name="help_contact">Caawin iyo xiriir</string>
     <string name="tips">Tilmaamaha isticmaalka</string>
-    <string name="workspace_id">Aqoonsiga goobta shaqada</string>
-    <string name="workspace_info">Isticmaal aqoonsiga goobta shaqada iyo furaha API ee gobolka Singapore. Furaha ku meel gaadhka ahi waxa uu dhacaa ugu badnaan 30 daqiiqo ka dib.</string>
-    <string name="voice_language_unavailable">Qaabkani kuma bixiyo muunadaha codka ee luqadda la doortay.</string>
-    <string name="voice_key_required">Geli furaha API iyo aqoonsiga goobta shaqada si aad muunad u maqasho.</string>
+    <string name="duplex_shared">Adeegso dejimaha Gemini 4 Live</string>
 </resources>

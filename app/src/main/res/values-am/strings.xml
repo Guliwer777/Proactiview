@@ -189,9 +189,6 @@
     <string name="home_tab">ቤት</string>
     <string name="help_contact">እርዳታ እና ግንኙነት</string>
     <string name="tips">የአጠቃቀም ምክሮች</string>
-    <string name="workspace_id">የስራ ቦታ መታወቂያ</string>
-    <string name="workspace_info">ከሲንጋፖር ክልል የስራ ቦታ መታወቂያ እና የኤፒአይ ቁልፍ ይጠቀሙ። ጊዜያዊ ቁልፍ ቢበዛ ከ30 ደቂቃ በኋላ ጊዜው ያልፍበታል።</string>
     <string name="speaker_gemini">ሞዴል</string>
-    <string name="voice_language_unavailable">ይህ ሞዴል በተመረጠው ቋንቋ የድምጽ ናሙናዎችን አያቀርብም.</string>
-    <string name="voice_key_required">ናሙና ለመስማት የኤፒአይ ቁልፍ እና የስራ ቦታ መታወቂያ ያስገቡ።</string>
+    <string name="duplex_shared">የGemini 4 Live ቅንብሮችን ተጠቀም</string>
 </resources>

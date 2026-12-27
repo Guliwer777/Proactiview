@@ -189,9 +189,6 @@
     <string name="home_tab">Mana</string>
     <string name="help_contact">Gargaarsa fi quunnamtii</string>
     <string name="tips">Gorsa itti fayyadama</string>
-    <string name="workspace_id">ID iddoo hojii</string>
-    <string name="workspace_info">ID iddoo hojii fi furtuu API naannoo Singaapoor irraa fayyadami. Furtuu yeroof ta\'u yoo baay\'ate daqiiqaa 30 booda ni dhumata.</string>
     <string name="speaker_gemini">Adda duree</string>
-    <string name="voice_language_unavailable">Moodeelli kun afaan filameen saamuda sagalee hin dhiyeessu.</string>
-    <string name="voice_key_required">Saamuda dhaga\'uuf furtuu API fi ID iddoo hojii galchi.</string>
+    <string name="duplex_shared">Qindaa’ina Gemini 4 Live fayyadami</string>
 </resources>

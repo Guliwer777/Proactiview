@@ -189,9 +189,6 @@
     <string name="home_tab">Uy</string>
     <string name="help_contact">Yordam va aloqa</string>
     <string name="tips">Foydalanish bo\'yicha maslahatlar</string>
-    <string name="workspace_id">Ish maydoni identifikatori</string>
-    <string name="workspace_info">Singapur mintaqasidagi ish maydoni identifikatori va API kalitidan foydalaning. Vaqtinchalik kalitning amal qilish muddati ko\'pi bilan 30 daqiqadan so\'ng tugaydi.</string>
     <string name="speaker_gemini">Model</string>
-    <string name="voice_language_unavailable">Ushbu model tanlangan tilda ovoz namunalarini taklif qilmaydi.</string>
-    <string name="voice_key_required">Namunani eshitish uchun API kaliti va ish maydoni identifikatorini kiriting.</string>
+    <string name="duplex_shared">Gemini 4 Live sozlamalaridan foydalanish</string>
 </resources>

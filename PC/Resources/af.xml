@@ -165,7 +165,7 @@
     <string name="whats_new">Wat is nuut</string>
     <string name="whats_new_version">Wat is nuut in {0}</string>
     <string name="help_voice_examples">"Beëindig hierdie oproep."&#10;"Neem nou 'n foto."&#10;"Neem 'n foto wanneer my hele gesig in die raam is."&#10;"Neem 'n skermskoot."&#10;"Sê vir my wanneer die skerm lig."&#10;"Soek op die web waar ek so iets kan koop."</string>
-    <string name="release_notes">Jy kan nou die volgorde van modelle kies en 'n derde verskaffer byvoeg. Die toepassing probeer die volgende model wanneer 'n verbinding misluk. Gebruik die onderste oortjies om Tuis, Instellings en Hulp te bereik. Stemme word volgens taal gefiltreer wanneer beskikbaar.</string>
+    <string name="release_notes">Gemini Live Duplex 1. Gebruik Gemini 4 Live se instellings.</string>
     <string name="call_message">Boodskap aan die model</string>
     <string name="call_message_send">Stuur</string>
     <string name="call_message_error">Die boodskap kon nie gestuur word nie.</string>
@@ -189,8 +189,5 @@
     <string name="home_tab">Tuis</string>
     <string name="help_contact">Help en kontak</string>
     <string name="tips">Gebruik wenke</string>
-    <string name="workspace_id">Werkspasie-ID</string>
-    <string name="workspace_info">Gebruik 'n werkspasie-ID en 'n API-sleutel uit die Singapoer-streek. 'n Tydelike sleutel verval na hoogstens 30 minute.</string>
-    <string name="voice_language_unavailable">Hierdie model bied nie stemvoorbeelde in die geselekteerde taal nie.</string>
-    <string name="voice_key_required">Voer die API-sleutel en werkspasie-ID in om 'n voorbeeld te hoor.</string>
+    <string name="duplex_shared">Gebruik Gemini 4 Live se instellings</string>
 </resources>

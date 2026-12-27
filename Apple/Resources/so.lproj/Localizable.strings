@@ -184,7 +184,7 @@
 "openai_api_key" = "Furaha API";
 "settings.key_use" = "Isticmaal furahan";
 "call.options" = "Koontaroolada wada hadalka oo badan";
-"release_notes" = "Hadda waxaad dooran kartaa nidaamka moodooyinka oo waxaad ku dari kartaa bixiye saddexaad. Appku waxa uu tijaabiyaa qaabka xiga marka xidhiidhku xumaado. Isticmaal tabaha hoose si aad u gaadho Guriga, Settings iyo Help. Codadka waxaa lagu shaandheeyaa luqad marka la heli karo.";
+"release_notes" = "Gemini Live Duplex 1. Adeegso dejimaha Gemini 4 Live.";
 "welcome.description" = "La hadal moodeel oo maqal sharraxaadaha waxa kamaradu aragto. Iyadoo ku xiran qaabka, waxaad sidoo kale maqli kartaa isbeddellada muhiimka ah adigoon weydiin.";
 "call.toggle_microphone" = "Aamus makarafoonka / Daar makarafoonka mar kale";
 "call.toggle_camera" = "Daar kamarada / Dami kamarada";
@@ -225,7 +225,4 @@
 "home_tab" = "Guriga";
 "help_contact" = "Caawin iyo xiriir";
 "tips" = "Tilmaamaha isticmaalka";
-"workspace_id" = "Aqoonsiga goobta shaqada";
-"workspace_info" = "Isticmaal aqoonsiga goobta shaqada iyo furaha API ee gobolka Singapore. Furaha ku meel gaadhka ahi waxa uu dhacaa ugu badnaan 30 daqiiqo ka dib.";
-"voice_language_unavailable" = "Qaabkani kuma bixiyo muunadaha codka ee luqadda la doortay.";
-"voice_key_required" = "Geli furaha API iyo aqoonsiga goobta shaqada si aad muunad u maqasho.";
+"duplex_shared" = "Adeegso dejimaha Gemini 4 Live";

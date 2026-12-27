@@ -184,7 +184,7 @@
 "openai_api_key" = "API lykil";
 "settings.key_use" = "Brúka henda lykilin";
 "call.options" = "Fleiri samrøðustýringar";
-"release_notes" = "Tú kanst nú velja raðfylgjuna av modellum og leggja ein triðja veitara til. Appin roynir næsta modellið, tá samband miseydnast. Brúka niðaru fliparnar til at koma til Heim, Innstillingar og Hjálp. Røddir verða filtraðar eftir máli, tá tær eru tøkar.";
+"release_notes" = "Gemini Live Duplex 1. Brúka stillingarnar hjá Gemini 4 Live.";
 "welcome.description" = "Tosa við eina modell og hoyr lýsingar av tí, sum myndatólið sær. Alt eftir modellinum ber eisini til at hoyra um týðandi broytingar uttan at spyrja.";
 "call.toggle_microphone" = "Sløkk mikrofonina / Tendra mikrofonina aftur";
 "call.toggle_camera" = "Tendra myndatólið / Sløkk myndatólið";
@@ -225,7 +225,4 @@
 "home_tab" = "Heima";
 "help_contact" = "Hjálp og set teg í samband við";
 "tips" = "Nýtsluráð";
-"workspace_id" = "Arbeiðsøki ID";
-"workspace_info" = "Brúka eitt arbeiðsøkis-ID og ein API-lykil úr Singapore-økinum. Ein fyribils lykil gongur út eftir í mesta lagi 30 minuttum.";
-"voice_language_unavailable" = "Hetta modellið bjóðar ikki røddarsýni á valda málinum.";
-"voice_key_required" = "Skriva API-lykilin og arbeiðsøkis-ID fyri at hoyra eitt sýni.";
+"duplex_shared" = "Brúka stillingarnar hjá Gemini 4 Live";

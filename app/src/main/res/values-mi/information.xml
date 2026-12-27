@@ -11,7 +11,7 @@
     <string name="help_voice">Nga tono reo i te wa e waea ana</string>
     <string name="help_voice_examples">\"Whakamutua tenei waea.\"\n\"Tangohia he whakaahua inaianei.\"\n\"Tangohia he whakaahua ina ko toku mata katoa kei roto i te anga.\"\n“Hopukina he whakaahua o te mata.”\n\"Korero mai ki ahau ina whiti te mata.\"\n\"Rapuhia te paetukutuku mo te waahi ka taea e au te hoko i tetahi mea penei.\"</string>
     <string name="help_voice_light">“Kia te rama rama.”\n\"Whakawetohia te rama rama.\"</string>
-    <string name="release_notes">Ka taea e koe te whiriwhiri i te raupapa tauira me te taapiri i tetahi kaiwhakarato tuatoru. Ka whakamatau te taupānga i te tauira e whai ake nei ina rahua te hononga. Whakamahia nga ripa o raro kia tae atu ki te Kainga, Tautuhinga me te Awhina. Ka tātarihia nga reo i te wa e waatea ana.</string>
+    <string name="release_notes">Gemini Live Duplex 1. Whakamahia ngā tautuhinga o Gemini 4 Live.</string>
     <string name="call_message_open">Tuhia he karere</string>
     <string name="call_message">Karere ki te tauira</string>
     <string name="call_message_send">Tukua</string>

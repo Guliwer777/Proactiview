@@ -184,7 +184,7 @@
 "openai_api_key" = "API-sleutel";
 "settings.key_use" = "Deze sleutel gebruiken";
 "call.options" = "Meer gespreksbediening";
-"release_notes" = "U kunt nu de volgorde van de modellen kiezen en een derde aanbieder toevoegen. De app probeert het volgende model wanneer een verbinding mislukt. Gebruik de onderste tabbladen om naar Home, Instellingen en Help te gaan. Stemmen worden, indien beschikbaar, gefilterd op taal.";
+"release_notes" = "Gemini Live Duplex 1. Instellingen van Gemini 4 Live gebruiken.";
 "welcome.description" = "Praat met een model en hoor beschrijvingen van wat de camera ziet. Afhankelijk van het model kunt u ook zonder vragen over belangrijke wijzigingen horen.";
 "call.toggle_microphone" = "Microfoon dempen / Microfoon weer inschakelen";
 "call.toggle_camera" = "Zet de camera aan / Schakel de camera uit";
@@ -225,7 +225,4 @@
 "home_tab" = "Thuis";
 "help_contact" = "Hulp en contact";
 "tips" = "Gebruikstips";
-"workspace_id" = "Werkruimte-ID";
-"workspace_info" = "Gebruik een werkruimte-ID en een API-sleutel uit de regio Singapore. Een tijdelijke sleutel vervalt na maximaal 30 minuten.";
-"voice_language_unavailable" = "Dit model biedt geen stemvoorbeelden in de geselecteerde taal.";
-"voice_key_required" = "Voer de API-sleutel en werkruimte-ID in om een ​​voorbeeld te horen.";
+"duplex_shared" = "Instellingen van Gemini 4 Live gebruiken";

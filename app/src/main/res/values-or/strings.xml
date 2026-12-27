@@ -189,9 +189,6 @@
     <string name="home_tab">ଘର</string>
     <string name="help_contact">ସାହାଯ୍ୟ ଏବଂ ଯୋଗାଯୋଗ କରନ୍ତୁ |</string>
     <string name="tips">ବ୍ୟବହାର ଟିପ୍ସ |</string>
-    <string name="workspace_id">କାର୍ଯ୍ୟକ୍ଷେତ୍ର ID</string>
-    <string name="workspace_info">ସିଙ୍ଗାପୁର ଅଞ୍ଚଳରୁ ଏକ କାର୍ଯ୍ୟକ୍ଷେତ୍ର ID ଏବଂ ଏକ API କି ବ୍ୟବହାର କରନ୍ତୁ | ପ୍ରାୟ 30 ମିନିଟ୍ ପରେ ଏକ ଅସ୍ଥାୟୀ ଚାବି ମିଆଦ ପୂର୍ଣ୍ଣ ହୁଏ |</string>
     <string name="speaker_gemini">ମଡେଲ୍ |</string>
-    <string name="voice_language_unavailable">ଏହି ମଡେଲ୍ ମନୋନୀତ ଭାଷାରେ ଭଏସ୍ ନମୁନା ପ୍ରଦାନ କରେ ନାହିଁ |</string>
-    <string name="voice_key_required">ଏକ ନମୁନା ଶୁଣିବାକୁ API କି ଏବଂ କାର୍ଯ୍ୟକ୍ଷେତ୍ର ID ପ୍ରବେଶ କରନ୍ତୁ |</string>
+    <string name="duplex_shared">Gemini 4 Liveର ସେଟିଂ ବ୍ୟବହାର କରନ୍ତୁ</string>
 </resources>

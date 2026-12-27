@@ -165,7 +165,7 @@
     <string name="whats_new">Imataq musuq</string>
     <string name="whats_new_version">Imataq musuq kachkan {0} nisqapi</string>
     <string name="help_voice_examples">“Kay waqyakuyta tukuchiy”.&#10;“Kunanqa fotota horqoy”, nispa.&#10;“Lliw uyay marcopi kachkaptin fotota hurquy”.&#10;“Pantallapa fotonta hurquy.”&#10;“Pantalla k’anchariqtin willaway”, nispa.&#10;“Web nisqapi maskhay maymantachus kay hinata rantiyman chayta”.</string>
-    <string name="release_notes">Kunanqa modelokunap ordenninta akllayta atikunki chaymanta kimsa kaq quq yapayta atikunki. App qatiq modelota pruebakun mayk'aq huk tinkiynin mana allinchu. Uraypi kaq tablakunata llamk’achiy Wasiman, Ajustesman chaymanta Yanapakuyman chayanaykipaq. Kunkakunaqa simiwan filtrasqa kanku, kaptin.</string>
+    <string name="release_notes">Gemini Live Duplex 1. Gemini 4 Live nisqapa churanankunata llamk’achiy.</string>
     <string name="call_message">Modeloman willakuy</string>
     <string name="call_message_send">Apachiy</string>
     <string name="call_message_error">Chay willakuytaqa manam apachiyta atirqakuchu.</string>
@@ -189,8 +189,5 @@
     <string name="home_tab">Wasi</string>
     <string name="help_contact">Yanapakuy hinaspa rimanakuy</string>
     <string name="tips">Uso nisqamanta yuyaychaykuna</string>
-    <string name="workspace_id">Llamkana pampa ID</string>
-    <string name="workspace_info">Huk llamkana kiti ID chaymanta huk API llave Singapur suyumanta llamk'achiy. Huk temporal llaveqa aswan 30 minutomanta tukukun.</string>
-    <string name="voice_language_unavailable">Kay modeloqa manam akllasqa simipi kunka muestrakunata qunchu.</string>
-    <string name="voice_key_required">API llaveta chaymanta llamkana kiti ID kaqman yaykuy huk muestra uyarinaykipaq.</string>
+    <string name="duplex_shared">Gemini 4 Live nisqapa churanankunata llamk’achiy</string>
 </resources>

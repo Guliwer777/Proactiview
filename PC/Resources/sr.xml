@@ -165,7 +165,7 @@
     <string name="whats_new">Шта је ново</string>
     <string name="whats_new_version">Шта је ново у {0}</string>
     <string name="help_voice_examples">„Заврши позив.“&#10;„Сликај сада.“&#10;„Сликај кад ми цело лице буде у кадру.“&#10;„Направи снимак екрана.“&#10;„Јави ми кад се екран упали.“&#10;„Потражи на интернету где могу да купим нешто слично.“</string>
-    <string name="release_notes">Сада можете одабрати редослед модела и додати трећег провајдера. Апликација покушава следећи модел када веза не успе. Користите доње картице да бисте дошли до куће, подешавања и помоћи. Гласови се филтрирају према језику када су доступни.</string>
+    <string name="release_notes">Gemini Live Duplex 1. Користи подешавања за Gemini 4 Live.</string>
     <string name="call_message">Порука моделу</string>
     <string name="call_message_send">Пошаљи</string>
     <string name="call_message_error">Порука није могла бити послата.</string>
@@ -189,8 +189,5 @@
     <string name="home_tab">Хоме</string>
     <string name="help_contact">Помоћ и контакт</string>
     <string name="tips">Савети за употребу</string>
-    <string name="workspace_id">ИД радног простора</string>
-    <string name="workspace_info">Користите ИД радног простора и АПИ кључ из региона Сингапура. Привремени кључ истиче након највише 30 минута.</string>
-    <string name="voice_language_unavailable">Овај модел не нуди гласовне узорке на изабраном језику.</string>
-    <string name="voice_key_required">Унесите АПИ кључ и ИД радног простора да бисте чули узорак.</string>
+    <string name="duplex_shared">Користи подешавања за Gemini 4 Live</string>
 </resources>

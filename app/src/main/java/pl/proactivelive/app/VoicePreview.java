@@ -34,7 +34,6 @@ final class VoicePreview {
     private MediaPlayer player;
     private Call download;
     private OpenAiVoiceSample openAiSample;
-    private QwenLive qwenSample;
     private IntConsumer onFinished;
 
     VoicePreview(VoiceCache cache, Executor worker) {
@@ -42,7 +41,7 @@ final class VoicePreview {
         this.worker = worker;
     }
 
-    void play(String voice, String key, String sampleText, boolean useDemo, boolean openAi, String qwenWorkspace, IntConsumer finished) {
+    void play(String voice, String key, String sampleText, boolean useDemo, boolean openAi, IntConsumer finished) {
         stop();
         MediaPlayer next = new MediaPlayer();
         player = next;
@@ -58,8 +57,8 @@ final class VoicePreview {
             if (player == failed) finish(R.string.voice_preview_error);
             return true;
         });
-        String demo = qwenWorkspace == null && useDemo && !openAi ? demoUrl(voice) : null;
-        String model = qwenWorkspace != null ? "qwen3.8" : openAi ? OpenAiLive.MODEL : "gemini-3.8-flash-lite-tts";
+        String demo = useDemo && !openAi ? demoUrl(voice) : null;
+        String model = openAi ? OpenAiLive.MODEL : "gemini-3.8-flash-lite-tts";
         String identity = demo != null ? "sample:demo:" + demo : "sample:" + model + ":" + voice + "\n" + sampleText;
         main.postDelayed(timeout, 25_000);
         worker.execute(() -> {
@@ -68,15 +67,7 @@ final class VoicePreview {
                 if (player != next) return;
                 if (cached != null) prepareSample(next, cached, null);
                 else if (demo == null && key.isEmpty()) finish(R.string.key_missing);
-                else if (qwenWorkspace != null) {
-                    qwenSample = QwenLive.sample(voice, qwenWorkspace, sampleText, audio -> {
-                        if (player != next) return;
-                        qwenSample = null;
-                        if (audio == null) finish(R.string.voice_preview_error);
-                        else prepareSample(next, audio, identity);
-                    });
-                    qwenSample.start(key);
-                } else if (openAi) openAiSample = new OpenAiVoiceSample(main, key, voice, sampleText, audio -> {
+                else if (openAi) openAiSample = new OpenAiVoiceSample(main, key, voice, sampleText, audio -> {
                     if (player != next) return;
                     openAiSample = null;
                     if (audio == null) finish(R.string.voice_preview_error);
@@ -168,10 +159,6 @@ final class VoicePreview {
 
     private void finish(int notice) {
         main.removeCallbacks(timeout);
-        if (qwenSample != null) {
-            qwenSample.close();
-            qwenSample = null;
-        }
         if (openAiSample != null) {
             openAiSample.cancel();
             openAiSample = null;

@@ -11,7 +11,7 @@
     <string name="help_voice">Orduithe gutha le linn glao</string>
     <string name="help_voice_examples">“Cuir deireadh leis an nglao seo.”\n“Glac grianghraf anois.”\n\"Glac grianghraf nuair atá m\'aghaidh iomlán sa fhráma.\"\n“Tóg seat scáileáin.”\n\"Inis dom nuair a lasann an scáileán.\"\n“Cuardaigh an gréasán áit ar féidir liom rud éigin mar seo a cheannach.”</string>
     <string name="help_voice_light">“Cuir an flashlight ar siúl.”\n“Múch an flashlight.”</string>
-    <string name="release_notes">Is féidir leat ord na samhlacha a roghnú anois agus tríú soláthraí a chur leis. Déanann an app iarracht an chéad mhúnla eile nuair a theipeann ar nasc. Úsáid na cluaisíní íochtair chun Baile, Socruithe agus Cabhair a bhaint amach. Déantar guthanna a scagadh de réir teanga nuair atá siad ar fáil.</string>
+    <string name="release_notes">Gemini Live Duplex 1. Úsáid socruithe Gemini 4 Live.</string>
     <string name="call_message_open">Scríobh teachtaireacht</string>
     <string name="call_message">Teachtaireacht chuig an tsamhail</string>
     <string name="call_message_send">Seol</string>

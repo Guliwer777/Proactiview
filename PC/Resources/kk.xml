@@ -165,7 +165,7 @@
     <string name="whats_new">Не жаңалық</string>
     <string name="whats_new_version">{0}-де қандай жаңалықтар бар</string>
     <string name="help_voice_examples">«Бұл қоңырауды аяқтаңыз.»&#10;«Қазір суретке түсіріңіз.»&#10;«Бүкіл бетім кадрда болған кезде суретке түсіріңіз».&#10;«Скриншот түсіріңіз».&#10;«Экран жанған кезде айтыңыз.»&#10;«Осындай нәрсені қайдан сатып алуға болатынын интернеттен іздеңіз».</string>
-    <string name="release_notes">Енді үлгілердің ретін таңдап, үшінші провайдерді қосуға болады. Қосылым сәтсіз болғанда қолданба келесі үлгіні қолданады. Негізгі бетке, Параметрлерге және Анықтамаға жету үшін төменгі қойындыларды пайдаланыңыз. Қол жетімді болған кезде дауыстар тіл бойынша сүзіледі.</string>
+    <string name="release_notes">Gemini Live Duplex 1. Gemini 4 Live параметрлерін пайдалану.</string>
     <string name="call_message">Үлгіге хабарлама</string>
     <string name="call_message_send">Жіберу</string>
     <string name="call_message_error">Хабарды жіберу мүмкін болмады.</string>
@@ -189,8 +189,5 @@
     <string name="home_tab">Үй</string>
     <string name="help_contact">Көмек және байланыс</string>
     <string name="tips">Қолдану бойынша кеңестер</string>
-    <string name="workspace_id">Жұмыс кеңістігі идентификаторы</string>
-    <string name="workspace_info">Сингапур аймағындағы жұмыс кеңістігі идентификаторын және API кілтін пайдаланыңыз. Уақытша кілттің мерзімі 30 минуттан кейін бітеді.</string>
-    <string name="voice_language_unavailable">Бұл модель таңдалған тілдегі дауыс үлгілерін ұсынбайды.</string>
-    <string name="voice_key_required">Үлгіні тыңдау үшін API кілтін және жұмыс кеңістігінің идентификаторын енгізіңіз.</string>
+    <string name="duplex_shared">Gemini 4 Live параметрлерін пайдалану</string>
 </resources>

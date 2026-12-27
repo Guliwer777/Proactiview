@@ -184,7 +184,7 @@
 "openai_api_key" = "Furtuu API";
 "settings.key_use" = "Furtuu kana fayyadami";
 "call.options" = "To’annoo haasawa dabalataa";
-"release_notes" = "Amma tartiiba moodeelotaa filachuu fi dhiyeessaa sadaffaa dabaluu dandeessa. Appichi yeroo walitti hidhamiinsi tokko kufe moodeela itti aanu yaala. Mana, Sajoo fi Gargaarsa bira ga'uuf caancaloota jalaa fayyadami. Sagaleen yeroo argamu afaaniin calalama.";
+"release_notes" = "Gemini Live Duplex 1. Qindaa’ina Gemini 4 Live fayyadami.";
 "welcome.description" = "Moodeela tokko waliin haasa'ii ibsa waan kaameraan arge dhaga'i. Moodeela irratti hundaa’uun jijjiirama barbaachisaa ta’es osoo hin gaafatin dhaga’uu dandeessu.";
 "call.toggle_microphone" = "Sagalee maaykiroofoonii cufi / Sagalee maaykiroofoonii deebisii bani";
 "call.toggle_camera" = "Kaameeraa ibsi / Kaameeraa cufaa";
@@ -225,7 +225,4 @@
 "home_tab" = "Mana";
 "help_contact" = "Gargaarsa fi quunnamtii";
 "tips" = "Gorsa itti fayyadama";
-"workspace_id" = "ID iddoo hojii";
-"workspace_info" = "ID iddoo hojii fi furtuu API naannoo Singaapoor irraa fayyadami. Furtuu yeroof ta'u yoo baay'ate daqiiqaa 30 booda ni dhumata.";
-"voice_language_unavailable" = "Moodeelli kun afaan filameen saamuda sagalee hin dhiyeessu.";
-"voice_key_required" = "Saamuda dhaga'uuf furtuu API fi ID iddoo hojii galchi.";
+"duplex_shared" = "Qindaa’ina Gemini 4 Live fayyadami";

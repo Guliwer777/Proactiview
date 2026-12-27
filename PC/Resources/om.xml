@@ -165,7 +165,7 @@
     <string name="whats_new">Maaltu haaraa</string>
     <string name="whats_new_version">{0} keessatti maaltu haaraa ta’e</string>
     <string name="help_voice_examples">“Waamicha kana xumuraa.”&#10;“Amma suuraa kaasi.”&#10;“Fuulli koo guutuun suuraa keessatti yoo mul’ate, suuraa kaasi.”&#10;“Suuraa iskiriinii fudhadhu.”&#10;“Yommuu iskiriiniin ibsu natti himi.”&#10;“Eessaa akkan waan akkanaa bitachuu danda’u weebsaayitii irratti barbaadaa.”</string>
-    <string name="release_notes">Amma tartiiba moodeelotaa filachuu fi dhiyeessaa sadaffaa dabaluu dandeessa. Appichi yeroo walitti hidhamiinsi tokko kufe moodeela itti aanu yaala. Mana, Sajoo fi Gargaarsa bira ga'uuf caancaloota jalaa fayyadami. Sagaleen yeroo argamu afaaniin calalama.</string>
+    <string name="release_notes">Gemini Live Duplex 1. Qindaa’ina Gemini 4 Live fayyadami.</string>
     <string name="call_message">Ergaa moodeelaaf</string>
     <string name="call_message_send">Erguu</string>
     <string name="call_message_error">Ergaan ergamuu hin dandeenye.</string>
@@ -189,8 +189,5 @@
     <string name="home_tab">Mana</string>
     <string name="help_contact">Gargaarsa fi quunnamtii</string>
     <string name="tips">Gorsa itti fayyadama</string>
-    <string name="workspace_id">ID iddoo hojii</string>
-    <string name="workspace_info">ID iddoo hojii fi furtuu API naannoo Singaapoor irraa fayyadami. Furtuu yeroof ta'u yoo baay'ate daqiiqaa 30 booda ni dhumata.</string>
-    <string name="voice_language_unavailable">Moodeelli kun afaan filameen saamuda sagalee hin dhiyeessu.</string>
-    <string name="voice_key_required">Saamuda dhaga'uuf furtuu API fi ID iddoo hojii galchi.</string>
+    <string name="duplex_shared">Qindaa’ina Gemini 4 Live fayyadami</string>
 </resources>

@@ -189,9 +189,6 @@
     <string name="home_tab">Balay</string>
     <string name="help_contact">Tabang ug kontak</string>
     <string name="tips">Mga tip sa paggamit</string>
-    <string name="workspace_id">Workspace ID</string>
-    <string name="workspace_info">Gamit ug workspace ID ug API key gikan sa rehiyon sa Singapore. Ang usa ka temporaryo nga yawe mo-expire pagkahuman sa labing taas nga 30 minuto.</string>
     <string name="speaker_gemini">Modelo</string>
-    <string name="voice_language_unavailable">Kini nga modelo wala magtanyag ug mga sample sa tingog sa pinili nga pinulongan.</string>
-    <string name="voice_key_required">Isulod ang API key ug workspace ID para makadungog ug sample.</string>
+    <string name="duplex_shared">Gamita ang mga setting sa Gemini 4 Live</string>
 </resources>

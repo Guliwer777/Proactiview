@@ -11,7 +11,7 @@
     <string name="help_voice">د زنګ وهلو پرمهال غږیز حکمونه</string>
     <string name="help_voice_examples">\"دا کال پای ته ورسوئ.\"\n\"اوس یو عکس واخلئ.\"\n\"کله چې زما ټول مخ په چوکاټ کې وي عکس واخلئ.\"\n\"یو سکرین شاټ واخلئ.\"\n\"ما ته ووایاست کله چې سکرین روښانه شي.\"\n\"د ویب پاڼې لټون وکړئ چیرې چې زه کولی شم داسې یو څه واخلم.\"</string>
     <string name="help_voice_light">\"فلش لائټ چالان کړئ.\"\n\"فلش لائټ بند کړئ.\"</string>
-    <string name="release_notes">تاسو اوس کولی شئ د ماډلونو ترتیب غوره کړئ او دریم چمتو کونکی اضافه کړئ. ایپ راتلونکی ماډل هڅه کوي کله چې اړیکه ناکامه شي. کور، ترتیباتو او مرستې ته د رسیدو لپاره لاندې ټبونه وکاروئ. غږونه د ژبې له مخې فلټر کیږي کله چې شتون ولري.</string>
+    <string name="release_notes">Gemini Live Duplex 1. د Gemini 4 Live امستنې وکاروئ.</string>
     <string name="call_message_open">یو پیغام ولیکئ</string>
     <string name="call_message">ماډل ته پیغام</string>
     <string name="call_message_send">لیږل</string>

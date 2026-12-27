@@ -184,7 +184,7 @@
 "openai_api_key" = "Chave API";
 "settings.key_use" = "Utilizar esta chave";
 "call.options" = "Mais controlos de conversa";
-"release_notes" = "Agora pode escolher a ordem dos modelos e adicionar um terceiro fornecedor. A aplicação tenta o próximo modelo quando uma ligação falha. Utilize os separadores inferiores para aceder à Página inicial, Configurações e Ajuda. As vozes são filtradas por idioma, quando disponíveis.";
+"release_notes" = "Gemini Live Duplex 1. Usar as definições do Gemini 4 Live.";
 "welcome.description" = "Fale com um modelo e ouça descrições do que a câmara vê. Dependendo do modelo, também pode ouvir falar de alterações importantes sem perguntar.";
 "call.toggle_microphone" = "Microfone mudo / Ativar microfone";
 "call.toggle_camera" = "Ligue a câmara / Desligue a câmara";
@@ -225,7 +225,4 @@
 "home_tab" = "Casa";
 "help_contact" = "Ajuda e contacto";
 "tips" = "Dicas de utilização";
-"workspace_id" = "ID do espaço de trabalho";
-"workspace_info" = "Utilize um ID do espaço de trabalho e uma chave API da região de Singapura. Uma chave temporária expira após um máximo de 30 minutos.";
-"voice_language_unavailable" = "Este modelo não oferece amostras de voz no idioma selecionado.";
-"voice_key_required" = "Introduza a chave API e o ID do espaço de trabalho para ouvir um exemplo.";
+"duplex_shared" = "Usar as definições do Gemini 4 Live";

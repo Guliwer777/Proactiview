@@ -1,7 +1,5 @@
-## Proactiview 5.2
+## Proactiview 5.3
 
-- Choose the order of your models in Settings. If the first connection fails, Proactiview tries each remaining configured model in order. You can also switch models during a call.
-- Connect to Alibaba Cloud Qwen Omni with a Singapore workspace ID and a temporary API key.
-- Use the bottom tabs to reach Home, Settings, and Help and contact. Find usage tips and release notes in Help.
-- The GPT-Live voice picker shows voices for the selected language when available and the full list otherwise.
-- On Windows, use Shift+Up and Shift+Down to reorder models. On Android, iPhone, iPad and Mac, select a model to move it up or down.
+- Try Gemini Live Duplex 1, an experimental model that can listen and watch while speaking. It replaces Alibaba Qwen Omni.
+- Duplex uses your Gemini 4 Live settings by default. Clear “Use Gemini 4 Live settings” to set a separate API key, voice, system instruction and Google Search preference.
+- Duplex requires a paid Gemini API key. Use voice during a Duplex call. Google optimizes the model for English.

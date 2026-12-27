@@ -189,9 +189,6 @@
     <string name="home_tab">Hjem</string>
     <string name="help_contact">Hjelp og kontakt</string>
     <string name="tips">Brukstips</string>
-    <string name="workspace_id">Arbeidsområde-ID</string>
-    <string name="workspace_info">Bruk en arbeidsområde-ID og en API-nøkkel fra Singapore-regionen. En midlertidig nøkkel utløper etter maksimalt 30 minutter.</string>
     <string name="speaker_gemini">Modell</string>
-    <string name="voice_language_unavailable">Denne modellen tilbyr ikke stemmeprøver på det valgte språket.</string>
-    <string name="voice_key_required">Skriv inn API-nøkkelen og arbeidsområde-IDen for å høre et eksempel.</string>
+    <string name="duplex_shared">Bruk innstillingene for Gemini 4 Live</string>
 </resources>

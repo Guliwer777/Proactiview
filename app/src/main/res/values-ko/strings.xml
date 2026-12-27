@@ -189,9 +189,6 @@
     <string name="home_tab">집</string>
     <string name="help_contact">도움말 및 연락처</string>
     <string name="tips">사용 팁</string>
-    <string name="workspace_id">작업공간 ID</string>
-    <string name="workspace_info">싱가포르 리전의 워크스페이스 ID와 API 키를 사용하세요. 임시 키는 최대 30분 후에 만료됩니다.</string>
     <string name="speaker_gemini">모델</string>
-    <string name="voice_language_unavailable">이 모델은 선택한 언어의 음성 샘플을 제공하지 않습니다.</string>
-    <string name="voice_key_required">샘플을 들어보려면 API 키와 워크스페이스 ID를 입력하세요.</string>
+    <string name="duplex_shared">Gemini 4 Live 설정 사용</string>
 </resources>

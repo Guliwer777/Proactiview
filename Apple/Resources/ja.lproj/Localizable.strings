@@ -203,7 +203,7 @@
 "openai_api_key" = "APIキー";
 "settings.key_use" = "このキーを使用";
 "call.options" = "その他の会話操作";
-"release_notes" = "モデルの順序を選択し、3 番目のプロバイダーを追加できるようになりました。接続が失敗すると、アプリは次のモデルを試行します。下部のタブを使用して、ホーム、設定、ヘルプにアクセスします。音声が利用可能な場合は、言語ごとにフィルタリングされます。";
+"release_notes" = "Gemini Live Duplex 1. Gemini 4 Live の設定を使用する.";
 "welcome.description" = "モデルに話しかけて、カメラが捉えているものの説明を聞きます。モデルによっては、重要な変更点について尋ねることなく聞くこともできます。";
 "call.toggle_microphone" = "マイクをミュート / マイクのミュートを解除";
 "call.toggle_camera" = "カメラをオンにする / カメラをオフにする";
@@ -244,7 +244,4 @@
 "home_tab" = "家";
 "help_contact" = "ヘルプと連絡先";
 "tips" = "使い方のヒント";
-"workspace_id" = "ワークスペースID";
-"workspace_info" = "シンガポール リージョンのワークスペース ID と API キーを使用します。一時キーは最大 30 分後に期限切れになります。";
-"voice_language_unavailable" = "このモデルでは、選択した言語の音声サンプルは提供されません。";
-"voice_key_required" = "API キーとワークスペース ID を入力してサンプルを聞いてください。";
+"duplex_shared" = "Gemini 4 Live の設定を使用する";

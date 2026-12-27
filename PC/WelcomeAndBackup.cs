@@ -25,34 +25,26 @@ internal sealed partial class MainWindow
         var originalOpenAiKey = settings.KeyFor(true);
         var gemini = AddProviderKey(content, false, settings.ApiKey);
         var openAi = AddProviderKey(content, true, originalOpenAiKey);
-        var qwen = AddQwenKey(content, out var workspace);
         var save = Button("save", () =>
         {
             var selected = (string)provider.SelectedValue;
             var geminiKey = NormalizeKey(gemini.Text);
             var openAiKey = NormalizeKey(openAi.Text);
-            var qwenKey = NormalizeKey(qwen.Text);
-            foreach (var (id, editor, key) in new[] { ("gemini", gemini, geminiKey), ("openai", openAi, openAiKey), ("qwen", qwen, qwenKey) })
+            foreach (var (id, editor, key) in new[] { ("gemini", gemini, geminiKey), ("openai", openAi, openAiKey) })
             {
-                if (IsKeyFormat(key) && (selected != id || key.Length != 0)) continue;
+                if (IsKeyFormat(key) && ((selected == "duplex" ? "gemini" : selected) != id || key.Length != 0)) continue;
                 SetStatus(strings[key.Length == 0 ? "key_missing" : "key_invalid"]);
                 editor.Focus();
-                return;
-            }
-            if (qwenKey.Length != 0 && !QwenLive.ValidWorkspace(workspace.Text.Trim()))
-            {
-                SetStatus(strings["workspace_info"]);
-                workspace.Focus();
                 return;
             }
             var draft = settings with
             {
                 ApiKey = geminiKey,
-                WindowsLiveProvider = selected, QwenWorkspace = workspace.Text.Trim(),
+                WindowsLiveProvider = selected,
                 ModelOrder = settings.Order.Prepend(selected).Distinct().ToArray(),
                 WelcomeCompleted = true
             };
-            if (!SaveCredentials(draft, openAiKey, originalOpenAiKey, qwenKey)) return;
+            if (!SaveCredentials(draft, openAiKey, originalOpenAiKey, OpenAiCredential.Read(settings.ProtectedDuplexKey))) return;
             ShowHome();
             if (startAfterSave) StartConversation();
         });

@@ -194,8 +194,6 @@ private struct WelcomeView: View {
     @EnvironmentObject private var model: AppModel
     @State private var gemini = ""
     @State private var openAi = ""
-    @State private var qwen = ""
-    @State private var workspace = ""
     @State private var provider = "gemini"
     @State private var importing = false
 
@@ -206,13 +204,10 @@ private struct WelcomeView: View {
                 Picker(L("live_model"), selection: $provider) {
                     Text("Gemini 4 Live").tag("gemini")
                     Text(OpenAiLiveTransport.name).tag("openai")
-                    Text(QwenProtocol.name).tag("qwen")
+                    Text(DuplexProtocol.name).tag("duplex")
                 }
                 ProviderKeyField(title: L("settings.api_key") + " (Gemini)", key: $gemini, openAi: false)
                 ProviderKeyField(title: L("openai_api_key") + " (OpenAI)", key: $openAi, openAi: true)
-                Text(L("workspace_info")).font(.footnote)
-                TextField(L("workspace_id"), text: $workspace)
-                ProviderKeyField(title: L("settings.api_key") + " (Alibaba)", key: $qwen, openAi: false, qwen: true)
                 Button(L("settings.key_use")) { save() }
                 Button(L("settings.import")) { importing = true }
             }
@@ -232,13 +227,8 @@ private struct WelcomeView: View {
     private func save() {
         let google = normalKey(gemini)
         let gpt = normalKey(openAi)
-        let alibaba = normalKey(qwen)
-        guard validKey(google), validKey(gpt), validKey(alibaba) else { model.presentedError = L("settings.key_invalid"); return }
-        guard alibaba.isEmpty || QwenProtocol.validWorkspace(workspace) else {
-            model.presentedError = L("workspace_info")
-            return
-        }
-        guard !(provider == "qwen" ? alibaba : provider == "openai" ? gpt : google).isEmpty else {
+        guard validKey(google), validKey(gpt) else { model.presentedError = L("settings.key_invalid"); return }
+        guard !(provider == "openai" ? gpt : google).isEmpty else {
             model.presentedError = L("settings.key_empty")
             return
         }
@@ -246,8 +236,6 @@ private struct WelcomeView: View {
             if !google.isEmpty { try model.keyStore.save(google) }
             if !gpt.isEmpty { try model.openAiKeyStore.save(gpt) }
             var settings = model.settings
-            if !alibaba.isEmpty { try model.qwenKeyStore.save(alibaba) }
-            settings.qwenWorkspace = workspace
             settings.modelOrder = AppSettings.normalizedOrder([provider] + settings.modelOrder)
             settings.liveProvider = provider
             settings.welcomeCompleted = true
@@ -263,7 +251,7 @@ private struct ProviderKeyField: View {
     let title: String
     @Binding var key: String
     let openAi: Bool
-    var qwen = false
+    var duplex = false
     var didPaste: (() -> Void)? = nil
     var removeKey: (() -> Void)? = nil
     @FocusState private var keyFocused: Bool
@@ -279,7 +267,7 @@ private struct ProviderKeyField: View {
             .textInputAutocapitalization(.never)
             .autocorrectionDisabled()
 #endif
-        ProviderKeyActions(key: $key, openAi: openAi, qwen: qwen, didPaste: didPaste, removeKey: removeKey)
+        ProviderKeyActions(key: $key, openAi: openAi, duplex: duplex, didPaste: didPaste, removeKey: removeKey)
     }
 }
 
@@ -287,11 +275,11 @@ private struct ProviderKeyActions: View {
     @EnvironmentObject private var model: AppModel
     @Binding var key: String
     let openAi: Bool
-    let qwen: Bool
+    let duplex: Bool
     let didPaste: (() -> Void)?
     let removeKey: (() -> Void)?
 
-    private var provider: String { qwen ? "Alibaba" : openAi ? "OpenAI" : "Gemini" }
+    private var provider: String { duplex ? "Gemini Live Duplex 1" : openAi ? "OpenAI" : "Gemini" }
 
     var body: some View {
         if normalKey(key).isEmpty {
@@ -309,16 +297,14 @@ private struct ProviderKeyActions: View {
                 key = value
                 didPaste?()
             }
-            Link("\(L("settings.get_key")) · \(provider)", destination: URL(string: qwen
-                 ? "https://www.alibabacloud.com/help/en/model-studio/generate-temporary-api-key" : openAi
+            Link("\(L("settings.get_key")) · \(provider)", destination: URL(string: openAi
                  ? "https://platform.openai.com/api-keys" : "https://aistudio.google.com/apikey")!)
         } else {
             Button("\(L("settings.delete_key")) · \(provider)", role: .destructive) {
                 if let removeKey { removeKey() }
                 else { key = "" }
             }
-            Link(L("settings.billing") + " · " + provider, destination: URL(string: qwen
-                ? "https://billing-cost.alibabacloud.com/" : openAi
+            Link(L("settings.billing") + " · " + provider, destination: URL(string: openAi
                     ? "https://platform.openai.com/settings/organization/billing/overview"
                     : "https://aistudio.google.com/billing")!)
         }
@@ -384,7 +370,7 @@ private struct WhatsNewView: View {
 }
 
 private var installedAppVersion: String {
-    Bundle.main.object(forInfoDictionaryKey: "CFBundleShortVersionString") as? String ?? "5.2.1"
+    Bundle.main.object(forInfoDictionaryKey: "CFBundleShortVersionString") as? String ?? "5.3"
 }
 
 private struct HomeNavigationLabel: View {
@@ -615,13 +601,13 @@ private struct CallView: View {
             }
 #endif
         case .message:
-            Button(L("call.message_open")) { showsMessageComposer = true }
+            Button(L("call.message_open")) { showsMessageComposer = true }.disabled(model.usesDuplex)
         case .preparedMessage:
             Button(L("call.prepared_message_send")) {
                 let message = model.settings.callControlPreparedMessage.trimmingCharacters(in: .whitespacesAndNewlines)
                 guard !message.isEmpty else { return }
                 Task { _ = await model.sendTextMessage(message) }
-            }
+            }.disabled(model.usesDuplex)
         case .model:
             if model.canSwitchModel {
             Button(L("switch_model")) { Task { await model.switchModel() } }
@@ -754,7 +740,7 @@ private struct CallView: View {
             } label: {
                 Label(L("call.message_open"), systemImage: "keyboard")
                     .frame(maxWidth: .infinity, minHeight: 44)
-            }
+            }.disabled(model.usesDuplex)
         case .preparedMessage:
             Button {
                 let message = model.settings.callControlPreparedMessage.trimmingCharacters(in: .whitespacesAndNewlines)
@@ -764,7 +750,7 @@ private struct CallView: View {
                 Label(L("call.prepared_message_send"), systemImage: "text.bubble")
                     .frame(maxWidth: .infinity, minHeight: 44)
             }
-            .disabled(model.settings.callControlPreparedMessage.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty)
+            .disabled(model.usesDuplex || model.settings.callControlPreparedMessage.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty)
         case .model:
             if model.canSwitchModel {
                 Button {
@@ -1239,9 +1225,9 @@ private struct SettingsView: View {
                 == AppSettings.defaultSystemInstruction(for: oldLanguage) {
                 draft.openAiSystemInstruction = AppSettings.defaultSystemInstruction(for: newLanguage)
             }
-            if draft.qwenSystemInstruction.trimmingCharacters(in: .whitespacesAndNewlines)
+            if draft.duplexSystemInstruction.trimmingCharacters(in: .whitespacesAndNewlines)
                 == AppSettings.defaultSystemInstruction(for: oldLanguage) {
-                draft.qwenSystemInstruction = AppSettings.defaultSystemInstruction(for: newLanguage)
+                draft.duplexSystemInstruction = AppSettings.defaultSystemInstruction(for: newLanguage)
             }
             draft.voiceName = ""
         }
@@ -1483,13 +1469,13 @@ private struct ModelSettingsView: View {
     @Binding var draft: AppSettings
     @State private var geminiKey = ""
     @State private var openAiKey = ""
-    @State private var qwenKey = ""
-    @State private var deletingQwen = false
+    @State private var duplexKey = ""
+    @State private var deletingDuplex = false
     @State private var deletingOpenAi: Bool?
     @State private var didLoadKeys = false
     @State private var showsGeminiVoicePicker = false
     @State private var showsOpenAiVoicePicker = false
-    @State private var showsQwenVoicePicker = false
+    @State private var showsDuplexVoicePicker = false
     @State private var selectedSettingsProvider = "gemini"
 
     var body: some View {
@@ -1499,16 +1485,16 @@ private struct ModelSettingsView: View {
             Picker(L("settings.model_configuration"), selection: $selectedSettingsProvider) {
                 Text("Gemini").tag("gemini")
                 Text("OpenAI").tag("openai")
-                Text("Alibaba").tag("qwen")
+                Text("Gemini Live Duplex 1").tag("duplex")
             }
             .pickerStyle(.segmented)
-            if selectedSettingsProvider == "qwen" { qwenSettings }
+            if selectedSettingsProvider == "duplex" { duplexSettings }
             else if selectedSettingsProvider == "openai" { openAiSettings }
             else { geminiSettings }
 #else
             geminiSettings
             openAiSettings
-            qwenSettings
+            duplexSettings
 #endif
         }
 #if os(iOS)
@@ -1519,20 +1505,20 @@ private struct ModelSettingsView: View {
             guard !didLoadKeys else { return }
             geminiKey = (try? model.keyStore.read()) ?? ""
             openAiKey = (try? model.openAiKeyStore.read()) ?? ""
-            qwenKey = (try? model.qwenKeyStore.read()) ?? ""
+            duplexKey = (try? model.duplexKeyStore.read()) ?? ""
             selectedSettingsProvider = draft.liveProvider
             didLoadKeys = true
         }
         .onDisappear {
             saveKey(openAi: false)
             saveKey(openAi: true)
-            saveQwenKey()
+            saveDuplexKey()
         }
-        .confirmationDialog(L("settings.delete_key") + " · Alibaba", isPresented: $deletingQwen) {
+        .confirmationDialog(L("settings.delete_key") + " · Gemini Live Duplex 1", isPresented: $deletingDuplex) {
             Button(L("settings.delete_key"), role: .destructive) {
                 do {
-                    try model.qwenKeyStore.delete()
-                    qwenKey = ""
+                    try model.duplexKeyStore.delete()
+                    duplexKey = ""
                     model.refreshKeys()
                 } catch { model.presentedError = error.localizedDescription }
             }
@@ -1556,9 +1542,8 @@ private struct ModelSettingsView: View {
             VoicePickerView(selection: $draft.voiceName, useOpenAi: false, apiKey: normalKey(geminiKey))
                 .environmentObject(model)
         }
-        .sheet(isPresented: $showsQwenVoicePicker) {
-            VoicePickerView(selection: $draft.qwenVoice, useOpenAi: false, apiKey: normalKey(qwenKey),
-                            qwenWorkspace: draft.qwenWorkspace)
+        .sheet(isPresented: $showsDuplexVoicePicker) {
+            VoicePickerView(selection: $draft.duplexVoice, useOpenAi: false, apiKey: normalKey(duplexKey))
                 .environmentObject(model)
         }
         .sheet(isPresented: $showsOpenAiVoicePicker) {
@@ -1567,24 +1552,30 @@ private struct ModelSettingsView: View {
         }
     }
 
-    private var qwenSettings: some View {
-        Section(QwenProtocol.name) {
-            Text(L("workspace_info")).font(.footnote)
-            TextField(L("workspace_id"), text: $draft.qwenWorkspace)
-            ProviderKeyField(title: L("settings.api_key") + " (Alibaba)", key: $qwenKey, openAi: false, qwen: true,
-                             didPaste: saveQwenKey, removeKey: { deletingQwen = true })
-            Button("\(L("settings.voice")) Alibaba: \(draft.qwenVoice)") { showsQwenVoicePicker = true }
-            Toggle(L("settings.allow_google_search"), isOn: $draft.allowQwenSearch)
-            systemInstruction($draft.qwenSystemInstruction, provider: "Alibaba")
+    private var duplexSettings: some View {
+        Section(DuplexProtocol.name) {
+            Toggle(L("duplex_shared"), isOn: $draft.duplexUseGemini)
+            if !draft.duplexUseGemini {
+                ProviderKeyField(title: L("settings.api_key") + " (Gemini Live Duplex 1)", key: $duplexKey, openAi: false, duplex: true,
+                                 didPaste: saveDuplexKey, removeKey: { deletingDuplex = true })
+                Button("\(L("settings.voice")) Gemini Live Duplex 1: \(draft.duplexVoice.isEmpty ? L("settings.voice_auto") : draft.duplexVoice)") {
+                    Task {
+                        await model.loadAssistantVoices(languageCode: draft.languageCode, draftKey: normalKey(duplexKey))
+                        showsDuplexVoicePicker = true
+                    }
+                }
+                Toggle(L("settings.allow_google_search"), isOn: $draft.allowDuplexSearch)
+                systemInstruction($draft.duplexSystemInstruction, provider: "Gemini Live Duplex 1")
+            }
         }
     }
 
-    private func saveQwenKey() {
-        let key = normalKey(qwenKey)
+    private func saveDuplexKey() {
+        let key = normalKey(duplexKey)
         guard !key.isEmpty else { return }
         guard validKey(key) else { model.presentedError = L("settings.key_invalid"); return }
         do {
-            if try model.qwenKeyStore.read() != key { try model.qwenKeyStore.save(key) }
+            if try model.duplexKeyStore.read() != key { try model.duplexKeyStore.save(key) }
             model.refreshKeys()
         } catch { model.presentedError = error.localizedDescription }
     }
@@ -1670,7 +1661,7 @@ private struct ModelOrderView: View {
     private func name(_ id: String) -> String {
         switch id {
         case "openai": OpenAiLiveTransport.name
-        case "qwen": QwenProtocol.name
+        case "duplex": DuplexProtocol.name
         default: "Gemini 4 Live"
         }
     }
@@ -1789,7 +1780,6 @@ private struct VoicePickerView: View {
     @Binding var selection: String
     let useOpenAi: Bool
     let apiKey: String
-    var qwenWorkspace: String? = nil
     @State private var previewTask: Task<Void, Never>?
 
     var body: some View {
@@ -1798,16 +1788,14 @@ private struct VoicePickerView: View {
                 if model.previewingVoiceID != nil {
                     ProgressView(L("settings.voice_preview_progress"))
                 }
-                let choices = qwenWorkspace == nil ? model.assistantVoices :
-                    QwenProtocol.voices.map { GeminiVoiceOption(id: $0, name: $0, usesDemo: false) }
+                let choices = model.assistantVoices
                 ForEach(choices) { voice in
                     Button {
                         selection = voice.id
                         previewTask?.cancel()
                         model.stopVoicePreview()
                         previewTask = Task {
-                            await model.previewAssistantVoice(id: voice.id, useOpenAi: useOpenAi, draftKey: apiKey,
-                                                              qwenWorkspace: qwenWorkspace)
+                            await model.previewAssistantVoice(id: voice.id, useOpenAi: useOpenAi, draftKey: apiKey)
                         }
                     } label: {
                         HStack {

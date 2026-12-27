@@ -189,9 +189,6 @@
     <string name="home_tab">Heim</string>
     <string name="help_contact">Hjálp og samband</string>
     <string name="tips">Notkunarráð</string>
-    <string name="workspace_id">Auðkenni vinnusvæðis</string>
-    <string name="workspace_info">Notaðu vinnusvæðisauðkenni og API lykil frá Singapore svæðinu. Bráðabirgðalykill rennur út eftir að hámarki 30 mínútur.</string>
     <string name="speaker_gemini">Fyrirmynd</string>
-    <string name="voice_language_unavailable">Þetta líkan býður ekki upp á raddsýni á völdu tungumáli.</string>
-    <string name="voice_key_required">Sláðu inn API lykil og vinnusvæðiskenni til að heyra sýnishorn.</string>
+    <string name="duplex_shared">Nota stillingar Gemini 4 Live</string>
 </resources>

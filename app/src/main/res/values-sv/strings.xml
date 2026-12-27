@@ -189,9 +189,6 @@
     <string name="home_tab">Hem</string>
     <string name="help_contact">Hjälp och kontakt</string>
     <string name="tips">Användningstips</string>
-    <string name="workspace_id">Arbetsyta ID</string>
-    <string name="workspace_info">Använd ett arbetsyte-ID och en API-nyckel från Singapore-regionen. En tillfällig nyckel upphör att gälla efter högst 30 minuter.</string>
     <string name="speaker_gemini">Modell</string>
-    <string name="voice_language_unavailable">Denna modell erbjuder inte röstprover på det valda språket.</string>
-    <string name="voice_key_required">Ange API-nyckeln och arbetsytans ID för att höra ett prov.</string>
+    <string name="duplex_shared">Använd inställningarna för Gemini 4 Live</string>
 </resources>

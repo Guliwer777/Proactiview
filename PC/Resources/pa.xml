@@ -165,7 +165,7 @@
     <string name="whats_new">ਨਵਾਂ ਕੀ ਹੈ</string>
     <string name="whats_new_version">{0} ਵਿੱਚ ਨਵਾਂ ਕੀ ਹੈ</string>
     <string name="help_voice_examples">"ਇਸ ਕਾਲ ਨੂੰ ਖਤਮ ਕਰੋ।"&#10;"ਹੁਣ ਇੱਕ ਫੋਟੋ ਖਿੱਚੋ।"&#10;"ਜਦੋਂ ਮੇਰਾ ਪੂਰਾ ਚਿਹਰਾ ਫਰੇਮ ਵਿੱਚ ਹੋਵੇ ਤਾਂ ਇੱਕ ਫੋਟੋ ਖਿੱਚੋ।"&#10;"ਸਕਰੀਨਸ਼ਾਟ ਲਓ।"&#10;"ਮੈਨੂੰ ਦੱਸੋ ਜਦੋਂ ਸਕ੍ਰੀਨ ਲਾਈਟ ਹੁੰਦੀ ਹੈ।"&#10;"ਵੈੱਬ 'ਤੇ ਖੋਜ ਕਰੋ ਜਿੱਥੇ ਮੈਂ ਇਸ ਤਰ੍ਹਾਂ ਦੀ ਕੋਈ ਚੀਜ਼ ਖਰੀਦ ਸਕਦਾ ਹਾਂ।"</string>
-    <string name="release_notes">ਤੁਸੀਂ ਹੁਣ ਮਾਡਲਾਂ ਦਾ ਕ੍ਰਮ ਚੁਣ ਸਕਦੇ ਹੋ ਅਤੇ ਤੀਜਾ ਪ੍ਰਦਾਤਾ ਸ਼ਾਮਲ ਕਰ ਸਕਦੇ ਹੋ। ਜਦੋਂ ਕੋਈ ਕੁਨੈਕਸ਼ਨ ਅਸਫਲ ਹੋ ਜਾਂਦਾ ਹੈ ਤਾਂ ਐਪ ਅਗਲੇ ਮਾਡਲ ਦੀ ਕੋਸ਼ਿਸ਼ ਕਰਦੀ ਹੈ। ਹੋਮ, ਸੈਟਿੰਗਾਂ ਅਤੇ ਮਦਦ ਤੱਕ ਪਹੁੰਚਣ ਲਈ ਹੇਠਲੇ ਟੈਬਾਂ ਦੀ ਵਰਤੋਂ ਕਰੋ। ਉਪਲਬਧ ਹੋਣ 'ਤੇ ਆਵਾਜ਼ਾਂ ਨੂੰ ਭਾਸ਼ਾ ਦੁਆਰਾ ਫਿਲਟਰ ਕੀਤਾ ਜਾਂਦਾ ਹੈ।</string>
+    <string name="release_notes">Gemini Live Duplex 1. Gemini 4 Live ਦੀਆਂ ਸੈਟਿੰਗਾਂ ਵਰਤੋ.</string>
     <string name="call_message">ਮਾਡਲ ਨੂੰ ਸੁਨੇਹਾ</string>
     <string name="call_message_send">ਭੇਜੋ</string>
     <string name="call_message_error">ਸੁਨੇਹਾ ਭੇਜਿਆ ਨਹੀਂ ਜਾ ਸਕਿਆ।</string>
@@ -189,8 +189,5 @@
     <string name="home_tab">ਘਰ</string>
     <string name="help_contact">ਮਦਦ ਅਤੇ ਸੰਪਰਕ ਕਰੋ</string>
     <string name="tips">ਵਰਤੋਂ ਦੇ ਸੁਝਾਅ</string>
-    <string name="workspace_id">ਵਰਕਸਪੇਸ ਆਈ.ਡੀ</string>
-    <string name="workspace_info">ਸਿੰਗਾਪੁਰ ਖੇਤਰ ਤੋਂ ਇੱਕ ਵਰਕਸਪੇਸ ਆਈਡੀ ਅਤੇ ਇੱਕ API ਕੁੰਜੀ ਦੀ ਵਰਤੋਂ ਕਰੋ। ਇੱਕ ਅਸਥਾਈ ਕੁੰਜੀ ਵੱਧ ਤੋਂ ਵੱਧ 30 ਮਿੰਟਾਂ ਬਾਅਦ ਸਮਾਪਤ ਹੋ ਜਾਂਦੀ ਹੈ।</string>
-    <string name="voice_language_unavailable">ਇਹ ਮਾਡਲ ਚੁਣੀ ਗਈ ਭਾਸ਼ਾ ਵਿੱਚ ਆਵਾਜ਼ ਦੇ ਨਮੂਨੇ ਪੇਸ਼ ਨਹੀਂ ਕਰਦਾ ਹੈ।</string>
-    <string name="voice_key_required">ਨਮੂਨਾ ਸੁਣਨ ਲਈ API ਕੁੰਜੀ ਅਤੇ ਵਰਕਸਪੇਸ ID ਦਾਖਲ ਕਰੋ।</string>
+    <string name="duplex_shared">Gemini 4 Live ਦੀਆਂ ਸੈਟਿੰਗਾਂ ਵਰਤੋ</string>
 </resources>

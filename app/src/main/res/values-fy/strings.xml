@@ -189,9 +189,6 @@
     <string name="home_tab">Thús</string>
     <string name="help_contact">Help en kontakt</string>
     <string name="tips">Tips foar gebrûk</string>
-    <string name="workspace_id">Wurkromte ID</string>
-    <string name="workspace_info">Brûk in wurkromte-ID en in API-kaai út \'e Singapore-regio. In tydlike kaai ferrint nei op syn meast 30 minuten.</string>
     <string name="speaker_gemini">Model</string>
-    <string name="voice_language_unavailable">Dit model biedt gjin stimmonsters yn \'e selekteare taal.</string>
-    <string name="voice_key_required">Fier de API-kaai en wurkromte-ID yn om in stekproef te hearren.</string>
+    <string name="duplex_shared">Brûk de ynstellingen fan Gemini 4 Live</string>
 </resources>

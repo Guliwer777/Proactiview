@@ -189,9 +189,6 @@
     <string name="home_tab">ઘર</string>
     <string name="help_contact">મદદ અને સંપર્ક કરો</string>
     <string name="tips">ઉપયોગ ટિપ્સ</string>
-    <string name="workspace_id">વર્કસ્પેસ ID</string>
-    <string name="workspace_info">સિંગાપોર પ્રદેશમાંથી વર્કસ્પેસ ID અને API કીનો ઉપયોગ કરો. અસ્થાયી કી મહત્તમ 30 મિનિટ પછી સમાપ્ત થાય છે.</string>
     <string name="speaker_gemini">મોડલ</string>
-    <string name="voice_language_unavailable">આ મોડેલ પસંદ કરેલી ભાષામાં વૉઇસ સેમ્પલ ઑફર કરતું નથી.</string>
-    <string name="voice_key_required">નમૂના સાંભળવા માટે API કી અને વર્કસ્પેસ ID દાખલ કરો.</string>
+    <string name="duplex_shared">Gemini 4 Liveની સેટિંગ્સ વાપરો</string>
 </resources>

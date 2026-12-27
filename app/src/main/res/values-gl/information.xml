@@ -11,7 +11,7 @@
     <string name="help_voice">Comandos de voz durante unha chamada</string>
     <string name="help_voice_examples">\"Finalizar esta chamada\".\n\"Saca unha foto agora\".\n\"Sacar unha foto cando todo o meu rostro estea no marco\".\n\"Fai unha captura de pantalla\".\n\"Dime cando se ilumine a pantalla\".\n\"Busca na web onde podo mercar algo así\".</string>
     <string name="help_voice_light">\"Acende a lanterna\".\n\"Apaga a lanterna\".</string>
-    <string name="release_notes">Agora podes escoller a orde dos modelos e engadir un terceiro provedor. A aplicación proba o seguinte modelo cando falla unha conexión. Usa as pestanas inferiores para acceder a Inicio, Configuración e Axuda. As voces fíltranse por idioma cando estean dispoñibles.</string>
+    <string name="release_notes">Gemini Live Duplex 1. Usar a configuración de Gemini 4 Live.</string>
     <string name="call_message_open">Escribe unha mensaxe</string>
     <string name="call_message">Mensaxe ao modelo</string>
     <string name="call_message_send">Enviar</string>

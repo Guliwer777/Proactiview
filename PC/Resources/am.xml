@@ -165,7 +165,7 @@
     <string name="whats_new">ምን አዲስ ነገር አለ</string>
     <string name="whats_new_version">በ{0} ውስጥ ምን አዲስ ነገር አለ?</string>
     <string name="help_voice_examples">"ይህን ጥሪ ጨርስ።"&#10;"አሁን ፎቶ አንሳ"&#10;"ፊቴ በሙሉ ፍሬም ውስጥ ሲሆን ፎቶ አንሳ።"&#10;"ቅጽበታዊ ገጽ እይታ ያንሱ።"&#10;"ስክሪኑ ሲበራ ንገረኝ"&#10;"እንዲህ ያለ ነገር የት እንደምገዛ ድሩን ፈልግ።"</string>
-    <string name="release_notes">አሁን የሞዴሎችን ቅደም ተከተል መምረጥ እና ሶስተኛ አቅራቢ ማከል ይችላሉ. ግንኙነቱ ሲቋረጥ መተግበሪያው ቀጣዩን ሞዴል ይሞክራል። ቤት፣ መቼት እና እገዛ ለመድረስ የታችኛውን ትሮች ይጠቀሙ። ድምጾች ሲገኙ በቋንቋ ይጣራሉ።</string>
+    <string name="release_notes">Gemini Live Duplex 1. የGemini 4 Live ቅንብሮችን ተጠቀም.</string>
     <string name="call_message">ለአምሳያው መልእክት</string>
     <string name="call_message_send">ላክ</string>
     <string name="call_message_error">መልእክቱ መላክ አልተቻለም።</string>
@@ -189,8 +189,5 @@
     <string name="home_tab">ቤት</string>
     <string name="help_contact">እርዳታ እና ግንኙነት</string>
     <string name="tips">የአጠቃቀም ምክሮች</string>
-    <string name="workspace_id">የስራ ቦታ መታወቂያ</string>
-    <string name="workspace_info">ከሲንጋፖር ክልል የስራ ቦታ መታወቂያ እና የኤፒአይ ቁልፍ ይጠቀሙ። ጊዜያዊ ቁልፍ ቢበዛ ከ30 ደቂቃ በኋላ ጊዜው ያልፍበታል።</string>
-    <string name="voice_language_unavailable">ይህ ሞዴል በተመረጠው ቋንቋ የድምጽ ናሙናዎችን አያቀርብም.</string>
-    <string name="voice_key_required">ናሙና ለመስማት የኤፒአይ ቁልፍ እና የስራ ቦታ መታወቂያ ያስገቡ።</string>
+    <string name="duplex_shared">የGemini 4 Live ቅንብሮችን ተጠቀም</string>
 </resources>

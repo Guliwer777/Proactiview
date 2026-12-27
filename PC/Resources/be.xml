@@ -165,7 +165,7 @@
     <string name="whats_new">Што новага</string>
     <string name="whats_new_version">Што новага ў {0}</string>
     <string name="help_voice_examples">«Завяршы размову.»&#10;«Зрабі фота зараз.»&#10;«Зрабі фота, калі ўвесь мой твар будзе ў кадры.»&#10;«Зрабі здымак экрана.»&#10;«Дай знаць, калі экран загарыцца.»&#10;«Пашукай у інтэрнэце, дзе можна купіць нешта падобнае.»</string>
-    <string name="release_notes">Цяпер вы можаце выбраць парадак мадэляў і дадаць трэцяга пастаўшчыка. Праграма спрабуе наступную мадэль, калі злучэнне не ўдаецца. Выкарыстоўвайце ніжнія ўкладкі, каб перайсці на галоўную старонку, налады і даведку. Галасы фільтруюцца па мове, калі яны даступныя.</string>
+    <string name="release_notes">Gemini Live Duplex 1. Выкарыстоўваць налады Gemini 4 Live.</string>
     <string name="call_message">Паведамленне мадэлі</string>
     <string name="call_message_send">Адправіць</string>
     <string name="call_message_error">Паведамленне не можа быць адпраўлена.</string>
@@ -189,8 +189,5 @@
     <string name="home_tab">дадому</string>
     <string name="help_contact">Дапамога і кантакт</string>
     <string name="tips">Парады па выкарыстанні</string>
-    <string name="workspace_id">Ідэнтыфікатар працоўнай вобласці</string>
-    <string name="workspace_info">Выкарыстоўвайце ідэнтыфікатар працоўнай прасторы і ключ API з рэгіёна Сінгапура. Тэрмін дзеяння часовага ключа заканчваецца не больш чым праз 30 хвілін.</string>
-    <string name="voice_language_unavailable">Гэтая мадэль не прапануе галасавыя ўзоры на выбранай мове.</string>
-    <string name="voice_key_required">Каб праслухаць узор, увядзіце ключ API і ідэнтыфікатар працоўнай вобласці.</string>
+    <string name="duplex_shared">Выкарыстоўваць налады Gemini 4 Live</string>
 </resources>

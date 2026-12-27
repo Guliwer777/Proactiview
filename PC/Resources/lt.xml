@@ -165,7 +165,7 @@
     <string name="whats_new">Kas naujo</string>
     <string name="whats_new_version">Kas naujo {0}</string>
     <string name="help_voice_examples">„Baik skambutį.“&#10;„Nufotografuok dabar.“&#10;„Nufotografuok, kai kadre bus visas mano veidas.“&#10;„Padaryk ekrano nuotrauką.“&#10;„Pranešk, kai ekranas įsijungs.“&#10;„Paieškok internete, kur galėčiau nusipirkti ką nors panašaus.“</string>
-    <string name="release_notes">Dabar galite pasirinkti modelių tvarką ir pridėti trečiąjį teikėją. Programa bando kitą modelį, kai nepavyksta prisijungti. Naudokite apatinius skirtukus, kad pasiektumėte pagrindinį puslapį, nustatymus ir žinyną. Balsai filtruojami pagal kalbą, kai yra.</string>
+    <string name="release_notes">Gemini Live Duplex 1. Naudoti „Gemini 4 Live“ nustatymus.</string>
     <string name="call_message">Žinutė modeliui</string>
     <string name="call_message_send">Siųsti</string>
     <string name="call_message_error">Pranešimo išsiųsti nepavyko.</string>
@@ -189,8 +189,5 @@
     <string name="home_tab">Pradžia</string>
     <string name="help_contact">Pagalba ir susisiekite</string>
     <string name="tips">Naudojimo patarimai</string>
-    <string name="workspace_id">Darbo srities ID</string>
-    <string name="workspace_info">Naudokite darbo srities ID ir API raktą iš Singapūro regiono. Laikinojo rakto galiojimo laikas baigiasi ne vėliau kaip po 30 minučių.</string>
-    <string name="voice_language_unavailable">Šis modelis nepasiūlo balso pavyzdžių pasirinkta kalba.</string>
-    <string name="voice_key_required">Įveskite API raktą ir darbo srities ID, kad išgirstumėte pavyzdį.</string>
+    <string name="duplex_shared">Naudoti „Gemini 4 Live“ nustatymus</string>
 </resources>

@@ -189,9 +189,6 @@
     <string name="home_tab">додому</string>
     <string name="help_contact">Довідка та контакт</string>
     <string name="tips">Поради щодо використання</string>
-    <string name="workspace_id">Ідентифікатор робочої області</string>
-    <string name="workspace_info">Використовуйте ідентифікатор робочої області та ключ API з регіону Сінгапур. Термін дії тимчасового ключа закінчується щонайбільше через 30 хвилин.</string>
     <string name="speaker_gemini">Модель</string>
-    <string name="voice_language_unavailable">Ця модель не пропонує зразків голосу вибраною мовою.</string>
-    <string name="voice_key_required">Введіть ключ API та ідентифікатор робочої області, щоб почути зразок.</string>
+    <string name="duplex_shared">Використовувати налаштування Gemini 4 Live</string>
 </resources>

@@ -11,7 +11,7 @@
     <string name="help_voice">Talskipanir undir samrøðu</string>
     <string name="help_voice_examples">„Enda hetta samrøðuna.“\n„Tak eina mynd nú.“\n“Tak eina mynd, tá alt andlitið hjá mær er í rammuni.”\n„Tak eina skermmynd.“\n„Sig mær, tá skermurin tendrar.“\n“Leita á netinum eftir, hvar eg kann keypa okkurt sovorðið.”</string>
     <string name="help_voice_light">„Tendra vasaljósina.“\n„Sløkk vasaljósina.“</string>
-    <string name="release_notes">Tú kanst nú velja raðfylgjuna av modellum og leggja ein triðja veitara til. Appin roynir næsta modellið, tá samband miseydnast. Brúka niðaru fliparnar til at koma til Heim, Innstillingar og Hjálp. Røddir verða filtraðar eftir máli, tá tær eru tøkar.</string>
+    <string name="release_notes">Gemini Live Duplex 1. Brúka stillingarnar hjá Gemini 4 Live.</string>
     <string name="call_message_open">Skriva eini boð</string>
     <string name="call_message">Boð til fyrimyndina</string>
     <string name="call_message_send">Senda</string>

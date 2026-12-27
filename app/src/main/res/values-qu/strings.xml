@@ -189,9 +189,6 @@
     <string name="home_tab">Wasi</string>
     <string name="help_contact">Yanapakuy hinaspa rimanakuy</string>
     <string name="tips">Uso nisqamanta yuyaychaykuna</string>
-    <string name="workspace_id">Llamkana pampa ID</string>
-    <string name="workspace_info">Huk llamkana kiti ID chaymanta huk API llave Singapur suyumanta llamk\'achiy. Huk temporal llaveqa aswan 30 minutomanta tukukun.</string>
     <string name="speaker_gemini">Qatina</string>
-    <string name="voice_language_unavailable">Kay modeloqa manam akllasqa simipi kunka muestrakunata qunchu.</string>
-    <string name="voice_key_required">API llaveta chaymanta llamkana kiti ID kaqman yaykuy huk muestra uyarinaykipaq.</string>
+    <string name="duplex_shared">Gemini 4 Live nisqapa churanankunata llamk’achiy</string>
 </resources>

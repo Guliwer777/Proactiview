@@ -189,9 +189,6 @@
     <string name="home_tab">บ้าน</string>
     <string name="help_contact">ช่วยเหลือและติดต่อ</string>
     <string name="tips">เคล็ดลับการใช้งาน</string>
-    <string name="workspace_id">รหัสพื้นที่ทำงาน</string>
-    <string name="workspace_info">ใช้รหัสพื้นที่ทำงานและคีย์ API จากภูมิภาคสิงคโปร์ คีย์ชั่วคราวจะหมดอายุหลังจากผ่านไปไม่เกิน 30 นาที</string>
     <string name="speaker_gemini">แบบอย่าง</string>
-    <string name="voice_language_unavailable">โมเดลนี้ไม่มีตัวอย่างเสียงในภาษาที่เลือก</string>
-    <string name="voice_key_required">ป้อนคีย์ API และรหัสพื้นที่ทำงานเพื่อฟังตัวอย่าง</string>
+    <string name="duplex_shared">ใช้การตั้งค่าของ Gemini 4 Live</string>
 </resources>

@@ -163,7 +163,7 @@
     <string name="whats_new">नया क्या है</string>
     <string name="whats_new_version">संस्करण {0} में नया क्या है</string>
     <string name="help_voice_examples">“यह कॉल खत्म करो।”&#10;“अभी फ़ोटो लो।”&#10;“जब मेरा पूरा चेहरा फ़्रेम में हो, तब फ़ोटो लो।”&#10;“स्क्रीनशॉट लो।”&#10;“स्क्रीन रोशन हो जाए तो मुझे बताओ।”&#10;“इंटरनेट पर खोजो कि ऐसी चीज़ कहाँ खरीद सकते हैं।”</string>
-    <string name="release_notes">अब आप मॉडलों का क्रम चुन सकते हैं और तीसरा प्रदाता जोड़ सकते हैं। कनेक्शन विफल होने पर ऐप अगले मॉडल का प्रयास करता है। होम, सेटिंग्स और सहायता तक पहुंचने के लिए नीचे दिए गए टैब का उपयोग करें। उपलब्ध होने पर आवाज़ों को भाषा के अनुसार फ़िल्टर किया जाता है।</string>
+    <string name="release_notes">Gemini Live Duplex 1. Gemini 4 Live की सेटिंग का इस्तेमाल करें.</string>
     <string name="call_message">मॉडल को संदेश</string>
     <string name="call_message_send">भेजें</string>
     <string name="call_message_error">संदेश नहीं भेजा जा सका।</string>
@@ -190,8 +190,5 @@
     <string name="home_tab">घर</string>
     <string name="help_contact">मदद करें और संपर्क करें</string>
     <string name="tips">उपयोग युक्तियाँ</string>
-    <string name="workspace_id">कार्यक्षेत्र आईडी</string>
-    <string name="workspace_info">सिंगापुर क्षेत्र से एक कार्यक्षेत्र आईडी और एक एपीआई कुंजी का उपयोग करें। एक अस्थायी कुंजी अधिकतम 30 मिनट के बाद समाप्त हो जाती है।</string>
-    <string name="voice_language_unavailable">यह मॉडल चयनित भाषा में आवाज के नमूने पेश नहीं करता है।</string>
-    <string name="voice_key_required">नमूना सुनने के लिए एपीआई कुंजी और कार्यक्षेत्र आईडी दर्ज करें।</string>
+    <string name="duplex_shared">Gemini 4 Live की सेटिंग का इस्तेमाल करें</string>
 </resources>

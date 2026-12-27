@@ -165,7 +165,7 @@
     <string name="whats_new">Kaj je novega</string>
     <string name="whats_new_version">Kaj je novega v {0}</string>
     <string name="help_voice_examples">»Končaj klic.«&#10;»Zdaj posnemi fotografijo.«&#10;»Posnemi fotografijo, ko bo moj obraz v celoti v kadru.«&#10;»Zajemi posnetek zaslona.«&#10;»Povej mi, ko zaslon zasveti.«&#10;»Poišči na spletu, kje lahko kupim kaj podobnega.«</string>
-    <string name="release_notes">Zdaj lahko izberete vrstni red modelov in dodate tretjega ponudnika. Aplikacija poskusi naslednji model, ko povezava ne uspe. S spodnjimi zavihki pojdite na Domov, Nastavitve in Pomoč. Glasovi so filtrirani po jeziku, ko so na voljo.</string>
+    <string name="release_notes">Gemini Live Duplex 1. Uporabi nastavitve za Gemini 4 Live.</string>
     <string name="call_message">Sporočilo modelu</string>
     <string name="call_message_send">Pošlji</string>
     <string name="call_message_error">Sporočila ni bilo mogoče poslati.</string>
@@ -189,8 +189,5 @@
     <string name="home_tab">domov</string>
     <string name="help_contact">Pomoč in kontakt</string>
     <string name="tips">Nasveti za uporabo</string>
-    <string name="workspace_id">ID delovnega prostora</string>
-    <string name="workspace_info">Uporabite ID delovnega prostora in ključ API iz singapurske regije. Začasni ključ poteče po največ 30 minutah.</string>
-    <string name="voice_language_unavailable">Ta model ne ponuja glasovnih vzorcev v izbranem jeziku.</string>
-    <string name="voice_key_required">Vnesite ključ API in ID delovnega prostora, da slišite vzorec.</string>
+    <string name="duplex_shared">Uporabi nastavitve za Gemini 4 Live</string>
 </resources>

@@ -11,7 +11,7 @@
     <string name="help_voice">Lệnh thoại trong khi gọi</string>
     <string name="help_voice_examples">“Kết thúc cuộc gọi này.”\n“Chụp ảnh ngay bây giờ.”\n“Chụp ảnh khi cả khuôn mặt tôi nằm trong khung hình.”\n“Chụp ảnh màn hình.”\n“Báo cho tôi khi màn hình sáng lên.”\n“Tìm trên mạng xem tôi có thể mua đồ tương tự ở đâu.”</string>
     <string name="help_voice_light">“Bật đèn pin lên.”\n“Tắt đèn pin đi.”</string>
-    <string name="release_notes">Bây giờ bạn có thể chọn thứ tự các mô hình và thêm nhà cung cấp thứ ba. Ứng dụng sẽ thử mô hình tiếp theo khi kết nối không thành công. Sử dụng các tab dưới cùng để đến Trang chủ, Cài đặt và Trợ giúp. Giọng nói được lọc theo ngôn ngữ khi có sẵn.</string>
+    <string name="release_notes">Gemini Live Duplex 1. Dùng cài đặt của Gemini 4 Live.</string>
     <string name="call_message_open">Viết tin nhắn</string>
     <string name="call_message">Tin nhắn cho người mẫu</string>
     <string name="call_message_send">Gửi</string>

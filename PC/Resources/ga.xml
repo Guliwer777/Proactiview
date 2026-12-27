@@ -165,7 +165,7 @@
     <string name="whats_new">Cad atá nua</string>
     <string name="whats_new_version">Cad atá nua i {0}</string>
     <string name="help_voice_examples">“Cuir deireadh leis an nglao seo.”&#10;“Glac grianghraf anois.”&#10;"Glac grianghraf nuair atá m'aghaidh iomlán sa fhráma."&#10;“Tóg seat scáileáin.”&#10;"Inis dom nuair a lasann an scáileán."&#10;“Cuardaigh an gréasán áit ar féidir liom rud éigin mar seo a cheannach.”</string>
-    <string name="release_notes">Is féidir leat ord na samhlacha a roghnú anois agus tríú soláthraí a chur leis. Déanann an app iarracht an chéad mhúnla eile nuair a theipeann ar nasc. Úsáid na cluaisíní íochtair chun Baile, Socruithe agus Cabhair a bhaint amach. Déantar guthanna a scagadh de réir teanga nuair atá siad ar fáil.</string>
+    <string name="release_notes">Gemini Live Duplex 1. Úsáid socruithe Gemini 4 Live.</string>
     <string name="call_message">Teachtaireacht chuig an tsamhail</string>
     <string name="call_message_send">Seol</string>
     <string name="call_message_error">Níorbh fhéidir an teachtaireacht a sheoladh.</string>
@@ -189,8 +189,5 @@
     <string name="home_tab">Baile</string>
     <string name="help_contact">Cabhair agus teagmháil</string>
     <string name="tips">Leideanna úsáide</string>
-    <string name="workspace_id">ID spás oibre</string>
-    <string name="workspace_info">Úsáid ID spás oibre agus eochair API ó réigiún Shingeapór. Téann eochair shealadach in éag tar éis 30 nóiméad ar a mhéad.</string>
-    <string name="voice_language_unavailable">Ní thairgeann an tsamhail seo samplaí gutha sa teanga roghnaithe.</string>
-    <string name="voice_key_required">Cuir isteach an eochair API agus ID spás oibre chun sampla a chloisteáil.</string>
+    <string name="duplex_shared">Úsáid socruithe Gemini 4 Live</string>
 </resources>

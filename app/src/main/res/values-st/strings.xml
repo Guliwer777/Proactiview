@@ -189,9 +189,6 @@
     <string name="home_tab">Lehae</string>
     <string name="help_contact">Thuso le ho ikopanya</string>
     <string name="tips">Litlhahiso tsa tšebeliso</string>
-    <string name="workspace_id">ID ea sebaka sa mosebetsi</string>
-    <string name="workspace_info">Sebelisa ID ea sebaka sa mosebetsi le senotlolo sa API se tsoang sebakeng sa Singapore. Senotlolo sa nakoana se felloa ke nako ka mor\'a metsotso e ka bang 30.</string>
     <string name="speaker_gemini">Mohlala</string>
-    <string name="voice_language_unavailable">Mofuta ona ha o fane ka mehlala ea lentsoe ka puo e khethiloeng.</string>
-    <string name="voice_key_required">Kenya senotlolo sa API le ID ea sebaka sa mosebetsi ho utloa sampole.</string>
+    <string name="duplex_shared">Sebelisa litlhophiso tsa Gemini 4 Live</string>
 </resources>

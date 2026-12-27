@@ -189,9 +189,6 @@
     <string name="home_tab">Öý</string>
     <string name="help_contact">Kömek we habarlaşyň</string>
     <string name="tips">Ulanyş maslahatlary</string>
-    <string name="workspace_id">Iş ýeriniň belgisi</string>
-    <string name="workspace_info">Singapur sebitinden iş meýdançasynyň ID-sini we API açaryny ulanyň. Wagtlaýyn açar iň köp 30 minutdan soň gutarýar.</string>
     <string name="speaker_gemini">Model</string>
-    <string name="voice_language_unavailable">Bu model saýlanan dilde ses nusgalaryny teklip etmeýär.</string>
-    <string name="voice_key_required">Mysal eşitmek üçin API açaryny we iş meýdançasynyň ID-sini giriziň.</string>
+    <string name="duplex_shared">Gemini 4 Live sazlamalaryny ulan</string>
 </resources>

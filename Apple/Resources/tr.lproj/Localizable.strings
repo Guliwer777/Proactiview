@@ -184,7 +184,7 @@
 "openai_api_key" = "API anahtarı";
 "settings.key_use" = "Bu anahtarı kullan";
 "call.options" = "Daha fazla konuşma kontrolü";
-"release_notes" = "Artık modellerin sırasını seçebilir ve üçüncü bir sağlayıcı ekleyebilirsiniz. Bağlantı başarısız olduğunda uygulama bir sonraki modeli dener. Ana Sayfa, Ayarlar ve Yardım'a ulaşmak için alt sekmeleri kullanın. Sesler, mevcut olduğunda dile göre filtrelenir.";
+"release_notes" = "Gemini Live Duplex 1. Gemini 4 Live ayarlarını kullan.";
 "welcome.description" = "Bir modelle konuşun ve kameranın gördüklerinin açıklamalarını dinleyin. Modele bağlı olarak önemli değişiklikleri sormadan da duyabilirsiniz.";
 "call.toggle_microphone" = "Mikrofonun sesini kapat / Mikrofonun sesini aç";
 "call.toggle_camera" = "Kamerayı aç / Kamerayı kapat";
@@ -225,7 +225,4 @@
 "home_tab" = "Ev";
 "help_contact" = "Yardım ve iletişim";
 "tips" = "Kullanım ipuçları";
-"workspace_id" = "Çalışma Alanı Kimliği";
-"workspace_info" = "Singapur bölgesinden bir çalışma alanı kimliği ve API anahtarı kullanın. Geçici anahtarın süresi en fazla 30 dakika sonra dolar.";
-"voice_language_unavailable" = "Bu model seçilen dilde ses örnekleri sunmuyor.";
-"voice_key_required" = "Bir örneği dinlemek için API anahtarını ve çalışma alanı kimliğini girin.";
+"duplex_shared" = "Gemini 4 Live ayarlarını kullan";

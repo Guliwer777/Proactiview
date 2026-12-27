@@ -184,7 +184,7 @@
 "openai_api_key" = "API kaai";
 "settings.key_use" = "Brûk dizze kaai";
 "call.options" = "Mear konversaasjekontrôles";
-"release_notes" = "Jo kinne no de folchoarder fan modellen kieze en in tredde provider tafoegje. De app besiket it folgjende model as in ferbining mislearret. Brûk de ûnderste ljeppers om Thús, Ynstellings en Help te berikken. Stimmen wurde filtere op taal as beskikber.";
+"release_notes" = "Gemini Live Duplex 1. Brûk de ynstellingen fan Gemini 4 Live.";
 "welcome.description" = "Praat mei in model en hear beskriuwingen fan wat de kamera sjocht. Ofhinklik fan it model kinne jo ek hearre oer wichtige feroarings sûnder te freegjen.";
 "call.toggle_microphone" = "Dempe mikrofoan / Skeakelje de mikrofoan wer yn";
 "call.toggle_camera" = "Kamera oansette / Kamera útsette";
@@ -225,7 +225,4 @@
 "home_tab" = "Thús";
 "help_contact" = "Help en kontakt";
 "tips" = "Tips foar gebrûk";
-"workspace_id" = "Wurkromte ID";
-"workspace_info" = "Brûk in wurkromte-ID en in API-kaai út 'e Singapore-regio. In tydlike kaai ferrint nei op syn meast 30 minuten.";
-"voice_language_unavailable" = "Dit model biedt gjin stimmonsters yn 'e selekteare taal.";
-"voice_key_required" = "Fier de API-kaai en wurkromte-ID yn om in stekproef te hearren.";
+"duplex_shared" = "Brûk de ynstellingen fan Gemini 4 Live";

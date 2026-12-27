@@ -165,7 +165,7 @@
     <string name="whats_new">Šta ima novo</string>
     <string name="whats_new_version">Šta je novo u {0}</string>
     <string name="help_voice_examples">"Završi ovaj poziv."&#10;“Uslikaj sada.”&#10;“Fotografiraj kada mi je cijelo lice u kadru.”&#10;"Napravi snimak ekrana."&#10;"Reci mi kada se ekran upali."&#10;“Potražite na webu gdje mogu kupiti ovako nešto.”</string>
-    <string name="release_notes">Sada možete odabrati redoslijed modela i dodati trećeg provajdera. Aplikacija pokušava sljedeći model kada veza ne uspije. Koristite donje kartice da dođete do početne stranice, postavki i pomoći. Glasovi se filtriraju prema jeziku kada su dostupni.</string>
+    <string name="release_notes">Gemini Live Duplex 1. Koristi postavke za Gemini 4 Live.</string>
     <string name="call_message">Poruka modelu</string>
     <string name="call_message_send">Pošalji</string>
     <string name="call_message_error">Poruka nije mogla biti poslana.</string>
@@ -189,8 +189,5 @@
     <string name="home_tab">Dom</string>
     <string name="help_contact">Pomoć i kontakt</string>
     <string name="tips">Savjeti za korištenje</string>
-    <string name="workspace_id">ID radnog prostora</string>
-    <string name="workspace_info">Koristite ID radnog prostora i API ključ iz regije Singapura. Privremeni ključ ističe nakon najviše 30 minuta.</string>
-    <string name="voice_language_unavailable">Ovaj model ne nudi glasovne uzorke na odabranom jeziku.</string>
-    <string name="voice_key_required">Unesite API ključ i ID radnog prostora da čujete uzorak.</string>
+    <string name="duplex_shared">Koristi postavke za Gemini 4 Live</string>
 </resources>

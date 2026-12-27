@@ -72,7 +72,7 @@ internal sealed class LiveCall
     public bool HadConnection => hadConnection;
     public string Provider => settings.WindowsLiveProvider ?? "gemini";
     public bool UsesOpenAi => settings.UsesOpenAi;
-    public bool CanSendText => ready && !ended;
+    public bool CanSendText => ready && !ended && live is not DuplexLive;
     public bool CanTakePhoto => !ended && ready && CameraEnabled && videoFrames?.Latest is not null && !savingPhoto;
     public CameraDevice[] Cameras { get; private set; } = [];
     public CameraDevice? SelectedCamera { get; private set; }
@@ -84,7 +84,7 @@ internal sealed class LiveCall
         this.store = store;
         this.settings = settings;
         echoProtection = settings.EchoProtection;
-        this.apiKey = settings.UsesOpenAi || settings.UsesQwen ? "" : apiKey;
+        this.apiKey = settings.UsesOpenAi ? "" : apiKey;
         strings = new Strings(settings.Language);
         this.output = output;
         if (media is { } initial)
@@ -94,9 +94,11 @@ internal sealed class LiveCall
         }
         Conversation = previous is null ? Conversation.New() : previous with { Transcript = [.. previous.Transcript] };
         var transcript = Conversation.Transcript.ToArray();
-        if (settings.UsesQwen)
+        if (settings.UsesDuplex)
         {
-            live = new QwenLive(apiKey, settings.QwenWorkspace!, instruction, transcript, settings.AllowQwenSearch, settings.QwenVoice);
+            live = new DuplexLive(apiKey, instruction, transcript,
+                settings.DuplexUseGemini ? settings.AllowGoogleSearch : settings.AllowDuplexSearch,
+                settings.DuplexUseGemini ? settings.Voice : settings.DuplexVoice);
         }
         else if (settings.UsesOpenAi)
         {
@@ -241,7 +243,7 @@ internal sealed class LiveCall
         var device = new WaveInEvent { DeviceNumber = -1, WaveFormat = new WaveFormat(16_000, 16, 1), BufferMilliseconds = 40 };
         device.DataAvailable += (_, args) =>
         {
-            if (!echoProtection || !output.IsSpeaking)
+            if (live is DuplexLive || !echoProtection || !output.IsSpeaking)
                 live.SendAudio(token, args.Buffer.AsSpan(0, args.BytesRecorded));
         };
         device.RecordingStopped += (_, args) =>

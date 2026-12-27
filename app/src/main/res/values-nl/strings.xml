@@ -189,9 +189,6 @@
     <string name="home_tab">Thuis</string>
     <string name="help_contact">Hulp en contact</string>
     <string name="tips">Gebruikstips</string>
-    <string name="workspace_id">Werkruimte-ID</string>
-    <string name="workspace_info">Gebruik een werkruimte-ID en een API-sleutel uit de regio Singapore. Een tijdelijke sleutel vervalt na maximaal 30 minuten.</string>
     <string name="speaker_gemini">Model</string>
-    <string name="voice_language_unavailable">Dit model biedt geen stemvoorbeelden in de geselecteerde taal.</string>
-    <string name="voice_key_required">Voer de API-sleutel en werkruimte-ID in om een ​​voorbeeld te horen.</string>
+    <string name="duplex_shared">Instellingen van Gemini 4 Live gebruiken</string>
 </resources>

@@ -189,9 +189,6 @@
     <string name="home_tab">Gae</string>
     <string name="help_contact">Thuso le go ikgolaganya le</string>
     <string name="tips">Dikeletso tsa tiriso</string>
-    <string name="workspace_id">ID ya Lefelotiro</string>
-    <string name="workspace_info">Dirisa ID ya lefelo la tiro le selotlolo sa API go tswa kwa kgaolong ya Singapore. Senotlolo sa nakwana se felelwa ke nako morago ga bontsi jwa metsotso e le 30.</string>
     <string name="speaker_gemini">Mmotlolo</string>
-    <string name="voice_language_unavailable">Mofuta ona ha o fane ka disampole tsa lentswe ka puo e kgethilweng.</string>
-    <string name="voice_key_required">Tsenya senotlolo sa API le ID ya lefelo la tiro go utlwa sampole.</string>
+    <string name="duplex_shared">Dirisa dipeakanyo tsa Gemini 4 Live</string>
 </resources>

@@ -203,7 +203,7 @@
 "openai_api_key" = "Clé API";
 "settings.key_use" = "Utiliser cette clé";
 "call.options" = "Autres commandes de conversation";
-"release_notes" = "Vous pouvez désormais choisir l'ordre des modèles et ajouter un troisième fournisseur. L'application essaie le modèle suivant lorsqu'une connexion échoue. Utilisez les onglets du bas pour accéder à Accueil, Paramètres et Aide. Les voix sont filtrées par langue lorsqu'elles sont disponibles.";
+"release_notes" = "Gemini Live Duplex 1. Utiliser les paramètres de Gemini 4 Live.";
 "welcome.description" = "Parlez à un modèle et écoutez les descriptions de ce que la caméra voit. Selon le modèle, vous pouvez également être informé des changements importants sans rien demander.";
 "call.toggle_microphone" = "Couper le microphone / Réactiver le microphone";
 "call.toggle_camera" = "Activer la caméra / Désactiver la caméra";
@@ -244,7 +244,4 @@
 "home_tab" = "Maison";
 "help_contact" = "Aide et contact";
 "tips" = "Conseils d'utilisation";
-"workspace_id" = "ID de l'espace de travail";
-"workspace_info" = "Utilisez un ID d'espace de travail et une clé API de la région de Singapour. Une clé temporaire expire après 30 minutes maximum.";
-"voice_language_unavailable" = "Ce modèle ne propose pas d'échantillons vocaux dans la langue sélectionnée.";
-"voice_key_required" = "Saisissez la clé API et l'ID de l'espace de travail pour entendre un extrait.";
+"duplex_shared" = "Utiliser les paramètres de Gemini 4 Live";

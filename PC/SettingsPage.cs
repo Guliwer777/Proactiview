@@ -24,27 +24,21 @@ internal sealed partial class MainWindow
     private static string ModelName(string id) => id switch
     {
         "openai" => OpenAiLiveProtocol.Name,
-        "qwen" => QwenLive.Name,
+        "duplex" => DuplexLive.Name,
         _ => "Gemini 4 Live"
     };
 
     private ComboBox ProviderPicker() => Picker("live_model",
         settings.Order.Select(id => new Choice(id, ModelName(id))), settings.Order[0]);
 
-    private TextBox AddQwenKey(StackPanel panel, out TextBox workspace)
+    private TextBox AddDuplexKey(StackPanel panel)
     {
-        panel.Children.Add(new TextBlock { Text = strings["workspace_info"], TextWrapping = TextWrapping.Wrap });
-        workspace = KeyEditor();
-        workspace.Text = settings.QwenWorkspace ?? "";
-        AutomationProperties.SetName(workspace, strings["workspace_id"]);
-        panel.Children.Add(FieldLabel(strings["workspace_id"], workspace));
-        panel.Children.Add(workspace);
         var key = KeyEditor();
-        key.Text = OpenAiCredential.Read(settings.ProtectedQwenKey);
-        AutomationProperties.SetName(key, strings["key_field"] + " (Alibaba)");
-        panel.Children.Add(FieldLabel(strings["key_field"] + " (Alibaba)", key));
+        key.Text = OpenAiCredential.Read(settings.ProtectedDuplexKey);
+        AutomationProperties.SetName(key, strings["key_field"] + " (Gemini Live Duplex 1)");
+        panel.Children.Add(FieldLabel(strings["key_field"] + " (Gemini Live Duplex 1)", key));
         panel.Children.Add(key);
-        var get = Button("get_api_key", () => OpenUrl("https://www.alibabacloud.com/help/en/model-studio/generate-temporary-api-key"));
+        var get = Button("get_api_key", () => OpenUrl("https://aistudio.google.com/apikey"));
         panel.Children.Add(get);
         key.TextChanged += (_, _) => get.Visibility = key.Text.Trim().Length == 0 ? Visibility.Visible : Visibility.Collapsed;
         get.Visibility = key.Text.Length == 0 ? Visibility.Visible : Visibility.Collapsed;
@@ -80,14 +74,14 @@ internal sealed partial class MainWindow
         return editor;
     }
 
-    private bool SaveCredentials(Settings draft, string openAiKey, string originalOpenAiKey, string qwenKey)
+    private bool SaveCredentials(Settings draft, string openAiKey, string originalOpenAiKey, string duplexKey)
     {
         try
         {
             if (openAiKey != originalOpenAiKey)
                 draft = draft with { ProtectedOpenAiKey = OpenAiCredential.Protect(openAiKey) };
-            if (qwenKey != OpenAiCredential.Read(settings.ProtectedQwenKey))
-                draft = draft with { ProtectedQwenKey = OpenAiCredential.Protect(qwenKey) };
+            if (duplexKey != OpenAiCredential.Read(settings.ProtectedDuplexKey))
+                draft = draft with { ProtectedDuplexKey = OpenAiCredential.Protect(duplexKey) };
             return SaveSettings(draft);
         }
         catch (System.Security.Cryptography.CryptographicException)
@@ -142,7 +136,7 @@ internal sealed partial class MainWindow
         };
         modelContent.Children.Add(orderList);
         var openAi = settings.UsesOpenAi;
-        var qwen = settings.UsesQwen;
+        var duplex = settings.UsesDuplex;
         var originalOpenAiKey = OpenAiCredential.Read(settings.ProtectedOpenAiKey);
         var providerTabs = new TabControl { Margin = new Thickness(0, 8, 0, 12) };
         AutomationProperties.SetName(providerTabs, strings["live_model"]);
@@ -152,29 +146,33 @@ internal sealed partial class MainWindow
         var openAiTab = new TabItem { Header = OpenAiLiveProtocol.Name, Content = openAiPanel };
         providerTabs.Items.Add(geminiTab);
         providerTabs.Items.Add(openAiTab);
-        var qwenPanel = Column();
-        var qwenTab = new TabItem { Header = QwenLive.Name, Content = qwenPanel };
-        providerTabs.Items.Add(qwenTab);
-        providerTabs.SelectedIndex = qwen ? 2 : openAi ? 1 : 0;
+        var duplexPanel = Column();
+        var duplexTab = new TabItem { Header = DuplexLive.Name, Content = duplexPanel };
+        providerTabs.Items.Add(duplexTab);
+        providerTabs.SelectedIndex = duplex ? 2 : openAi ? 1 : 0;
         modelContent.Children.Add(providerTabs);
         var geminiEditor = AddProviderKey(geminiPanel, false, settings.ApiKey);
         var openAiEditor = AddProviderKey(openAiPanel, true, originalOpenAiKey);
-        var qwenEditor = AddQwenKey(qwenPanel, out var workspace);
-        var originalQwen = NormalizeKey(qwenEditor.Text);
+        var shared = SettingsCheckBox("duplex_shared", settings.DuplexUseGemini);
+        duplexPanel.Children.Add(shared);
+        var custom = Column();
+        duplexPanel.Children.Add(custom);
+        var duplexEditor = AddDuplexKey(custom);
+        var originalDuplex = NormalizeKey(duplexEditor.Text);
         var promptStrings = strings;
-        var qwenVoice = QwenLive.Voice(settings.QwenVoice);
-        Button qwenVoiceButton = null!;
-        qwenVoiceButton = Button("voice_heading", () => ShowVoiceList(
-            NormalizeKey(qwenEditor.Text), promptStrings, qwenVoice, false, choice =>
+        var duplexVoice = settings.DuplexVoice ?? "";
+        Button duplexVoiceButton = null!;
+        duplexVoiceButton = Button("voice_heading", () => ShowVoiceList(
+            NormalizeKey(duplexEditor.Text), promptStrings, duplexVoice, false, choice =>
             {
-                qwenVoice = choice.Value;
-                SetButtonText(qwenVoiceButton, strings.Format("voice_button", choice.Label));
-            }, workspace.Text.Trim()));
-        qwenPanel.Children.Add(qwenVoiceButton);
-        var qwenSearch = new CheckBox { Content = strings["allow_google_search"], IsChecked = settings.AllowQwenSearch };
-        qwenPanel.Children.Add(qwenSearch);
-        var qwenPrompt = settings.QwenSystemInstruction ?? strings["assistant_instruction"];
-        TextBox SelectedKeyEditor() => qwen ? qwenEditor : openAi ? openAiEditor : geminiEditor;
+                duplexVoice = choice.Value;
+                SetButtonText(duplexVoiceButton, strings.Format("voice_button", choice.Label));
+            }));
+        custom.Children.Add(duplexVoiceButton);
+        var duplexSearch = SettingsCheckBox("allow_google_search", settings.AllowDuplexSearch);
+        custom.Children.Add(duplexSearch);
+        var duplexPrompt = settings.DuplexSystemInstruction ?? strings["assistant_instruction"];
+        TextBox SelectedKeyEditor() => duplex ? duplexEditor : openAi ? openAiEditor : geminiEditor;
         string OpenAiKey() => NormalizeKey(openAiEditor.Text);
         var geminiVoice = settings.Voice;
         var openAiVoice = settings.OpenAiVoice ?? "";
@@ -216,7 +214,8 @@ internal sealed partial class MainWindow
             MaxLength = 30_000, Height = 142, Padding = new Thickness(6), Margin = new Thickness(0, 0, 0, 4)
         };
         AutomationProperties.SetName(prompt, strings["system_prompt"]);
-        modelContent.Children.Add(FieldLabel(strings["system_prompt"], prompt));
+        var promptLabel = FieldLabel(strings["system_prompt"], prompt);
+        modelContent.Children.Add(promptLabel);
         modelContent.Children.Add(prompt);
         var resetPrompt = Button("reset_system_prompt", () => prompt.Text = promptStrings["assistant_instruction"]);
         modelContent.Children.Add(resetPrompt);
@@ -241,12 +240,17 @@ internal sealed partial class MainWindow
         {
             Text = strings["echo_protection_info"], TextWrapping = TextWrapping.Wrap, Margin = new Thickness(0, 0, 0, 10)
         });
+        shared.Click += (_, _) => {
+            if (shared.IsChecked == true) CapturePrompt();
+            ReadPrompt();
+            ShowProvider();
+        };
         ShowProvider();
         providerTabs.SelectionChanged += (_, args) =>
         {
             if (args.OriginalSource != providerTabs) return;
             CapturePrompt();
-            qwen = ReferenceEquals(providerTabs.SelectedItem, qwenTab);
+            duplex = ReferenceEquals(providerTabs.SelectedItem, duplexTab);
             openAi = ReferenceEquals(providerTabs.SelectedItem, openAiTab);
             ReadPrompt();
             ShowProvider();
@@ -389,7 +393,7 @@ internal sealed partial class MainWindow
             prompt.FlowDirection = promptStrings.Culture.TextInfo.IsRightToLeft
                 ? FlowDirection.RightToLeft : FlowDirection.LeftToRight;
             prompt.Language = System.Windows.Markup.XmlLanguage.GetLanguage(promptStrings.Language);
-            prompt.Text = qwen ? qwenPrompt : openAi
+            prompt.Text = duplex ? duplexPrompt : openAi
                 ? openAiInstruction
                 : prompts.GetValueOrDefault(promptStrings.Language) ?? promptStrings["assistant_instruction"];
             UpdateReset();
@@ -401,9 +405,9 @@ internal sealed partial class MainWindow
         void CapturePrompt()
         {
             var value = prompt.Text.Trim();
-            if (qwen)
+            if (duplex)
             {
-                qwenPrompt = value.Length == 0 ? promptStrings["assistant_instruction"] : value;
+                duplexPrompt = value.Length == 0 ? promptStrings["assistant_instruction"] : value;
                 return;
             }
             if (openAi)
@@ -425,8 +429,8 @@ internal sealed partial class MainWindow
             {
                 ApiKey = geminiKey, Voice = geminiVoice,
                 WindowsLiveProvider = order[0], ModelOrder = order.ToArray(),
-                QwenVoice = qwenVoice, QwenWorkspace = workspace.Text.Trim(), AllowQwenSearch = qwenSearch.IsChecked == true,
-                QwenSystemInstruction = qwenPrompt.Trim() == promptStrings["assistant_instruction"].Trim() ? null : qwenPrompt.Trim(),
+                DuplexVoice = duplexVoice, DuplexUseGemini = shared.IsChecked == true, AllowDuplexSearch = duplexSearch.IsChecked == true,
+                DuplexSystemInstruction = duplexPrompt.Trim() == promptStrings["assistant_instruction"].Trim() ? null : duplexPrompt.Trim(),
                 OpenAiVoice = openAiVoice.Length == 0 ? null : openAiVoice,
                 OpenAiSystemInstruction = openAiInstruction.Trim() == promptStrings["assistant_instruction"].Trim()
                     ? null : openAiInstruction.Trim(),
@@ -435,7 +439,7 @@ internal sealed partial class MainWindow
                 AllowOpenAiSearch = openAiSearch.IsChecked == true,
                 Prompts = new(prompts), CallShortcuts = callShortcuts(), CaptureFolder = captureFolder,
                 FriendlyCaptureNames = friendlyNames.IsChecked == true, CaptureNameDateTime = dateInName.IsChecked == true,
-                WelcomeCompleted = settings.WelcomeCompleted || geminiKey.Length != 0 || OpenAiKey().Length != 0 || NormalizeKey(qwenEditor.Text).Length != 0
+                WelcomeCompleted = settings.WelcomeCompleted || geminiKey.Length != 0 || OpenAiKey().Length != 0 || NormalizeKey(duplexEditor.Text).Length != 0
             };
         }
 
@@ -443,9 +447,9 @@ internal sealed partial class MainWindow
         {
             var oldShortcuts = saved.CallShortcuts ?? CallShortcuts.Defaults;
             return draft.ApiKey != saved.ApiKey || draft.Voice != saved.Voice || draft.Language != saved.Language
-                || !draft.Order.SequenceEqual(saved.Order) || draft.QwenWorkspace != saved.QwenWorkspace
-                || draft.QwenVoice != saved.QwenVoice || draft.QwenSystemInstruction != saved.QwenSystemInstruction || draft.AllowQwenSearch != saved.AllowQwenSearch
-                || NormalizeKey(qwenEditor.Text) != originalQwen || draft.OpenAiVoice != saved.OpenAiVoice
+                || !draft.Order.SequenceEqual(saved.Order) || draft.DuplexUseGemini != saved.DuplexUseGemini
+                || draft.DuplexVoice != saved.DuplexVoice || draft.DuplexSystemInstruction != saved.DuplexSystemInstruction || draft.AllowDuplexSearch != saved.AllowDuplexSearch
+                || NormalizeKey(duplexEditor.Text) != originalDuplex || draft.OpenAiVoice != saved.OpenAiVoice
                 || draft.OpenAiSystemInstruction != saved.OpenAiSystemInstruction
                 || OpenAiKey() != originalOpenAiKey || draft.AllowOpenAiSearch != saved.AllowOpenAiSearch
                 || draft.EchoProtection != saved.EchoProtection || draft.CaptureFolder != saved.CaptureFolder
@@ -466,11 +470,11 @@ internal sealed partial class MainWindow
                 (invalidOpenAi ? openAiEditor : geminiEditor).Focus();
                 return false;
             }
-            var qwenKey = NormalizeKey(qwenEditor.Text);
-            if (!IsKeyFormat(qwenKey) || (qwenKey.Length != 0 && !QwenLive.ValidWorkspace(draft.QwenWorkspace)))
+            var duplexKey = NormalizeKey(duplexEditor.Text);
+            if (!IsKeyFormat(duplexKey))
             {
-                SetStatus(strings[!IsKeyFormat(qwenKey) ? "key_invalid" : "workspace_info"]);
-                providerTabs.SelectedItem = qwenTab;
+                SetStatus(strings["key_invalid"]);
+                providerTabs.SelectedItem = duplexTab;
                 return false;
             }
             if (draft.CallShortcuts?.IsValid != true)
@@ -479,7 +483,7 @@ internal sealed partial class MainWindow
                 return false;
             }
             var languageChanged = settings.Language != draft.Language;
-            if (!SaveCredentials(draft, openAiKey, originalOpenAiKey, qwenKey)) return false;
+            if (!SaveCredentials(draft, openAiKey, originalOpenAiKey, duplexKey)) return false;
             if (languageChanged) strings = new Strings(settings.Language);
             return true;
         }
@@ -514,11 +518,17 @@ internal sealed partial class MainWindow
 
         void ShowProvider()
         {
-            SetButtonText(qwenVoiceButton, strings.Format("voice_button", qwenVoice));
+            custom.Visibility = shared.IsChecked == true ? Visibility.Collapsed : Visibility.Visible;
+            var showPrompt = !duplex || shared.IsChecked != true;
+            prompt.Visibility = resetPrompt.Visibility = showPrompt ? Visibility.Visible : Visibility.Collapsed;
+            promptLabel.Visibility = prompt.Visibility;
+            if (showPrompt) UpdateReset();
+            SetButtonText(duplexVoiceButton, strings.Format("voice_button", VoiceLabel(duplexVoice)));
             SetButtonText(geminiVoiceButton, strings.Format("voice_button", VoiceLabel(geminiVoice)));
             SetButtonText(openAiVoiceButton, strings.Format("voice_button",
                 OpenAiLiveProtocol.VoiceLabel(OpenAiLiveProtocol.Voice(openAiVoice))));
-            AutomationProperties.SetName(prompt, strings.ForProvider("system_prompt", openAi));
+            AutomationProperties.SetName(prompt, duplex ? strings["system_prompt"] + " · " + DuplexLive.Name
+                : strings.ForProvider("system_prompt", openAi));
         }
 
         void ChooseVoice(bool useOpenAi, Button button) => ShowVoiceList(
@@ -675,7 +685,7 @@ internal sealed partial class MainWindow
 
     private string VoiceLabel(string voice) => voice.Length == 0 ? strings["voice_default"] : voice;
 
-    private void ShowVoiceList(string key, Strings voiceStrings, string selected, bool openAi, Action<Choice> select, string? qwenWorkspace = null)
+    private void ShowVoiceList(string key, Strings voiceStrings, string selected, bool openAi, Action<Choice> select)
     {
         var window = new Window
         {
@@ -716,11 +726,6 @@ internal sealed partial class MainWindow
         window.ContentRendered += async (_, _) =>
         {
             list.Focus();
-            if (qwenWorkspace != null)
-            {
-                Populate(QwenLive.Voices.Select(name => new Choice(name, name)).ToList());
-                return;
-            }
             if (openAi)
             {
                 Populate(OpenAiLiveProtocol.VoicesFor(voiceStrings.Language)
@@ -782,20 +787,12 @@ internal sealed partial class MainWindow
             var number = ++sampleNumber;
             preview.Stop();
             Report("");
-            if (qwenWorkspace != null && (!QwenLive.Supports(voiceStrings.Language) || !validKey || !QwenLive.ValidWorkspace(qwenWorkspace)))
-            {
-                stop.IsEnabled = false;
-                Report(QwenLive.Supports(voiceStrings.Language) ? "voice_key_required" : "voice_language_unavailable");
-                return;
-            }
             var useDemo = choice.Value.Length == 0 || (standard && VoicePreview.Voices.Contains(choice.Value));
             stop.IsEnabled = true;
             try
             {
                 var sample = voiceStrings["voice_sample_text"];
-                var played = qwenWorkspace != null
-                    ? await preview.PlayQwenAsync(choice.Value, validKey ? key : "", qwenWorkspace, sample)
-                    : openAi
+                var played = openAi
                     ? await preview.PlayOpenAiAsync(choice.Value, validKey ? key : "", sample)
                     : await preview.PlayAsync(choice.Value, validKey ? key : "", sample, useDemo);
                 if (!played && !cancellation.IsCancellationRequested && sampleNumber == number) Report("key_missing");

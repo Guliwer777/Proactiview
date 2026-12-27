@@ -205,7 +205,7 @@
 "openai_api_key" = "Klucz API";
 "settings.key_use" = "Użyj tego klucza";
 "call.options" = "Więcej opcji sterowania rozmową";
-"release_notes" = "Możesz teraz ustalić kolejność modeli i dodać trzeciego dostawcę. W razie problemu z połączeniem aplikacja próbuje użyć kolejnego modelu. Dolne karty prowadzą do strony głównej, ustawień i pomocy. Lista głosów uwzględnia język interfejsu, gdy są dostępne głosy dla tego języka.";
+"release_notes" = "Testowo dodaliśmy Gemini Live Duplex 1 w miejsce modelu Alibaba Qwen Omni. Duplex słucha i obserwuje obraz także podczas mówienia. Domyślnie korzysta z ustawień Gemini 4 Live. Odznacz „Użyj ustawień Gemini 4 Live”, aby osobno ustawić klucz API, instrukcję, głos i wyszukiwanie w Google. Duplex wymaga klucza Gemini z płatnego planu. W trakcie rozmowy korzystaj z głosu.";
 "welcome.description" = "Rozmawiaj z modelem i słuchaj opisów tego, co widzi kamera. Zależnie od modelu możesz też usłyszeć o istotnych zmianach bez zadawania pytań.";
 "call.toggle_microphone" = "Przełącz mikrofon";
 "call.toggle_camera" = "Przełącz kamerę";
@@ -246,7 +246,4 @@
 "home_tab" = "Strona główna";
 "help_contact" = "Pomoc i kontakt";
 "tips" = "Porady na temat użytkowania";
-"workspace_id" = "Identyfikator obszaru roboczego";
-"workspace_info" = "Użyj identyfikatora obszaru roboczego i klucza API z regionu Singapur. Klucz tymczasowy wygasa najpóźniej po 30 minutach.";
-"voice_language_unavailable" = "Ten model nie oferuje próbek głosów w wybranym języku.";
-"voice_key_required" = "Aby odsłuchać próbkę, wpisz klucz API i identyfikator obszaru roboczego.";
+"duplex_shared" = "Użyj ustawień Gemini 4 Live";

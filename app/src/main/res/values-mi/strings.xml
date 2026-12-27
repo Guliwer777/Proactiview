@@ -189,9 +189,6 @@
     <string name="home_tab">Kainga</string>
     <string name="help_contact">Awhina me te whakapā</string>
     <string name="tips">Nga tohutohu whakamahi</string>
-    <string name="workspace_id">ID Mokowāmahi</string>
-    <string name="workspace_info">Whakamahia he TT mokowāmahi me te kī API mai i te rohe o Singapore. Ka pau te kī rangitahi i muri i te nuinga o te 30 meneti.</string>
     <string name="speaker_gemini">Tauira</string>
-    <string name="voice_language_unavailable">Kaore tenei tauira e tuku tauira reo i roto i te reo kua tohua.</string>
-    <string name="voice_key_required">Tāuruhia te kī API me te ID mokowāmahi hei whakarongo ki tētahi tauira.</string>
+    <string name="duplex_shared">Whakamahia ngā tautuhinga o Gemini 4 Live</string>
 </resources>

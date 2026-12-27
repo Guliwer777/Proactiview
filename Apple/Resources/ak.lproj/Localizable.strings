@@ -184,7 +184,7 @@
 "openai_api_key" = "API safoa no";
 "settings.key_use" = "Fa saa safoa yi di dwuma";
 "call.options" = "Nkɔmmɔbɔ so tumidi pii";
-"release_notes" = "Afei wubetumi apaw sɛnea wɔahyehyɛ mfonini ahorow no na wode ɔdemafo a ɔto so abiɛsa aka ho. App no ​​sɔ model a edi hɔ no hwɛ bere a nkitahodi bi adi nkogu no. Fa ase hɔ tabs no di dwuma na du Home, Settings ne Help. Wɔde kasa yiyi nne ahorow bere a ɛwɔ hɔ no.";
+"release_notes" = "Gemini Live Duplex 1. Fa Gemini 4 Live nhyehyɛe no di dwuma.";
 "welcome.description" = "Wo ne mfoniniyɛfo bi nkasa na tie nea mfoninitwa afiri no hu ho nkyerɛkyerɛmu. Ɛdenam nhwɛso no so no, wubetumi ate nsakrae a ɛho hia nso ho asɛm a wummisa.";
 "call.toggle_microphone" = "Fa afiri a wɔde kasa no yɛ mum / Sɔ afiri a wɔde kasa no bio";
 "call.toggle_camera" = "Dane mfoninitwa afiri no / Dum mfoninitwa afiri no";
@@ -225,7 +225,4 @@
 "home_tab" = "Fie";
 "help_contact" = "Mmoa ne nkitahodi";
 "tips" = "Afotu a ɛfa sɛnea wɔde bedi dwuma ho";
-"workspace_id" = "Adwumayɛbea ID";
-"workspace_info" = "Fa adwumayɛbea ID ne API safoa a efi Singapore mantam mu di dwuma. Bere tiaa mu safe bi twam wɔ anyɛ yiye koraa no simma 30 akyi.";
-"voice_language_unavailable" = "Saa nhwɛsoɔ yi mfa nne nhwɛsoɔ mma wɔ kasa a wɔapaw no mu.";
-"voice_key_required" = "Hyehyɛ API safoa ne adwumayɛbea ID no mu na te nhwɛsode bi.";
+"duplex_shared" = "Fa Gemini 4 Live nhyehyɛe no di dwuma";

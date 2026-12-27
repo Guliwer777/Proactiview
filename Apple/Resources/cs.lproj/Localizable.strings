@@ -184,7 +184,7 @@
 "openai_api_key" = "API klíč";
 "settings.key_use" = "Použít tento klíč";
 "call.options" = "Více ovládacích prvků konverzace";
-"release_notes" = "Nyní si můžete vybrat pořadí modelů a přidat třetího poskytovatele. Když se připojení nezdaří, aplikace zkusí další model. Pomocí spodních karet přejděte na plochu, Nastavení a Nápověda. Hlasy jsou filtrovány podle jazyka, pokud jsou k dispozici.";
+"release_notes" = "Gemini Live Duplex 1. Použít nastavení modelu Gemini 4 Live.";
 "welcome.description" = "Promluvte si s modelem a poslouchejte popis toho, co kamera vidí. V závislosti na modelu můžete také bez ptaní slyšet o důležitých změnách.";
 "call.toggle_microphone" = "Ztlumit mikrofon / Zapnout mikrofon";
 "call.toggle_camera" = "Zapněte fotoaparát / Vypněte fotoaparát";
@@ -225,7 +225,4 @@
 "home_tab" = "Domov";
 "help_contact" = "Pomoc a kontakt";
 "tips" = "Tipy k použití";
-"workspace_id" = "ID pracovního prostoru";
-"workspace_info" = "Použijte ID pracovního prostoru a klíč API z oblasti Singapuru. Platnost dočasného klíče vyprší maximálně po 30 minutách.";
-"voice_language_unavailable" = "Tento model nenabízí hlasové ukázky ve zvoleném jazyce.";
-"voice_key_required" = "Chcete-li slyšet ukázku, zadejte klíč API a ID pracovního prostoru.";
+"duplex_shared" = "Použít nastavení modelu Gemini 4 Live";

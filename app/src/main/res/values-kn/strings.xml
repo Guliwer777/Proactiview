@@ -189,9 +189,6 @@
     <string name="home_tab">ಮನೆ</string>
     <string name="help_contact">ಸಹಾಯ ಮತ್ತು ಸಂಪರ್ಕ</string>
     <string name="tips">ಬಳಕೆಯ ಸಲಹೆಗಳು</string>
-    <string name="workspace_id">ಕಾರ್ಯಸ್ಥಳ ID</string>
-    <string name="workspace_info">ಸಿಂಗಾಪುರ್ ಪ್ರದೇಶದಿಂದ ಕಾರ್ಯಸ್ಥಳ ID ಮತ್ತು API ಕೀ ಬಳಸಿ. ಗರಿಷ್ಠ 30 ನಿಮಿಷಗಳ ನಂತರ ತಾತ್ಕಾಲಿಕ ಕೀ ಅವಧಿ ಮುಕ್ತಾಯವಾಗುತ್ತದೆ.</string>
     <string name="speaker_gemini">ಮಾದರಿ</string>
-    <string name="voice_language_unavailable">ಈ ಮಾದರಿಯು ಆಯ್ದ ಭಾಷೆಯಲ್ಲಿ ಧ್ವನಿ ಮಾದರಿಗಳನ್ನು ನೀಡುವುದಿಲ್ಲ.</string>
-    <string name="voice_key_required">ಮಾದರಿಯನ್ನು ಕೇಳಲು API ಕೀ ಮತ್ತು ಕಾರ್ಯಸ್ಥಳ ID ಅನ್ನು ನಮೂದಿಸಿ.</string>
+    <string name="duplex_shared">Gemini 4 Live ಸೆಟ್ಟಿಂಗ್‌ಗಳನ್ನು ಬಳಸಿ</string>
 </resources>

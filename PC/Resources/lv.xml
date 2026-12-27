@@ -165,7 +165,7 @@
     <string name="whats_new">Kas jauns</string>
     <string name="whats_new_version">Kas jauns {0}</string>
     <string name="help_voice_examples">“Pabeidz zvanu.”&#10;“Nofotografē tagad.”&#10;“Nofotografē, kad visa mana seja būs kadrā.”&#10;“Uzņem ekrānuzņēmumu.”&#10;“Pasaki, kad ekrāns iedegsies.”&#10;“Sameklē internetā, kur es varu nopirkt kaut ko līdzīgu.”</string>
-    <string name="release_notes">Tagad varat izvēlēties modeļu secību un pievienot trešo pakalpojumu sniedzēju. Kad savienojums neizdodas, lietotne izmēģina nākamo modeli. Izmantojiet apakšējās cilnes, lai atvērtu sākumlapu, iestatījumus un palīdzību. Balsis tiek filtrētas pēc valodas, kad tās ir pieejamas.</string>
+    <string name="release_notes">Gemini Live Duplex 1. Izmantot Gemini 4 Live iestatījumus.</string>
     <string name="call_message">Ziņa modelei</string>
     <string name="call_message_send">Sūtīt</string>
     <string name="call_message_error">Ziņojumu nevarēja nosūtīt.</string>
@@ -189,8 +189,5 @@
     <string name="home_tab">Sākums</string>
     <string name="help_contact">Palīdzība un sazināšanās</string>
     <string name="tips">Lietošanas padomi</string>
-    <string name="workspace_id">Darbvietas ID</string>
-    <string name="workspace_info">Izmantojiet darbvietas ID un API atslēgu no Singapūras reģiona. Pagaidu atslēgas derīguma termiņš beidzas ne vēlāk kā pēc 30 minūtēm.</string>
-    <string name="voice_language_unavailable">Šis modelis nepiedāvā balss paraugus atlasītajā valodā.</string>
-    <string name="voice_key_required">Ievadiet API atslēgu un darbvietas ID, lai dzirdētu paraugu.</string>
+    <string name="duplex_shared">Izmantot Gemini 4 Live iestatījumus</string>
 </resources>

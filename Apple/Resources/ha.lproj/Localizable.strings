@@ -184,7 +184,7 @@
 "openai_api_key" = "API key";
 "settings.key_use" = "Yi amfani da wannan maɓalli";
 "call.options" = "Ƙarin sarrafa tattaunawa";
-"release_notes" = "Yanzu zaku iya zaɓar tsari na ƙira kuma ƙara mai bayarwa na uku. Ka'idar tana gwada samfurin na gaba lokacin da haɗi ya gaza. Yi amfani da shafukan ƙasa don isa Gida, Saituna da Taimako. Ana tace muryoyin ta harshe idan akwai.";
+"release_notes" = "Gemini Live Duplex 1. Yi amfani da saitunan Gemini 4 Live.";
 "welcome.description" = "Yi magana da samfurin kuma ku ji bayanin abin da kamara ke gani. Dangane da samfurin, zaka iya kuma ji game da muhimman canje-canje ba tare da tambaya ba.";
 "call.toggle_microphone" = "A kashe makirufo / Kunna makirufo ɗin";
 "call.toggle_camera" = "Kunna kamara / Kashe kamara";
@@ -225,7 +225,4 @@
 "home_tab" = "Gida";
 "help_contact" = "Taimako da tuntuɓar juna";
 "tips" = "Tukwici na amfani";
-"workspace_id" = "ID na filin aiki";
-"workspace_info" = "Yi amfani da ID na filin aiki da maɓallin API daga yankin Singapore. Maɓallin wucin gadi yana ƙarewa bayan aƙalla mintuna 30.";
-"voice_language_unavailable" = "Wannan samfurin baya bayar da samfuran murya a cikin harshen da aka zaɓa.";
-"voice_key_required" = "Shigar da maɓallin API da ID na filin aiki don jin samfurin.";
+"duplex_shared" = "Yi amfani da saitunan Gemini 4 Live";

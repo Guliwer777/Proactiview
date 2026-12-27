@@ -189,9 +189,6 @@
     <string name="home_tab">Ker</string>
     <string name="help_contact">Ndimbal ak jokkoo</string>
     <string name="tips">Tegtal ci jëfandikoo gi</string>
-    <string name="workspace_id">ID barabu liggéey</string>
-    <string name="workspace_info">Jëfandikool ID barabu liggéey ak caabi API bu bawoo ci diwaanu Singapore. Caabi bu yàgg bi dafay jeex ginaaw 30 simili.</string>
     <string name="speaker_gemini">Royuwaay</string>
-    <string name="voice_language_unavailable">Modèle bii du joxe misaali baat ci làkk wiñ tànn.</string>
-    <string name="voice_key_required">Bindal caabi API bi ak ID barabu liggéey bi ngir dégg misaal.</string>
+    <string name="duplex_shared">Jëfandikoo tëralinu Gemini 4 Live</string>
 </resources>

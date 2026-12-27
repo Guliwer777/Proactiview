@@ -58,11 +58,6 @@ internal sealed partial class MainWindow : Window
         try
         {
             settings = this.store.ReadSettings();
-            if (!settings.QwenSearchMigrated)
-            {
-                settings = settings with { AllowQwenSearch = true, QwenSearchMigrated = true };
-                if (this.store.HasLocalData) this.store.SaveSettings(settings);
-            }
         }
         catch (Exception ex) when (LocalStore.IsStorageError(ex)) { readFailed = true; }
         strings = new Strings(settings.Language);
@@ -360,7 +355,7 @@ internal sealed partial class MainWindow : Window
         }
         preview.Stop();
         outputIdle.Stop();
-        var instruction = callSettings.UsesQwen ? settings.QwenSystemInstruction ?? strings["assistant_instruction"]
+        var instruction = callSettings.UsesDuplex && !settings.DuplexUseGemini ? settings.DuplexSystemInstruction ?? strings["assistant_instruction"]
             : callSettings.UsesOpenAi
             ? settings.OpenAiSystemInstruction ?? strings["assistant_instruction"]
             : settings.Prompts.GetValueOrDefault(strings.Language) ?? strings["assistant_instruction"];
@@ -440,7 +435,7 @@ internal sealed partial class MainWindow : Window
         var send = Button("call_message_send");
         composer.Children.Add(send);
         Grid.SetRow(composer, 2);
-        layout.Children.Add(composer);
+        if (call.Provider != "duplex") layout.Children.Add(composer);
         Grid.SetRow(end, 3);
         layout.Children.Add(end);
         var sending = false;

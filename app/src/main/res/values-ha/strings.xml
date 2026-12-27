@@ -189,9 +189,6 @@
     <string name="home_tab">Gida</string>
     <string name="help_contact">Taimako da tuntuɓar juna</string>
     <string name="tips">Tukwici na amfani</string>
-    <string name="workspace_id">ID na filin aiki</string>
-    <string name="workspace_info">Yi amfani da ID na filin aiki da maɓallin API daga yankin Singapore. Maɓallin wucin gadi yana ƙarewa bayan aƙalla mintuna 30.</string>
     <string name="speaker_gemini">Samfura</string>
-    <string name="voice_language_unavailable">Wannan samfurin baya bayar da samfuran murya a cikin harshen da aka zaɓa.</string>
-    <string name="voice_key_required">Shigar da maɓallin API da ID na filin aiki don jin samfurin.</string>
+    <string name="duplex_shared">Yi amfani da saitunan Gemini 4 Live</string>
 </resources>

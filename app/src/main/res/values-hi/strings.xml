@@ -189,9 +189,6 @@
     <string name="home_tab">घर</string>
     <string name="help_contact">मदद करें और संपर्क करें</string>
     <string name="tips">उपयोग युक्तियाँ</string>
-    <string name="workspace_id">कार्यक्षेत्र आईडी</string>
-    <string name="workspace_info">सिंगापुर क्षेत्र से एक कार्यक्षेत्र आईडी और एक एपीआई कुंजी का उपयोग करें। एक अस्थायी कुंजी अधिकतम 30 मिनट के बाद समाप्त हो जाती है।</string>
     <string name="speaker_gemini">नमूना</string>
-    <string name="voice_language_unavailable">यह मॉडल चयनित भाषा में आवाज के नमूने पेश नहीं करता है।</string>
-    <string name="voice_key_required">नमूना सुनने के लिए एपीआई कुंजी और कार्यक्षेत्र आईडी दर्ज करें।</string>
+    <string name="duplex_shared">Gemini 4 Live की सेटिंग का इस्तेमाल करें</string>
 </resources>

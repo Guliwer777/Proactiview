@@ -165,7 +165,7 @@
     <string name="whats_new">Hvat er nýtt</string>
     <string name="whats_new_version">Hvat er nýtt í {0}</string>
     <string name="help_voice_examples">„Enda hetta samrøðuna.“&#10;„Tak eina mynd nú.“&#10;“Tak eina mynd, tá alt andlitið hjá mær er í rammuni.”&#10;„Tak eina skermmynd.“&#10;„Sig mær, tá skermurin tendrar.“&#10;“Leita á netinum eftir, hvar eg kann keypa okkurt sovorðið.”</string>
-    <string name="release_notes">Tú kanst nú velja raðfylgjuna av modellum og leggja ein triðja veitara til. Appin roynir næsta modellið, tá samband miseydnast. Brúka niðaru fliparnar til at koma til Heim, Innstillingar og Hjálp. Røddir verða filtraðar eftir máli, tá tær eru tøkar.</string>
+    <string name="release_notes">Gemini Live Duplex 1. Brúka stillingarnar hjá Gemini 4 Live.</string>
     <string name="call_message">Boð til fyrimyndina</string>
     <string name="call_message_send">Senda</string>
     <string name="call_message_error">Boðini kundu ikki sendast.</string>
@@ -189,8 +189,5 @@
     <string name="home_tab">Heima</string>
     <string name="help_contact">Hjálp og set teg í samband við</string>
     <string name="tips">Nýtsluráð</string>
-    <string name="workspace_id">Arbeiðsøki ID</string>
-    <string name="workspace_info">Brúka eitt arbeiðsøkis-ID og ein API-lykil úr Singapore-økinum. Ein fyribils lykil gongur út eftir í mesta lagi 30 minuttum.</string>
-    <string name="voice_language_unavailable">Hetta modellið bjóðar ikki røddarsýni á valda málinum.</string>
-    <string name="voice_key_required">Skriva API-lykilin og arbeiðsøkis-ID fyri at hoyra eitt sýni.</string>
+    <string name="duplex_shared">Brúka stillingarnar hjá Gemini 4 Live</string>
 </resources>

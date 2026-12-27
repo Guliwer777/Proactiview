@@ -184,7 +184,7 @@
 "openai_api_key" = "yawe sa API";
 "settings.key_use" = "Gamita kini nga yawe";
 "call.options" = "Dugang nga kontrol sa panag-istoryahanay";
-"release_notes" = "Mahimo nimong pilion ang han-ay sa mga modelo ug makadugang usa ka ikatulo nga tighatag. Gisulayan sa app ang sunod nga modelo kung napakyas ang usa ka koneksyon. Gamita ang ubos nga mga tab aron makaabot sa Panimalay, Mga Setting ug Tabang. Ang mga tingog gisala sa pinulongan kon anaa.";
+"release_notes" = "Gemini Live Duplex 1. Gamita ang mga setting sa Gemini 4 Live.";
 "welcome.description" = "Pakigsulti sa usa ka modelo ug paminawa ang mga paghulagway kung unsa ang nakita sa camera. Depende sa modelo, makadungog ka usab bahin sa hinungdanon nga mga pagbag-o nga wala’y pangutana.";
 "call.toggle_microphone" = "Ihilum ang mikropono / I-unmute ang mikropono";
 "call.toggle_camera" = "I-on ang camera / I-off ang camera";
@@ -225,7 +225,4 @@
 "home_tab" = "Balay";
 "help_contact" = "Tabang ug kontak";
 "tips" = "Mga tip sa paggamit";
-"workspace_id" = "Workspace ID";
-"workspace_info" = "Gamit ug workspace ID ug API key gikan sa rehiyon sa Singapore. Ang usa ka temporaryo nga yawe mo-expire pagkahuman sa labing taas nga 30 minuto.";
-"voice_language_unavailable" = "Kini nga modelo wala magtanyag ug mga sample sa tingog sa pinili nga pinulongan.";
-"voice_key_required" = "Isulod ang API key ug workspace ID para makadungog ug sample.";
+"duplex_shared" = "Gamita ang mga setting sa Gemini 4 Live";

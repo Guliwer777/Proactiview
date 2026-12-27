@@ -189,9 +189,6 @@
     <string name="home_tab">வீடு</string>
     <string name="help_contact">உதவி மற்றும் தொடர்பு</string>
     <string name="tips">பயன்பாட்டு குறிப்புகள்</string>
-    <string name="workspace_id">பணியிட ஐடி</string>
-    <string name="workspace_info">சிங்கப்பூர் பிராந்தியத்திலிருந்து பணியிட ஐடி மற்றும் API விசையைப் பயன்படுத்தவும். ஒரு தற்காலிக விசை அதிகபட்சம் 30 நிமிடங்களுக்குப் பிறகு காலாவதியாகிவிடும்.</string>
     <string name="speaker_gemini">மாதிரி</string>
-    <string name="voice_language_unavailable">இந்த மாதிரி தேர்ந்தெடுக்கப்பட்ட மொழியில் குரல் மாதிரிகளை வழங்காது.</string>
-    <string name="voice_key_required">மாதிரியைக் கேட்க API விசையையும் பணியிட ஐடியையும் உள்ளிடவும்.</string>
+    <string name="duplex_shared">Gemini 4 Live அமைப்புகளைப் பயன்படுத்து</string>
 </resources>

@@ -165,7 +165,7 @@
     <string name="whats_new">Ni iki gishya</string>
     <string name="whats_new_version">Niki gishya muri {0}</string>
     <string name="help_voice_examples">“Kurangiza umuhamagaro.”&#10;“Fata ifoto ubu.”&#10;“Fata ifoto mugihe isura yanjye yose iri murwego.”&#10;“Fata ifoto y’ibiri kuri ecran.”&#10;“Mbwira igihe ecran yaka.”&#10;“Shakisha ku rubuga aho nshobora kugura ikintu nk'iki.”</string>
-    <string name="release_notes">Urashobora noneho guhitamo gahunda yicyitegererezo hanyuma ukongeraho uwaguhaye gatatu. Porogaramu igerageza icyitegererezo gikurikira mugihe guhuza byananiranye. Koresha ibisobanuro byo hasi kugirango ugere murugo, Igenamiterere nubufasha. Amajwi yungururwa nururimi iyo ahari.</string>
+    <string name="release_notes">Gemini Live Duplex 1. Koresha igenamiterere rya Gemini 4 Live.</string>
     <string name="call_message">Ubutumwa kuri moderi</string>
     <string name="call_message_send">Ohereza</string>
     <string name="call_message_error">Ubutumwa ntibushobora koherezwa.</string>
@@ -189,8 +189,5 @@
     <string name="home_tab">Murugo</string>
     <string name="help_contact">Gufasha no kuvugana</string>
     <string name="tips">Inama zikoreshwa</string>
-    <string name="workspace_id">Indangamuntu y'akazi</string>
-    <string name="workspace_info">Koresha indangamuntu yumurimo nurufunguzo rwa API kuva mukarere ka Singapore. Urufunguzo rwigihe gito rurangira nyuma yiminota 30.</string>
-    <string name="voice_language_unavailable">Iyi moderi ntabwo itanga amajwi yintangarugero mururimi rwatoranijwe.</string>
-    <string name="voice_key_required">Injira urufunguzo rwa API nakazi ka ID kugirango wumve icyitegererezo.</string>
+    <string name="duplex_shared">Koresha igenamiterere rya Gemini 4 Live</string>
 </resources>

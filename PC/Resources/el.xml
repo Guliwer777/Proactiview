@@ -165,7 +165,7 @@
     <string name="whats_new">Τι νέο υπάρχει</string>
     <string name="whats_new_version">Τι νέο υπάρχει στο {0}</string>
     <string name="help_voice_examples">«Τερμάτισε την κλήση.»&#10;«Βγάλε μια φωτογραφία τώρα.»&#10;«Βγάλε μια φωτογραφία όταν φαίνεται ολόκληρο το πρόσωπό μου στο κάδρο.»&#10;«Τράβηξε ένα στιγμιότυπο οθόνης.»&#10;«Ειδοποίησέ με όταν ανάψει η οθόνη.»&#10;«Ψάξε στο διαδίκτυο πού μπορώ να αγοράσω κάτι παρόμοιο.»</string>
-    <string name="release_notes">Τώρα μπορείτε να επιλέξετε τη σειρά των μοντέλων και να προσθέσετε έναν τρίτο πάροχο. Η εφαρμογή δοκιμάζει το επόμενο μοντέλο όταν αποτύχει μια σύνδεση. Χρησιμοποιήστε τις κάτω καρτέλες για να μεταβείτε στην Αρχική σελίδα, τις Ρυθμίσεις και τη Βοήθεια. Οι φωνές φιλτράρονται κατά γλώσσα όταν είναι διαθέσιμες.</string>
+    <string name="release_notes">Gemini Live Duplex 1. Χρήση των ρυθμίσεων του Gemini 4 Live.</string>
     <string name="call_message">Μήνυμα στο μοντέλο</string>
     <string name="call_message_send">Στέλνω</string>
     <string name="call_message_error">Δεν ήταν δυνατή η αποστολή του μηνύματος.</string>
@@ -189,8 +189,5 @@
     <string name="home_tab">Σπίτι</string>
     <string name="help_contact">Βοήθεια και επικοινωνία</string>
     <string name="tips">Συμβουλές χρήσης</string>
-    <string name="workspace_id">Αναγνωριστικό χώρου εργασίας</string>
-    <string name="workspace_info">Χρησιμοποιήστε ένα αναγνωριστικό χώρου εργασίας και ένα κλειδί API από την περιοχή της Σιγκαπούρης. Ένα προσωρινό κλειδί λήγει μετά από 30 λεπτά το πολύ.</string>
-    <string name="voice_language_unavailable">Αυτό το μοντέλο δεν προσφέρει δείγματα φωνής στην επιλεγμένη γλώσσα.</string>
-    <string name="voice_key_required">Εισαγάγετε το κλειδί API και το αναγνωριστικό χώρου εργασίας για να ακούσετε ένα δείγμα.</string>
+    <string name="duplex_shared">Χρήση των ρυθμίσεων του Gemini 4 Live</string>
 </resources>

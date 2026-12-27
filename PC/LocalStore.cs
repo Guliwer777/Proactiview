@@ -26,23 +26,21 @@ internal sealed record Settings
     public string? ProtectedOpenAiKey { get; init; }
     [JsonIgnore] public bool UsesOpenAi => WindowsLiveProvider == OpenAiLiveProtocol.Provider;
     public string[]? ModelOrder { get; init; }
-    public string? QwenWorkspace { get; init; }
-    public string? QwenSystemInstruction { get; init; }
-    public bool AllowQwenSearch { get; init; } = true;
-    public string? QwenVoice { get; init; }
-    [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingDefault)]
-    public bool QwenSearchMigrated { get; init; }
-    public string? ProtectedQwenKey { get; init; }
-    [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)] public string? QwenApiKey { get; init; }
-    [JsonIgnore] public bool UsesQwen => WindowsLiveProvider == "qwen";
+    public bool DuplexUseGemini { get; init; } = true;
+    public string? DuplexSystemInstruction { get; init; }
+    public bool AllowDuplexSearch { get; init; } = true;
+    public string? DuplexVoice { get; init; }
+    public string? ProtectedDuplexKey { get; init; }
+    [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)] public string? DuplexApiKey { get; init; }
+    [JsonIgnore] public bool UsesDuplex => WindowsLiveProvider == "duplex";
     [JsonIgnore] public string[] Order => (ModelOrder ?? [WindowsLiveProvider ?? "gemini"])
-        .Concat(["gemini", "openai", "qwen"]).Where(id => id is "gemini" or "openai" or "qwen").Distinct().ToArray();
+        .Concat(["gemini", "openai", "duplex"]).Where(id => id is "gemini" or "openai" or "duplex").Distinct().ToArray();
     [JsonIgnore] public string[] Available => Order.Where(id => KeyFor(id).Length != 0).ToArray();
     [JsonIgnore] public string CallKey => KeyFor(WindowsLiveProvider ?? "gemini");
     [JsonIgnore] public bool HasAnyKey => Available.Length != 0;
     public string KeyFor(string id) => id switch
     {
-        "qwen" => QwenLive.ValidWorkspace(QwenWorkspace) ? OpenAiCredential.Read(ProtectedQwenKey) : "",
+        "duplex" => DuplexUseGemini ? ApiKey : OpenAiCredential.Read(ProtectedDuplexKey),
         "openai" => KeyFor(true),
         _ => ApiKey
     };
@@ -175,8 +173,8 @@ internal sealed class LocalStore
                 {
                     CaptureFolder = null, LastRunVersion = null, ProtectedOpenAiKey = null,
                     WindowsLiveProvider = data.Settings.Order[0], ModelOrder = data.Settings.Order,
-                    ProtectedQwenKey = null, QwenSearchMigrated = false,
-                    QwenApiKey = includeApiKey ? OpenAiCredential.Read(data.Settings.ProtectedQwenKey) : null,
+                    ProtectedDuplexKey = null,
+                    DuplexApiKey = includeApiKey ? OpenAiCredential.Read(data.Settings.ProtectedDuplexKey) : null,
                     OpenAiApiKey = includeApiKey && data.Settings.KeyFor(true) is { Length: > 0 } key ? key : null
                 } };
             PortableBackup.Write(path, data, includeApiKey);
@@ -206,17 +204,16 @@ internal sealed class LocalStore
                     ? incoming.Settings.AllowOpenAiSearch : current.Settings.AllowOpenAiSearch,
                 ProtectedOpenAiKey = incoming.Settings.OpenAiApiKey is { } openAiKey
                     ? OpenAiCredential.Protect(openAiKey) : current.Settings.ProtectedOpenAiKey,
-                OpenAiApiKey = null, QwenApiKey = null,
+                OpenAiApiKey = null, DuplexApiKey = null,
                 ModelOrder = incoming.Settings.ModelOrder ?? (incoming.Settings.WindowsLiveProvider is null ? current.Settings.Order : incoming.Settings.Order),
-                QwenVoice = QwenLive.Voices.Contains(incoming.Settings.QwenVoice ?? "")
-                    ? incoming.Settings.QwenVoice : current.Settings.QwenVoice,
-                QwenSearchMigrated = true,
-                QwenWorkspace = incoming.Settings.QwenWorkspace ?? current.Settings.QwenWorkspace,
-                QwenSystemInstruction = incoming.Settings.QwenSystemInstruction ?? current.Settings.QwenSystemInstruction,
-                AllowQwenSearch = importedSettings.TryGetProperty("allowQwenSearch", out _)
-                    ? incoming.Settings.AllowQwenSearch : current.Settings.AllowQwenSearch,
-                ProtectedQwenKey = incoming.Settings.QwenApiKey is { Length: > 0 } qwenKey
-                    ? OpenAiCredential.Protect(qwenKey) : current.Settings.ProtectedQwenKey,
+                DuplexVoice = incoming.Settings.DuplexVoice ?? current.Settings.DuplexVoice,
+                DuplexUseGemini = importedSettings.TryGetProperty("duplexUseGemini", out _)
+                    ? incoming.Settings.DuplexUseGemini : current.Settings.DuplexUseGemini,
+                DuplexSystemInstruction = incoming.Settings.DuplexSystemInstruction ?? current.Settings.DuplexSystemInstruction,
+                AllowDuplexSearch = importedSettings.TryGetProperty("allowDuplexSearch", out _)
+                    ? incoming.Settings.AllowDuplexSearch : current.Settings.AllowDuplexSearch,
+                ProtectedDuplexKey = incoming.Settings.DuplexApiKey is { Length: > 0 } duplexKey
+                    ? OpenAiCredential.Protect(duplexKey) : current.Settings.ProtectedDuplexKey,
                 CallShortcutsMobile = incoming.Settings.CallShortcutsMobile ?? current.Settings.CallShortcutsMobile,
                 LastRunVersion = current.Settings.LastRunVersion,
                 FriendlyCaptureNames = importedSettings.TryGetProperty("friendlyCaptureNames", out _)

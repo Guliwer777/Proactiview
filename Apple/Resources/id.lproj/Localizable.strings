@@ -203,7 +203,7 @@
 "openai_api_key" = "Kunci API";
 "settings.key_use" = "Gunakan kunci ini";
 "call.options" = "Kontrol percakapan lainnya";
-"release_notes" = "Anda sekarang dapat memilih urutan model dan menambahkan penyedia ketiga. Aplikasi ini mencoba model berikutnya ketika koneksi gagal. Gunakan tab bawah untuk mencapai Beranda, Pengaturan, dan Bantuan. Suara disaring berdasarkan bahasa bila tersedia.";
+"release_notes" = "Gemini Live Duplex 1. Gunakan setelan Gemini 4 Live.";
 "welcome.description" = "Bicaralah dengan model dan dengarkan deskripsi tentang apa yang dilihat kamera. Tergantung pada modelnya, Anda juga dapat mendengar perubahan penting tanpa bertanya.";
 "call.toggle_microphone" = "Bisukan mikrofon / Aktifkan mikrofon";
 "call.toggle_camera" = "Aktifkan kamera / Nonaktifkan kamera";
@@ -244,7 +244,4 @@
 "home_tab" = "Rumah";
 "help_contact" = "Bantuan dan kontak";
 "tips" = "Kiat penggunaan";
-"workspace_id" = "ID Ruang Kerja";
-"workspace_info" = "Gunakan ID ruang kerja dan kunci API dari wilayah Singapura. Kunci sementara akan habis masa berlakunya setelah paling lama 30 menit.";
-"voice_language_unavailable" = "Model ini tidak menawarkan sampel suara dalam bahasa yang dipilih.";
-"voice_key_required" = "Masukkan kunci API dan ID ruang kerja untuk mendengarkan sampel.";
+"duplex_shared" = "Gunakan setelan Gemini 4 Live";

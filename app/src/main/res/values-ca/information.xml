@@ -11,7 +11,7 @@
     <string name="help_voice">Ordres de veu durant una trucada</string>
     <string name="help_voice_examples">«Acaba la trucada.»\n«Fes una foto ara.»\n«Fes una foto quan se’m vegi tota la cara a la imatge.»\n«Fes una captura de pantalla.»\n«Avisa’m quan s’encengui la pantalla.»\n«Busca a Internet on puc comprar una cosa semblant.»</string>
     <string name="help_voice_light">\"Enceneu la llanterna\".\n\"Apaga la llanterna\".</string>
-    <string name="release_notes">Ara podeu triar l\'ordre dels models i afegir un tercer proveïdor. L\'aplicació prova el següent model quan falla una connexió. Utilitzeu les pestanyes inferiors per accedir a Inici, Configuració i Ajuda. Les veus es filtren per idioma quan estiguin disponibles.</string>
+    <string name="release_notes">Gemini Live Duplex 1. Utilitza la configuració de Gemini 4 Live.</string>
     <string name="call_message_open">Escriu un missatge</string>
     <string name="call_message">Missatge al model</string>
     <string name="call_message_send">Enviar</string>

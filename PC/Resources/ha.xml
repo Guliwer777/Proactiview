@@ -165,7 +165,7 @@
     <string name="whats_new">Me ke faruwa</string>
     <string name="whats_new_version">Menene sabo a cikin {0}</string>
     <string name="help_voice_examples">"Karshen wannan kiran."&#10;"Dauki hoto yanzu."&#10;"Ɗauki hoto lokacin da gaba ɗaya fuskata ke cikin firam."&#10;"Dauki screenshot."&#10;"Fada min lokacin da allon ya haskaka."&#10;"Bincika gidan yanar gizon inda zan iya siyan wani abu kamar wannan."</string>
-    <string name="release_notes">Yanzu zaku iya zaɓar tsari na ƙira kuma ƙara mai bayarwa na uku. Ka'idar tana gwada samfurin na gaba lokacin da haɗi ya gaza. Yi amfani da shafukan ƙasa don isa Gida, Saituna da Taimako. Ana tace muryoyin ta harshe idan akwai.</string>
+    <string name="release_notes">Gemini Live Duplex 1. Yi amfani da saitunan Gemini 4 Live.</string>
     <string name="call_message">Saƙo ga samfurin</string>
     <string name="call_message_send">Aika</string>
     <string name="call_message_error">Ba a iya aika saƙon ba.</string>
@@ -189,8 +189,5 @@
     <string name="home_tab">Gida</string>
     <string name="help_contact">Taimako da tuntuɓar juna</string>
     <string name="tips">Tukwici na amfani</string>
-    <string name="workspace_id">ID na filin aiki</string>
-    <string name="workspace_info">Yi amfani da ID na filin aiki da maɓallin API daga yankin Singapore. Maɓallin wucin gadi yana ƙarewa bayan aƙalla mintuna 30.</string>
-    <string name="voice_language_unavailable">Wannan samfurin baya bayar da samfuran murya a cikin harshen da aka zaɓa.</string>
-    <string name="voice_key_required">Shigar da maɓallin API da ID na filin aiki don jin samfurin.</string>
+    <string name="duplex_shared">Yi amfani da saitunan Gemini 4 Live</string>
 </resources>

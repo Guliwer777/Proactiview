@@ -184,7 +184,7 @@
 "openai_api_key" = "Ċavetta API";
 "settings.key_use" = "Uża din iċ-ċavetta";
 "call.options" = "Aktar kontrolli tal-konversazzjoni";
-"release_notes" = "Issa tista 'tagħżel l-ordni tal-mudelli u żżid it-tielet fornitur. L-app tipprova l-mudell li jmiss meta konnessjoni tfalli. Uża t-tabs tal-qiegħ biex tilħaq id-Dar, l-Issettjar u l-Għajnuna. Il-vuċijiet huma ffiltrati skont il-lingwa meta disponibbli.";
+"release_notes" = "Gemini Live Duplex 1. Uża s-settings ta’ Gemini 4 Live.";
 "welcome.description" = "Kellem ma' mudell u isma' deskrizzjonijiet ta' dak li tara l-kamera. Skont il-mudell, tista 'wkoll tisma' dwar bidliet importanti mingħajr ma tistaqsi.";
 "call.toggle_microphone" = "Mikrofonu mute / Attiva l-mikrofonu";
 "call.toggle_camera" = "Ixgħel il-kamera / Itfi l-kamera";
@@ -225,7 +225,4 @@
 "home_tab" = "Dar";
 "help_contact" = "Għajnuna u kuntatt";
 "tips" = "Suġġerimenti dwar l-użu";
-"workspace_id" = "ID tal-ispazju tax-xogħol";
-"workspace_info" = "Uża ID tal-ispazju tax-xogħol u ċavetta API mir-reġjun ta' Singapor. Ċavetta temporanja tiskadi wara mhux aktar minn 30 minuta.";
-"voice_language_unavailable" = "Dan il-mudell ma joffrix kampjuni tal-vuċi fil-lingwa magħżula.";
-"voice_key_required" = "Daħħal iċ-ċavetta API u l-ID tal-ispazju tax-xogħol biex tisma' kampjun.";
+"duplex_shared" = "Uża s-settings ta’ Gemini 4 Live";

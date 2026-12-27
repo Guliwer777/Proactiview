@@ -189,9 +189,6 @@
     <string name="home_tab">בַּיִת</string>
     <string name="help_contact">עזרה ויצירת קשר</string>
     <string name="tips">טיפים לשימוש</string>
-    <string name="workspace_id">מזהה סביבת עבודה</string>
-    <string name="workspace_info">השתמש במזהה סביבת עבודה ובמפתח API מאזור סינגפור. מפתח זמני יפוג לאחר 30 דקות לכל היותר.</string>
     <string name="speaker_gemini">דֶגֶם</string>
-    <string name="voice_language_unavailable">דגם זה אינו מציע דגימות קול בשפה הנבחרת.</string>
-    <string name="voice_key_required">הזן את מפתח ה-API ומזהה סביבת העבודה כדי לשמוע דוגמה.</string>
+    <string name="duplex_shared">שימוש בהגדרות של Gemini 4 Live</string>
 </resources>

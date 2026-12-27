@@ -53,11 +53,11 @@ struct PortableSettings: Codable, Equatable, Sendable {
 
     var apiKey: String?
     var modelOrder: [String]?
-    var qwenVoice: String?
-    var qwenApiKey: String?
-    var qwenWorkspace: String?
-    var qwenSystemInstruction: String?
-    var allowQwenSearch: Bool?
+    var duplexVoice: String?
+    var duplexApiKey: String?
+    var duplexUseGemini: Bool?
+    var duplexSystemInstruction: String?
+    var allowDuplexSearch: Bool?
     var openAiApiKey: String?
     var liveProvider: String?
     var openAiVoice: String?
@@ -82,11 +82,11 @@ struct PortableSettings: Codable, Equatable, Sendable {
         allowGoogleSearch: Bool? = nil,
         prompts: [String: String]? = nil,
         modelOrder: [String]? = nil,
-        qwenVoice: String? = nil,
-        qwenApiKey: String? = nil,
-        qwenWorkspace: String? = nil,
-        qwenSystemInstruction: String? = nil,
-        allowQwenSearch: Bool? = nil,
+        duplexVoice: String? = nil,
+        duplexApiKey: String? = nil,
+        duplexUseGemini: Bool? = nil,
+        duplexSystemInstruction: String? = nil,
+        allowDuplexSearch: Bool? = nil,
         openAiApiKey: String? = nil,
         liveProvider: String? = nil,
         openAiVoice: String? = nil,
@@ -98,11 +98,11 @@ struct PortableSettings: Codable, Equatable, Sendable {
     ) {
         self.apiKey = apiKey
         self.modelOrder = modelOrder
-        self.qwenVoice = qwenVoice
-        self.qwenApiKey = qwenApiKey
-        self.qwenWorkspace = qwenWorkspace
-        self.qwenSystemInstruction = qwenSystemInstruction
-        self.allowQwenSearch = allowQwenSearch
+        self.duplexVoice = duplexVoice
+        self.duplexApiKey = duplexApiKey
+        self.duplexUseGemini = duplexUseGemini
+        self.duplexSystemInstruction = duplexSystemInstruction
+        self.allowDuplexSearch = allowDuplexSearch
         self.openAiApiKey = openAiApiKey
         self.liveProvider = liveProvider
         self.openAiVoice = openAiVoice

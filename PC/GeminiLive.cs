@@ -444,7 +444,7 @@ internal sealed class GeminiLive(string apiKey, string instruction, string voice
         catch (Exception ex) when (ex is OperationCanceledException or WebSocketException or InvalidOperationException) { }
     }
 
-    private object Setup(string? previousHandle, bool seedHistory)
+    internal object Setup(string? previousHandle, bool seedHistory)
     {
         var generationConfig = new Dictionary<string, object> { ["responseModalities"] = new[] { "AUDIO" } };
         if (voice.Length > 0)

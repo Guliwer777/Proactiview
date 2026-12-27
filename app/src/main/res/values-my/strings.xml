@@ -189,9 +189,6 @@
     <string name="home_tab">အိမ်</string>
     <string name="help_contact">အကူအညီနှင့် ဆက်သွယ်ပါ။</string>
     <string name="tips">အသုံးပြုမှုအကြံပြုချက်များ</string>
-    <string name="workspace_id">အလုပ်နေရာ ID</string>
-    <string name="workspace_info">စင်ကာပူဒေသမှ အလုပ်ခွင် ID နှင့် API သော့ကို အသုံးပြုပါ။ ယာယီသော့တစ်ခုသည် မိနစ် 30 အများဆုံးအကြာတွင် သက်တမ်းကုန်ဆုံးသည်။</string>
     <string name="speaker_gemini">မော်ဒယ်</string>
-    <string name="voice_language_unavailable">ဤမော်ဒယ်သည် ရွေးချယ်ထားသောဘာသာစကားဖြင့် အသံနမူနာများကို မပေးပါ။</string>
-    <string name="voice_key_required">နမူနာတစ်ခုကြားရန် API သော့နှင့် workspace ID ကိုထည့်ပါ။</string>
+    <string name="duplex_shared">Gemini 4 Live ၏ ဆက်တင်များကို သုံးပါ</string>
 </resources>

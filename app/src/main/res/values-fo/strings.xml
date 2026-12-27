@@ -189,9 +189,6 @@
     <string name="home_tab">Heima</string>
     <string name="help_contact">Hjálp og set teg í samband við</string>
     <string name="tips">Nýtsluráð</string>
-    <string name="workspace_id">Arbeiðsøki ID</string>
-    <string name="workspace_info">Brúka eitt arbeiðsøkis-ID og ein API-lykil úr Singapore-økinum. Ein fyribils lykil gongur út eftir í mesta lagi 30 minuttum.</string>
     <string name="speaker_gemini">Modell</string>
-    <string name="voice_language_unavailable">Hetta modellið bjóðar ikki røddarsýni á valda málinum.</string>
-    <string name="voice_key_required">Skriva API-lykilin og arbeiðsøkis-ID fyri at hoyra eitt sýni.</string>
+    <string name="duplex_shared">Brúka stillingarnar hjá Gemini 4 Live</string>
 </resources>

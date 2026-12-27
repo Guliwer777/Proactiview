@@ -52,7 +52,7 @@ final class ActiveCall implements GeminiLive.Listener {
     private final ExecutorService storage;
     private final Listener listener;
     private final Handler main = new Handler(Looper.getMainLooper());
-    record Model(String id, String key, String voice, boolean webSearch, String instruction, String workspace) {}
+    record Model(String id, String key, String voice, boolean webSearch, String instruction) {}
     private volatile LiveSession gemini;
     private final List<Model> models;
     private Model model;
@@ -125,16 +125,18 @@ final class ActiveCall implements GeminiLive.Listener {
     private LiveSession transport() {
         return switch (model.id) {
             case "openai" -> new OpenAiLive(context, model.instruction, model.voice, transcript, model.webSearch, this);
-            case "qwen" -> new QwenLive(model, transcript, this);
+            case "duplex" -> new DuplexLive(model, transcript, this);
             default -> new GeminiLive(model.instruction, model.voice, transcript, model.webSearch, this);
         };
     }
 
     void start() {
         sessionReady = false;
-        apiKey = model.id.equals("gemini") ? model.key : "";
+        apiKey = model.id.equals("openai") ? "" : model.key;
         gemini.start(model.key);
     }
+
+    boolean usesDuplex() { return model.id.equals("duplex"); }
 
     boolean canSwitchModel() { return models.size() > 1; }
 
@@ -547,7 +549,7 @@ final class ActiveCall implements GeminiLive.Listener {
         int token = microphoneToken = session.replaceMicrophone();
         CallAudio.Speaker playback = speaker;
         microphone = new CallAudio.Microphone(context, (pcm, length) ->
-                (!echoProtection || !playback.mayEcho()) && session.audio(token, pcm, length),
+                (session instanceof DuplexLive || !echoProtection || !playback.mayEcho()) && session.audio(token, pcm, length),
                 () -> main.post(() -> {
                     if (closed || session != gemini || token != microphoneToken) return;
                     microphoneState = MediaState.ON;

@@ -189,9 +189,6 @@
     <string name="home_tab">Trang chủ</string>
     <string name="help_contact">Trợ giúp và liên hệ</string>
     <string name="tips">Mẹo sử dụng</string>
-    <string name="workspace_id">ID không gian làm việc</string>
-    <string name="workspace_info">Sử dụng ID không gian làm việc và khóa API từ khu vực Singapore. Khóa tạm thời sẽ hết hạn sau tối đa 30 phút.</string>
     <string name="speaker_gemini">Người mẫu</string>
-    <string name="voice_language_unavailable">Mô hình này không cung cấp mẫu giọng nói bằng ngôn ngữ đã chọn.</string>
-    <string name="voice_key_required">Nhập khóa API và ID không gian làm việc để nghe mẫu.</string>
+    <string name="duplex_shared">Dùng cài đặt của Gemini 4 Live</string>
 </resources>

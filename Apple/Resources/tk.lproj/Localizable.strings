@@ -184,7 +184,7 @@
 "openai_api_key" = "API açary";
 "settings.key_use" = "Şu açary ulan";
 "call.options" = "Has köp gepleşik dolandyryşlary";
-"release_notes" = "Indi modelleriň tertibini saýlap, üçünji üpjün edijini goşup bilersiňiz. Baglanyşyk şowsuz bolanda programma indiki modeli synap görýär. Öý, Sazlamalar we Kömek üçin aşaky bellikleri ulanyň. Sesler elýeterli bolanda dil boýunça süzülýär.";
+"release_notes" = "Gemini Live Duplex 1. Gemini 4 Live sazlamalaryny ulan.";
 "welcome.description" = "Bir model bilen gürleşiň we kameranyň görýän zatlarynyň beýanyny diňläň. Modeliň görnüşine baglylykda, möhüm üýtgeşmeler hakda soraman hem eşidip bilersiňiz.";
 "call.toggle_microphone" = "Mikrofony öçüriň / Mikrofony täzeden açyň";
 "call.toggle_camera" = "Kamerany açyň / Kamerany öçüriň";
@@ -225,7 +225,4 @@
 "home_tab" = "Öý";
 "help_contact" = "Kömek we habarlaşyň";
 "tips" = "Ulanyş maslahatlary";
-"workspace_id" = "Iş ýeriniň belgisi";
-"workspace_info" = "Singapur sebitinden iş meýdançasynyň ID-sini we API açaryny ulanyň. Wagtlaýyn açar iň köp 30 minutdan soň gutarýar.";
-"voice_language_unavailable" = "Bu model saýlanan dilde ses nusgalaryny teklip etmeýär.";
-"voice_key_required" = "Mysal eşitmek üçin API açaryny we iş meýdançasynyň ID-sini giriziň.";
+"duplex_shared" = "Gemini 4 Live sazlamalaryny ulan";

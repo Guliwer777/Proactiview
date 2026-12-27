@@ -184,7 +184,7 @@
 "openai_api_key" = "API võti";
 "settings.key_use" = "Kasuta seda võtit";
 "call.options" = "Rohkem vestluse juhtelemente";
-"release_notes" = "Nüüd saate valida mudelite järjekorra ja lisada kolmanda pakkuja. Kui ühendus ebaõnnestub, proovib rakendus järgmist mudelit. Kasutage alumisi vahekaarte avalehe, seadete ja abi avamiseks. Hääled filtreeritakse keele järgi, kui need on saadaval.";
+"release_notes" = "Gemini Live Duplex 1. Kasuta Gemini 4 Live’i seadeid.";
 "welcome.description" = "Rääkige modelliga ja kuulake kirjeldusi selle kohta, mida kaamera näeb. Olenevalt mudelist saad olulistest muudatustest kuulda ka küsimata.";
 "call.toggle_microphone" = "Mikrofoni vaigistamine / Tühista mikrofoni vaigistus";
 "call.toggle_camera" = "Lülitage kaamera sisse / Lülitage kaamera välja";
@@ -225,7 +225,4 @@
 "home_tab" = "Kodu";
 "help_contact" = "Abi ja kontakt";
 "tips" = "Kasutusnõuanded";
-"workspace_id" = "Tööruumi ID";
-"workspace_info" = "Kasutage Singapuri piirkonna tööruumi ID-d ja API-võtit. Ajutine võti aegub maksimaalselt 30 minuti pärast.";
-"voice_language_unavailable" = "See mudel ei paku häälenäidiseid valitud keeles.";
-"voice_key_required" = "Näidise kuulamiseks sisestage API võti ja tööruumi ID.";
+"duplex_shared" = "Kasuta Gemini 4 Live’i seadeid";

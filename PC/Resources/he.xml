@@ -165,7 +165,7 @@
     <string name="whats_new">מה חדש</string>
     <string name="whats_new_version">מה חדש ב-{0}</string>
     <string name="help_voice_examples">“סיים את השיחה.”&#10;“צלם עכשיו.”&#10;“צלם כשכל הפנים שלי בתמונה.”&#10;“צלם את המסך.”&#10;“תגיד לי כשהמסך נדלק.”&#10;“חפש באינטרנט איפה אפשר לקנות משהו כזה.”</string>
-    <string name="release_notes">כעת תוכל לבחור את סדר הדגמים ולהוסיף ספק שלישי. האפליקציה מנסה את הדגם הבא כאשר החיבור נכשל. השתמש בכרטיסיות התחתונות כדי להגיע לדף הבית, להגדרות ולעזרה. קולות מסוננים לפי שפה כאשר הם זמינים.</string>
+    <string name="release_notes">Gemini Live Duplex 1. שימוש בהגדרות של Gemini 4 Live.</string>
     <string name="call_message">הודעה לדוגמנית</string>
     <string name="call_message_send">לִשְׁלוֹחַ</string>
     <string name="call_message_error">לא ניתן היה לשלוח את ההודעה.</string>
@@ -189,8 +189,5 @@
     <string name="home_tab">בַּיִת</string>
     <string name="help_contact">עזרה ויצירת קשר</string>
     <string name="tips">טיפים לשימוש</string>
-    <string name="workspace_id">מזהה סביבת עבודה</string>
-    <string name="workspace_info">השתמש במזהה סביבת עבודה ובמפתח API מאזור סינגפור. מפתח זמני יפוג לאחר 30 דקות לכל היותר.</string>
-    <string name="voice_language_unavailable">דגם זה אינו מציע דגימות קול בשפה הנבחרת.</string>
-    <string name="voice_key_required">הזן את מפתח ה-API ומזהה סביבת העבודה כדי לשמוע דוגמה.</string>
+    <string name="duplex_shared">שימוש בהגדרות של Gemini 4 Live</string>
 </resources>

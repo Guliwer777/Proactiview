@@ -189,9 +189,6 @@
     <string name="home_tab">නිවස</string>
     <string name="help_contact">උදව් සහ සම්බන්ධ වන්න</string>
     <string name="tips">භාවිත ඉඟි</string>
-    <string name="workspace_id">වැඩබිම් හැඳුනුම්පත</string>
-    <string name="workspace_info">සිංගප්පූරු කලාපයෙන් වැඩබිම් හැඳුනුම්පතක් සහ API යතුරක් භාවිත කරන්න. උපරිම වශයෙන් මිනිත්තු 30කට පසුව තාවකාලික යතුරක් කල් ඉකුත් වේ.</string>
     <string name="speaker_gemini">ආකෘතිය</string>
-    <string name="voice_language_unavailable">මෙම ආකෘතිය තෝරාගත් භාෂාවෙන් හඬ සාම්පල ලබා නොදේ.</string>
-    <string name="voice_key_required">නියැදියක් ඇසීමට API යතුර සහ වැඩබිම් ID ඇතුළු කරන්න.</string>
+    <string name="duplex_shared">Gemini 4 Live සැකසුම් භාවිත කරන්න</string>
 </resources>

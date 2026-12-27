@@ -189,9 +189,6 @@
     <string name="home_tab">Hasiera</string>
     <string name="help_contact">Laguntza eta kontaktua</string>
     <string name="tips">Erabilerarako aholkuak</string>
-    <string name="workspace_id">Laneko IDa</string>
-    <string name="workspace_info">Erabili lan-eremuaren ID bat eta Singapurreko eskualdeko API gako bat. Aldi baterako giltza gehienez 30 minutu igaro ondoren iraungiko da.</string>
     <string name="speaker_gemini">Eredua</string>
-    <string name="voice_language_unavailable">Eredu honek ez ditu ahots-laginak eskaintzen hautatutako hizkuntzan.</string>
-    <string name="voice_key_required">Idatzi API gakoa eta lan-eremuaren IDa lagin bat entzuteko.</string>
+    <string name="duplex_shared">Erabili Gemini 4 Live-ren ezarpenak</string>
 </resources>

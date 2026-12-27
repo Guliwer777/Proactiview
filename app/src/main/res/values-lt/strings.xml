@@ -189,9 +189,6 @@
     <string name="home_tab">Pradžia</string>
     <string name="help_contact">Pagalba ir susisiekite</string>
     <string name="tips">Naudojimo patarimai</string>
-    <string name="workspace_id">Darbo srities ID</string>
-    <string name="workspace_info">Naudokite darbo srities ID ir API raktą iš Singapūro regiono. Laikinojo rakto galiojimo laikas baigiasi ne vėliau kaip po 30 minučių.</string>
     <string name="speaker_gemini">Modelis</string>
-    <string name="voice_language_unavailable">Šis modelis nepasiūlo balso pavyzdžių pasirinkta kalba.</string>
-    <string name="voice_key_required">Įveskite API raktą ir darbo srities ID, kad išgirstumėte pavyzdį.</string>
+    <string name="duplex_shared">Naudoti „Gemini 4 Live“ nustatymus</string>
 </resources>

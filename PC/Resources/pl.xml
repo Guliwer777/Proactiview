@@ -163,7 +163,7 @@
     <string name="whats_new">Co nowego</string>
     <string name="whats_new_version">Co nowego w wersji {0}</string>
     <string name="help_voice_examples">„Zakończ rozmowę”.&#10;„Zrób zdjęcie teraz”.&#10;„Zrób zdjęcie, gdy cała moja twarz będzie w kadrze”.&#10;„Zrób zrzut ekranu”.&#10;„Daj znać, kiedy ekran się rozjaśni”.&#10;„Zobacz w internecie, gdzie mogę kupić coś takiego”.</string>
-    <string name="release_notes">Możesz teraz ustalić kolejność modeli i dodać trzeciego dostawcę. W razie problemu z połączeniem aplikacja próbuje użyć kolejnego modelu. Dolne karty prowadzą do strony głównej, ustawień i pomocy. Lista głosów uwzględnia język interfejsu, gdy są dostępne głosy dla tego języka.</string>
+    <string name="release_notes">Testowo dodaliśmy Gemini Live Duplex 1 w miejsce modelu Alibaba Qwen Omni. Duplex słucha i obserwuje obraz także podczas mówienia. Domyślnie korzysta z ustawień Gemini 4 Live. Odznacz „Użyj ustawień Gemini 4 Live”, aby osobno ustawić klucz API, instrukcję, głos i wyszukiwanie w Google. Duplex wymaga klucza Gemini z płatnego planu. W trakcie rozmowy korzystaj z głosu.</string>
     <string name="call_message">Wiadomość do modelu</string>
     <string name="call_message_send">Wyślij</string>
     <string name="call_message_error">Nie udało się wysłać wiadomości.</string>
@@ -190,8 +190,5 @@
     <string name="home_tab">Strona główna</string>
     <string name="help_contact">Pomoc i kontakt</string>
     <string name="tips">Porady na temat użytkowania</string>
-    <string name="workspace_id">Identyfikator obszaru roboczego</string>
-    <string name="workspace_info">Użyj identyfikatora obszaru roboczego i klucza API z regionu Singapur. Klucz tymczasowy wygasa najpóźniej po 30 minutach.</string>
-    <string name="voice_language_unavailable">Ten model nie oferuje próbek głosów w wybranym języku.</string>
-    <string name="voice_key_required">Aby odsłuchać próbkę, wpisz klucz API i identyfikator obszaru roboczego.</string>
+    <string name="duplex_shared">Użyj ustawień Gemini 4 Live</string>
 </resources>

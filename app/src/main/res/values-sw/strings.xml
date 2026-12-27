@@ -189,9 +189,6 @@
     <string name="home_tab">Nyumbani</string>
     <string name="help_contact">Msaada na mawasiliano</string>
     <string name="tips">Vidokezo vya matumizi</string>
-    <string name="workspace_id">Kitambulisho cha nafasi ya kazi</string>
-    <string name="workspace_info">Tumia kitambulisho cha nafasi ya kazi na ufunguo wa API kutoka eneo la Singapore. Ufunguo wa muda unaisha baada ya angalau dakika 30.</string>
     <string name="speaker_gemini">Mfano</string>
-    <string name="voice_language_unavailable">Muundo huu hautoi sampuli za sauti katika lugha iliyochaguliwa.</string>
-    <string name="voice_key_required">Weka ufunguo wa API na kitambulisho cha nafasi ya kazi ili usikie sampuli.</string>
+    <string name="duplex_shared">Tumia mipangilio ya Gemini 4 Live</string>
 </resources>

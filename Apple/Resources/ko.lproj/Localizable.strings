@@ -184,7 +184,7 @@
 "openai_api_key" = "API 키";
 "settings.key_use" = "이 키 사용";
 "call.options" = "더 많은 대화 제어 기능";
-"release_notes" = "이제 모델 순서를 선택하고 세 번째 공급자를 추가할 수 있습니다. 연결이 실패하면 앱은 다음 모델을 시도합니다. 홈, 설정, 도움말에 접근하려면 하단 탭을 사용하세요. 음성은 사용 가능한 경우 언어별로 필터링됩니다.";
+"release_notes" = "Gemini Live Duplex 1. Gemini 4 Live 설정 사용.";
 "welcome.description" = "모델과 대화하고 카메라가 보는 것에 대한 설명을 들어보세요. 모델에 따라 중요한 변경 사항을 묻지 않고도 들을 수도 있습니다.";
 "call.toggle_microphone" = "마이크 음소거 / 마이크 음소거 해제";
 "call.toggle_camera" = "카메라 켜기 / 카메라 끄기";
@@ -225,7 +225,4 @@
 "home_tab" = "집";
 "help_contact" = "도움말 및 연락처";
 "tips" = "사용 팁";
-"workspace_id" = "작업공간 ID";
-"workspace_info" = "싱가포르 리전의 워크스페이스 ID와 API 키를 사용하세요. 임시 키는 최대 30분 후에 만료됩니다.";
-"voice_language_unavailable" = "이 모델은 선택한 언어의 음성 샘플을 제공하지 않습니다.";
-"voice_key_required" = "샘플을 들어보려면 API 키와 워크스페이스 ID를 입력하세요.";
+"duplex_shared" = "Gemini 4 Live 설정 사용";

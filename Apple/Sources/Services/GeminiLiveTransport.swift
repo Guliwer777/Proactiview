@@ -1,42 +1,57 @@
 import Foundation
 
-enum QwenProtocol {
-    static let name = "Qwen Omni (Alibaba)"
-    private struct Catalog: Decodable {
-        let voices: [String]
-        let languages: [String]
-    }
+enum DuplexProtocol {
+    static let name = "Gemini Live Duplex 1"
 
-    private static let catalog: Catalog = {
-        guard let url = Bundle.main.url(forResource: "QwenVoices", withExtension: "json"),
-              let data = try? Data(contentsOf: url),
-              let catalog = try? JSONDecoder().decode(Catalog.self, from: data) else {
-            return Catalog(voices: ["Tina"], languages: [])
+    static func setup(_ configuration: GeminiLiveConfiguration) throws -> Data {
+        var base = configuration
+        base.allowGoogleSearch = false
+        let root = try JSONSerialization.jsonObject(with: base.setupMessage()) as? [String: Any]
+        guard let setup = root?["setup"] as? [String: Any],
+              let system = setup["systemInstruction"] as? [String: Any],
+              let parts = system["parts"] as? [[String: Any]],
+              var prompt = parts.first?["text"] as? String,
+              let groups = setup["tools"] as? [[String: Any]],
+              var tools = groups.first?["functionDeclarations"] as? [[String: Any]]
+        else { throw GeminiLiveError.invalidResponse }
+        for index in tools.indices {
+            tools[index].removeValue(forKey: "behavior")
+            tools[index]["type"] = "function"
+            if let schema = tools[index]["parameters"] {
+                let data = try JSONSerialization.data(withJSONObject: schema)
+                let json = String(decoding: data, as: UTF8.self)
+                    .replacingOccurrences(of: "OBJECT", with: "object")
+                    .replacingOccurrences(of: "BOOLEAN", with: "boolean")
+                    .replacingOccurrences(of: "STRING", with: "string")
+                tools[index]["parameters"] = try JSONSerialization.jsonObject(with: Data(json.utf8))
+            }
         }
-        return catalog
-    }()
+        if configuration.allowGoogleSearch { tools.append(["type": "google_search"]) }
+        if !configuration.history.isEmpty {
+            prompt += "\nPrevious conversation for context only:\n" + configuration.history.suffix(12).map {
+                ($0.gemini ? "Assistant: " : "User: ") + $0.text
+            }.joined(separator: "\n")
+        }
+        var config: [String: Any] = ["thinking_level": "low"]
+        if !configuration.voiceName.isEmpty { config["speech_config"] = [["voice": configuration.voiceName]] }
+        return try message("interaction.create", fields: [
+            "model": "gemini-live-duplex-1", "store": false, "system_instruction": prompt,
+            "generation_config": config, "tools": tools
+        ])
+    }
 
-    static var voices: [String] { catalog.voices }
-    static func supports(_ language: String) -> Bool {
-        catalog.languages.contains(language.components(separatedBy: "-")[0])
-    }
-    static func validWorkspace(_ id: String) -> Bool {
-        id.range(of: #"\A[A-Za-z0-9](?:[A-Za-z0-9-]{0,61}[A-Za-z0-9])?\z"#, options: .regularExpression) != nil
-    }
     static func message(_ type: String, fields: [String: Any] = [:]) throws -> Data {
         var object = fields
-        object["type"] = type
+        object["event_type"] = type
         return try JSONSerialization.data(withJSONObject: object)
     }
 }
 
 actor GeminiLiveTransport {
-    private var qwenPrompt = ""
-    private var qwenTextPending = false
-    private var qwenRestorePrompt = false
-    private var qwenHasAudio = false
-    private var qwenLastFrame = Date.distantPast
-    private var qwenTimeout: Task<Void, Never>?
+    private var lastDuplexAudio = Date.distantPast
+    private var duplexKeepAlive: Task<Void, Never>?
+    private var duplexLastFrame = Date.distantPast
+    private var duplexTimeout: Task<Void, Never>?
     enum Event: Sendable {
         case connected
         case reconnecting
@@ -104,8 +119,8 @@ actor GeminiLiveTransport {
         seededHistory = false
         reconnectAttempts = 0
         closed = false
-        if let workspace = configuration.qwenWorkspace {
-            try openQwenSocket(workspace, key: normalizedKey, configuration: configuration)
+        if configuration.useDuplex {
+            try await openDuplexSocket(key: normalizedKey, configuration: configuration)
             return
         }
         if configuration.useOpenAi {
@@ -135,8 +150,8 @@ actor GeminiLiveTransport {
         if let openAi { await openAi.sendAudio(pcm); return }
         do {
             enqueueMedia(
-                try configuration?.qwenWorkspace == nil ? GeminiLiveConfiguration.realtimeAudioMessage(pcm)
-                    : QwenProtocol.message("input_audio_buffer.append", fields: ["audio": pcm.base64EncodedString()]),
+                try configuration?.useDuplex != true ? GeminiLiveConfiguration.realtimeAudioMessage(pcm)
+                    : DuplexProtocol.message("input.audio.append", fields: ["data": pcm.base64EncodedString()]),
                 limit: 128 * 1_024,
                 kind: "audio"
             )
@@ -147,7 +162,7 @@ actor GeminiLiveTransport {
 
     func finishAudioStream() async throws {
         if let openAi { await openAi.mute(); return }
-        if configuration?.qwenWorkspace != nil { qwenHasAudio = false; return }
+        if configuration?.useDuplex == true { return }
         try await send(GeminiLiveConfiguration.audioStreamEndMessage())
     }
 
@@ -156,7 +171,7 @@ actor GeminiLiveTransport {
             await openAi.suspendForSystemInterruption()
             return
         }
-        if configuration?.qwenWorkspace != nil { qwenHasAudio = false; return }
+        if configuration?.useDuplex == true { return }
         try await send(GeminiLiveConfiguration.audioStreamEndMessage())
     }
 
@@ -167,23 +182,17 @@ actor GeminiLiveTransport {
     func sendText(_ text: String) async throws {
         guard ready else { throw GeminiLiveError.disconnected }
         if let openAi { try await openAi.sendText(text); return }
-        if configuration?.qwenWorkspace != nil {
-            guard !qwenTextPending, !qwenRestorePrompt else { throw GeminiLiveError.invalidResponse }
-            qwenTextPending = true
-            let prompt = qwenPrompt + "\nRespond once to this user message:\n" + text
-            try await send(QwenProtocol.message("session.update", fields: ["session": ["instructions": prompt]]))
-            return
-        }
+        if configuration?.useDuplex == true { throw GeminiLiveError.invalidResponse }
         try await send(GeminiLiveConfiguration.textTurnMessage(text))
     }
 
     func sendVideo(_ jpeg: Data) async {
         if let openAi { await openAi.sendVideo(jpeg); return }
         do {
-            if configuration?.qwenWorkspace != nil {
-                guard qwenHasAudio, jpeg.count <= 190_000, Date().timeIntervalSince(qwenLastFrame) >= 1 else { return }
-                qwenLastFrame = Date()
-                enqueueMedia(try QwenProtocol.message("input_image_buffer.append", fields: ["image": jpeg.base64EncodedString()]),
+            if configuration?.useDuplex == true {
+                guard jpeg.count <= 190_000, Date().timeIntervalSince(duplexLastFrame) >= 1 else { return }
+                duplexLastFrame = Date()
+                enqueueMedia(try DuplexProtocol.message("input.video.append", fields: ["mime_type": "image/jpeg", "data": jpeg.base64EncodedString()]),
                              limit: 256 * 1_024, kind: "wideo")
                 return
             }
@@ -206,6 +215,12 @@ actor GeminiLiveTransport {
             try await openAi.toolResponse(id: id, data: JSONSerialization.data(withJSONObject: response))
             return
         }
+        if configuration?.useDuplex == true {
+            try await send(DuplexProtocol.message("function_result", fields: [
+                "call_id": id, "name": name, "result": response, "is_error": response["error"] != nil
+            ]))
+            return
+        }
         try await send(GeminiLiveConfiguration.toolResponseMessage(id: id, name: name, response: response))
     }
 
@@ -214,6 +229,9 @@ actor GeminiLiveTransport {
         closed = true
         ready = false
         clearMediaQueue()
+        if configuration?.useDuplex == true {
+            try? await send(DuplexProtocol.message("interaction.complete"))
+        }
         let previousOpenAi = openAi
         openAi = nil
         closeSocketOnly()
@@ -226,35 +244,28 @@ actor GeminiLiveTransport {
         if let previousOpenAi { await previousOpenAi.close() }
     }
 
-    private func openQwenSocket(_ workspace: String, key: String, configuration: GeminiLiveConfiguration) throws {
-        guard QwenProtocol.validWorkspace(workspace),
-              let url = URL(string: "wss://\(workspace).ap-southeast-1.maas.aliyuncs.com/api-ws/v1/realtime?model=qwen3.8-omni-flash-realtime")
-        else { throw GeminiLiveError.invalidResponse }
-        var request = URLRequest(url: url)
-        request.setValue("Bearer " + key, forHTTPHeaderField: "Authorization")
+    private func openDuplexSocket(key: String, configuration: GeminiLiveConfiguration) async throws {
+        var request = URLRequest(url: URL(string: "wss://generativelanguage.googleapis.com/v1beta/interactions/live")!)
+        request.setValue(key, forHTTPHeaderField: "x-goog-api-key")
         let task = URLSession.shared.webSocketTask(with: request)
         socket = task
-        qwenTextPending = false
-        qwenRestorePrompt = false
-        qwenHasAudio = false
-        qwenLastFrame = .distantPast
-        qwenPrompt = configuration.instruction + "\n" + configuration.history.suffix(12).map {
-            ($0.gemini ? "Assistant: " : "User: ") + $0.text
-        }.joined(separator: "\n")
+        duplexLastFrame = .distantPast
+        lastDuplexAudio = .distantPast
         task.resume()
-        qwenTimeout = Task { [weak self] in
+        try await send(DuplexProtocol.setup(configuration))
+        duplexTimeout = Task { [weak self] in
             try? await Task.sleep(for: .seconds(25))
             guard !Task.isCancelled else { return }
-            await self?.qwenTimedOut(task)
+            await self?.duplexTimedOut(task)
         }
-        receiveTask = Task { [weak self] in await self?.receiveQwen(task) }
+        receiveTask = Task { [weak self] in await self?.receiveDuplex(task) }
     }
 
-    private func qwenTimedOut(_ task: URLSessionWebSocketTask) {
+    private func duplexTimedOut(_ task: URLSessionWebSocketTask) {
         if socket == task, !ready { continuation?.finish(throwing: GeminiLiveError.disconnected) }
     }
 
-    private func receiveQwen(_ task: URLSessionWebSocketTask) async {
+    private func receiveDuplex(_ task: URLSessionWebSocketTask) async {
         do {
             while !Task.isCancelled, task == socket {
                 let message = try await task.receive()
@@ -262,44 +273,38 @@ actor GeminiLiveTransport {
                 guard case .string(let text) = message,
                       let event = try JSONSerialization.jsonObject(with: Data(text.utf8)) as? [String: Any]
                 else { throw GeminiLiveError.invalidResponse }
-                switch event["type"] as? String {
-                case "session.created":
-                    let session: [String: Any] = [
-                        "modalities": ["text", "audio"], "instructions": qwenPrompt,
-                        "enable_search": configuration?.allowGoogleSearch ?? false,
-                        "input_audio_transcription": ["model": "qwen3-asr-flash-realtime"],
-                        "turn_detection": ["type": "semantic_vad"],
-                        "audio": [
-                            "input": ["format": ["type": "pcm", "sample_rate": 16000] as [String: Any]],
-                            "output": ["voice": configuration?.voiceName ?? "Tina", "format": ["type": "pcm", "sample_rate": 24000] as [String: Any]] as [String: Any]
-                        ]
-                    ]
-                    try await send(QwenProtocol.message("session.update", fields: ["session": session]))
-                case "session.updated":
-                    if !ready {
-                        ready = true
-                        qwenTimeout?.cancel()
-                        continuation?.yield(.connected)
-                    } else if qwenTextPending {
-                        qwenTextPending = false
-                        qwenRestorePrompt = true
-                        try await send(QwenProtocol.message("response.create"))
+                switch event["event_type"] as? String {
+                case "interaction.created", "interaction.connected":
+                    guard !ready else { continue }
+                    ready = true
+                    duplexTimeout?.cancel()
+                    continuation?.yield(.connected)
+                    duplexKeepAlive = Task { [weak self] in
+                        while !Task.isCancelled {
+                            try? await Task.sleep(for: .milliseconds(200))
+                            guard !Task.isCancelled else { return }
+                            await self?.sendDuplexSilence()
+                        }
                     }
-                case "input_audio_buffer.speech_started": continuation?.yield(.interrupted)
-                case "conversation.item.input_audio_transcription.completed":
-                    if let text = event["transcript"] as? String { continuation?.yield(.inputTranscript(text)) }
-                case "response.audio_transcript.delta":
-                    if let delta = event["delta"] as? String { continuation?.yield(.outputTranscript(delta)) }
-                case "response.audio.delta":
-                    if let delta = event["delta"] as? String, let data = Data(base64Encoded: delta) {
+                case "output.transcript.delta":
+                    guard event["transcription_type"] as? String != "interim",
+                          let delta = event["text"] as? String else { continue }
+                    if event["source"] as? String == "model" { continuation?.yield(.outputTranscript(delta)) }
+                    else { continuation?.yield(.inputTranscript(delta)) }
+                case "output.transcript.stop": continuation?.yield(.turnComplete)
+                case "output.audio.append":
+                    if let chunk = event["data"] as? String, let data = Data(base64Encoded: chunk) {
                         continuation?.yield(.audio(data))
                     }
-                case "response.done":
-                    if qwenRestorePrompt {
-                        qwenRestorePrompt = false
-                        try await send(QwenProtocol.message("session.update", fields: ["session": ["instructions": qwenPrompt]]))
-                    }
-                    continuation?.yield(.turnComplete)
+                case "function_call":
+                    guard let id = event["call_id"] as? String, let name = event["name"] as? String else { continue }
+                    let args = event["arguments"] as? [String: Any]
+                    continuation?.yield(.toolRequested(.init(id: id, name: name,
+                        target: args?["target"] as? String, enabled: args?["enabled"] as? Bool)))
+                case "interaction.completed", "interaction.cancelled":
+                    continuation?.yield(.ended)
+                    return
+                case "interaction.requires_reconnection": throw GeminiLiveError.disconnected
                 case "error":
                     let code = ((event["error"] as? [String: Any])?["code"] as? String ?? "").lowercased()
                     if code.contains("quota") || code.contains("balance") {
@@ -311,6 +316,12 @@ actor GeminiLiveTransport {
             }
         } catch {
             if task == socket, !Task.isCancelled { continuation?.finish(throwing: error) }
+        }
+    }
+
+    private func sendDuplexSilence() async {
+        if ready && Date().timeIntervalSince(lastDuplexAudio) >= 0.15 {
+            await sendAudio(Data(repeating: 0, count: 6400))
         }
     }
 
@@ -463,7 +474,7 @@ actor GeminiLiveTransport {
             } catch {
                 guard generation == mediaGeneration else { return }
                 drainingMedia = false
-                if configuration?.qwenWorkspace != nil { continuation?.finish(throwing: error); return }
+                if configuration?.useDuplex == true { continuation?.finish(throwing: error); return }
                 await recoverOrFinish(error)
                 return
             }
@@ -472,7 +483,7 @@ actor GeminiLiveTransport {
             queuedMediaBytes -= item.data.count
             let latencyMs = Int((Date().timeIntervalSince1970 - item.enqueuedAt) * 1_000)
             if item.kind == "audio" {
-                if configuration?.qwenWorkspace != nil { qwenHasAudio = true }
+                if configuration?.useDuplex == true { lastDuplexAudio = Date() }
                 sentAudio += 1
                 if sentAudio == 1 || sentAudio.isMultiple(of: 100) {
                     continuation?.yield(.mediaSent("audio", sentAudio))
@@ -503,7 +514,8 @@ actor GeminiLiveTransport {
     private func closeSocketOnly() {
         ready = false
         clearMediaQueue()
-        qwenTimeout?.cancel()
+        duplexKeepAlive?.cancel()
+        duplexTimeout?.cancel()
         receiveTask?.cancel()
         receiveTask = nil
         socket?.cancel(with: .goingAway, reason: nil)

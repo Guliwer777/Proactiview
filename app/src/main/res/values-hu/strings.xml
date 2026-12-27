@@ -189,9 +189,6 @@
     <string name="home_tab">Otthon</string>
     <string name="help_contact">Segítség és kapcsolatfelvétel</string>
     <string name="tips">Használati tippek</string>
-    <string name="workspace_id">Munkaterület azonosítója</string>
-    <string name="workspace_info">Használjon munkaterület-azonosítót és API-kulcsot a szingapúri régióból. Az ideiglenes kulcs legfeljebb 30 perc múlva jár le.</string>
     <string name="speaker_gemini">Modell</string>
-    <string name="voice_language_unavailable">Ez a modell nem kínál hangmintákat a kiválasztott nyelven.</string>
-    <string name="voice_key_required">Írja be az API-kulcsot és a munkaterület-azonosítót a minta meghallgatásához.</string>
+    <string name="duplex_shared">A Gemini 4 Live beállításainak használata</string>
 </resources>

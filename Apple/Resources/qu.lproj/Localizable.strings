@@ -184,7 +184,7 @@
 "openai_api_key" = "API llave";
 "settings.key_use" = "Kay kichanata llamk’achiy";
 "call.options" = "Aswan rimanakuy kamachiy";
-"release_notes" = "Kunanqa modelokunap ordenninta akllayta atikunki chaymanta kimsa kaq quq yapayta atikunki. App qatiq modelota pruebakun mayk'aq huk tinkiynin mana allinchu. Uraypi kaq tablakunata llamk’achiy Wasiman, Ajustesman chaymanta Yanapakuyman chayanaykipaq. Kunkakunaqa simiwan filtrasqa kanku, kaptin.";
+"release_notes" = "Gemini Live Duplex 1. Gemini 4 Live nisqapa churanankunata llamk’achiy.";
 "welcome.description" = "Huk modelowan rimay hinaspa uyariy descripcionkunata cámarapa qawasqanmanta. Modeloman hinataqmi uyariwaq importante cambiokunamanta mana tapuspalla.";
 "call.toggle_microphone" = "Micrófono upallachiy / Micrófonota mana upallachiy";
 "call.toggle_camera" = "Camarata llank’achiy / Camarata wañuchiy";
@@ -225,7 +225,4 @@
 "home_tab" = "Wasi";
 "help_contact" = "Yanapakuy hinaspa rimanakuy";
 "tips" = "Uso nisqamanta yuyaychaykuna";
-"workspace_id" = "Llamkana pampa ID";
-"workspace_info" = "Huk llamkana kiti ID chaymanta huk API llave Singapur suyumanta llamk'achiy. Huk temporal llaveqa aswan 30 minutomanta tukukun.";
-"voice_language_unavailable" = "Kay modeloqa manam akllasqa simipi kunka muestrakunata qunchu.";
-"voice_key_required" = "API llaveta chaymanta llamkana kiti ID kaqman yaykuy huk muestra uyarinaykipaq.";
+"duplex_shared" = "Gemini 4 Live nisqapa churanankunata llamk’achiy";

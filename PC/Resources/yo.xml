@@ -165,7 +165,7 @@
     <string name="whats_new">Kini tuntun</string>
     <string name="whats_new_version">Kini tuntun ni {0}</string>
     <string name="help_voice_examples">"Pari ipe yii."&#10;"Ya fọto ni bayi."&#10;“Ya fọ́tò nígbà tí gbogbo ojú mi bá hàn nínú àwòrán.”&#10;"Ya sikirinifoto."&#10;"Sọ fun mi nigbati iboju ba tan."&#10;"Ṣawari aaye ayelujara fun ibiti mo ti le ra nkan bii eyi."</string>
-    <string name="release_notes">O le yan aṣẹ ti awọn awoṣe ki o ṣafikun olupese kẹta. Ìfilọlẹ naa gbiyanju awoṣe atẹle nigbati asopọ ba kuna. Lo awọn taabu isalẹ lati de Ile, Eto ati Iranlọwọ. Awọn ohun ti wa ni sisẹ nipasẹ ede nigba ti o wa.</string>
+    <string name="release_notes">Gemini Live Duplex 1. Lo àwọn ètò Gemini 4 Live.</string>
     <string name="call_message">Ifiranṣẹ si awoṣe</string>
     <string name="call_message_send">Firanṣẹ</string>
     <string name="call_message_error">A ko le fi ifiranṣẹ ranṣẹ.</string>
@@ -189,8 +189,5 @@
     <string name="home_tab">Ile</string>
     <string name="help_contact">Iranlọwọ ati olubasọrọ</string>
     <string name="tips">Awọn imọran lilo</string>
-    <string name="workspace_id">ID aaye iṣẹ</string>
-    <string name="workspace_info">Lo ID aaye iṣẹ ati bọtini API lati agbegbe Singapore. Bọtini igba diẹ dopin lẹhin iṣẹju 30 julọ.</string>
-    <string name="voice_language_unavailable">Awoṣe yii ko funni ni awọn ayẹwo ohun ni ede ti o yan.</string>
-    <string name="voice_key_required">Tẹ bọtini API ati ID aaye iṣẹ lati gbọ ayẹwo kan.</string>
+    <string name="duplex_shared">Lo àwọn ètò Gemini 4 Live</string>
 </resources>

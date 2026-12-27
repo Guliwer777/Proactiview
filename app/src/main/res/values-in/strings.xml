@@ -189,9 +189,6 @@
     <string name="home_tab">Rumah</string>
     <string name="help_contact">Bantuan dan kontak</string>
     <string name="tips">Kiat penggunaan</string>
-    <string name="workspace_id">ID Ruang Kerja</string>
-    <string name="workspace_info">Gunakan ID ruang kerja dan kunci API dari wilayah Singapura. Kunci sementara akan habis masa berlakunya setelah paling lama 30 menit.</string>
     <string name="speaker_gemini">Model</string>
-    <string name="voice_language_unavailable">Model ini tidak menawarkan sampel suara dalam bahasa yang dipilih.</string>
-    <string name="voice_key_required">Masukkan kunci API dan ID ruang kerja untuk mendengarkan sampel.</string>
+    <string name="duplex_shared">Gunakan setelan Gemini 4 Live</string>
 </resources>

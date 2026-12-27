@@ -10,6 +10,23 @@ import AppKit
 final class OpenAiLiveTransport: NSObject, WKScriptMessageHandler, WKNavigationDelegate, WKUIDelegate {
     static let model = "gpt-live-1.2"
     static let name = "GPT-Live-1.2"
+    static func voicesFor(_ language: String) -> [String] {
+        switch language.components(separatedBy: "-").first {
+            case "ar": return "nader yomna".components(separatedBy: " ")
+            case "de": return "flitz juni nuri".components(separatedBy: " ")
+            case "en": return "aabha beacon cinder delta gleam halo meridian pearl quartz ripple stone vesper willow".components(separatedBy: " ")
+            case "es": return "calandria compas destello hornero lino luciernaga senda".components(separatedBy: " ")
+            case "fr": return "brise sillage".components(separatedBy: " ")
+            case "hi": return "nira".components(separatedBy: " ")
+            case "ja": return "harema shida".components(separatedBy: " ")
+            case "ko": return "noeul sandeul".components(separatedBy: " ")
+            case "pt": return "bossa tempo".components(separatedBy: " ")
+            case "tr": return "orkun yaz".components(separatedBy: " ")
+            case "zh": return "bailin tanyang".components(separatedBy: " ")
+            default: return voices
+        }
+    }
+
     static let voices = """
         aabha alloy ash bailin ballad beacon bossa brise calandria cedar cinder compas coral delta destello echo
         flitz gleam halo harema hornero juni lino luciernaga marin meridian nader nira noeul nuri orkun pearl quartz

@@ -11,9 +11,9 @@
     <string name="help_voice">Галасавыя каманды падчас размовы</string>
     <string name="help_voice_examples">«Завяршы размову.»\n«Зрабі фота зараз.»\n«Зрабі фота, калі ўвесь мой твар будзе ў кадры.»\n«Зрабі здымак экрана.»\n«Дай знаць, калі экран загарыцца.»\n«Пашукай у інтэрнэце, дзе можна купіць нешта падобнае.»</string>
     <string name="help_voice_light">«Уключы ліхтарык».\n«Выключыце ліхтарык».</string>
-    <string name="release_notes">Палепшана паведамленне, якое паказваецца, калі крэдыты Gemini API вычарпаны. Рэзервовыя копіі JSON захоўваюць асобную сістэмную інструкцыю OpenAI ад налад Apple.</string>
+    <string name="release_notes">Цяпер вы можаце выбраць парадак мадэляў і дадаць трэцяга пастаўшчыка. Праграма спрабуе наступную мадэль, калі злучэнне не ўдаецца. Выкарыстоўвайце ніжнія ўкладкі, каб перайсці на галоўную старонку, налады і даведку. Галасы фільтруюцца па мове, калі яны даступныя.</string>
     <string name="call_message_open">Напісаць паведамленне</string>
-    <string name="call_message">Паведамленне для Gemini</string>
+    <string name="call_message">Паведамленне мадэлі</string>
     <string name="call_message_send">Адправіць</string>
     <string name="call_message_error">Паведамленне не можа быць адпраўлена.</string>
     <string name="settings_version">Вы выкарыстоўваеце версію %1$s.</string>

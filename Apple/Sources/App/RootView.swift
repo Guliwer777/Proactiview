@@ -10,22 +10,39 @@ import AppKit
 struct RootView: View {
     @EnvironmentObject private var model: AppModel
     @State private var navigationPath = NavigationPath()
+    @State private var selectedTab = "home_tab"
 #if os(iOS)
     private enum ShortcutDestination: Hashable { case conversation }
 #endif
 
     var body: some View {
-        NavigationStack(path: $navigationPath) {
+        Group {
             if model.didLoad && !model.hasCredentials && !model.settings.welcomeCompleted
                 && model.conversations.isEmpty && !isCallActive {
-                WelcomeView()
+                NavigationStack { WelcomeView() }
             } else {
-                homeList
+                VStack(spacing: 0) {
+                    NavigationStack(path: $navigationPath) {
+                        switch selectedTab {
+                        case "home.settings": SettingsView()
+                        case "help_contact": HelpView()
+                        default:
+                            homeList
 #if os(iOS)
-                    .navigationDestination(for: ShortcutDestination.self) { _ in
-                        CallView(startsAutomatically: !model.isCallActive)
-                    }
+                                .navigationDestination(for: ShortcutDestination.self) { _ in
+                                    CallView(startsAutomatically: !model.isCallActive)
+                                }
 #endif
+                        }
+                    }
+                    Divider()
+                    HStack(spacing: 0) {
+                        tab("home_tab", icon: "house")
+                        tab("home.settings", icon: "gear")
+                        tab("help_contact", icon: "questionmark.circle")
+                    }
+                    .padding(.vertical, 4)
+                }
             }
         }
         .alert(L("common.error"), isPresented: Binding(
@@ -48,6 +65,24 @@ struct RootView: View {
             UIApplication.shared.isIdleTimerDisabled = active
         }
 #endif
+    }
+
+    private func tab(_ title: String, icon: String) -> some View {
+        Button {
+            selectedTab = title
+            navigationPath = NavigationPath()
+        } label: {
+            VStack(spacing: 3) {
+                Image(systemName: icon)
+                Text(L(title)).font(.caption).multilineTextAlignment(.center)
+            }
+            .frame(maxWidth: .infinity, minHeight: 48)
+            .contentShape(Rectangle())
+        }
+        .buttonStyle(.plain)
+        .foregroundStyle(selectedTab == title ? Color.accentColor : Color.primary)
+        .accessibilityLabel(L(title))
+        .accessibilityAddTraits(selectedTab == title ? .isSelected : [])
     }
 
     private var homeList: some View {
@@ -130,45 +165,9 @@ struct RootView: View {
                     }
                     #endif
 
-                    NavigationLink {
-                        HelpView()
-                    } label: {
-                        HomeNavigationLabel(title: L("home.help"), systemImage: "questionmark.circle")
-                    }
-
-                    #if os(macOS)
-                    NavigationLink {
-                        SettingsView()
-                    } label: {
-                        HomeNavigationLabel(
-                            title: L("home.settings"),
-                            systemImage: "gear",
-                            alignment: .trailing
-                        )
-                    }
-                    #endif
                 }
             }
         .navigationTitle("")
-#if os(iOS)
-        .safeAreaInset(edge: .bottom, spacing: 0) {
-            VStack(spacing: 0) {
-                Divider()
-                NavigationLink {
-                    SettingsView()
-                } label: {
-                    Label(L("home.settings"), systemImage: "gear")
-                        .frame(maxWidth: .infinity, minHeight: 44)
-                        .contentShape(Rectangle())
-                        .foregroundStyle(Color.primary)
-                }
-                .buttonStyle(.plain)
-                .padding(.horizontal)
-                .padding(.vertical, 8)
-            }
-            .background(Color(uiColor: .systemBackground))
-        }
-#endif
     }
 
     private var isCallActive: Bool {
@@ -183,6 +182,7 @@ struct RootView: View {
             navigationPath = NavigationPath()
             return
         }
+        selectedTab = "home_tab"
         navigationPath = NavigationPath([ShortcutDestination.conversation])
     }
 #endif
@@ -192,6 +192,8 @@ private struct WelcomeView: View {
     @EnvironmentObject private var model: AppModel
     @State private var gemini = ""
     @State private var openAi = ""
+    @State private var qwen = ""
+    @State private var workspace = ""
     @State private var provider = "gemini"
     @State private var importing = false
 
@@ -202,9 +204,13 @@ private struct WelcomeView: View {
                 Picker(L("live_model"), selection: $provider) {
                     Text("Gemini 4 Live").tag("gemini")
                     Text(OpenAiLiveTransport.name).tag("openai")
+                    Text(QwenProtocol.name).tag("qwen")
                 }
-                ProviderKeyField(title: L("settings.api_key"), key: $gemini, openAi: false)
-                ProviderKeyField(title: L("openai_api_key"), key: $openAi, openAi: true)
+                ProviderKeyField(title: L("settings.api_key") + " (Gemini)", key: $gemini, openAi: false)
+                ProviderKeyField(title: L("openai_api_key") + " (OpenAI)", key: $openAi, openAi: true)
+                Text(L("workspace_info")).font(.footnote)
+                TextField(L("workspace_id"), text: $workspace)
+                ProviderKeyField(title: L("settings.api_key") + " (Alibaba)", key: $qwen, openAi: false, qwen: true)
                 Button(L("settings.key_use")) { save() }
                 Button(L("settings.import")) { importing = true }
             }
@@ -224,8 +230,13 @@ private struct WelcomeView: View {
     private func save() {
         let google = normalKey(gemini)
         let gpt = normalKey(openAi)
-        guard validKey(google), validKey(gpt) else { model.presentedError = L("settings.key_invalid"); return }
-        guard !(provider == "openai" ? gpt : google).isEmpty else {
+        let alibaba = normalKey(qwen)
+        guard validKey(google), validKey(gpt), validKey(alibaba) else { model.presentedError = L("settings.key_invalid"); return }
+        guard alibaba.isEmpty || QwenProtocol.validWorkspace(workspace) else {
+            model.presentedError = L("workspace_info")
+            return
+        }
+        guard !(provider == "qwen" ? alibaba : provider == "openai" ? gpt : google).isEmpty else {
             model.presentedError = L("settings.key_empty")
             return
         }
@@ -233,6 +244,9 @@ private struct WelcomeView: View {
             if !google.isEmpty { try model.keyStore.save(google) }
             if !gpt.isEmpty { try model.openAiKeyStore.save(gpt) }
             var settings = model.settings
+            if !alibaba.isEmpty { try model.qwenKeyStore.save(alibaba) }
+            settings.qwenWorkspace = workspace
+            settings.modelOrder = AppSettings.normalizedOrder([provider] + settings.modelOrder)
             settings.liveProvider = provider
             settings.welcomeCompleted = true
             Task {
@@ -247,6 +261,7 @@ private struct ProviderKeyField: View {
     let title: String
     @Binding var key: String
     let openAi: Bool
+    var qwen = false
     var didPaste: (() -> Void)? = nil
     var removeKey: (() -> Void)? = nil
     @FocusState private var keyFocused: Bool
@@ -262,7 +277,7 @@ private struct ProviderKeyField: View {
             .textInputAutocapitalization(.never)
             .autocorrectionDisabled()
 #endif
-        ProviderKeyActions(key: $key, openAi: openAi, didPaste: didPaste, removeKey: removeKey)
+        ProviderKeyActions(key: $key, openAi: openAi, qwen: qwen, didPaste: didPaste, removeKey: removeKey)
     }
 }
 
@@ -270,10 +285,11 @@ private struct ProviderKeyActions: View {
     @EnvironmentObject private var model: AppModel
     @Binding var key: String
     let openAi: Bool
+    let qwen: Bool
     let didPaste: (() -> Void)?
     let removeKey: (() -> Void)?
 
-    private var provider: String { openAi ? "OpenAI" : "Gemini" }
+    private var provider: String { qwen ? "Alibaba" : openAi ? "OpenAI" : "Gemini" }
 
     var body: some View {
         if normalKey(key).isEmpty {
@@ -291,15 +307,16 @@ private struct ProviderKeyActions: View {
                 key = value
                 didPaste?()
             }
-            Link("\(L("settings.get_key")) · \(provider)", destination: URL(string: openAi
+            Link("\(L("settings.get_key")) · \(provider)", destination: URL(string: qwen
+                 ? "https://www.alibabacloud.com/help/en/model-studio/generate-temporary-api-key" : openAi
                  ? "https://platform.openai.com/api-keys" : "https://aistudio.google.com/apikey")!)
         } else {
             Button("\(L("settings.delete_key")) · \(provider)", role: .destructive) {
                 if let removeKey { removeKey() }
                 else { key = "" }
             }
-            Link(openAi ? L("settings.billing").replacingOccurrences(of: "Google AI Studio", with: "OpenAI Platform")
-                : L("settings.billing") + " · Gemini", destination: URL(string: openAi
+            Link(L("settings.billing") + " · " + provider, destination: URL(string: qwen
+                ? "https://billing-cost.alibabacloud.com/" : openAi
                     ? "https://platform.openai.com/settings/organization/billing/overview"
                     : "https://aistudio.google.com/billing")!)
         }
@@ -319,6 +336,18 @@ private func validKey(_ key: String) -> Bool {
 private struct HelpView: View {
     var body: some View {
         List {
+            NavigationLink(L("tips")) { TipsView() }
+            NavigationLink(L("home.whats_new")) { WhatsNewView() }
+            Link("paulinagajoch@gmail.com", destination: URL(string: "mailto:paulinagajoch@gmail.com")!)
+            Link("kazek5p@gmail.com", destination: URL(string: "mailto:kazek5p@gmail.com")!)
+        }
+        .navigationTitle(L("help_contact"))
+    }
+}
+
+private struct TipsView: View {
+    var body: some View {
+        List {
             Section(L("help.voice_commands")) {
                 Text(L("help.voice_examples"))
             }
@@ -328,6 +357,14 @@ private struct HelpView: View {
             Section(L("help.privacy")) {
                 Text(L("help.search_privacy"))
             }
+        }
+        .navigationTitle(L("tips"))
+    }
+}
+
+private struct WhatsNewView: View {
+    var body: some View {
+        List {
             Section(
                 "\(L("home.whats_new")) — "
                     + String(format: L("settings.version"), installedAppVersion)
@@ -340,12 +377,12 @@ private struct HelpView: View {
                 #endif
             }
         }
-        .navigationTitle(L("home.help"))
+        .navigationTitle(L("home.whats_new"))
     }
 }
 
 private var installedAppVersion: String {
-    Bundle.main.object(forInfoDictionaryKey: "CFBundleShortVersionString") as? String ?? "5.0.3"
+    Bundle.main.object(forInfoDictionaryKey: "CFBundleShortVersionString") as? String ?? "5.2"
 }
 
 private struct HomeNavigationLabel: View {
@@ -1200,6 +1237,10 @@ private struct SettingsView: View {
                 == AppSettings.defaultSystemInstruction(for: oldLanguage) {
                 draft.openAiSystemInstruction = AppSettings.defaultSystemInstruction(for: newLanguage)
             }
+            if draft.qwenSystemInstruction.trimmingCharacters(in: .whitespacesAndNewlines)
+                == AppSettings.defaultSystemInstruction(for: oldLanguage) {
+                draft.qwenSystemInstruction = AppSettings.defaultSystemInstruction(for: newLanguage)
+            }
             draft.voiceName = ""
         }
         .onDisappear {
@@ -1440,6 +1481,8 @@ private struct ModelSettingsView: View {
     @Binding var draft: AppSettings
     @State private var geminiKey = ""
     @State private var openAiKey = ""
+    @State private var qwenKey = ""
+    @State private var deletingQwen = false
     @State private var deletingOpenAi: Bool?
     @State private var didLoadKeys = false
     @State private var showsGeminiVoicePicker = false
@@ -1448,27 +1491,21 @@ private struct ModelSettingsView: View {
 
     var body: some View {
         Form {
-            Picker(L("settings.default_model"), selection: $draft.liveProvider) {
-                Text("Gemini 4 Live").tag("gemini")
-                Text(OpenAiLiveTransport.name).tag("openai")
-            }
-            #if os(iOS)
-            .pickerStyle(.navigationLink)
-            #else
-            .pickerStyle(.menu)
-            #endif
-
+            NavigationLink(L("model_order")) { ModelOrderView(draft: $draft) }
 #if os(macOS)
             Picker(L("settings.model_configuration"), selection: $selectedSettingsProvider) {
                 Text("Gemini").tag("gemini")
                 Text("OpenAI").tag("openai")
+                Text("Alibaba").tag("qwen")
             }
             .pickerStyle(.segmented)
-            if selectedSettingsProvider == "openai" { openAiSettings }
+            if selectedSettingsProvider == "qwen" { qwenSettings }
+            else if selectedSettingsProvider == "openai" { openAiSettings }
             else { geminiSettings }
 #else
             geminiSettings
             openAiSettings
+            qwenSettings
 #endif
         }
 #if os(iOS)
@@ -1479,12 +1516,24 @@ private struct ModelSettingsView: View {
             guard !didLoadKeys else { return }
             geminiKey = (try? model.keyStore.read()) ?? ""
             openAiKey = (try? model.openAiKeyStore.read()) ?? ""
+            qwenKey = (try? model.qwenKeyStore.read()) ?? ""
             selectedSettingsProvider = draft.liveProvider
             didLoadKeys = true
         }
         .onDisappear {
             saveKey(openAi: false)
             saveKey(openAi: true)
+            saveQwenKey()
+        }
+        .confirmationDialog(L("settings.delete_key") + " · Alibaba", isPresented: $deletingQwen) {
+            Button(L("settings.delete_key"), role: .destructive) {
+                do {
+                    try model.qwenKeyStore.delete()
+                    qwenKey = ""
+                    model.refreshKeys()
+                } catch { model.presentedError = error.localizedDescription }
+            }
+            Button(L("common.cancel"), role: .cancel) {}
         }
         .confirmationDialog(deleteKeyLabel, isPresented: Binding(
             get: { deletingOpenAi != nil },
@@ -1510,9 +1559,30 @@ private struct ModelSettingsView: View {
         }
     }
 
+    private var qwenSettings: some View {
+        Section(QwenProtocol.name) {
+            Text(L("workspace_info")).font(.footnote)
+            TextField(L("workspace_id"), text: $draft.qwenWorkspace)
+            ProviderKeyField(title: L("settings.api_key") + " (Alibaba)", key: $qwenKey, openAi: false, qwen: true,
+                             didPaste: saveQwenKey, removeKey: { deletingQwen = true })
+            Toggle(L("settings.allow_google_search"), isOn: $draft.allowQwenSearch)
+            systemInstruction($draft.qwenSystemInstruction, provider: "Alibaba")
+        }
+    }
+
+    private func saveQwenKey() {
+        let key = normalKey(qwenKey)
+        guard !key.isEmpty else { return }
+        guard validKey(key) else { model.presentedError = L("settings.key_invalid"); return }
+        do {
+            if try model.qwenKeyStore.read() != key { try model.qwenKeyStore.save(key) }
+            model.refreshKeys()
+        } catch { model.presentedError = error.localizedDescription }
+    }
+
     private var geminiSettings: some View {
         Section("Gemini") {
-            ProviderKeyField(title: L("settings.api_key"), key: $geminiKey, openAi: false,
+            ProviderKeyField(title: L("settings.api_key") + " (Gemini)", key: $geminiKey, openAi: false,
                              didPaste: { saveKey(openAi: false) }, removeKey: { deletingOpenAi = false })
             voiceButton(openAi: false)
             if model.isLoadingVoices { ProgressView(L("settings.voice_catalog_loading")) }
@@ -1524,7 +1594,7 @@ private struct ModelSettingsView: View {
 
     private var openAiSettings: some View {
         Section("OpenAI") {
-            ProviderKeyField(title: L("openai_api_key"), key: $openAiKey, openAi: true,
+            ProviderKeyField(title: L("openai_api_key") + " (OpenAI)", key: $openAiKey, openAi: true,
                              didPaste: { saveKey(openAi: true) }, removeKey: { deletingOpenAi = true })
             voiceButton(openAi: true)
             Toggle(L("allow_openai_search"), isOn: $draft.allowOpenAiSearch)
@@ -1580,6 +1650,45 @@ private struct ModelSettingsView: View {
             if openAi { openAiKey = key } else { geminiKey = key }
             model.refreshKeys()
         } catch { model.presentedError = error.localizedDescription }
+    }
+}
+
+private struct ModelOrderView: View {
+    @Binding var draft: AppSettings
+    @State private var selected = 0
+    @State private var showingActions = false
+
+    private func name(_ id: String) -> String {
+        switch id {
+        case "openai": OpenAiLiveTransport.name
+        case "qwen": QwenProtocol.name
+        default: "Gemini 4 Live"
+        }
+    }
+
+    var body: some View {
+        List {
+            Text(L("order_info"))
+            ForEach(draft.modelOrder, id: \.self) { id in
+                Button(name(id)) {
+                    selected = draft.modelOrder.firstIndex(of: id) ?? 0
+                    showingActions = true
+                }
+            }
+        }
+        .navigationTitle(L("model_order"))
+        .confirmationDialog(name(draft.modelOrder[selected]), isPresented: $showingActions, titleVisibility: .visible) {
+            Button(L("move_up")) { move(-1) }.disabled(selected == 0)
+            Button(L("move_down")) { move(1) }.disabled(selected == draft.modelOrder.count - 1)
+            Button(L("common.cancel"), role: .cancel) {}
+        }
+    }
+
+    private func move(_ step: Int) {
+        let target = selected + step
+        guard draft.modelOrder.indices.contains(target) else { return }
+        draft.modelOrder.swapAt(selected, target)
+        draft.liveProvider = draft.modelOrder[0]
     }
 }
 

@@ -11,9 +11,9 @@
     <string name="help_voice">কলৰ সময়ত ভইচ কমাণ্ড</string>
     <string name="help_voice_examples">“এই ফোনটো শেষ কৰক।”\n“এতিয়া ফটো এখন তুলি লোৱা।”\n“মোৰ গোটেই মুখখন ফ্ৰেমত থাকিলে ফটো এখন তুলি লোৱা।”\n“স্ক্ৰীণশ্বট এটা লওক।”\n“স্ক্ৰীণখন কেতিয়া পোহৰ হ’ব কোৱা।”\n“মই এনেকুৱা কিবা এটা ক’ৰ পৰা কিনিব পাৰো সেই বিষয়ে ৱেবত সন্ধান কৰক।”</string>
     <string name="help_voice_light">“টৰ্চটো জ্বলাই দিয়া।”\n“টৰ্চটো বন্ধ কৰি দিয়া।”</string>
-    <string name="release_notes">Gemini API ক্ৰেডিটসমূহ শেষ হ\'লে দেখুওৱা বাৰ্তা উন্নত কৰা হৈছে। JSON বেকআপসমূহে Apple সংহতিসমূহৰ পৰা পৃথক OpenAI চিস্টেম নিৰ্দেশ সংৰক্ষণ কৰে।</string>
+    <string name="release_notes">আপুনি এতিয়া মডেলসমূহৰ ক্ৰম বাছনি কৰিব পাৰিব আৰু তৃতীয় প্ৰদানকাৰী যোগ কৰিব পাৰিব। এটা সংযোগ বিকল হ’লে এপটোৱে পৰৱৰ্তী মডেলটো চেষ্টা কৰে। ঘৰ, সংহতিসমূহ আৰু সহায়ত উপনীত হ\'বলৈ তলৰ টেবসমূহ ব্যৱহাৰ কৰক। উপলব্ধ হ’লে মাতবোৰ ভাষা অনুসৰি ফিল্টাৰ কৰা হয়।</string>
     <string name="call_message_open">এটা বাৰ্তা লিখক</string>
-    <string name="call_message">Gemini লৈ বাৰ্তা</string>
+    <string name="call_message">মডেললৈ বাৰ্তা</string>
     <string name="call_message_send">পঠোৱা</string>
     <string name="call_message_error">বাৰ্তাটো প্ৰেৰণ কৰিব পৰা নগ’ল।</string>
     <string name="settings_version">আপুনি সংস্কৰণ %1$s ব্যৱহাৰ কৰিছে৷</string>

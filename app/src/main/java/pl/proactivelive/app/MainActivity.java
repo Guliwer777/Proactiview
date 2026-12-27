@@ -129,7 +129,7 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
     private static final int SUBTLE = 0xffe6efe9;
     private static final int DANGER = 0xff952c36;
 
-    private enum Screen { HOME, WELCOME, SETTINGS, MODEL_SETTINGS, CALL, HISTORY, CONVERSATION, HELP, WHATS_NEW }
+    private enum Screen { HOME, WELCOME, SETTINGS, MODEL_SETTINGS, MODEL_ORDER, CALL, HISTORY, CONVERSATION, HELP, TIPS, WHATS_NEW }
     private enum ButtonStyle { PRIMARY, SECONDARY, DANGER }
 
     private record HistoryAction(int id, int label, Runnable handler) {}
@@ -151,6 +151,36 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
 
     private ApiKeyStore keys;
     private ApiKeyStore openAiKeys;
+    private ApiKeyStore qwenKeys;
+    private static final String WORKSPACE = "qwenWorkspace";
+    private static final String ORDER = "modelOrder";
+    private static final String QWEN_PROMPT = "qwenSystemInstruction";
+    private static final String QWEN_SEARCH = "allowQwenSearch";
+    private static final List<String> PROVIDERS = List.of("gemini", "openai", "qwen");
+
+    private List<String> modelOrder() {
+        String stored = preferences.getString(ORDER, preferences.getString(LIVE_PROVIDER, "gemini"));
+        List<String> order = new ArrayList<>();
+        for (String id : stored.split(",")) if (PROVIDERS.contains(id) && !order.contains(id)) order.add(id);
+        for (String id : PROVIDERS) if (!order.contains(id)) order.add(id);
+        return order;
+    }
+
+    private String providerName(String id) {
+        return switch (id) {
+            case "openai" -> OpenAiLive.NAME;
+            case "qwen" -> QwenLive.NAME;
+            default -> "Gemini 4 Live";
+        };
+    }
+
+    private void saveOrder(List<String> order) {
+        preferences.edit().putString(ORDER, String.join(",", order)).putString(LIVE_PROVIDER, order.get(0)).apply();
+    }
+
+    private boolean hasKeys() {
+        return keys.hasKey() || openAiKeys.hasKey() || qwenKeys.hasKey() && QwenLive.validWorkspace(preferences.getString(WORKSPACE, ""));
+    }
     private SharedPreferences preferences;
     private HistoryStore history;
     private Screen screen;
@@ -244,6 +274,7 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
         super.onCreate(state);
         keys = new ApiKeyStore(this);
         openAiKeys = new ApiKeyStore(this, true);
+        qwenKeys = new ApiKeyStore(this, "qwen");
         voiceCache = new VoiceCache(new File(getCacheDir(), "voices"));
         voicePreview = new VoicePreview(voiceCache, voiceRequests);
         contentReports = new ContentReportClient(main);
@@ -530,6 +561,8 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
             case HOME, WELCOME -> finish();
             case SETTINGS -> leaveSettings(false);
             case MODEL_SETTINGS -> leaveModelSettings();
+            case MODEL_ORDER -> showModelSettings();
+            case TIPS -> showHelp();
             case HISTORY -> {
                 if (selectingHistory) showHistory(favoritesOnly, 0);
                 else showHome(0);
@@ -552,7 +585,7 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
         }
         HistoryStore.Conversation selected = startAfterKey ? pendingConversation : null;
         // Read after any queued credential write so Home and the shortcut see the saved key.
-        load(() -> keys.hasKey() || openAiKeys.hasKey(), hasKey -> {
+        load(this::hasKeys, hasKey -> {
             boolean failed = settingsKeySaveFailed;
             int message = failed ? R.string.settings_save_error : beginCall && !hasKey ? R.string.key_missing : 0;
             showHome(message);
@@ -567,26 +600,39 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
     }
 
     private boolean needsWelcome() {
-        return !keys.hasKey() && !openAiKeys.hasKey() && !preferences.getBoolean(WELCOME_COMPLETE, false);
+        return !hasKeys() && !preferences.getBoolean(WELCOME_COMPLETE, false);
     }
-
-    private boolean prefersOpenAi() { return "openai".equals(preferences.getString(LIVE_PROVIDER, "gemini")); }
 
     private boolean validOptionalKey(String value) { return value.isEmpty() || KEY_FORMAT.matcher(value).matches(); }
 
-    private RadioGroup addProviderPicker(Consumer<Boolean> selected) {
+    private RadioGroup addProviderPicker() {
         add(content, heading(R.string.live_model, 20), 8);
         RadioGroup providers = new RadioGroup(this);
-        RadioButton gemini = lens(R.string.model_name);
-        RadioButton openAi = lens(R.string.model_name);
-        openAi.setText(OpenAiLive.NAME);
-        openAi.setTag(true);
-        providers.addView(gemini);
-        providers.addView(openAi);
-        providers.check(prefersOpenAi() ? openAi.getId() : gemini.getId());
-        providers.setOnCheckedChangeListener((group, id) -> selected.accept(id == openAi.getId()));
+        for (String id : modelOrder()) {
+            RadioButton radio = lens(R.string.live_model);
+            radio.setText(providerName(id));
+            radio.setTag(id);
+            providers.addView(radio);
+            if (providers.getChildCount() == 1) providers.check(radio.getId());
+        }
         add(content, providers, 4);
         return providers;
+    }
+
+    private EditText addWorkspace() {
+        EditText field = keyEditor();
+        field.setHint(R.string.workspace_id);
+        field.setText(preferences.getString(WORKSPACE, ""));
+        add(content, label(R.string.workspace_info, 16), 8);
+        add(content, field, 4);
+        return field;
+    }
+
+    private EditText addQwenKey() {
+        EditText field = keyEditor();
+        field.setHint(getString(R.string.key_field) + " (Alibaba)");
+        add(content, field, 4);
+        return field;
     }
 
     private EditText openAiKeyEditor() {
@@ -613,19 +659,26 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
         screen(Screen.WELCOME, R.string.welcome_title, false);
         if (message != 0) setNotice(message);
         add(content, label(R.string.welcome_description, 17), 0);
-        RadioGroup providers = addProviderPicker(ignored -> {});
+        RadioGroup providers = addProviderPicker();
         EditText key = keyEditor();
         add(content, key, 18);
         addKeyActions(key, false);
         EditText openAiKey = addOpenAiEditor();
+        EditText workspace = addWorkspace();
+        EditText qwenKey = addQwenKey();
+        addKeyActions(qwenKey, "qwen");
         Button useKey = button(R.string.use_api_key, ButtonStyle.PRIMARY, null);
         useKey.setOnClickListener(view -> {
             if (backupBusy) return;
             String value = normalizeKey(key.getText());
             String valueOpenAi = normalizeKey(openAiKey.getText());
-            boolean useOpenAi = Boolean.TRUE.equals(providers.findViewById(providers.getCheckedRadioButtonId()).getTag());
+            String chosen = (String) providers.findViewById(providers.getCheckedRadioButtonId()).getTag();
+            String qwen = normalizeKey(qwenKey.getText());
+            String space = normalizeKey(workspace.getText());
+            EditText primary = chosen.equals("qwen") ? qwenKey : chosen.equals("openai") ? openAiKey : key;
             EditText invalid = !validOptionalKey(value) ? key : !validOptionalKey(valueOpenAi) ? openAiKey
-                    : useOpenAi && valueOpenAi.isEmpty() ? openAiKey : !useOpenAi && value.isEmpty() ? key : null;
+                    : !validOptionalKey(qwen) ? qwenKey : !qwen.isEmpty() && !QwenLive.validWorkspace(space) ? workspace
+                    : normalizeKey(primary.getText()).isEmpty() ? primary : null;
             if (invalid != null) {
                 invalid.setError(getText(invalid.length() == 0 ? R.string.key_missing : R.string.key_invalid));
                 invalid.requestFocus();
@@ -634,7 +687,12 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
             useKey.setEnabled(false);
             load(() -> {
                 SharedPreferences.Editor editor = preferences.edit().putBoolean(WELCOME_COMPLETE, true);
-                editor.putString(LIVE_PROVIDER, useOpenAi ? "openai" : "gemini");
+                List<String> order = modelOrder();
+                order.remove(chosen);
+                order.add(0, chosen);
+                editor.putString(ORDER, String.join(",", order)).putString(LIVE_PROVIDER, chosen);
+                editor.putString(WORKSPACE, space);
+                qwenKeys.update(editor, qwen);
                 keys.update(editor, value);
                 openAiKeys.update(editor, valueOpenAi);
                 if (!editor.commit()) throw new IOException("Could not save credentials");
@@ -656,7 +714,14 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
     }
 
     private void showHelp() {
-        screen(Screen.HELP, R.string.help, true);
+        screen(Screen.HELP, R.string.help_contact, false);
+        add(content, button(R.string.tips, ButtonStyle.SECONDARY, this::showTips), 8);
+        add(content, button(R.string.whats_new, ButtonStyle.SECONDARY, () -> showWhatsNew(false)), 8);
+        add(content, authorContact(), 20);
+    }
+
+    private void showTips() {
+        screen(Screen.TIPS, R.string.tips, true);
         add(content, heading(R.string.help, 24), 0);
         add(content, heading(R.string.help_mobile, 20), 8);
         add(content, label(R.string.help_shake, 16), 0);
@@ -666,7 +731,7 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
         add(content, heading(R.string.help_voice, 20), 16);
         add(content, label(R.string.help_voice_examples, 16), 0);
         add(content, label(R.string.help_voice_light, 16), 8);
-        add(content, button(R.string.whats_new, ButtonStyle.SECONDARY, () -> showWhatsNew(false)), 16);
+
     }
 
     private void showWhatsNew(boolean automatic) {
@@ -689,19 +754,17 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
         homeNotice = message;
         screen(Screen.HOME, R.string.app_name, false);
         if (message != 0) setNotice(message);
-        if (keys.hasKey() || openAiKeys.hasKey()) add(content, button(R.string.start_call, ButtonStyle.PRIMARY, this::requestCall), 22);
+        if (hasKeys()) add(content, button(R.string.start_call, ButtonStyle.PRIMARY, this::requestCall), 22);
         add(content, button(R.string.history, ButtonStyle.SECONDARY, () -> showHistory(false, 0)), 10);
         add(content, button(R.string.favorites, ButtonStyle.SECONDARY, () -> showHistory(true, 0)), 10);
-        add(content, button(R.string.settings, ButtonStyle.SECONDARY, () -> showSettings(false, 0)), 10);
         add(content, button(R.string.capture_open, ButtonStyle.SECONDARY, this::openCaptures), 10);
-        add(content, button(R.string.help, ButtonStyle.SECONDARY, this::showHelp), 10);
         if (!pendingShortcut && releaseNotesPending) showWhatsNew(true);
     }
 
     private void showSettings(boolean continueToCall, int message) {
         if (!continueToCall) pendingConversation = null;
         startAfterKey = continueToCall;
-        screen(Screen.SETTINGS, R.string.settings, true);
+        screen(Screen.SETTINGS, R.string.settings, continueToCall);
         if (message != 0) setNotice(message);
 
         add(content, button(R.string.model_configuration, ButtonStyle.SECONDARY,
@@ -801,10 +864,10 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
 
     private void showModelSettings() {
         screen(Screen.MODEL_SETTINGS, R.string.model_configuration, true);
-        addProviderPicker(openAi -> {
+        add(content, button(R.string.model_order, ButtonStyle.SECONDARY, () -> {
             if (flushSettingsKey != null) flushSettingsKey.run();
-            preferences.edit().putString(LIVE_PROVIDER, openAi ? "openai" : "gemini").apply();
-        });
+            showModelOrder();
+        }), 8);
 
         add(content, heading("Gemini", 20), 16);
         EditText key = keyEditor();
@@ -837,14 +900,56 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
         settingsSwitch(R.string.allow_openai_search, OPEN_AI_SEARCH, true, 8);
         addSystemPrompt(true);
 
+        add(content, heading("Alibaba", 20), 20);
+        EditText workspace = addWorkspace();
+        watchText(workspace, () -> preferences.edit().putString(WORKSPACE, normalizeKey(workspace.getText())).apply());
+        EditText qwen = addQwenKey();
+        Button qwenPaste = addKeyActions(qwen, "qwen");
+        Button removeQwen = button(R.string.key_remove, ButtonStyle.SECONDARY, null);
+        add(content, removeQwen, 4);
+        settingsSwitch(R.string.allow_google_search, QWEN_SEARCH, false, 8);
+        addSystemPrompt(QWEN_PROMPT, "Alibaba");
+        bindSettingsKey(qwen, qwenPaste, removeQwen, null, qwenKeys);
         bindSettingsKey(key, paste, remove, geminiVoice, keys);
         bindSettingsKey(openAiKey, openAiPaste, removeOpenAi, openAiVoice, openAiKeys);
     }
 
+    private void showModelOrder() {
+        screen(Screen.MODEL_ORDER, R.string.model_order, true);
+        TextView info = label(R.string.order_info, 17);
+        info.setFocusable(true);
+        add(content, info, 4);
+        List<String> order = modelOrder();
+        List<Button> rows = new ArrayList<>();
+        for (int i = 0; i < order.size(); i++) {
+            int index = i;
+            Button row = button(0, ButtonStyle.SECONDARY, () -> {
+                List<Integer> commands = new ArrayList<>();
+                if (index > 0) commands.add(R.string.move_up);
+                if (index + 1 < order.size()) commands.add(R.string.move_down);
+                String[] labels = commands.stream().map(this::getString).toArray(String[]::new);
+                new AlertDialog.Builder(this).setTitle(providerName(order.get(index)))
+                        .setItems(labels, (dialog, selected) -> {
+                            int target = index + (commands.get(selected) == R.string.move_up ? -1 : 1);
+                            Collections.swap(order, index, target);
+                            saveOrder(order);
+                            for (int j = 0; j < order.size(); j++) rows.get(j).setText(providerName(order.get(j)));
+                            rows.get(target).requestFocus();
+                            rows.get(target).sendAccessibilityEvent(android.view.accessibility.AccessibilityEvent.TYPE_VIEW_FOCUSED);
+                        }).setNegativeButton(R.string.cancel, null).show();
+            });
+            row.setText(providerName(order.get(i)));
+            rows.add(row);
+            add(content, row, 8);
+        }
+    }
+
     private void addSystemPrompt(boolean openAi) {
-        String promptPreference = openAi ? OPEN_AI_SYSTEM_INSTRUCTION : systemPromptKey();
+        addSystemPrompt(openAi ? OPEN_AI_SYSTEM_INSTRUCTION : systemPromptKey(), openAi ? "OpenAI" : "Gemini");
+    }
+
+    private void addSystemPrompt(String promptPreference, String provider) {
         String defaultPrompt = getString(R.string.assistant_instruction);
-        String provider = openAi ? "OpenAI" : "Gemini";
         EditText prompt = new EditText(this);
         prompt.setId(View.generateViewId());
         prompt.setInputType(InputType.TYPE_CLASS_TEXT | InputType.TYPE_TEXT_FLAG_MULTI_LINE
@@ -939,12 +1044,12 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
 
         key.setEnabled(false);
         paste.setEnabled(false);
-        voice.setEnabled(false);
+        if (voice != null) voice.setEnabled(false);
         remove.setEnabled(false);
         Runnable enableKeyControls = () -> {
             key.setEnabled(true);
             paste.setEnabled(true);
-            voice.setEnabled(true);
+            if (voice != null) voice.setEnabled(true);
             remove.setEnabled(true);
         };
         load(store::read, value -> {
@@ -984,16 +1089,25 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
     }
 
     private Button addKeyActions(EditText key, boolean openAi) {
+        return addKeyActions(key, openAi ? "openai" : "gemini");
+    }
+
+    private Button addKeyActions(EditText key, String provider) {
+        boolean openAi = provider.equals("openai");
+        boolean qwen = provider.equals("qwen");
         LinearLayout row = new LinearLayout(this);
         row.setLayoutDirection(View.LAYOUT_DIRECTION_LTR);
         row.setBaselineAligned(false);
         Button paste = button(R.string.key_paste, ButtonStyle.SECONDARY, () -> pasteKey(key));
         Button getKey = button(R.string.get_api_key, ButtonStyle.SECONDARY,
-                () -> openInBrowser(openAi ? "https://platform.openai.com/api-keys" : "https://aistudio.google.com/apikey"));
+                () -> openInBrowser(qwen ? "https://www.alibabacloud.com/help/en/model-studio/generate-temporary-api-key" : openAi ? "https://platform.openai.com/api-keys" : "https://aistudio.google.com/apikey"));
         Button billing = button(R.string.open_billing, ButtonStyle.SECONDARY,
-                () -> openInBrowser(openAi ? "https://platform.openai.com/settings/organization/billing/overview"
+                () -> openInBrowser(qwen ? "https://billing-cost.alibabacloud.com/" : openAi ? "https://platform.openai.com/settings/organization/billing/overview"
                         : "https://aistudio.google.com/billing"));
-        if (openAi) billing.setText(getString(R.string.open_billing).replace("Google AI Studio", "OpenAI Platform"));
+        String suffix = " (" + providerName(provider) + ")";
+        paste.setText(getString(R.string.key_paste) + suffix);
+        getKey.setText(getString(R.string.get_api_key) + suffix);
+        billing.setText(getString(R.string.open_billing) + suffix);
         LinearLayout.LayoutParams left = new LinearLayout.LayoutParams(0, -2, 1);
         left.rightMargin = dp(8);
         row.addView(paste, left);
@@ -1065,7 +1179,7 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
         key.setMinHeight(dp(56));
         key.setTextColor(INK);
         key.setHintTextColor(SECONDARY_INK);
-        key.setHint(R.string.key_field);
+        key.setHint(getString(R.string.key_field) + " (Gemini)");
         return key;
     }
 
@@ -1296,17 +1410,20 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
                 preferences.getString(WINDOWS_CAMERA, ""), prompts, conversations,
                 preferences.getBoolean(CallPhoto.FRIENDLY_PREFERENCE, true), preferences.getBoolean(CallPhoto.DATE_PREFERENCE, true),
                 preferences.getBoolean(ALLOW_GOOGLE_SEARCH, true), includeApiKey ? openAiKeys.read() : null,
-                prefersOpenAi() ? "openai" : "gemini", preferences.getString(OPEN_AI_VOICE, "marin"),
+                modelOrder().get(0), preferences.getString(OPEN_AI_VOICE, "marin"),
                 preferences.getBoolean(OPEN_AI_SEARCH, true), new PortableBackup.CallShortcuts(
                         CallShortcut.preference(preferences, true).id, CallShortcut.preference(preferences, false).id,
                         preferences.getString(CallShortcut.messageKey(true), ""),
                         preferences.getString(CallShortcut.messageKey(false), "")),
-                preferences.getString(OPEN_AI_SYSTEM_INSTRUCTION, null));
+                preferences.getString(OPEN_AI_SYSTEM_INSTRUCTION, null), modelOrder(),
+                preferences.getString(WORKSPACE, ""), includeApiKey ? qwenKeys.read() : null,
+                preferences.getString(QWEN_PROMPT, null), preferences.getBoolean(QWEN_SEARCH, false));
     }
 
     private void importBackup(PortableBackup backup) throws Exception {
         String key = backup.apiKey();
         String openAiKey = backup.openAiApiKey();
+        if (backup.qwenApiKey() != null && !validOptionalKey(backup.qwenApiKey())) throw new IOException("Invalid key");
         if (openAiKey != null && !validOptionalKey(openAiKey)) throw new IOException("Invalid key");
         if ((key != null && !key.isEmpty() && !KEY_FORMAT.matcher(key).matches())
                 || !GeminiVoices.validVoiceId(backup.voice())) throw new IOException("Invalid settings");
@@ -1320,6 +1437,12 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
         }
         if (backup.captureNameDateTime() != null) editor.putBoolean(CallPhoto.DATE_PREFERENCE, backup.captureNameDateTime());
         if (backup.allowGoogleSearch() != null) editor.putBoolean(ALLOW_GOOGLE_SEARCH, backup.allowGoogleSearch());
+        if (backup.modelOrder() != null) editor.putString(ORDER, String.join(",", backup.modelOrder()));
+        else if (backup.liveProvider() != null) editor.remove(ORDER);
+        if (backup.qwenWorkspace() != null) editor.putString(WORKSPACE, backup.qwenWorkspace());
+        if (backup.qwenApiKey() != null) qwenKeys.update(editor, backup.qwenApiKey());
+        if (backup.qwenSystemInstruction() != null) editor.putString(QWEN_PROMPT, backup.qwenSystemInstruction());
+        if (backup.allowQwenSearch() != null) editor.putBoolean(QWEN_SEARCH, backup.allowQwenSearch());
         if (backup.allowOpenAiSearch() != null) editor.putBoolean(OPEN_AI_SEARCH, backup.allowOpenAiSearch());
         if (backup.openAiSystemInstruction() != null)
             editor.putString(OPEN_AI_SYSTEM_INSTRUCTION, backup.openAiSystemInstruction());
@@ -1336,7 +1459,7 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
             editor.putString(CallShortcut.messageKey(true), shortcuts.firstMessage());
             editor.putString(CallShortcut.messageKey(false), shortcuts.secondMessage());
         }
-        if (keys.hasKey() || openAiKeys.hasKey() || (key != null && !key.isEmpty())
+        if (hasKeys() || (key != null && !key.isEmpty())
                 || (openAiKey != null && !openAiKey.isEmpty())) editor.putBoolean(WELCOME_COMPLETE, true);
         for (String name : preferences.getAll().keySet()) {
             if (name.startsWith(PROMPT_PREFERENCE_PREFIX)) editor.remove(name);
@@ -1396,7 +1519,7 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
         String current = (String) button.getTag();
         Map<String, String> options = new LinkedHashMap<>();
         if (openAi) {
-            for (String id : OpenAiLive.VOICES) options.put(id, voiceLabel(id));
+            for (String id : OpenAiLive.voicesFor(getString(R.string.prompt_language))) options.put(id, voiceLabel(id));
         } else if (voices.isEmpty()) {
             options.put("", getString(R.string.voice_default));
             for (String id : VOICE_DEMOS) options.put(id, voiceLabel(id));
@@ -1404,7 +1527,7 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
             options.put("", getString(R.string.voice_default));
             for (GeminiVoices.Voice voice : voices) options.put(voice.id(), voice.label());
         }
-        options.putIfAbsent(current, voiceLabel(current));
+        if (!openAi) options.putIfAbsent(current, voiceLabel(current));
         List<String> ids = new ArrayList<>(options.keySet());
         List<String> choices = new ArrayList<>(options.values());
         int selected = ids.indexOf(current);
@@ -1419,8 +1542,8 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
         ListView list = new ListView(this);
         list.setAdapter(new ArrayAdapter<>(this, android.R.layout.simple_list_item_single_choice, choices));
         list.setChoiceMode(ListView.CHOICE_MODE_SINGLE);
-        list.setItemChecked(selected, true);
-        list.setSelection(selected);
+        if (selected >= 0) list.setItemChecked(selected, true);
+        list.setSelection(Math.max(0, selected));
         layout.addView(list, new LinearLayout.LayoutParams(-1, 0, 1));
 
         Button stop = button(R.string.voice_preview_stop, ButtonStyle.SECONDARY, voicePreview::stop);
@@ -1482,7 +1605,7 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
             return;
         }
         pendingConversation = conversation;
-        if (!keys.hasKey() && !openAiKeys.hasKey()) {
+        if (!hasKeys()) {
             if (needsWelcome()) showWelcome(true, R.string.key_missing);
             else showSettings(true, R.string.key_missing);
             return;
@@ -1523,17 +1646,29 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
         }
         HistoryStore.Conversation conversation = pendingConversation;
         load(() -> {
-            String gemini = keys.read();
-            String openAi = openAiKeys.read();
-            ActiveCall.Model google = gemini == null ? null : new ActiveCall.Model(false, gemini,
-                    preferences.getString(VOICE_PREFERENCE, ""), preferences.getBoolean(ALLOW_GOOGLE_SEARCH, true));
-            ActiveCall.Model gpt = openAi == null ? null : new ActiveCall.Model(true, openAi,
-                    preferences.getString(OPEN_AI_VOICE, "marin"), preferences.getBoolean(OPEN_AI_SEARCH, true));
-            return prefersOpenAi() && gpt != null || google == null
-                    ? new ActiveCall.Model[]{gpt, google} : new ActiveCall.Model[]{google, gpt};
+            List<ActiveCall.Model> models = new ArrayList<>();
+            String prompt = getString(R.string.assistant_instruction);
+            for (String id : modelOrder()) {
+                String key = switch (id) {
+                    case "openai" -> openAiKeys.read();
+                    case "qwen" -> qwenKeys.read();
+                    default -> keys.read();
+                };
+                String space = preferences.getString(WORKSPACE, "");
+                if (key == null || key.isEmpty() || id.equals("qwen") && !QwenLive.validWorkspace(space)) continue;
+                models.add(switch (id) {
+                    case "openai" -> new ActiveCall.Model(id, key, preferences.getString(OPEN_AI_VOICE, "marin"),
+                            preferences.getBoolean(OPEN_AI_SEARCH, true), preferences.getString(OPEN_AI_SYSTEM_INSTRUCTION, prompt), "");
+                    case "qwen" -> new ActiveCall.Model(id, key, "Tina", preferences.getBoolean(QWEN_SEARCH, false),
+                            preferences.getString(QWEN_PROMPT, prompt), space);
+                    default -> new ActiveCall.Model(id, key, preferences.getString(VOICE_PREFERENCE, ""),
+                            preferences.getBoolean(ALLOW_GOOGLE_SEARCH, true), preferences.getString(systemPromptKey(), prompt), "");
+                });
+            }
+            return models;
         }, models -> {
             if (!visible || !starting) return;
-            if (models[0] == null) {
+            if (models.isEmpty()) {
                 starting = false;
                 showSettings(true, R.string.key_missing);
             } else if (conversation == null) {
@@ -1558,12 +1693,11 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
         });
     }
 
-    private void startCall(ActiveCall.Model[] models, HistoryStore.Conversation conversation, List<HistoryStore.Entry> entries) {
+    private void startCall(List<ActiveCall.Model> models, HistoryStore.Conversation conversation, List<HistoryStore.Entry> entries) {
         pendingConversation = null;
         boolean echoProtection = preferences.getBoolean(ECHO_PROTECTION_PREFERENCE, false);
-        String instruction = preferences.getString(systemPromptKey(), getString(R.string.assistant_instruction));
         call = callService == null ? null
-                : callService.begin(models[0], models[1], instruction, echoProtection, conversation, entries);
+                : callService.begin(models, echoProtection, conversation, entries);
         if (call == null) {
             starting = false;
             setNotice(R.string.call_background_error);
@@ -2548,6 +2682,14 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
         content = column();
         content.setPadding(dp(20), dp(14), dp(20), dp(24));
         scroll.addView(content, new ScrollView.LayoutParams(-1, -2));
+        if (destination == Screen.HOME || destination == Screen.SETTINGS || destination == Screen.HELP) {
+            LinearLayout tabs = new LinearLayout(this);
+            tabs.setOrientation(LinearLayout.HORIZONTAL);
+            addTab(tabs, R.string.home_tab, Screen.HOME, () -> showHome(0));
+            addTab(tabs, R.string.settings, Screen.SETTINGS, () -> showSettings(false, 0));
+            addTab(tabs, R.string.help_contact, Screen.HELP, this::showHelp);
+            page.addView(tabs, new LinearLayout.LayoutParams(-1, -2));
+        }
         applyInsets(page);
         setContentView(page);
         if (destination != Screen.CALL) {
@@ -2561,6 +2703,17 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
         notice.setVisibility(View.GONE);
         notice.setAccessibilityLiveRegion(View.ACCESSIBILITY_LIVE_REGION_POLITE);
         add(content, notice, 0);
+    }
+
+    private void addTab(LinearLayout tabs, int title, Screen destination, Runnable action) {
+        Button tab = button(title, screen == destination ? ButtonStyle.PRIMARY : ButtonStyle.SECONDARY, () -> {
+            if (screen != destination && !backupBusy) action.run();
+        });
+        tab.setSelected(screen == destination);
+        tab.setMinWidth(0);
+        tab.setPadding(dp(4), dp(6), dp(4), dp(6));
+        tab.setTextSize(15);
+        tabs.addView(tab, new LinearLayout.LayoutParams(0, -2, 1));
     }
 
     private Toolbar addUpToolbar(LinearLayout parent, Runnable goUp) {

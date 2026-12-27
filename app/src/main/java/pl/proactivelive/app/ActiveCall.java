@@ -52,12 +52,13 @@ final class ActiveCall implements GeminiLive.Listener {
     private final ExecutorService storage;
     private final Listener listener;
     private final Handler main = new Handler(Looper.getMainLooper());
-    record Model(boolean openAi, String key, String voice, boolean webSearch) {}
+    record Model(String id, String key, String voice, boolean webSearch, String instruction, String workspace) {}
     private volatile LiveSession gemini;
-    private final String instruction;
+    private final List<Model> models;
     private Model model;
-    private Model alternative;
-    private boolean fallbackUsed;
+    private int modelIndex;
+    private int attempts = 1;
+    private boolean sessionReady;
     private final CallSounds sounds;
     private final PhoneFlashlight flashlight;
     private volatile boolean echoProtection;
@@ -101,7 +102,7 @@ final class ActiveCall implements GeminiLive.Listener {
     private boolean checkingLight;
     private boolean savingPhoto;
 
-    ActiveCall(Context context, ExecutorService storage, String instruction, Model model, Model alternative,
+    ActiveCall(Context context, ExecutorService storage, List<Model> models,
                boolean echoProtection, boolean microphoneAllowed,
                boolean cameraAllowed, HistoryStore.Conversation conversation,
                List<HistoryStore.Entry> history, Listener listener) {
@@ -109,9 +110,8 @@ final class ActiveCall implements GeminiLive.Listener {
         this.storage = storage;
         this.listener = listener;
         this.echoProtection = echoProtection;
-        this.instruction = instruction;
-        this.model = model;
-        this.alternative = alternative;
+        this.models = List.copyOf(models);
+        this.model = models.get(0);
         id = conversation == null ? UUID.randomUUID().toString() : conversation.id();
         startedAt = conversation == null ? System.currentTimeMillis() : conversation.startedAt();
         transcript = new ArrayList<>(history);
@@ -123,17 +123,20 @@ final class ActiveCall implements GeminiLive.Listener {
     }
 
     private LiveSession transport() {
-        return model.openAi
-                ? new OpenAiLive(context, instruction, model.voice, transcript, model.webSearch, this)
-                : new GeminiLive(instruction, model.voice, transcript, model.webSearch, this);
+        return switch (model.id) {
+            case "openai" -> new OpenAiLive(context, model.instruction, model.voice, transcript, model.webSearch, this);
+            case "qwen" -> new QwenLive(model, transcript, this);
+            default -> new GeminiLive(model.instruction, model.voice, transcript, model.webSearch, this);
+        };
     }
 
     void start() {
-        apiKey = model.openAi ? "" : model.key;
+        sessionReady = false;
+        apiKey = model.id.equals("gemini") ? model.key : "";
         gemini.start(model.key);
     }
 
-    boolean canSwitchModel() { return alternative != null; }
+    boolean canSwitchModel() { return models.size() > 1; }
 
     boolean echoProtection() { return echoProtection; }
 
@@ -143,15 +146,14 @@ final class ActiveCall implements GeminiLive.Listener {
     }
 
     void switchModel() {
-        if (closed || alternative == null) return;
+        if (closed || !canSwitchModel()) return;
         onReconnecting();
         restoreFlashlight |= flashlightOn();
         stopMicrophone();
         stopCamera();
         gemini.close();
-        Model previous = model;
-        model = alternative;
-        alternative = previous;
+        modelIndex = (modelIndex + 1) % models.size();
+        model = models.get(modelIndex);
         gemini = transport();
         connectionCuePlayed = false;
         if (screenFeed != null) screenToken = gemini.replaceCamera();
@@ -638,6 +640,8 @@ final class ActiveCall implements GeminiLive.Listener {
 
     @Override
     public void onConnected() {
+        sessionReady = true;
+        attempts = 1;
         connected = true;
         status = R.string.call_connected;
         if (speaker == null) {
@@ -730,8 +734,11 @@ final class ActiveCall implements GeminiLive.Listener {
 
     @Override
     public void onEnded(int status) {
-        if (status == R.string.call_quota_error && !fallbackUsed && canSwitchModel()) {
-            fallbackUsed = true;
+        boolean failed = status == R.string.call_api_error || status == R.string.call_timeout
+                || status == R.string.call_network_error || status == R.string.call_closed
+                || status == R.string.call_quota_error;
+        if (failed && (!sessionReady || status == R.string.call_quota_error) && attempts < models.size()) {
+            attempts++;
             switchModel();
             return;
         }

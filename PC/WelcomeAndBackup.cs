@@ -25,26 +25,34 @@ internal sealed partial class MainWindow
         var originalOpenAiKey = settings.KeyFor(true);
         var gemini = AddProviderKey(content, false, settings.ApiKey);
         var openAi = AddProviderKey(content, true, originalOpenAiKey);
+        var qwen = AddQwenKey(content, out var workspace);
         var save = Button("save", () =>
         {
-            var useOpenAi = (string)provider.SelectedValue == OpenAiLiveProtocol.Provider;
+            var selected = (string)provider.SelectedValue;
             var geminiKey = NormalizeKey(gemini.Text);
             var openAiKey = NormalizeKey(openAi.Text);
-            var primary = useOpenAi ? openAiKey : geminiKey;
-            if (primary.Length == 0 || !IsKeyFormat(geminiKey) || !IsKeyFormat(openAiKey))
+            var qwenKey = NormalizeKey(qwen.Text);
+            foreach (var (id, editor, key) in new[] { ("gemini", gemini, geminiKey), ("openai", openAi, openAiKey), ("qwen", qwen, qwenKey) })
             {
-                var invalidOpenAi = primary.Length == 0 ? useOpenAi : IsKeyFormat(geminiKey);
-                SetStatus(strings.ForProvider(primary.Length == 0 ? "key_missing" : "key_invalid", invalidOpenAi));
-                (invalidOpenAi ? openAi : gemini).Focus();
+                if (IsKeyFormat(key) && (selected != id || key.Length != 0)) continue;
+                SetStatus(strings[key.Length == 0 ? "key_missing" : "key_invalid"]);
+                editor.Focus();
+                return;
+            }
+            if (qwenKey.Length != 0 && !QwenLive.ValidWorkspace(workspace.Text.Trim()))
+            {
+                SetStatus(strings["workspace_info"]);
+                workspace.Focus();
                 return;
             }
             var draft = settings with
             {
                 ApiKey = geminiKey,
-                WindowsLiveProvider = useOpenAi ? OpenAiLiveProtocol.Provider : null,
+                WindowsLiveProvider = selected, QwenWorkspace = workspace.Text.Trim(),
+                ModelOrder = settings.Order.Prepend(selected).Distinct().ToArray(),
                 WelcomeCompleted = true
             };
-            if (!SaveCredentials(draft, openAiKey, originalOpenAiKey)) return;
+            if (!SaveCredentials(draft, openAiKey, originalOpenAiKey, qwenKey)) return;
             ShowHome();
             if (startAfterSave) StartConversation();
         });

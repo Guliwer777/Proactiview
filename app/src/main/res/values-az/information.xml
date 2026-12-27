@@ -11,9 +11,9 @@
     <string name="help_voice">Zəng zamanı səsli əmrlər</string>
     <string name="help_voice_examples">\"Bu zəngi bitir.\"\n\"İndi şəkil çəkdirin.\"\n“Üzümün hər yeri kadrda görünəndə şəkil çək.”\n\"Skrinşot çəkin.\"\n\"Ekran işıqlananda mənə deyin.\"\n\"Belə bir şey ala biləcəyim yer üçün internetdə axtarın.\"</string>
     <string name="help_voice_light">\"Fənəri yandırın.\"\n\"Fənəri söndürün.\"</string>
-    <string name="release_notes">Gemini API kreditləri tükəndikdə göstərilən mesaj təkmilləşdirildi. JSON ehtiyat nüsxələri Apple parametrlərindən ayrıca OpenAI sistem təlimatını qoruyur.</string>
+    <string name="release_notes">İndi siz modellərin sırasını seçə və üçüncü provayder əlavə edə bilərsiniz. Bağlantı uğursuz olduqda proqram növbəti modeli sınayır. Əsas səhifə, Parametrlər və Yardıma daxil olmaq üçün aşağı tablardan istifadə edin. Səslər mövcud olduqda dilə görə süzülür.</string>
     <string name="call_message_open">Mesaj yazın</string>
-    <string name="call_message">Gemini-ə mesaj</string>
+    <string name="call_message">Modelə mesaj</string>
     <string name="call_message_send">Göndər</string>
     <string name="call_message_error">Mesaj göndərilə bilmədi.</string>
     <string name="settings_version">%1$s versiyasından istifadə edirsiniz.</string>

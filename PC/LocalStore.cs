@@ -25,10 +25,24 @@ internal sealed record Settings
     [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
     public string? ProtectedOpenAiKey { get; init; }
     [JsonIgnore] public bool UsesOpenAi => WindowsLiveProvider == OpenAiLiveProtocol.Provider;
-    [JsonIgnore] public string CallKey => KeyFor(UsesOpenAi);
-    [JsonIgnore] public bool HasBothKeys => ApiKey.Length != 0 && KeyFor(true).Length != 0;
-    [JsonIgnore] public bool HasAnyKey => ApiKey.Length != 0 || KeyFor(true).Length != 0;
-    [JsonIgnore] public bool AvailableModelIsOpenAi => (UsesOpenAi || ApiKey.Length == 0) && KeyFor(true).Length != 0;
+    public string[]? ModelOrder { get; init; }
+    public string? QwenWorkspace { get; init; }
+    public string? QwenSystemInstruction { get; init; }
+    public bool AllowQwenSearch { get; init; }
+    public string? ProtectedQwenKey { get; init; }
+    [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)] public string? QwenApiKey { get; init; }
+    [JsonIgnore] public bool UsesQwen => WindowsLiveProvider == "qwen";
+    [JsonIgnore] public string[] Order => (ModelOrder ?? [WindowsLiveProvider ?? "gemini"])
+        .Concat(["gemini", "openai", "qwen"]).Where(id => id is "gemini" or "openai" or "qwen").Distinct().ToArray();
+    [JsonIgnore] public string[] Available => Order.Where(id => KeyFor(id).Length != 0).ToArray();
+    [JsonIgnore] public string CallKey => KeyFor(WindowsLiveProvider ?? "gemini");
+    [JsonIgnore] public bool HasAnyKey => Available.Length != 0;
+    public string KeyFor(string id) => id switch
+    {
+        "qwen" => QwenLive.ValidWorkspace(QwenWorkspace) ? OpenAiCredential.Read(ProtectedQwenKey) : "",
+        "openai" => KeyFor(true),
+        _ => ApiKey
+    };
     [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)] public string? OpenAiApiKey { get; init; }
     [JsonPropertyName("openAiSystemInstruction"), JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
     public string? OpenAiSystemInstruction { get; init; }
@@ -57,7 +71,7 @@ internal sealed record TranscriptLine(bool Gemini, string Text)
     [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)] public string? Provider { get; init; }
 
     public string Speaker(Strings strings) => !Gemini ? strings["speaker_user"]
-        : Provider == OpenAiLiveProtocol.Provider ? OpenAiLiveProtocol.Name : strings["speaker_gemini"];
+        : strings["speaker_gemini"];
 }
 
 internal sealed record Conversation(Guid Id, DateTimeOffset Updated, string Name, bool Favorite,
@@ -157,7 +171,9 @@ internal sealed class LocalStore
                 data = data with { Settings = data.Settings with
                 {
                     CaptureFolder = null, LastRunVersion = null, ProtectedOpenAiKey = null,
-                    WindowsLiveProvider = data.Settings.UsesOpenAi ? OpenAiLiveProtocol.Provider : "gemini",
+                    WindowsLiveProvider = data.Settings.Order[0], ModelOrder = data.Settings.Order,
+                    ProtectedQwenKey = null,
+                    QwenApiKey = includeApiKey ? OpenAiCredential.Read(data.Settings.ProtectedQwenKey) : null,
                     OpenAiApiKey = includeApiKey && data.Settings.KeyFor(true) is { Length: > 0 } key ? key : null
                 } };
             PortableBackup.Write(path, data, includeApiKey);
@@ -187,7 +203,14 @@ internal sealed class LocalStore
                     ? incoming.Settings.AllowOpenAiSearch : current.Settings.AllowOpenAiSearch,
                 ProtectedOpenAiKey = incoming.Settings.OpenAiApiKey is { } openAiKey
                     ? OpenAiCredential.Protect(openAiKey) : current.Settings.ProtectedOpenAiKey,
-                OpenAiApiKey = null,
+                OpenAiApiKey = null, QwenApiKey = null,
+                ModelOrder = incoming.Settings.ModelOrder ?? (incoming.Settings.WindowsLiveProvider is null ? current.Settings.Order : incoming.Settings.Order),
+                QwenWorkspace = incoming.Settings.QwenWorkspace ?? current.Settings.QwenWorkspace,
+                QwenSystemInstruction = incoming.Settings.QwenSystemInstruction ?? current.Settings.QwenSystemInstruction,
+                AllowQwenSearch = importedSettings.TryGetProperty("allowQwenSearch", out _)
+                    ? incoming.Settings.AllowQwenSearch : current.Settings.AllowQwenSearch,
+                ProtectedQwenKey = incoming.Settings.QwenApiKey is { Length: > 0 } qwenKey
+                    ? OpenAiCredential.Protect(qwenKey) : current.Settings.ProtectedQwenKey,
                 CallShortcutsMobile = incoming.Settings.CallShortcutsMobile ?? current.Settings.CallShortcutsMobile,
                 LastRunVersion = current.Settings.LastRunVersion,
                 FriendlyCaptureNames = importedSettings.TryGetProperty("friendlyCaptureNames", out _)

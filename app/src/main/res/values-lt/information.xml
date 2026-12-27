@@ -11,9 +11,9 @@
     <string name="help_voice">Balso komandos pokalbio metu</string>
     <string name="help_voice_examples">„Baik skambutį.“\n„Nufotografuok dabar.“\n„Nufotografuok, kai kadre bus visas mano veidas.“\n„Padaryk ekrano nuotrauką.“\n„Pranešk, kai ekranas įsijungs.“\n„Paieškok internete, kur galėčiau nusipirkti ką nors panašaus.“</string>
     <string name="help_voice_light">„Įjunk žibintuvėlį.“\n„Išjunk žibintuvėlį.“</string>
-    <string name="release_notes">Patobulintas pranešimas, rodomas, kai išnaudojami Gemini API kreditai. JSON atsarginės kopijos išsaugo atskiras OpenAI sistemos instrukcijas iš Apple nustatymų.</string>
+    <string name="release_notes">Dabar galite pasirinkti modelių tvarką ir pridėti trečiąjį teikėją. Programa bando kitą modelį, kai nepavyksta prisijungti. Naudokite apatinius skirtukus, kad pasiektumėte pagrindinį puslapį, nustatymus ir žinyną. Balsai filtruojami pagal kalbą, kai yra.</string>
     <string name="call_message_open">Parašyk žinutę</string>
-    <string name="call_message">Pranešimas Gemini</string>
+    <string name="call_message">Žinutė modeliui</string>
     <string name="call_message_send">Siųsti</string>
     <string name="call_message_error">Pranešimo išsiųsti nepavyko.</string>
     <string name="settings_version">Naudojate %1$s versiją.</string>

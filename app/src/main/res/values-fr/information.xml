@@ -11,9 +11,9 @@
     <string name="help_voice">Commandes vocales pendant un appel</string>
     <string name="help_voice_examples">« Termine cet appel. »\n« Prends une photo maintenant. »\n« Prends une photo quand tout mon visage est dans le cadre. »\n« Fais une capture d’écran. »\n« Préviens-moi quand l’écran s’allume. »\n« Cherche sur Internet où je peux acheter quelque chose comme ça. »</string>
     <string name="help_voice_light">« Allume la lampe. »\n« Éteins la lampe. »</string>
-    <string name="release_notes">Amélioration du message affiché lorsque les crédits de l\'API Gemini sont épuisés. Les sauvegardes JSON préservent les instructions système OpenAI distinctes des paramètres Apple.</string>
+    <string name="release_notes">Vous pouvez désormais choisir l\'ordre des modèles et ajouter un troisième fournisseur. L\'application essaie le modèle suivant lorsqu\'une connexion échoue. Utilisez les onglets du bas pour accéder à Accueil, Paramètres et Aide. Les voix sont filtrées par langue lorsqu\'elles sont disponibles.</string>
     <string name="call_message_open">Écrire un message</string>
-    <string name="call_message">Message à Gemini</string>
+    <string name="call_message">Message au modèle</string>
     <string name="call_message_send">Envoyer</string>
     <string name="call_message_error">Impossible d’envoyer le message.</string>
     <string name="settings_version">Vous utilisez la version %1$s.</string>

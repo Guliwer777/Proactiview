@@ -13,6 +13,7 @@ struct GeminiLiveConfiguration: Sendable {
     var photoCaptureAvailable: Bool = false
     var allowGoogleSearch: Bool = false
     var useOpenAi: Bool = false
+    var qwenWorkspace: String? = nil
 
     func setupMessage(resumptionHandle: String? = nil) throws -> Data {
         var generation: [String: Any] = ["responseModalities": ["AUDIO"]]
@@ -310,7 +311,7 @@ enum GeminiLiveError: LocalizedError, Sendable, Equatable {
 
     var errorDescription: String? {
         switch self {
-        case .missingAPIKey: "Brakuje klucza API Gemini."
+        case .missingAPIKey: L("home.no_key")
         case .invalidResponse: L("call.invalid_response")
         case .disconnected: L("call.disconnected")
         case .openAiInvalidResponse: L("call.openai_invalid_response")

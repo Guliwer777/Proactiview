@@ -11,9 +11,9 @@
     <string name="help_voice">通話中の音声コマンド</string>
     <string name="help_voice_examples">「この通話を終了して」\n「今すぐ写真を撮って」\n「私の顔全体が画面に入ったら写真を撮って」\n「スクリーンショットを撮って」\n「画面が明るくなったら教えて」\n「インターネットでこれと似たものが買える場所を調べて」</string>
     <string name="help_voice_light">「ライトをつけて」\n「ライトを消して」</string>
-    <string name="release_notes">Gemini API クレジットがなくなったときに表示されるメッセージを改善しました。 JSON バックアップには、Apple 設定からの個別の OpenAI システム命令が保存されます。</string>
+    <string name="release_notes">モデルの順序を選択し、3 番目のプロバイダーを追加できるようになりました。接続が失敗すると、アプリは次のモデルを試行します。下部のタブを使用して、ホーム、設定、ヘルプにアクセスします。音声が利用可能な場合は、言語ごとにフィルタリングされます。</string>
     <string name="call_message_open">メッセージを書く</string>
-    <string name="call_message">Gemini へのメッセージ</string>
+    <string name="call_message">モデルさんへのメッセージ</string>
     <string name="call_message_send">送信</string>
     <string name="call_message_error">メッセージを送信できませんでした。</string>
     <string name="settings_version">バージョン %1$s を使用しています。</string>

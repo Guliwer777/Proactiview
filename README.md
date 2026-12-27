@@ -1,6 +1,6 @@
 # Proactiview
 
-Proactiview is an Android, Windows, iPhone, iPad, and Mac app for live voice conversations with Gemini 4 Live and GPT-Live-1.2. It is designed for blind and low-vision users. With Proactive Video, Gemini can speak when it notices a useful change in the camera view. It can describe where something is and suggest how to reposition the camera when it needs a clearer view. [Gemini Live API documentation](https://aistudio.google.com/docs/live-api/capabilities#proactive-video) · [GPT-Live-1.2](https://developers.openai.com/api/docs/models/gpt-live-1.2)
+Proactiview is an Android, Windows, iPhone, iPad, and Mac app for live voice conversations with Gemini 4 Live, GPT-Live-1.2 and Alibaba Cloud Qwen Omni. It is designed for blind and low-vision users. With Proactive Video, Gemini can speak when it notices a useful change in the camera view. It can describe where something is and suggest how to reposition the camera when it needs a clearer view. [Gemini Live API documentation](https://aistudio.google.com/docs/live-api/capabilities#proactive-video) · [GPT-Live-1.2](https://developers.openai.com/api/docs/models/gpt-live-1.2)
 
 ## Download
 
@@ -14,7 +14,7 @@ The Windows GitHub build checks for updates at startup. It downloads a newer rel
 
 ## Start a conversation
 
-1. Choose a default model and enter its API key. You can keep keys for both providers or import a Proactiview data file. [Gemini API keys](https://aistudio.google.com/apikey) · [OpenAI API keys](https://platform.openai.com/api-keys)
+1. Choose a default model and enter its API key. You can keep keys for all three providers or import a Proactiview data file. [Gemini API keys](https://aistudio.google.com/apikey) · [OpenAI API keys](https://platform.openai.com/api-keys)
 2. Select **Start conversation** and allow access to the microphone and camera. Both are on at the start of a call. Proactiview selects a rear camera when one is available and no other camera has been selected.
 3. Wait for the connection sound. You can mute the microphone, turn the camera off, or switch cameras during the call. Open the live transcript to read the conversation as it happens. To hang up by voice, say “End this call.”
 
@@ -24,9 +24,13 @@ Open a saved conversation and select **Continue conversation** to give the selec
 
 GPT-Live-1.2 is available on Android, Windows, iPhone, iPad, and Mac. It takes live audio and video input, including the camera and the shared screen on platforms that offer screen sharing. Choose **GPT-Live-1.2** on the welcome screen or in **Settings** and enter an OpenAI Platform project API key with access to GPT-Live. On Windows, GPT-Live uses Microsoft Edge WebView2 Runtime. [OpenAI Platform API keys](https://platform.openai.com/api-keys) · [GPT-Live-1.2 documentation](https://developers.openai.com/api/docs/models/gpt-live-1.2) · [WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/)
 
-With both keys saved, choose **Switch model** during a call. On Android, iPhone, iPad, and Mac, this is in **More conversation controls**. On Windows, it is a button on the call screen. If the current provider reports a quota limit, Proactiview tries the other model. The new session receives recent messages from the same conversation as context.
+In **Settings > Models and API key configuration > Model order**, put your preferred model first. Select a model to move it up or down. On Windows, focus the list and use **Shift+Up** or **Shift+Down**, then save Settings. Proactiview skips models without credentials and tries the next configured model if a connection fails or the provider reports a quota limit. **Switch model** moves to the next configured model during a call and passes recent messages as context.
 
 Open the voice picker in **Settings** to choose a GPT-Live voice and play a preview. The app uses your OpenAI API key to generate previews. On Windows, it can also play OpenAI’s published recordings for Vesper, Ripple, Willow, Brise, Nira, and Harema. The app remembers a voice and a web search setting for each provider. OpenAI web search starts off.
+
+## Use Qwen Omni
+
+Enter your Singapore workspace ID and an Alibaba Cloud Model Studio temporary API key in the model configuration. The key expires after at most 30 minutes. Replace it before starting a new session when it expires. Qwen Omni uses the Tina voice, accepts microphone audio and camera or shared screen frames, and supports optional web search. [Realtime API](https://www.alibabacloud.com/help/en/model-studio/omni-realtime-websocket-access) [Temporary keys](https://www.alibabacloud.com/help/en/model-studio/generate-temporary-api-key)
 
 ## Conversation controls
 
@@ -79,7 +83,7 @@ During a call, the app sends microphone audio and frames from the active video s
 
 The data file is UTF-8 JSON, up to 32 MiB. Its top-level fields are `format` (`"Proactiview"`), `version` (`1`), `settings`, and `conversations`.
 
-- `settings` contains preferences such as `liveProvider`, `voice` for Gemini, `openAiVoice` for GPT-Live, and `language`. The `prompts` object maps language tags to system instructions. An export with credentials can contain `apiKey` for Gemini and `openAiApiKey` for OpenAI.
+- `settings` contains preferences such as `modelOrder`, `qwenWorkspace`, `voice` for Gemini, `openAiVoice` for GPT-Live, and `language`. The `prompts` object maps language tags to system instructions. An export with credentials can contain `apiKey` for Gemini `openAiApiKey` for OpenAI and `qwenApiKey` for Alibaba Cloud.
 - Mobile exports can also contain `callShortcutsMobile`. It stores both shortcut assignments and preset messages. Windows and Mac preserve it when importing and exporting the file.
 - Each conversation contains `id` (UUID), `updatedAt` (Unix milliseconds), `name`, `favorite`, and `transcript`. Each transcript entry has `gemini` and `text`. Entries are stored in conversation order.
 

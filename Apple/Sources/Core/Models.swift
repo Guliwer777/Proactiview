@@ -52,6 +52,11 @@ struct PortableSettings: Codable, Equatable, Sendable {
     }
 
     var apiKey: String?
+    var modelOrder: [String]?
+    var qwenApiKey: String?
+    var qwenWorkspace: String?
+    var qwenSystemInstruction: String?
+    var allowQwenSearch: Bool?
     var openAiApiKey: String?
     var liveProvider: String?
     var openAiVoice: String?
@@ -75,6 +80,11 @@ struct PortableSettings: Codable, Equatable, Sendable {
         echoProtection: Bool? = nil,
         allowGoogleSearch: Bool? = nil,
         prompts: [String: String]? = nil,
+        modelOrder: [String]? = nil,
+        qwenApiKey: String? = nil,
+        qwenWorkspace: String? = nil,
+        qwenSystemInstruction: String? = nil,
+        allowQwenSearch: Bool? = nil,
         openAiApiKey: String? = nil,
         liveProvider: String? = nil,
         openAiVoice: String? = nil,
@@ -85,6 +95,11 @@ struct PortableSettings: Codable, Equatable, Sendable {
         captureNameDateTime: Bool? = nil
     ) {
         self.apiKey = apiKey
+        self.modelOrder = modelOrder
+        self.qwenApiKey = qwenApiKey
+        self.qwenWorkspace = qwenWorkspace
+        self.qwenSystemInstruction = qwenSystemInstruction
+        self.allowQwenSearch = allowQwenSearch
         self.openAiApiKey = openAiApiKey
         self.liveProvider = liveProvider
         self.openAiVoice = openAiVoice

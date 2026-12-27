@@ -34,6 +34,7 @@ final class AppModel: ObservableObject {
 
     let store: ConversationStore
     let keyStore: APIKeyStore
+    let qwenKeyStore = APIKeyStore(qwen: true)
     let openAiKeyStore = APIKeyStore(openAi: true)
     let settingsStore: AppSettingsStore
     private let transport = GeminiLiveTransport()
@@ -49,9 +50,12 @@ final class AppModel: ObservableObject {
     private var eventTask: Task<Void, Never>?
     private var callID = UUID()
     private var usesOpenAi = false
-    private var fallbackUsed = false
+    private var activeProvider = "gemini"
+    private var attempts = 1
+    private var sessionReady = false
+    private var availableProviders: [String] = []
     private var switchingModel = false
-    private var switchRollbackProvider: Bool?
+    private var switchRollbackProvider: String?
     private var switchConversation: Conversation?
     private var restoringModelAfterFailedSwitch = false
     private var restoreScreenOnConnect = false
@@ -191,6 +195,7 @@ final class AppModel: ObservableObject {
             try await settingsStore.save(newSettings)
             AppLocalization.setLanguage(newSettings.languageCode)
             settings = newSettings
+            refreshKeys()
         } catch {
             presentedError = error.localizedDescription
         }
@@ -207,6 +212,11 @@ final class AppModel: ObservableObject {
                 echoProtection: settings.echoProtection,
                 allowGoogleSearch: settings.allowGoogleSearch,
                 prompts: [settings.languageCode: settings.systemInstruction],
+                modelOrder: settings.modelOrder,
+                qwenApiKey: includeAPIKey ? try qwenKeyStore.read() : nil,
+                qwenWorkspace: settings.qwenWorkspace,
+                qwenSystemInstruction: settings.qwenSystemInstruction,
+                allowQwenSearch: settings.allowQwenSearch,
                 openAiApiKey: includeAPIKey ? try openAiKeyStore.read() : nil,
                 liveProvider: settings.liveProvider, openAiVoice: settings.openAiVoice,
                 allowOpenAiSearch: settings.allowOpenAiSearch,
@@ -229,13 +239,19 @@ final class AppModel: ObservableObject {
         do {
             let archive = try await store.importArchive(data)
             if let key = archive.settings.apiKey, !key.isEmpty { try keyStore.save(key) }
+            if let key = archive.settings.qwenApiKey, !key.isEmpty { try qwenKeyStore.save(key) }
             if let key = archive.settings.openAiApiKey, !key.isEmpty { try openAiKeyStore.save(key) }
             var importedSettings = settings
             importedSettings.welcomeCompleted = true
             importedSettings.voiceName = archive.settings.voice ?? ""
-            if let provider = archive.settings.liveProvider, ["openai", "gemini"].contains(provider) {
-                importedSettings.liveProvider = provider
+            if archive.settings.modelOrder != nil || archive.settings.liveProvider != nil {
+                importedSettings.modelOrder = AppSettings.normalizedOrder(archive.settings.modelOrder,
+                    preferred: archive.settings.liveProvider ?? "gemini")
+                importedSettings.liveProvider = importedSettings.modelOrder[0]
             }
+            importedSettings.qwenWorkspace = archive.settings.qwenWorkspace ?? importedSettings.qwenWorkspace
+            importedSettings.qwenSystemInstruction = archive.settings.qwenSystemInstruction ?? importedSettings.qwenSystemInstruction
+            importedSettings.allowQwenSearch = archive.settings.allowQwenSearch ?? importedSettings.allowQwenSearch
             if let voice = archive.settings.openAiVoice, OpenAiLiveTransport.voices.contains(voice) {
                 importedSettings.openAiVoice = voice
             }
@@ -275,15 +291,25 @@ final class AppModel: ObservableObject {
     }
 
     func refreshKeys() {
-        let gemini = (try? keyStore.read())?.isEmpty == false
-        let openAi = (try? openAiKeyStore.read())?.isEmpty == false
-        hasCredentials = gemini || openAi
-        canSwitchModel = gemini && openAi
+        availableProviders = settings.modelOrder.filter { provider in
+            if provider == "qwen" && !QwenProtocol.validWorkspace(settings.qwenWorkspace) { return false }
+            return (try? credentials(for: provider).read())?.isEmpty == false
+        }
+        hasCredentials = !availableProviders.isEmpty
+        canSwitchModel = availableProviders.count > 1
+    }
+
+    private func credentials(for provider: String) -> APIKeyStore {
+        switch provider {
+        case "qwen": qwenKeyStore
+        case "openai": openAiKeyStore
+        default: keyStore
+        }
     }
 
     func loadAssistantVoices(languageCode: String? = nil, useOpenAi: Bool = false) async {
         if useOpenAi {
-            assistantVoices = OpenAiLiveTransport.voices.map {
+            assistantVoices = OpenAiLiveTransport.voicesFor(languageCode ?? settings.languageCode).map {
                 GeminiVoiceOption(id: $0, name: $0.capitalized, usesDemo: false)
             }
             return
@@ -407,13 +433,15 @@ final class AppModel: ObservableObject {
     }
 
     @discardableResult
-    func startConversation(continuing conversation: Conversation? = nil, switchTo: Bool? = nil) async -> Bool {
+    func startConversation(continuing conversation: Conversation? = nil, switchTo: String? = nil) async -> Bool {
         guard !isCallActive || switchTo != nil else { return false }
         let id = UUID()
         callID = id
         let previousCamera = isCameraRequestedEnabled
         if switchTo == nil {
-            fallbackUsed = false
+            attempts = 1
+            switchingModel = false
+            restoringModelAfterFailedSwitch = false
             isMicrophoneEnabled = true
             callEchoProtection = settings.echoProtection
             isUsingFrontCamera = false
@@ -427,11 +455,11 @@ final class AppModel: ObservableObject {
         diagnostic("start rozmowy")
         let key: String
         do {
-            let gemini = try keyStore.read() ?? ""
-            let openAi = try openAiKeyStore.read() ?? ""
-            let preferred = switchTo ?? (settings.liveProvider == "openai")
-            usesOpenAi = preferred ? !openAi.isEmpty : gemini.isEmpty
-            let storedKey = usesOpenAi ? openAi : gemini
+            refreshKeys()
+            activeProvider = switchTo ?? availableProviders.first ?? "gemini"
+            usesOpenAi = activeProvider == "openai"
+            sessionReady = false
+            let storedKey = try credentials(for: activeProvider).read() ?? ""
             guard !storedKey.isEmpty else {
                 presentedError = L("home.no_key")
                 return false
@@ -447,7 +475,7 @@ final class AppModel: ObservableObject {
 
         callState = .connecting
         geminiTechnicalState = "Łączenie i uwierzytelnianie"
-        microphoneTechnicalState = "Oczekiwanie na połączenie z Gemini"
+        microphoneTechnicalState = "Oczekiwanie na połączenie z modelem"
         guard await LiveAudioEngine.requestRecordPermission() else {
             callState = .failed(L("call.microphone_permission_error"))
             presentedError = L("call.microphone_permission_error")
@@ -475,7 +503,8 @@ final class AppModel: ObservableObject {
                     await self.finishWithError(error)
                 }
             }
-            let instruction = usesOpenAi ? settings.openAiSystemInstruction : settings.systemInstruction
+            let instruction = activeProvider == "qwen" ? settings.qwenSystemInstruction
+                : usesOpenAi ? settings.openAiSystemInstruction : settings.systemInstruction
             let configuration = GeminiLiveConfiguration(
                 instruction: instruction.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty
                     ? AppSettings.defaultSystemInstruction(for: settings.languageCode)
@@ -486,8 +515,9 @@ final class AppModel: ObservableObject {
                 lightControlEnabled: shouldStartCameraForSession && camera.hasTorch,
                 screenSharingAvailable: Self.screenSharingIsAvailable,
                 photoCaptureAvailable: shouldStartCameraForSession,
-                allowGoogleSearch: usesOpenAi ? settings.allowOpenAiSearch : settings.allowGoogleSearch,
-                useOpenAi: usesOpenAi
+                allowGoogleSearch: activeProvider == "qwen" ? settings.allowQwenSearch : usesOpenAi ? settings.allowOpenAiSearch : settings.allowGoogleSearch,
+                useOpenAi: usesOpenAi,
+                qwenWorkspace: activeProvider == "qwen" ? settings.qwenWorkspace : nil
             )
             try await transport.connect(apiKey: key, configuration: configuration)
             return true
@@ -512,19 +542,19 @@ final class AppModel: ObservableObject {
     }
 
     private func applyingCallProvider(to message: String) -> String {
-        usesOpenAi ? message.replacingOccurrences(of: "Gemini", with: OpenAiLiveTransport.name) : message
+        message
     }
 
     func switchModel(automatic: Bool = false) async {
-        guard canSwitchModel, !switchingModel else { return }
+        guard canSwitchModel, !switchingModel, let index = availableProviders.firstIndex(of: activeProvider) else { return }
         switchingModel = true
-        if automatic { fallbackUsed = true }
+        attempts = automatic ? attempts + 1 : 1
         let id = UUID()
         callID = id
-        let other = !usesOpenAi
+        let other = availableProviders[(index + 1) % availableProviders.count]
         var saved = conversations.first { $0.id == continuedConversationID } ?? Conversation(name: "")
         saved.transcript = liveTranscript
-        switchRollbackProvider = usesOpenAi
+        switchRollbackProvider = automatic ? nil : activeProvider
         switchConversation = saved
         restoringModelAfterFailedSwitch = false
         callState = .connecting
@@ -550,7 +580,7 @@ final class AppModel: ObservableObject {
             return
         }
 
-        await restoreModelAfterFailedSwitch()
+        await finishWithError(GeminiLiveError.disconnected)
     }
 
     private func restoreModelAfterFailedSwitch() async {
@@ -900,6 +930,8 @@ final class AppModel: ObservableObject {
     private func handle(_ event: GeminiLiveTransport.Event) async {
         switch event {
         case .connected:
+            sessionReady = true
+            attempts = 1
             diagnostic("połączono")
             if switchingModel {
                 let restored = restoringModelAfterFailedSwitch
@@ -1122,9 +1154,8 @@ final class AppModel: ObservableObject {
                 )
             }
         case .ended:
-            if switchingModel && !restoringModelAfterFailedSwitch {
-                diagnostic("nowy transport zakończył sesję przed ukończeniem zmiany modelu")
-                await restoreModelAfterFailedSwitch()
+            if switchingModel || !sessionReady {
+                await finishWithError(GeminiLiveError.disconnected)
                 return
             }
             diagnostic("sesja zakończona")
@@ -1183,16 +1214,17 @@ final class AppModel: ObservableObject {
 
     private func finishWithError(_ error: Error) async {
         diagnostic("błąd połączenia: \(error.localizedDescription)")
-        if switchingModel && !restoringModelAfterFailedSwitch {
-            presentedError = error.localizedDescription
+        if switchingModel && !restoringModelAfterFailedSwitch && switchRollbackProvider != nil {
             await restoreModelAfterFailedSwitch()
             return
         }
-        if let failure = error as? GeminiLiveError, failure.isQuotaOrBillingError,
-           !fallbackUsed, canSwitchModel, !switchingModel {
+        switchingModel = false
+        let quota = (error as? GeminiLiveError)?.isQuotaOrBillingError == true
+        if (!sessionReady || quota), attempts < availableProviders.count, canSwitchModel, !restoringModelAfterFailedSwitch {
             await switchModel(automatic: true)
             return
         }
+        restoringModelAfterFailedSwitch = false
         let shouldPlayDisconnect = connectionCuePlayed
         callSounds.cancelPendingConnectionCue()
         eventTask?.cancel()

@@ -11,9 +11,9 @@
     <string name="help_voice">Llamada kachkaptin kunkawan kamachiykuna</string>
     <string name="help_voice_examples">“Kay waqyakuyta tukuchiy”.\n“Kunanqa fotota horqoy”, nispa.\n“Lliw uyay marcopi kachkaptin fotota hurquy”.\n“Pantallapa fotonta hurquy.”\n“Pantalla k’anchariqtin willaway”, nispa.\n“Web nisqapi maskhay maymantachus kay hinata rantiyman chayta”.</string>
     <string name="help_voice_light">“Linternata llank’achiy”.\n“Linternata wañuchiy”, nispa.</string>
-    <string name="release_notes">Gemini API qullqi quykuna tukusqa kaptin rikuchisqa willayta allinchasqa. JSON waqaychasqakuna sapaq OpenAI llamkana kamachiyta Apple churanakunamanta waqaychan.</string>
+    <string name="release_notes">Kunanqa modelokunap ordenninta akllayta atikunki chaymanta kimsa kaq quq yapayta atikunki. App qatiq modelota pruebakun mayk\'aq huk tinkiynin mana allinchu. Uraypi kaq tablakunata llamk’achiy Wasiman, Ajustesman chaymanta Yanapakuyman chayanaykipaq. Kunkakunaqa simiwan filtrasqa kanku, kaptin.</string>
     <string name="call_message_open">Huk willakuyta qillqay</string>
-    <string name="call_message">Gemini nisqaman willakuy</string>
+    <string name="call_message">Modeloman willakuy</string>
     <string name="call_message_send">Apachiy</string>
     <string name="call_message_error">Chay willakuytaqa manam apachiyta atirqakuchu.</string>
     <string name="settings_version">%1$s nisqa laya llamk’achkanki.</string>

@@ -11,9 +11,9 @@
     <string name="help_voice">Di dema bangekê de fermanên deng</string>
     <string name="help_voice_examples">\"Dawî li vê bangê bînin.\"\n\"Niha wêneyek bikişînin.\"\n\"Gava ku tevahiya rûyê min di çarçoveyê de ye wêneyek bigire.\"\n\"Screenshotek bikişîne.\"\n\"Kengî ekran ronî bibe ji min re bêje.\"\n\"Ji bo ku ez dikarim tiştek bi vî rengî bikirim li tevnê bigerim.\"</string>
     <string name="help_voice_light">\"Fronê veke.\"\n\"Fronê veke.\"</string>
-    <string name="release_notes">Dema ku krediyên API-ê yên Gemini qediyan, peyama ku tê xuyang kirin çêtir kir. Piştgirên JSON rêwerzên pergala OpenAI-ya veqetandî ji mîhengên Apple diparêzin.</string>
+    <string name="release_notes">Naha hûn dikarin rêza modelan hilbijêrin û pêşkêşkerek sêyemîn lê zêde bikin. Dema ku pêwendiyek têk diçe serîlêdan modela din diceribîne. Tabloyên jêrîn bikar bînin ku bigihîjin Mal, Mîheng û Alîkarî. Dema ku deng hebin li gorî ziman têne fîlter kirin.</string>
     <string name="call_message_open">Peyamek binivîse</string>
-    <string name="call_message">Ji Gemini re peyam</string>
+    <string name="call_message">Peyam ji modelê re</string>
     <string name="call_message_send">Şandin</string>
     <string name="call_message_error">Peyam nehat şandin.</string>
     <string name="settings_version">Hûn guhertoya %1$s bikar tînin.</string>

@@ -11,9 +11,9 @@
     <string name="help_voice">Comenzi vocale în timpul unui apel</string>
     <string name="help_voice_examples">„Încheie apelul.”\n„Fă o fotografie acum.”\n„Fă o fotografie când toată fața mea este în cadru.”\n„Fă o captură de ecran.”\n„Spune-mi când se aprinde ecranul.”\n„Caută pe internet unde pot cumpăra ceva asemănător.”</string>
     <string name="help_voice_light">„Aprindeți lanterna.”\n„Stinge lanterna.”</string>
-    <string name="release_notes">S-a îmbunătățit mesajul afișat atunci când creditele Gemini API sunt epuizate. Backup-urile JSON păstrează instrucțiunile separate ale sistemului OpenAI din setările Apple.</string>
+    <string name="release_notes">Acum puteți alege ordinea modelelor și puteți adăuga un al treilea furnizor. Aplicația încearcă următorul model atunci când o conexiune eșuează. Utilizați filele de jos pentru a ajunge la Acasă, Setări și Ajutor. Vocile sunt filtrate în funcție de limbă atunci când sunt disponibile.</string>
     <string name="call_message_open">Scrie un mesaj</string>
-    <string name="call_message">Mesaj pentru Gemini</string>
+    <string name="call_message">Mesaj pentru model</string>
     <string name="call_message_send">Trimite</string>
     <string name="call_message_error">Mesajul nu a putut fi trimis.</string>
     <string name="settings_version">Utilizați versiunea %1$s.</string>

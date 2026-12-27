@@ -1,6 +1,6 @@
-"NSMicrophoneUsageDescription" = "Proactiview kasutab mikrofoni Gemini / GPT-ga häälvestluste jaoks.";
-"NSCameraUsageDescription" = "Proactiview kasutab kaamerat, et Gemini / GPT saaks kirjeldada teie ümbrust.";
+"NSMicrophoneUsageDescription" = "Proactiview kasutab mudeliga häälvestlusteks mikrofoni.";
+"NSCameraUsageDescription" = "Proactiview kasutab kaamerat, et mudel saaks kirjeldada teie ümbrust.";
 "NSPhotoLibraryAddUsageDescription" = "Proactiview salvestab vestluse ajal tehtud fotod albumisse Proactiview.";
-"NSScreenCaptureUsageDescription" = "Proactiview jagab teie ekraani Gemini / GPT-ga, et aidata teil rakendusi kasutada ja nähtavat kirjeldada.";
+"NSScreenCaptureUsageDescription" = "Proactiview jagab teie ekraani mudeliga, et kirjeldada nähtavat.";
 "NSPhotoLibraryUsageDescription" = "Avage jäädvustatud pildid";
 "START_CONVERSATION" = "Alusta vestlust";

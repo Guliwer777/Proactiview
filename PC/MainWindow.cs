@@ -248,22 +248,27 @@ internal sealed partial class MainWindow : Window
         AutomationProperties.SetName(heading, $"Proactiview. {description}");
         content.Children.Add(heading);
         var start = Button("start_call", () => StartConversation());
-        var settingsButton = Button("settings", () => ShowSettings());
         var hasKey = settings.HasAnyKey;
         if (hasKey) content.Children.Add(start);
         content.Children.Add(Button("history", () => ShowHistory(false)));
         content.Children.Add(Button("favorites", () => ShowHistory(true)));
-        content.Children.Add(settingsButton);
         content.Children.Add(Button("capture_open", OpenCaptures));
-        content.Children.Add(Button("help", ShowHelp));
-        Display(Scroll(content), hasKey ? start : settingsButton, null);
+        DisplayTab(Scroll(content), hasKey ? start : heading, "home_tab");
         escape = null;
         if (releaseNotesPending) ShowWhatsNew(true);
     }
 
     private void ShowHelp()
     {
-        ShowInformation(strings["help"], strings["help_voice_examples"], ShowHome, Button("whats_new", () => ShowWhatsNew(false)));
+        var content = Column();
+        content.Children.Add(Heading(strings["help_contact"]));
+        var tips = Button("tips", () => ShowInformation(strings["tips"], strings["help_voice_examples"], ShowHelp));
+        content.Children.Add(tips);
+        content.Children.Add(Button("whats_new", () => ShowWhatsNew(false)));
+        var email = Button("help_contact", () => OpenUrl("mailto:paulinagajoch@gmail.com"));
+        SetButtonText(email, "paulinagajoch@gmail.com");
+        content.Children.Add(email);
+        DisplayTab(Scroll(content), tips, "help_contact");
     }
 
     private void ShowWhatsNew(bool automatic)
@@ -318,14 +323,14 @@ internal sealed partial class MainWindow : Window
         else ShowHome();
     }
 
-    private void StartConversation(Conversation? previous = null, bool favorites = false, bool? useOpenAi = null,
-        LiveCall.MediaState? media = null, bool allowFallback = true, bool? continuing = null,
+    private void StartConversation(Conversation? previous = null, bool favorites = false, string? provider = null,
+        LiveCall.MediaState? media = null, int attempts = 1, bool? continuing = null,
         bool? echoProtection = null)
     {
         if (activeCall is not null) return;
         var callSettings = settings with
         {
-            WindowsLiveProvider = (useOpenAi ?? settings.AvailableModelIsOpenAi) ? OpenAiLiveProtocol.Provider : null,
+            WindowsLiveProvider = provider ?? settings.Available.FirstOrDefault() ?? settings.Order[0],
             EchoProtection = echoProtection ?? settings.EchoProtection
         };
         var key = callSettings.CallKey;
@@ -347,17 +352,18 @@ internal sealed partial class MainWindow : Window
         }
         preview.Stop();
         outputIdle.Stop();
-        var instruction = settings.UsesOpenAi
+        var instruction = callSettings.UsesQwen ? settings.QwenSystemInstruction ?? strings["assistant_instruction"]
+            : callSettings.UsesOpenAi
             ? settings.OpenAiSystemInstruction ?? strings["assistant_instruction"]
             : settings.Prompts.GetValueOrDefault(strings.Language) ?? strings["assistant_instruction"];
         var call = new LiveCall(Dispatcher, store, callSettings, output, key, instruction, previous,
             new WindowInteropHelper(this).Handle, media);
         activeCall = call;
-        ShowCall(call, continuing ?? previous is not null, favorites, allowFallback);
+        ShowCall(call, continuing ?? previous is not null, favorites, attempts);
         _ = call.RunAsync();
     }
 
-    private void ShowCall(LiveCall call, bool continuing, bool favorites, bool allowFallback)
+    private void ShowCall(LiveCall call, bool continuing, bool favorites, int attempts)
     {
         var openAi = call.UsesOpenAi;
         var switchRequested = false;
@@ -388,7 +394,8 @@ internal sealed partial class MainWindow : Window
         actions.Children.Add(camera);
         actions.Children.Add(photo);
         actions.Children.Add(screen);
-        if (settings.HasBothKeys)
+        var available = settings.Available;
+        if (available.Length > 1)
             actions.Children.Add(Button("switch_model", () =>
             {
                 switchRequested = true;
@@ -483,11 +490,15 @@ internal sealed partial class MainWindow : Window
             globalCallShortcuts?.Unregister();
             refresh.Stop();
             activeCall = null;
-            if (settings.HasBothKeys && (switchRequested || (allowFallback && message == "call_quota_error")))
+            var failure = message is "call_network_error" or "call_timeout" or "call_api_error"
+                or "call_quota_error" or "call_closed" or "openai_runtime_required";
+            var tried = call.HadConnection ? 1 : attempts;
+            if (available.Length > 1 && (switchRequested || (failure && tried < available.Length)))
             {
-                StartConversation(call.Conversation, favorites, !openAi, call.Media, allowFallback: switchRequested && allowFallback,
+                var next = available[(Array.IndexOf(available, call.Provider) + 1) % available.Length];
+                StartConversation(call.Conversation, favorites, next, call.Media, switchRequested ? 1 : tried + 1,
                     continuing: continuing, echoProtection: call.EchoProtection);
-                SetStatus(strings["model_switched"] + " " + (!openAi ? OpenAiLiveProtocol.Name : strings["model_name"]));
+                SetStatus(strings["model_switched"] + " " + ModelName(next));
                 return;
             }
             outputIdle.Start();
@@ -574,6 +585,30 @@ internal sealed partial class MainWindow : Window
             case CallAction.ScreenShare: call.ToggleScreenShare(); break;
             case CallAction.TakePhoto: _ = call.TakePhotoAsync(); break;
             case CallAction.DisableMedia: call.DisableMedia(); break;
+        }
+    }
+
+    private void DisplayTab(FrameworkElement content, UIElement first, string selected, Action? back = null)
+    {
+        var layout = new DockPanel();
+        var tabs = new System.Windows.Controls.Primitives.UniformGrid { Columns = 3 };
+        DockPanel.SetDock(tabs, Dock.Bottom);
+        layout.Children.Add(tabs);
+        layout.Children.Add(content);
+        Add("home_tab", ShowHome);
+        Add("settings", () => ShowSettings());
+        Add("help_contact", ShowHelp);
+        Display(layout, first, back);
+
+        void Add(string id, Action navigate)
+        {
+            var tab = Button(id, () =>
+            {
+                if (id != selected && confirmSettingsExit?.Invoke() != false) navigate();
+            });
+            AutomationProperties.SetItemStatus(tab, id == selected ? strings[id] : "");
+            tab.FontWeight = id == selected ? FontWeights.Bold : FontWeights.Normal;
+            tabs.Children.Add(tab);
         }
     }
 

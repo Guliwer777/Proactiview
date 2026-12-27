@@ -1,6 +1,6 @@
-"NSMicrophoneUsageDescription" = "Proactiview Gemini / GPT کے ساتھ صوتی گفتگو کے لیے مائیکروفون استعمال کرتا ہے۔";
-"NSCameraUsageDescription" = "Proactiview کیمرہ استعمال کرتا ہے تاکہ Gemini / GPT آپ کے ماحول کو بیان کر سکے۔";
+"NSMicrophoneUsageDescription" = "Proactivew ماڈل کے ساتھ صوتی گفتگو کے لیے مائیکروفون کا استعمال کرتا ہے۔";
+"NSCameraUsageDescription" = "Proactiveew کیمرے کا استعمال کرتا ہے تاکہ ماڈل آپ کے ماحول کو بیان کر سکے۔";
 "NSPhotoLibraryAddUsageDescription" = "Proactiview ان تصاویر کو محفوظ کرتا ہے جو آپ گفتگو کے دوران لیتے ہیں Proactiview البم میں۔";
-"NSScreenCaptureUsageDescription" = "Proactiview آپ کی اسکرین کو Gemini / GPT کے ساتھ شیئر کرتا ہے تاکہ آپ کو ایپس استعمال کرنے میں مدد ملے اور جو دکھائی دے رہا ہو اسے بیان کرے۔";
+"NSScreenCaptureUsageDescription" = "Proactivew آپ کی سکرین کو ماڈل کے ساتھ شیئر کرتا ہے تاکہ یہ بیان کیا جا سکے کہ کیا نظر آتا ہے۔";
 "NSPhotoLibraryUsageDescription" = "محفوظ تصاویر کھولیں";
 "START_CONVERSATION" = "گفتگو شروع کریں";

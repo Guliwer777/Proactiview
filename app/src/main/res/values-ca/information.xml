@@ -11,9 +11,9 @@
     <string name="help_voice">Ordres de veu durant una trucada</string>
     <string name="help_voice_examples">«Acaba la trucada.»\n«Fes una foto ara.»\n«Fes una foto quan se’m vegi tota la cara a la imatge.»\n«Fes una captura de pantalla.»\n«Avisa’m quan s’encengui la pantalla.»\n«Busca a Internet on puc comprar una cosa semblant.»</string>
     <string name="help_voice_light">\"Enceneu la llanterna\".\n\"Apaga la llanterna\".</string>
-    <string name="release_notes">S\'ha millorat el missatge que es mostra quan s\'esgoten els crèdits de l\'API Gemini. Les còpies de seguretat JSON conserven les instruccions del sistema OpenAI separades de la configuració d\'Apple.</string>
+    <string name="release_notes">Ara podeu triar l\'ordre dels models i afegir un tercer proveïdor. L\'aplicació prova el següent model quan falla una connexió. Utilitzeu les pestanyes inferiors per accedir a Inici, Configuració i Ajuda. Les veus es filtren per idioma quan estiguin disponibles.</string>
     <string name="call_message_open">Escriu un missatge</string>
-    <string name="call_message">Missatge per a Gemini</string>
+    <string name="call_message">Missatge al model</string>
     <string name="call_message_send">Enviar</string>
     <string name="call_message_error">No s\'ha pogut enviar el missatge.</string>
     <string name="settings_version">Esteu utilitzant la versió %1$s.</string>

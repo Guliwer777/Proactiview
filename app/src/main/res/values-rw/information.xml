@@ -11,9 +11,9 @@
     <string name="help_voice">Amabwiriza yijwi mugihe cyo guhamagara</string>
     <string name="help_voice_examples">“Kurangiza umuhamagaro.”\n“Fata ifoto ubu.”\n“Fata ifoto mugihe isura yanjye yose iri murwego.”\n“Fata ifoto y’ibiri kuri ecran.”\n“Mbwira igihe ecran yaka.”\n“Shakisha ku rubuga aho nshobora kugura ikintu nk\'iki.”</string>
     <string name="help_voice_light">“Zimya itara.”\n“Zimya itara.”</string>
-    <string name="release_notes">Kunoza ubutumwa bwerekanwe mugihe inguzanyo ya Gemini API irangiye. Ububiko bwa JSON bubika amabwiriza atandukanye ya sisitemu ya OpenAI uhereye kumiterere ya Apple.</string>
+    <string name="release_notes">Urashobora noneho guhitamo gahunda yicyitegererezo hanyuma ukongeraho uwaguhaye gatatu. Porogaramu igerageza icyitegererezo gikurikira mugihe guhuza byananiranye. Koresha ibisobanuro byo hasi kugirango ugere murugo, Igenamiterere nubufasha. Amajwi yungururwa nururimi iyo ahari.</string>
     <string name="call_message_open">Andika ubutumwa</string>
-    <string name="call_message">Ubutumwa kuri Gemini</string>
+    <string name="call_message">Ubutumwa kuri moderi</string>
     <string name="call_message_send">Ohereza</string>
     <string name="call_message_error">Ubutumwa ntibushobora koherezwa.</string>
     <string name="settings_version">Ukoresha verisiyo %1$s.</string>

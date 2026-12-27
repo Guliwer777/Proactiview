@@ -69,6 +69,8 @@ internal sealed class LiveCall
     public bool CameraEnabled => videoSource == VideoSource.Camera;
     public bool SharingScreen => videoSource == VideoSource.Screen;
     public MediaState Media => new(MicrophoneEnabled, CameraEnabled, SharingScreen);
+    public bool HadConnection => hadConnection;
+    public string Provider => settings.WindowsLiveProvider ?? "gemini";
     public bool UsesOpenAi => settings.UsesOpenAi;
     public bool CanSendText => ready && !ended;
     public bool CanTakePhoto => !ended && ready && CameraEnabled && videoFrames?.Latest is not null && !savingPhoto;
@@ -82,7 +84,7 @@ internal sealed class LiveCall
         this.store = store;
         this.settings = settings;
         echoProtection = settings.EchoProtection;
-        this.apiKey = settings.UsesOpenAi ? "" : apiKey;
+        this.apiKey = settings.UsesOpenAi || settings.UsesQwen ? "" : apiKey;
         strings = new Strings(settings.Language);
         this.output = output;
         if (media is { } initial)
@@ -92,7 +94,11 @@ internal sealed class LiveCall
         }
         Conversation = previous is null ? Conversation.New() : previous with { Transcript = [.. previous.Transcript] };
         var transcript = Conversation.Transcript.ToArray();
-        if (settings.UsesOpenAi)
+        if (settings.UsesQwen)
+        {
+            live = new QwenLive(apiKey, settings.QwenWorkspace!, instruction, transcript, settings.AllowQwenSearch);
+        }
+        else if (settings.UsesOpenAi)
         {
             var openAi = new OpenAiLive(dispatcher, owner, apiKey, instruction,
                 settings.OpenAiVoice ?? "", transcript, settings.AllowOpenAiSearch);
@@ -504,7 +510,7 @@ internal sealed class LiveCall
         if (body.Length == 0) return;
         var line = new TranscriptLine(gemini, body)
         {
-            Provider = gemini && settings.UsesOpenAi ? OpenAiLiveProtocol.Provider : null
+            Provider = gemini && Provider != "gemini" ? Provider : null
         };
         if (positions[speaker] == -1)
         {

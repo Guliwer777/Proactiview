@@ -54,7 +54,20 @@ struct AppSettings: Codable, Equatable, Sendable {
     var systemInstruction: String
     var openAiSystemInstruction: String
     var voiceName = ""
+    var modelOrder = ["gemini", "openai", "qwen"]
     var liveProvider = "gemini"
+    var qwenWorkspace = ""
+    var qwenSystemInstruction: String
+    var allowQwenSearch = false
+
+    static func normalizedOrder(_ order: [String]?, preferred: String = "gemini") -> [String] {
+        let supported = ["gemini", "openai", "qwen"]
+        var result: [String] = []
+        for id in (order ?? [preferred]) + supported where supported.contains(id) && !result.contains(id) {
+            result.append(id)
+        }
+        return result
+    }
     var openAiVoice = "marin"
     var allowOpenAiSearch = true
     var openAiSearchDefaultMigrated = false
@@ -94,6 +107,7 @@ struct AppSettings: Codable, Equatable, Sendable {
         case globalMicrophoneShortcut, globalCameraShortcut, globalScreenShortcut, globalDisableMediaShortcut
         case globalHangUpShortcut
         case globalPhotoShortcut
+        case modelOrder, qwenWorkspace, qwenSystemInstruction, allowQwenSearch
         case liveProvider, openAiVoice, openAiSystemInstruction, allowOpenAiSearch, openAiSearchDefaultMigrated,
              welcomeCompleted
         case firstCallShortcut, secondCallShortcut, firstCallShortcutMessage, secondCallShortcutMessage
@@ -105,6 +119,7 @@ struct AppSettings: Codable, Equatable, Sendable {
         languageCode = Self.defaultLanguageCode
         systemInstruction = Self.defaultSystemInstruction(for: languageCode)
         openAiSystemInstruction = systemInstruction
+        qwenSystemInstruction = systemInstruction
     }
 
     init(from decoder: Decoder) throws {
@@ -120,7 +135,12 @@ struct AppSettings: Codable, Equatable, Sendable {
         openAiSystemInstruction = try values.decodeIfPresent(String.self, forKey: .openAiSystemInstruction)
             ?? systemInstruction
         voiceName = try values.decodeIfPresent(String.self, forKey: .voiceName) ?? ""
-        liveProvider = try values.decodeIfPresent(String.self, forKey: .liveProvider) ?? "gemini"
+        let preferred = try values.decodeIfPresent(String.self, forKey: .liveProvider) ?? "gemini"
+        modelOrder = Self.normalizedOrder(try values.decodeIfPresent([String].self, forKey: .modelOrder), preferred: preferred)
+        liveProvider = modelOrder[0]
+        qwenWorkspace = try values.decodeIfPresent(String.self, forKey: .qwenWorkspace) ?? ""
+        qwenSystemInstruction = try values.decodeIfPresent(String.self, forKey: .qwenSystemInstruction) ?? systemInstruction
+        allowQwenSearch = try values.decodeIfPresent(Bool.self, forKey: .allowQwenSearch) ?? false
         openAiVoice = try values.decodeIfPresent(String.self, forKey: .openAiVoice) ?? "marin"
         allowOpenAiSearch = try values.decodeIfPresent(Bool.self, forKey: .allowOpenAiSearch) ?? true
         openAiSearchDefaultMigrated = try values.decodeIfPresent(Bool.self, forKey: .openAiSearchDefaultMigrated) ?? false

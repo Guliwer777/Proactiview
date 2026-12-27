@@ -21,9 +21,33 @@ internal sealed partial class MainWindow
         public override string ToString() => Label;
     }
 
+    private static string ModelName(string id) => id switch
+    {
+        "openai" => OpenAiLiveProtocol.Name,
+        "qwen" => QwenLive.Name,
+        _ => "Gemini 4 Live"
+    };
+
     private ComboBox ProviderPicker() => Picker("live_model",
-        [new("gemini", strings["model_name"]), new(OpenAiLiveProtocol.Provider, OpenAiLiveProtocol.Name)],
-        settings.UsesOpenAi ? OpenAiLiveProtocol.Provider : "gemini");
+        settings.Order.Select(id => new Choice(id, ModelName(id))), settings.Order[0]);
+
+    private TextBox AddQwenKey(StackPanel panel, out TextBox workspace)
+    {
+        panel.Children.Add(new TextBlock { Text = strings["workspace_info"], TextWrapping = TextWrapping.Wrap });
+        workspace = KeyEditor();
+        workspace.Text = settings.QwenWorkspace ?? "";
+        panel.Children.Add(FieldLabel(strings["workspace_id"], workspace));
+        panel.Children.Add(workspace);
+        var key = KeyEditor();
+        key.Text = OpenAiCredential.Read(settings.ProtectedQwenKey);
+        panel.Children.Add(FieldLabel(strings["key_field"] + " (Alibaba)", key));
+        panel.Children.Add(key);
+        var get = Button("get_api_key", () => OpenUrl("https://www.alibabacloud.com/help/en/model-studio/generate-temporary-api-key"));
+        panel.Children.Add(get);
+        key.TextChanged += (_, _) => get.Visibility = key.Text.Trim().Length == 0 ? Visibility.Visible : Visibility.Collapsed;
+        get.Visibility = key.Text.Length == 0 ? Visibility.Visible : Visibility.Collapsed;
+        return key;
+    }
 
     private void OpenKeyPage(bool openAi) =>
         OpenUrl(openAi ? "https://platform.openai.com/api-keys" : "https://aistudio.google.com/apikey");
@@ -54,12 +78,14 @@ internal sealed partial class MainWindow
         return editor;
     }
 
-    private bool SaveCredentials(Settings draft, string openAiKey, string originalOpenAiKey)
+    private bool SaveCredentials(Settings draft, string openAiKey, string originalOpenAiKey, string qwenKey)
     {
         try
         {
             if (openAiKey != originalOpenAiKey)
                 draft = draft with { ProtectedOpenAiKey = OpenAiCredential.Protect(openAiKey) };
+            if (qwenKey != OpenAiCredential.Read(settings.ProtectedQwenKey))
+                draft = draft with { ProtectedQwenKey = OpenAiCredential.Protect(qwenKey) };
             return SaveSettings(draft);
         }
         catch (System.Security.Cryptography.CryptographicException)
@@ -89,21 +115,52 @@ internal sealed partial class MainWindow
         var goBack = Button("back");
         content.Children.Add(goBack);
         var modelContent = Column();
+        var order = settings.Order.ToList();
+        var info = new TextBlock { Text = strings["order_info"], TextWrapping = TextWrapping.Wrap, Focusable = true };
+        modelContent.Children.Add(info);
+        var orderList = new ListBox { Margin = new Thickness(0, 6, 0, 8) };
+        AutomationProperties.SetName(orderList, strings["model_order"] + ". " + strings["order_keys"]);
+        AutomationProperties.SetHelpText(orderList, strings["order_keys"]);
+        foreach (var id in order) orderList.Items.Add(ModelName(id));
+        orderList.SelectedIndex = 0;
+        orderList.PreviewKeyDown += (_, args) =>
+        {
+            if (Keyboard.Modifiers != ModifierKeys.Shift || args.Key is not (Key.Up or Key.Down)) return;
+            args.Handled = true;
+            var index = orderList.SelectedIndex;
+            var next = index + (args.Key == Key.Up ? -1 : 1);
+            if (index < 0 || next < 0 || next >= order.Count) return;
+            (order[index], order[next]) = (order[next], order[index]);
+            orderList.Items.RemoveAt(index);
+            orderList.Items.Insert(next, ModelName(order[next]));
+            orderList.SelectedIndex = next;
+            ((ListBoxItem)orderList.ItemContainerGenerator.ContainerFromIndex(next))?.Focus();
+        };
+        modelContent.Children.Add(orderList);
         var openAi = settings.UsesOpenAi;
+        var qwen = settings.UsesQwen;
         var originalOpenAiKey = OpenAiCredential.Read(settings.ProtectedOpenAiKey);
         var providerTabs = new TabControl { Margin = new Thickness(0, 8, 0, 12) };
         AutomationProperties.SetName(providerTabs, strings["live_model"]);
         var geminiPanel = Column();
         var openAiPanel = Column();
-        var geminiTab = new TabItem { Header = strings["model_name"], Content = geminiPanel };
+        var geminiTab = new TabItem { Header = ModelName("gemini"), Content = geminiPanel };
         var openAiTab = new TabItem { Header = OpenAiLiveProtocol.Name, Content = openAiPanel };
         providerTabs.Items.Add(geminiTab);
         providerTabs.Items.Add(openAiTab);
-        providerTabs.SelectedIndex = openAi ? 1 : 0;
+        var qwenPanel = Column();
+        var qwenTab = new TabItem { Header = QwenLive.Name, Content = qwenPanel };
+        providerTabs.Items.Add(qwenTab);
+        providerTabs.SelectedIndex = qwen ? 2 : openAi ? 1 : 0;
         modelContent.Children.Add(providerTabs);
         var geminiEditor = AddProviderKey(geminiPanel, false, settings.ApiKey);
         var openAiEditor = AddProviderKey(openAiPanel, true, originalOpenAiKey);
-        TextBox SelectedKeyEditor() => openAi ? openAiEditor : geminiEditor;
+        var qwenEditor = AddQwenKey(qwenPanel, out var workspace);
+        var originalQwen = NormalizeKey(qwenEditor.Text);
+        var qwenSearch = new CheckBox { Content = strings["allow_google_search"], IsChecked = settings.AllowQwenSearch };
+        qwenPanel.Children.Add(qwenSearch);
+        var qwenPrompt = settings.QwenSystemInstruction ?? strings["assistant_instruction"];
+        TextBox SelectedKeyEditor() => qwen ? qwenEditor : openAi ? openAiEditor : geminiEditor;
         string OpenAiKey() => NormalizeKey(openAiEditor.Text);
         var geminiVoice = settings.Voice;
         var openAiVoice = settings.OpenAiVoice ?? "";
@@ -172,11 +229,11 @@ internal sealed partial class MainWindow
             Text = strings["echo_protection_info"], TextWrapping = TextWrapping.Wrap, Margin = new Thickness(0, 0, 0, 10)
         });
         ShowProvider();
-        providerTabs.SelectionChanged += (_, _) =>
+        providerTabs.SelectionChanged += (_, args) =>
         {
-            if (!ReferenceEquals(providerTabs.SelectedItem, geminiTab)
-                && !ReferenceEquals(providerTabs.SelectedItem, openAiTab)) return;
+            if (args.OriginalSource != providerTabs) return;
             CapturePrompt();
+            qwen = ReferenceEquals(providerTabs.SelectedItem, qwenTab);
             openAi = ReferenceEquals(providerTabs.SelectedItem, openAiTab);
             ReadPrompt();
             ShowProvider();
@@ -251,7 +308,7 @@ internal sealed partial class MainWindow
             args.Handled = true;
             if (!args.IsRepeat) SaveAll();
         };
-        Display(layout, focusKey ? modelConfiguration : goBack, Leave, Leave);
+        DisplayTab(layout, focusKey ? modelConfiguration : goBack, "settings", Leave);
         confirmSettingsExit = ConfirmExit;
         if (focusKey) _ = Dispatcher.BeginInvoke(DispatcherPriority.ContextIdle,
             () => ShowModelConfiguration(true));
@@ -295,7 +352,7 @@ internal sealed partial class MainWindow
             var modelScroll = Scroll(modelContent);
             panel.Children.Add(modelScroll);
             window.Content = panel;
-            window.Loaded += (_, _) => (focusEditor ? (UIElement)SelectedKeyEditor() : providerTabs).Focus();
+            window.Loaded += (_, _) => (focusEditor ? (UIElement)SelectedKeyEditor() : info).Focus();
             window.PreviewKeyDown += (_, args) =>
             {
                 if (args.Key != Key.Escape) return;
@@ -319,7 +376,7 @@ internal sealed partial class MainWindow
             prompt.FlowDirection = promptStrings.Culture.TextInfo.IsRightToLeft
                 ? FlowDirection.RightToLeft : FlowDirection.LeftToRight;
             prompt.Language = System.Windows.Markup.XmlLanguage.GetLanguage(promptStrings.Language);
-            prompt.Text = openAi
+            prompt.Text = qwen ? qwenPrompt : openAi
                 ? openAiInstruction
                 : prompts.GetValueOrDefault(promptStrings.Language) ?? promptStrings["assistant_instruction"];
             UpdateReset();
@@ -331,6 +388,11 @@ internal sealed partial class MainWindow
         void CapturePrompt()
         {
             var value = prompt.Text.Trim();
+            if (qwen)
+            {
+                qwenPrompt = value.Length == 0 ? promptStrings["assistant_instruction"] : value;
+                return;
+            }
             if (openAi)
             {
                 openAiInstruction = value.Length == 0 ? promptStrings["assistant_instruction"] : value;
@@ -349,7 +411,9 @@ internal sealed partial class MainWindow
             return settings with
             {
                 ApiKey = geminiKey, Voice = geminiVoice,
-                WindowsLiveProvider = openAi ? OpenAiLiveProtocol.Provider : null,
+                WindowsLiveProvider = order[0], ModelOrder = order.ToArray(),
+                QwenWorkspace = workspace.Text.Trim(), AllowQwenSearch = qwenSearch.IsChecked == true,
+                QwenSystemInstruction = qwenPrompt.Trim() == promptStrings["assistant_instruction"].Trim() ? null : qwenPrompt.Trim(),
                 OpenAiVoice = openAiVoice.Length == 0 ? null : openAiVoice,
                 OpenAiSystemInstruction = openAiInstruction.Trim() == promptStrings["assistant_instruction"].Trim()
                     ? null : openAiInstruction.Trim(),
@@ -358,7 +422,7 @@ internal sealed partial class MainWindow
                 AllowOpenAiSearch = openAiSearch.IsChecked == true,
                 Prompts = new(prompts), CallShortcuts = callShortcuts(), CaptureFolder = captureFolder,
                 FriendlyCaptureNames = friendlyNames.IsChecked == true, CaptureNameDateTime = dateInName.IsChecked == true,
-                WelcomeCompleted = settings.WelcomeCompleted || geminiKey.Length != 0 || OpenAiKey().Length != 0
+                WelcomeCompleted = settings.WelcomeCompleted || geminiKey.Length != 0 || OpenAiKey().Length != 0 || NormalizeKey(qwenEditor.Text).Length != 0
             };
         }
 
@@ -366,7 +430,9 @@ internal sealed partial class MainWindow
         {
             var oldShortcuts = saved.CallShortcuts ?? CallShortcuts.Defaults;
             return draft.ApiKey != saved.ApiKey || draft.Voice != saved.Voice || draft.Language != saved.Language
-                || draft.WindowsLiveProvider != saved.WindowsLiveProvider || draft.OpenAiVoice != saved.OpenAiVoice
+                || !draft.Order.SequenceEqual(saved.Order) || draft.QwenWorkspace != saved.QwenWorkspace
+                || draft.QwenSystemInstruction != saved.QwenSystemInstruction || draft.AllowQwenSearch != saved.AllowQwenSearch
+                || NormalizeKey(qwenEditor.Text) != originalQwen || draft.OpenAiVoice != saved.OpenAiVoice
                 || draft.OpenAiSystemInstruction != saved.OpenAiSystemInstruction
                 || OpenAiKey() != originalOpenAiKey || draft.AllowOpenAiSearch != saved.AllowOpenAiSearch
                 || draft.EchoProtection != saved.EchoProtection || draft.CaptureFolder != saved.CaptureFolder
@@ -387,13 +453,20 @@ internal sealed partial class MainWindow
                 (invalidOpenAi ? openAiEditor : geminiEditor).Focus();
                 return false;
             }
+            var qwenKey = NormalizeKey(qwenEditor.Text);
+            if (!IsKeyFormat(qwenKey) || (qwenKey.Length != 0 && !QwenLive.ValidWorkspace(draft.QwenWorkspace)))
+            {
+                SetStatus(strings[!IsKeyFormat(qwenKey) ? "key_invalid" : "workspace_info"]);
+                providerTabs.SelectedItem = qwenTab;
+                return false;
+            }
             if (draft.CallShortcuts?.IsValid != true)
             {
                 Announce("call_shortcut_duplicate");
                 return false;
             }
             var languageChanged = settings.Language != draft.Language;
-            if (!SaveCredentials(draft, openAiKey, originalOpenAiKey)) return false;
+            if (!SaveCredentials(draft, openAiKey, originalOpenAiKey, qwenKey)) return false;
             if (languageChanged) strings = new Strings(settings.Language);
             return true;
         }
@@ -667,8 +740,8 @@ internal sealed partial class MainWindow
         void Populate(List<Choice> choices)
         {
             list.ItemsSource = choices;
-            list.SelectedItem = choices.First(voice => voice.Value == selected);
-            list.ScrollIntoView(list.SelectedItem);
+            list.SelectedItem = choices.FirstOrDefault(voice => voice.Value == selected);
+            if (list.SelectedItem != null) list.ScrollIntoView(list.SelectedItem);
             list.SelectionChanged += (_, _) =>
             {
                 if (list.SelectedItem is Choice choice)

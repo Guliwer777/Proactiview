@@ -11,9 +11,9 @@
     <string name="help_voice">Häälkäsklused kõne ajal</string>
     <string name="help_voice_examples">„Lõpeta kõne.“\n„Tee kohe foto.“\n„Tee foto, kui kogu mu nägu on kaadris.“\n„Tee ekraanipilt.“\n„Anna teada, kui ekraan süttib.“\n„Otsi veebist, kust ma saaksin midagi sarnast osta.“</string>
     <string name="help_voice_light">\"Turn the taskulamp sisse.\"\n\"Turn the taskulamp välja.\"</string>
-    <string name="release_notes">Täiustatud teade, mis kuvatakse, kui Gemini API krediidid on ammendatud. JSON-i varukoopiad säilitavad Apple\'i seadetest eraldiseisvad OpenAI-süsteemi juhised.</string>
+    <string name="release_notes">Nüüd saate valida mudelite järjekorra ja lisada kolmanda pakkuja. Kui ühendus ebaõnnestub, proovib rakendus järgmist mudelit. Kasutage alumisi vahekaarte avalehe, seadete ja abi avamiseks. Hääled filtreeritakse keele järgi, kui need on saadaval.</string>
     <string name="call_message_open">Kirjutage sõnum</string>
-    <string name="call_message">Sõnum aadressile Gemini</string>
+    <string name="call_message">Sõnum modellile</string>
     <string name="call_message_send">Saada</string>
     <string name="call_message_error">Sõnumit ei saanud saata.</string>
     <string name="settings_version">Kasutate versiooni %1$s.</string>

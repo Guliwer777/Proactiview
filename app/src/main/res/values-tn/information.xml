@@ -11,9 +11,9 @@
     <string name="help_voice">Ditaelo tsa lentswe ka nako ya mogala</string>
     <string name="help_voice_examples">“Fedisa pitso ena.”\n“Tsaya senepe jaanong.”\n“Tsaya senepe fa sefatlhego sa me sotlhe se le mo foreimeng.”\n“Tsaya senepe sa sekerini.”\n“Mpolelele gore sekerini se bonesa leng.”\n“Batla mo webong gore nka reka kae sengwe se se tshwanang le seno.”</string>
     <string name="help_voice_light">“Tobetsa lebone.”\n“Tima lebone.”</string>
-    <string name="release_notes">E tokafaditse molaetsa o o bontshiwang fa dikrediti tsa Gemini API di fedile. Dibekapo tsa JSON di boloka taelo e e farologaneng ya tsamaiso ya OpenAI go tswa mo dipeakanyong tsa Apple.</string>
+    <string name="release_notes">Jaanong o ka tlhopha tatelano ya dikai mme wa tsenya moabi wa boraro. App e leka sekai se se latelang fa kgolagano e palelwa. Dirisa dithebo tse di kwa tlase go fitlha kwa Gae, Diseting le Thuso. Mantswe a sefiwa ka puo ha a le teng.</string>
     <string name="call_message_open">Kwala molaetsa</string>
-    <string name="call_message">Molaetsa go Gemini</string>
+    <string name="call_message">Molaetsa go sekao</string>
     <string name="call_message_send">Romela</string>
     <string name="call_message_error">Molaetsa ga o a kgona go romelwa.</string>
     <string name="settings_version">O dirisa mofuta wa %1$s.</string>

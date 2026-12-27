@@ -1,1 +1,1 @@
-Poprawiono komunikat o wyczerpaniu kredytów Gemini i układ ekranu głównego. Kopie JSON zachowują osobną instrukcję dla OpenAI ustawioną na urządzeniu Apple.
+W ustawieniach wybierzesz kolejność modeli. Gdy połączenie się nie powiedzie, aplikacja spróbuje połączyć się z kolejnym modelem. Dodano obsługę Qwen Omni z Alibaba Cloud. Na dole ekranu znajdziesz karty Strona główna, Ustawienia oraz Pomoc i kontakt. Lista głosów uwzględnia język interfejsu, gdy dostępne są głosy dla tego języka.

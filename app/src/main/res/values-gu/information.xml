@@ -11,9 +11,9 @@
     <string name="help_voice">કૉલ દરમિયાન વૉઇસ આદેશો</string>
     <string name="help_voice_examples">\"આ કૉલ સમાપ્ત કરો.\"\n\"હવે એક ફોટો લો.\"\n\"જ્યારે મારો આખો ચહેરો ફ્રેમમાં હોય ત્યારે ફોટો લો.\"\n\"સ્ક્રીનશોટ લો.\"\n\"જ્યારે સ્ક્રીન લાઇટ થાય ત્યારે મને કહો.\"\n\"હું આના જેવું કંઈક ક્યાંથી ખરીદી શકું તે માટે વેબ પર શોધો.\"</string>
     <string name="help_voice_light">\"ફ્લેશલાઇટ ચાલુ કરો.\"\n\"ફ્લેશલાઇટ બંધ કરો.\"</string>
-    <string name="release_notes">જ્યારે Gemini API ક્રેડિટ્સ ખતમ થઈ જાય ત્યારે બતાવવામાં આવેલ સંદેશમાં સુધારો. JSON બેકઅપ એપલ સેટિંગ્સમાંથી અલગ OpenAI સિસ્ટમ સૂચનાને સાચવે છે.</string>
+    <string name="release_notes">તમે હવે મોડલ્સનો ક્રમ પસંદ કરી શકો છો અને ત્રીજા પ્રદાતા ઉમેરી શકો છો. જ્યારે કનેક્શન નિષ્ફળ જાય ત્યારે એપ્લિકેશન આગલા મોડેલનો પ્રયાસ કરે છે. હોમ, સેટિંગ્સ અને મદદ સુધી પહોંચવા માટે નીચેની ટેબનો ઉપયોગ કરો. જ્યારે ઉપલબ્ધ હોય ત્યારે અવાજો ભાષા દ્વારા ફિલ્ટર કરવામાં આવે છે.</string>
     <string name="call_message_open">એક સંદેશ લખો</string>
-    <string name="call_message">Gemini ને સંદેશ</string>
+    <string name="call_message">મોડેલને સંદેશ</string>
     <string name="call_message_send">મોકલો</string>
     <string name="call_message_error">સંદેશ મોકલી શકાયો નથી.</string>
     <string name="settings_version">તમે %1$s સંસ્કરણનો ઉપયોગ કરી રહ્યાં છો.</string>

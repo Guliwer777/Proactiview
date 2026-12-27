@@ -22,14 +22,15 @@ record PortableBackup(String apiKey, String voice, boolean echoProtection, Strin
         String windowsCameraId, Map<String, String> prompts, List<SavedConversation> conversations,
         Boolean friendlyCaptureNames, Boolean captureNameDateTime, Boolean allowGoogleSearch,
         String openAiApiKey, String liveProvider, String openAiVoice, Boolean allowOpenAiSearch,
-        CallShortcuts callShortcutsMobile, String openAiSystemInstruction) {
+        CallShortcuts callShortcutsMobile, String openAiSystemInstruction, List<String> modelOrder,
+        String qwenWorkspace, String qwenApiKey, String qwenSystemInstruction, Boolean allowQwenSearch) {
     record CallShortcuts(String firstAction, String secondAction, String firstMessage, String secondMessage) {}
 
     PortableBackup(String apiKey, String voice, boolean echoProtection, String language,
             String windowsCameraId, Map<String, String> prompts, List<SavedConversation> conversations,
             Boolean friendlyCaptureNames, Boolean captureNameDateTime, Boolean allowGoogleSearch) {
         this(apiKey, voice, echoProtection, language, windowsCameraId, prompts, conversations,
-                friendlyCaptureNames, captureNameDateTime, allowGoogleSearch, null, null, null, null, null, null);
+                friendlyCaptureNames, captureNameDateTime, allowGoogleSearch, null, null, null, null, null, null, null, null, null, null, null);
     }
     private static final String FORMAT = "Proactiview";
     private static final int MAX_BYTES = 32 * 1024 * 1024;
@@ -55,6 +56,11 @@ record PortableBackup(String apiKey, String voice, boolean echoProtection, Strin
         if (liveProvider != null) settings.put("liveProvider", liveProvider);
         if (openAiVoice != null) settings.put("openAiVoice", openAiVoice);
         if (allowOpenAiSearch != null) settings.put("allowOpenAiSearch", allowOpenAiSearch);
+        if (modelOrder != null) settings.put("modelOrder", new JSONArray(modelOrder));
+        if (qwenWorkspace != null) settings.put("qwenWorkspace", qwenWorkspace);
+        if (qwenApiKey != null) settings.put("qwenApiKey", qwenApiKey);
+        if (qwenSystemInstruction != null) settings.put("qwenSystemInstruction", qwenSystemInstruction);
+        if (allowQwenSearch != null) settings.put("allowQwenSearch", allowQwenSearch);
         if (openAiSystemInstruction != null) settings.put("openAiSystemInstruction", openAiSystemInstruction);
         if (friendlyCaptureNames != null) settings.put("friendlyCaptureNames", friendlyCaptureNames);
         if (captureNameDateTime != null) settings.put("captureNameDateTime", captureNameDateTime);
@@ -137,7 +143,22 @@ record PortableBackup(String apiKey, String voice, boolean echoProtection, Strin
                 settings.has("openAiVoice") ? string(settings, "openAiVoice") : null,
                 settings.has("allowOpenAiSearch") ? bool(settings, "allowOpenAiSearch") : null,
                 readCallShortcuts(settings.optJSONObject("callShortcutsMobile")),
-                settings.has("openAiSystemInstruction") ? string(settings, "openAiSystemInstruction") : null);
+                settings.has("openAiSystemInstruction") ? string(settings, "openAiSystemInstruction") : null,
+                readOrder(settings.optJSONArray("modelOrder")),
+                settings.has("qwenWorkspace") ? string(settings, "qwenWorkspace") : null,
+                settings.has("qwenApiKey") ? string(settings, "qwenApiKey") : null,
+                settings.has("qwenSystemInstruction") ? string(settings, "qwenSystemInstruction") : null,
+                settings.has("allowQwenSearch") ? bool(settings, "allowQwenSearch") : null);
+    }
+
+    private static List<String> readOrder(JSONArray array) throws JSONException {
+        if (array == null) return null;
+        List<String> result = new ArrayList<>();
+        for (int i = 0; i < array.length(); i++) {
+            String id = array.getString(i);
+            if (List.of("gemini", "openai", "qwen").contains(id) && !result.contains(id)) result.add(id);
+        }
+        return result;
     }
 
     private static CallShortcuts readCallShortcuts(JSONObject settings) throws JSONException {

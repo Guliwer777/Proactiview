@@ -11,9 +11,9 @@
     <string name="help_voice">Stemmekommandoer under et opkald</string>
     <string name="help_voice_examples">“Afslut opkaldet.”\n“Tag et billede nu.”\n“Tag et billede, når hele mit ansigt er med på billedet.”\n“Tag et skærmbillede.”\n“Sig til, når skærmen lyser op.”\n“Find ud af på nettet, hvor jeg kan købe noget lignende.”</string>
     <string name="help_voice_light">\"Tænd lommelygten.\"\n\"Sluk lommelygten.\"</string>
-    <string name="release_notes">Forbedret meddelelsen, der vises, når Gemini API-kreditter er opbrugt. JSON-sikkerhedskopier bevarer den separate OpenAI-systeminstruktion fra Apple-indstillinger.</string>
+    <string name="release_notes">Du kan nu vælge rækkefølgen af ​​modeller og tilføje en tredje udbyder. Appen prøver den næste model, når en forbindelse mislykkes. Brug de nederste faner til at komme til Hjem, Indstillinger og Hjælp. Stemmer filtreres efter sprog, når de er tilgængelige.</string>
     <string name="call_message_open">Skriv en besked</string>
-    <string name="call_message">Besked til Gemini</string>
+    <string name="call_message">Besked til modellen</string>
     <string name="call_message_send">Sende</string>
     <string name="call_message_error">Meddelelsen kunne ikke sendes.</string>
     <string name="settings_version">Du bruger version %1$s.</string>

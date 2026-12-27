@@ -11,9 +11,9 @@
     <string name="help_voice">通话中的语音指令</string>
     <string name="help_voice_examples">“结束这次通话。”\n“现在拍张照片。”\n“等我的整张脸都在画面里时拍照。”\n“截屏。”\n“屏幕亮起来时告诉我。”\n“在网上查一下哪里可以买到这样的东西。”</string>
     <string name="help_voice_light">“打开手电筒。”\n“关闭手电筒。”</string>
-    <string name="release_notes">改进了 Gemini API 积分耗尽时显示的消息。 JSON 备份保留来自 Apple 设置的单独 OpenAI 系统指令。</string>
+    <string name="release_notes">您现在可以选择模型的顺序并添加第三个提供商。连接失败时，应用程序会尝试下一个模型。使用底部选项卡访问“主页”、“设置”和“帮助”。如果可用的话，语音会按语言进行过滤。</string>
     <string name="call_message_open">撰写消息</string>
-    <string name="call_message">发给 Gemini 的消息</string>
+    <string name="call_message">给模特留言</string>
     <string name="call_message_send">发送</string>
     <string name="call_message_error">无法发送消息。</string>
     <string name="settings_version">你正在使用 %1$s 版。</string>

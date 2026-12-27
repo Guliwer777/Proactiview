@@ -1,6 +1,24 @@
 import Foundation
 
+enum QwenProtocol {
+    static let name = "Qwen Omni (Alibaba)"
+    static func validWorkspace(_ id: String) -> Bool {
+        id.range(of: #"\A[A-Za-z0-9](?:[A-Za-z0-9-]{0,61}[A-Za-z0-9])?\z"#, options: .regularExpression) != nil
+    }
+    static func message(_ type: String, fields: [String: Any] = [:]) throws -> Data {
+        var object = fields
+        object["type"] = type
+        return try JSONSerialization.data(withJSONObject: object)
+    }
+}
+
 actor GeminiLiveTransport {
+    private var qwenPrompt = ""
+    private var qwenTextPending = false
+    private var qwenRestorePrompt = false
+    private var qwenHasAudio = false
+    private var qwenLastFrame = Date.distantPast
+    private var qwenTimeout: Task<Void, Never>?
     enum Event: Sendable {
         case connected
         case reconnecting
@@ -68,6 +86,10 @@ actor GeminiLiveTransport {
         seededHistory = false
         reconnectAttempts = 0
         closed = false
+        if let workspace = configuration.qwenWorkspace {
+            try openQwenSocket(workspace, key: normalizedKey, configuration: configuration)
+            return
+        }
         if configuration.useOpenAi {
             let id = streamID
             let live = await OpenAiLiveTransport(key: normalizedKey, configuration: configuration) { [weak self] result in
@@ -95,7 +117,8 @@ actor GeminiLiveTransport {
         if let openAi { await openAi.sendAudio(pcm); return }
         do {
             enqueueMedia(
-                try GeminiLiveConfiguration.realtimeAudioMessage(pcm),
+                try configuration?.qwenWorkspace == nil ? GeminiLiveConfiguration.realtimeAudioMessage(pcm)
+                    : QwenProtocol.message("input_audio_buffer.append", fields: ["audio": pcm.base64EncodedString()]),
                 limit: 128 * 1_024,
                 kind: "audio"
             )
@@ -106,6 +129,7 @@ actor GeminiLiveTransport {
 
     func finishAudioStream() async throws {
         if let openAi { await openAi.mute(); return }
+        if configuration?.qwenWorkspace != nil { qwenHasAudio = false; return }
         try await send(GeminiLiveConfiguration.audioStreamEndMessage())
     }
 
@@ -114,6 +138,7 @@ actor GeminiLiveTransport {
             await openAi.suspendForSystemInterruption()
             return
         }
+        if configuration?.qwenWorkspace != nil { qwenHasAudio = false; return }
         try await send(GeminiLiveConfiguration.audioStreamEndMessage())
     }
 
@@ -124,12 +149,26 @@ actor GeminiLiveTransport {
     func sendText(_ text: String) async throws {
         guard ready else { throw GeminiLiveError.disconnected }
         if let openAi { try await openAi.sendText(text); return }
+        if configuration?.qwenWorkspace != nil {
+            guard !qwenTextPending, !qwenRestorePrompt else { throw GeminiLiveError.invalidResponse }
+            qwenTextPending = true
+            let prompt = qwenPrompt + "\nRespond once to this user message:\n" + text
+            try await send(QwenProtocol.message("session.update", fields: ["session": ["instructions": prompt]]))
+            return
+        }
         try await send(GeminiLiveConfiguration.textTurnMessage(text))
     }
 
     func sendVideo(_ jpeg: Data) async {
         if let openAi { await openAi.sendVideo(jpeg); return }
         do {
+            if configuration?.qwenWorkspace != nil {
+                guard qwenHasAudio, jpeg.count <= 190_000, Date().timeIntervalSince(qwenLastFrame) >= 1 else { return }
+                qwenLastFrame = Date()
+                enqueueMedia(try QwenProtocol.message("input_image_buffer.append", fields: ["image": jpeg.base64EncodedString()]),
+                             limit: 256 * 1_024, kind: "wideo")
+                return
+            }
             enqueueMedia(
                 try GeminiLiveConfiguration.realtimeVideoMessage(jpeg),
                 limit: 32 * 1_024,
@@ -167,6 +206,94 @@ actor GeminiLiveTransport {
         configuration = nil
         resumptionHandle = nil
         if let previousOpenAi { await previousOpenAi.close() }
+    }
+
+    private func openQwenSocket(_ workspace: String, key: String, configuration: GeminiLiveConfiguration) throws {
+        guard QwenProtocol.validWorkspace(workspace),
+              let url = URL(string: "wss://\(workspace).ap-southeast-1.maas.aliyuncs.com/api-ws/v1/realtime?model=qwen3.8-omni-flash-realtime")
+        else { throw GeminiLiveError.invalidResponse }
+        var request = URLRequest(url: url)
+        request.setValue("Bearer " + key, forHTTPHeaderField: "Authorization")
+        let task = URLSession.shared.webSocketTask(with: request)
+        socket = task
+        qwenTextPending = false
+        qwenRestorePrompt = false
+        qwenHasAudio = false
+        qwenLastFrame = .distantPast
+        qwenPrompt = configuration.instruction + "\n" + configuration.history.suffix(12).map {
+            ($0.gemini ? "Assistant: " : "User: ") + $0.text
+        }.joined(separator: "\n")
+        task.resume()
+        qwenTimeout = Task { [weak self] in
+            try? await Task.sleep(for: .seconds(25))
+            guard !Task.isCancelled else { return }
+            await self?.qwenTimedOut(task)
+        }
+        receiveTask = Task { [weak self] in await self?.receiveQwen(task) }
+    }
+
+    private func qwenTimedOut(_ task: URLSessionWebSocketTask) {
+        if socket == task, !ready { continuation?.finish(throwing: GeminiLiveError.disconnected) }
+    }
+
+    private func receiveQwen(_ task: URLSessionWebSocketTask) async {
+        do {
+            while !Task.isCancelled, task == socket {
+                let message = try await task.receive()
+                guard task == socket, !Task.isCancelled else { return }
+                guard case .string(let text) = message,
+                      let event = try JSONSerialization.jsonObject(with: Data(text.utf8)) as? [String: Any]
+                else { throw GeminiLiveError.invalidResponse }
+                switch event["type"] as? String {
+                case "session.created":
+                    let session: [String: Any] = [
+                        "modalities": ["text", "audio"], "instructions": qwenPrompt,
+                        "enable_search": configuration?.allowGoogleSearch ?? false,
+                        "input_audio_transcription": ["model": "qwen3-asr-flash-realtime"],
+                        "turn_detection": ["type": "semantic_vad"],
+                        "audio": [
+                            "input": ["format": ["type": "pcm", "sample_rate": 16000] as [String: Any]],
+                            "output": ["voice": "Tina", "format": ["type": "pcm", "sample_rate": 24000] as [String: Any]] as [String: Any]
+                        ]
+                    ]
+                    try await send(QwenProtocol.message("session.update", fields: ["session": session]))
+                case "session.updated":
+                    if !ready {
+                        ready = true
+                        qwenTimeout?.cancel()
+                        continuation?.yield(.connected)
+                    } else if qwenTextPending {
+                        qwenTextPending = false
+                        qwenRestorePrompt = true
+                        try await send(QwenProtocol.message("response.create"))
+                    }
+                case "input_audio_buffer.speech_started": continuation?.yield(.interrupted)
+                case "conversation.item.input_audio_transcription.completed":
+                    if let text = event["transcript"] as? String { continuation?.yield(.inputTranscript(text)) }
+                case "response.audio_transcript.delta":
+                    if let delta = event["delta"] as? String { continuation?.yield(.outputTranscript(delta)) }
+                case "response.audio.delta":
+                    if let delta = event["delta"] as? String, let data = Data(base64Encoded: delta) {
+                        continuation?.yield(.audio(data))
+                    }
+                case "response.done":
+                    if qwenRestorePrompt {
+                        qwenRestorePrompt = false
+                        try await send(QwenProtocol.message("session.update", fields: ["session": ["instructions": qwenPrompt]]))
+                    }
+                    continuation?.yield(.turnComplete)
+                case "error":
+                    let code = ((event["error"] as? [String: Any])?["code"] as? String ?? "").lowercased()
+                    if code.contains("quota") || code.contains("balance") {
+                        throw GeminiLiveError.service(code: 429, status: "", message: "")
+                    }
+                    throw GeminiLiveError.invalidResponse
+                default: break
+                }
+            }
+        } catch {
+            if task == socket, !Task.isCancelled { continuation?.finish(throwing: error) }
+        }
     }
 
     private func openSocket() async throws {
@@ -318,6 +445,7 @@ actor GeminiLiveTransport {
             } catch {
                 guard generation == mediaGeneration else { return }
                 drainingMedia = false
+                if configuration?.qwenWorkspace != nil { continuation?.finish(throwing: error); return }
                 await recoverOrFinish(error)
                 return
             }
@@ -326,6 +454,7 @@ actor GeminiLiveTransport {
             queuedMediaBytes -= item.data.count
             let latencyMs = Int((Date().timeIntervalSince1970 - item.enqueuedAt) * 1_000)
             if item.kind == "audio" {
+                if configuration?.qwenWorkspace != nil { qwenHasAudio = true }
                 sentAudio += 1
                 if sentAudio == 1 || sentAudio.isMultiple(of: 100) {
                     continuation?.yield(.mediaSent("audio", sentAudio))
@@ -356,6 +485,7 @@ actor GeminiLiveTransport {
     private func closeSocketOnly() {
         ready = false
         clearMediaQueue()
+        qwenTimeout?.cancel()
         receiveTask?.cancel()
         receiveTask = nil
         socket?.cancel(with: .goingAway, reason: nil)

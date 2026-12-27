@@ -11,9 +11,9 @@
     <string name="help_voice">ڪال دوران وائس حڪم</string>
     <string name="help_voice_examples">\"اها ڪال ختم ڪريو.\"\n\"هاڻي هڪ فوٽو وٺو.\"\n\"هڪ فوٽو وٺو جڏهن منهنجو سڄو منهن فريم ۾ هجي.\"\n\"هڪ اسڪرين شاٽ وٺو.\"\n\"مون کي ٻڌاءِ جڏهن اسڪرين روشن ٿئي.\"\n\"ويب ڳولھيو جتي مان ڪجھ خريد ڪري سگھان ٿو ھن جھڙو.\"</string>
     <string name="help_voice_light">”ٽارچ لائٽ آن ڪر.\n\"ٽارچ بند ڪر.\"</string>
-    <string name="release_notes">ڏيکاريل پيغام کي بهتر ڪيو جڏهن Gemini API ڪريڊٽ ختم ٿي ويا آهن. JSON بيڪ اپ ايپل سيٽنگن کان الڳ OpenAI سسٽم جي هدايتن کي محفوظ ڪري ٿو.</string>
+    <string name="release_notes">توھان ھاڻي چونڊي سگھوٿا ماڊل جي ترتيب ۽ ٽيون مهيا ڪندڙ شامل ڪريو. ايپ ايندڙ ماڊل جي ڪوشش ڪري ٿي جڏهن ڪنيڪشن ناڪام ٿئي ٿي. گهر، سيٽنگون ۽ مدد تائين پهچڻ لاءِ هيٺيون ٽيب استعمال ڪريو. آوازن کي ٻولي ذريعي فلٽر ڪيو ويندو آهي جڏهن دستياب هجي.</string>
     <string name="call_message_open">نياپو لکو</string>
-    <string name="call_message">Gemini ڏانهن پيغام</string>
+    <string name="call_message">ماڊل ڏانهن پيغام</string>
     <string name="call_message_send">موڪليو</string>
     <string name="call_message_error">پيغام موڪلي نه سگهيو.</string>
     <string name="settings_version">توھان استعمال ڪري رھيا آھيو نسخو %1$s.</string>

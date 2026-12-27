@@ -11,9 +11,9 @@
     <string name="help_voice">Qo\'ng\'iroq paytida ovozli buyruqlar</string>
     <string name="help_voice_examples">\"Ushbu qo\'ng\'iroqni tugating.\"\n\"Hozir suratga oling.\"\n\"Mening butun yuzim ramkada bo\'lganda suratga oling.\"\n\"Skrinshot oling.\"\n\"Ekran qachon yonadi, menga ayting.\"\n\"Shunday narsalarni qaerdan sotib olishim mumkinligini Internetda qidiring.\"</string>
     <string name="help_voice_light">\"Chiroqni yoqing.\"\n\"Chiroqni o\'chiring.\"</string>
-    <string name="release_notes">Gemini API kreditlari tugashi bilan koʻrsatiladigan xabar yaxshilandi. JSON zaxira nusxalari Apple sozlamalaridan alohida OpenAI tizimi ko\'rsatmalarini saqlaydi.</string>
+    <string name="release_notes">Endi siz modellar tartibini tanlashingiz va uchinchi provayderni qo\'shishingiz mumkin. Ulanish muvaffaqiyatsiz bo\'lganda ilova keyingi modelni sinab ko\'radi. Bosh sahifa, Sozlamalar va Yordamga kirish uchun pastki varaqlardan foydalaning. Mavjud bo\'lsa, ovozlar til bo\'yicha filtrlanadi.</string>
     <string name="call_message_open">Xabar yozing</string>
-    <string name="call_message">Gemini ga xabar</string>
+    <string name="call_message">Modelga xabar</string>
     <string name="call_message_send">Yuborish</string>
     <string name="call_message_error">Xabarni jo‘natib bo‘lmadi.</string>
     <string name="settings_version">Siz %1$s versiyasidan foydalanyapsiz.</string>

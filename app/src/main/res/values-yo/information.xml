@@ -11,9 +11,9 @@
     <string name="help_voice">Awọn pipaṣẹ ohun nigba ipe kan</string>
     <string name="help_voice_examples">\"Pari ipe yii.\"\n\"Ya fọto ni bayi.\"\n“Ya fọ́tò nígbà tí gbogbo ojú mi bá hàn nínú àwòrán.”\n\"Ya sikirinifoto.\"\n\"Sọ fun mi nigbati iboju ba tan.\"\n\"Ṣawari aaye ayelujara fun ibiti mo ti le ra nkan bii eyi.\"</string>
     <string name="help_voice_light">\"Tan flashlight.\"\n\"Pa ina filaṣi naa.\"</string>
-    <string name="release_notes">Imudara ifiranṣẹ ti o han nigbati awọn kirẹditi Gemini API ti rẹ. Awọn afẹyinti JSON ṣe itọju itọnisọna eto OpenAI lọtọ lati awọn eto Apple.</string>
+    <string name="release_notes">O le yan aṣẹ ti awọn awoṣe ki o ṣafikun olupese kẹta. Ìfilọlẹ naa gbiyanju awoṣe atẹle nigbati asopọ ba kuna. Lo awọn taabu isalẹ lati de Ile, Eto ati Iranlọwọ. Awọn ohun ti wa ni sisẹ nipasẹ ede nigba ti o wa.</string>
     <string name="call_message_open">Kọ ifiranṣẹ kan</string>
-    <string name="call_message">Ifiranṣẹ si Gemini</string>
+    <string name="call_message">Ifiranṣẹ si awoṣe</string>
     <string name="call_message_send">Firanṣẹ</string>
     <string name="call_message_error">A ko le fi ifiranṣẹ ranṣẹ.</string>
     <string name="settings_version">O nlo ẹya %1$s.</string>

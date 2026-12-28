@@ -1,6 +1,6 @@
 <resources>
     <string name="app_name">Proactiview</string>
-    <string name="home_description">නිරූපිකාවක් සමඟ කතා කර කැමරාව දකින දේ පිළිබඳ විස්තර අසන්න. ආකෘතිය අනුව, ඔබට විමසීමකින් තොරව වැදගත් වෙනස්කම් ගැන ද ඇසීමට හැකිය.</string>
+    <string name="home_description">සහායකයෙකු සමඟ සජීවීව කතා කර කැමරාවට පෙනෙන දේ පිළිබඳ විස්තර අසන්න. ආකෘතිය අනුව, ඔබට විමසීමකින් තොරව වැදගත් වෙනස්කම් ගැන ද ඇසීමට හැකිය.</string>
     <string name="start_call">සංවාදය ආරම්භ කරන්න</string>
     <string name="shortcut_short">සංවාදය ආරම්භ කරන්න</string>
     <string name="settings">සැකසීම්</string>
@@ -101,7 +101,8 @@
     <string name="voice_saved">සහායක හඬ සුරකින ලදී.</string>
     <string name="settings_saved">සැකසීම් සුරකින ලදී.</string>
     <string name="welcome_title">Proactiview වෙත සාදරයෙන් පිළිගනිමු</string>
-    <string name="welcome_description">නිරූපිකාවක් සමඟ කතා කර කැමරාව දකින දේ පිළිබඳ විස්තර අසන්න. ආකෘතිය අනුව, ඔබට විමසීමකින් තොරව වැදගත් වෙනස්කම් ගැන ද ඇසීමට හැකිය.</string>
+    <string name="welcome_start">අපි පටන් ගනිමු</string>
+    <string name="welcome_description">සහායකයෙකු සමඟ සජීවීව කතා කර කැමරාවට පෙනෙන දේ පිළිබඳ විස්තර අසන්න. ආකෘතිය අනුව, ඔබට විමසීමකින් තොරව වැදගත් වෙනස්කම් ගැන ද ඇසීමට හැකිය.</string>
     <string name="backup_heading">දත්ත උපස්ථය</string>
     <string name="backup_notice">ඔබට ඔබගේ සංවාද ඉතිහාසය සහ යෙදුම් සැකසීම් අඩංගු ගොනුවක් ආයාත කර නිර්යාත කළ හැක.</string>
     <string name="backup_import">ආයාත ඉතිහාසය සහ සැකසුම්</string>
@@ -165,7 +166,7 @@
     <string name="whats_new">මොනවද අළුත්</string>
     <string name="whats_new_version">{0} හි අලුත් දේ</string>
     <string name="help_voice_examples">"මෙම ඇමතුම අවසන් කරන්න."&#10;"දැන් ඡායාරූපයක් ගන්න."&#10;"මගේ මුළු මුහුණම රාමුවේ ඇති විට ඡායාරූපයක් ගන්න."&#10;"තිර රුවක් ගන්න."&#10;"තිරය දැල්වෙන විට මට කියන්න."&#10;"මට මෙවැනි දෙයක් මිලදී ගත හැක්කේ කොහිදැයි වෙබයේ සොයන්න."</string>
-    <string name="release_notes">Gemini Live Duplex 1. Gemini 4 Live සැකසුම් භාවිත කරන්න.</string>
+    <string name="release_notes">පිළිගැනීමේ තිරයේ ආකෘතිවල අනුපිළිවෙළ තෝරන්න.</string>
     <string name="call_message">ආකෘතියට පණිවිඩයක්</string>
     <string name="call_message_send">යවන්න</string>
     <string name="call_message_error">පණිවිඩය යැවීමට නොහැකි විය.</string>

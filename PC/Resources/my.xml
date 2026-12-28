@@ -1,6 +1,6 @@
 <resources>
     <string name="app_name">Proactiview</string>
-    <string name="home_description">မော်ဒယ်တစ်ဦးနှင့် စကားပြောပြီး ကင်မရာမြင်ရသည့် အကြောင်းအရာများကို နားထောင်ပါ။ မော်ဒယ်ပေါ်မူတည်၍ အရေးကြီးသောပြောင်းလဲမှုများအကြောင်း မမေးဘဲ ကြားနိုင်သည်။</string>
+    <string name="home_description">လက်ထောက်နှင့် တိုက်ရိုက်စကားပြောပြီး ကင်မရာမြင်ရသည့်အရာ၏ ဖော်ပြချက်ကို နားထောင်ပါ။ မေးစရာမလိုဘဲ ပုံထဲက အရေးကြီးတဲ့ အပြောင်းအလဲတွေကိုလည်း လက်ထောက်က ပြောပြနိုင်ပါတယ်။</string>
     <string name="start_call">စကားဝိုင်းကို စတင်ပါ။</string>
     <string name="shortcut_short">စကားဝိုင်းကို စတင်ပါ။</string>
     <string name="settings">ဆက်တင်များ</string>
@@ -101,7 +101,8 @@
     <string name="voice_saved">Assistant အသံကို သိမ်းဆည်းပြီးပါပြီ။</string>
     <string name="settings_saved">ဆက်တင်များကို သိမ်းဆည်းထားသည်။</string>
     <string name="welcome_title">Proactiview မှလှိုက်လှဲစွာကြိုဆိုပါသည်။</string>
-    <string name="welcome_description">မော်ဒယ်တစ်ဦးနှင့် စကားပြောပြီး ကင်မရာမြင်ရသည့် အကြောင်းအရာများကို နားထောင်ပါ။ မော်ဒယ်ပေါ်မူတည်၍ အရေးကြီးသောပြောင်းလဲမှုများအကြောင်း မမေးဘဲ ကြားနိုင်သည်။</string>
+    <string name="welcome_start">စလိုက်ရအောင်</string>
+    <string name="welcome_description">လက်ထောက်နှင့် တိုက်ရိုက်စကားပြောပြီး ကင်မရာမြင်ရသည့်အရာ၏ ဖော်ပြချက်ကို နားထောင်ပါ။ မေးစရာမလိုဘဲ ပုံထဲက အရေးကြီးတဲ့ အပြောင်းအလဲတွေကိုလည်း လက်ထောက်က ပြောပြနိုင်ပါတယ်။</string>
     <string name="backup_heading">ဒေတာအရံ</string>
     <string name="backup_notice">သင့်စကားဝိုင်းမှတ်တမ်းနှင့် အက်ပ်ဆက်တင်များပါရှိသော ဖိုင်တစ်ဖိုင်ကို တင်သွင်းနိုင်ပြီး ထုတ်ယူနိုင်သည်။</string>
     <string name="backup_import">မှတ်တမ်းနှင့် ဆက်တင်များကို တင်သွင်းပါ။</string>
@@ -165,7 +166,7 @@
     <string name="whats_new">ဘာထူးသလဲ</string>
     <string name="whats_new_version">{0} တွင် ဘာအသစ်များ ရှိပါသနည်း။</string>
     <string name="help_voice_examples">“ဒီခေါ်ဆိုမှုကို အဆုံးသတ်ပါ။”&#10;"အခု ဓာတ်ပုံရိုက်။"&#10;"ကျွန်တော့်မျက်နှာတစ်ခုလုံး ဘောင်ထဲမှာရှိနေရင် ဓာတ်ပုံရိုက်ပါ။"&#10;“စခရင်ရှော့ရိုက်ပါ။”&#10;"ဖန်သားပြင်မီးလင်းလာတဲ့အခါ ငါ့ကိုပြောပါ။"&#10;“ဒီလိုမျိုး တစ်ခုခု ဝယ်လို့ရနိုင်တဲ့ ဝဘ်ဆိုက်ကို ရှာပါ။”</string>
-    <string name="release_notes">Gemini Live Duplex 1. Gemini 4 Live ၏ ဆက်တင်များကို သုံးပါ.</string>
+    <string name="release_notes">ကြိုဆိုရေးမျက်နှာပြင်တွင် မော်ဒယ်များ၏ အစီအစဉ်ကို ရွေးပါ။</string>
     <string name="call_message">မော်ဒယ်ထံသို့ မက်ဆေ့ချ်</string>
     <string name="call_message_send">ပို့ပါ။</string>
     <string name="call_message_error">မက်ဆေ့ချ် မပို့နိုင်ခဲ့ပါ။</string>

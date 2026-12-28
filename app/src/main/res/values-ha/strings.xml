@@ -1,5 +1,5 @@
 <resources>
-    <string name="home_description">Yi magana da samfurin kuma ku ji bayanin abin da kamara ke gani. Dangane da samfurin, zaka iya kuma ji game da muhimman canje-canje ba tare da tambaya ba.</string>
+    <string name="home_description">Yi hira kai tsaye da mataimaki, ka saurari bayanin abin da kyamara take gani. Dangane da samfurin, zaka iya kuma ji game da muhimman canje-canje ba tare da tambaya ba.</string>
     <string name="start_call">Fara tattaunawa</string>
     <string name="shortcut_short">Fara tattaunawa</string>
     <string name="settings">Saituna</string>
@@ -17,7 +17,7 @@
     <string name="key_field">API key</string>
     <string name="key_paste">Manna maɓalli daga allo</string>
     <string name="key_pasted">Maɓalli ya liƙa.</string>
-    <string name="use_api_key">Yi amfani da wannan maɓalli</string>
+    <string name="welcome_start">Mu fara</string>
     <string name="key_clipboard_error">Kwafi ingantacciyar maɓallin API zuwa allon allo sannan a sake gwadawa.</string>
     <string name="key_remove">Cire adana maɓalli</string>
     <string name="key_invalid">Shigar da ingantaccen maɓallin API ba tare da sarari ba.</string>
@@ -82,7 +82,7 @@
     <string name="settings_saved">Ajiye saituna.</string>
     <string name="settings_save_error">An kasa ajiye saituna.</string>
     <string name="welcome_title">Barka da zuwa Proactiview</string>
-    <string name="welcome_description">Yi magana da samfurin kuma ku ji bayanin abin da kamara ke gani. Dangane da samfurin, zaka iya kuma ji game da muhimman canje-canje ba tare da tambaya ba.</string>
+    <string name="welcome_description">Yi hira kai tsaye da mataimaki, ka saurari bayanin abin da kyamara take gani. Dangane da samfurin, zaka iya kuma ji game da muhimman canje-canje ba tare da tambaya ba.</string>
     <string name="backup_heading">Ajiyayyen bayanai</string>
     <string name="backup_notice">Kuna iya shigo da fitar da fayil mai ɗauke da tarihin tattaunawar ku da saitunan app.</string>
     <string name="backup_import">Shigo tarihi da saituna</string>

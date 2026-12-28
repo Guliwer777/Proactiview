@@ -1,5 +1,5 @@
 <resources>
-    <string name="home_description">کسی ماڈل سے بات کریں اور کیمرہ جو کچھ دیکھتا ہے اس کی تفصیل سنیں۔ ماڈل پر منحصر ہے، آپ بغیر پوچھے اہم تبدیلیوں کے بارے میں بھی سن سکتے ہیں۔</string>
+    <string name="home_description">ایک معاون کے ساتھ براہِ راست گفتگو کریں اور وہ تفصیل سنیں جو کیمرے میں دکھائی دیتی ہے۔ ماڈل پر منحصر ہے، آپ بغیر پوچھے اہم تبدیلیوں کے بارے میں بھی سن سکتے ہیں۔</string>
     <string name="start_call">گفتگو شروع کریں</string>
     <string name="shortcut_short">گفتگو شروع کریں</string>
     <string name="settings">ترتیبات</string>
@@ -17,7 +17,7 @@
     <string name="key_field">API کلید</string>
     <string name="key_paste">کلپ بورڈ سے کلید چسپاں کریں</string>
     <string name="key_pasted">کلید چسپاں ہو گئی۔</string>
-    <string name="use_api_key">یہ کلید استعمال کریں</string>
+    <string name="welcome_start">آئیں شروع کریں</string>
     <string name="key_clipboard_error">کلپ بورڈ میں ایک درست API کلید کاپی کریں اور دوبارہ کوشش کریں۔</string>
     <string name="key_remove">محفوظ کلید ہٹائیں</string>
     <string name="key_invalid">خالی جگہوں کے بغیر ایک درست API کلید درج کریں۔</string>
@@ -82,7 +82,7 @@
     <string name="settings_saved">ترتیبات محفوظ ہو گئیں۔</string>
     <string name="settings_save_error">ترتیبات محفوظ نہیں ہو سکیں۔</string>
     <string name="welcome_title">Proactiview میں خوش آمدید</string>
-    <string name="welcome_description">کسی ماڈل سے بات کریں اور کیمرہ جو کچھ دیکھتا ہے اس کی تفصیل سنیں۔ ماڈل پر منحصر ہے، آپ بغیر پوچھے اہم تبدیلیوں کے بارے میں بھی سن سکتے ہیں۔</string>
+    <string name="welcome_description">ایک معاون کے ساتھ براہِ راست گفتگو کریں اور وہ تفصیل سنیں جو کیمرے میں دکھائی دیتی ہے۔ ماڈل پر منحصر ہے، آپ بغیر پوچھے اہم تبدیلیوں کے بارے میں بھی سن سکتے ہیں۔</string>
     <string name="backup_heading">ڈیٹا کا بیک اپ</string>
     <string name="backup_notice">آپ گفتگو کی سرگزشت اور ایپ کی ترتیبات پر مشتمل فائل درآمد اور برآمد کر سکتے ہیں۔</string>
     <string name="backup_import">سرگزشت اور ترتیبات درآمد کریں</string>

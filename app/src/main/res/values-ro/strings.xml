@@ -1,5 +1,5 @@
 <resources>
-    <string name="home_description">Vorbește cu un model și auzi descrierea a ceea ce vede camera. În funcție de model, puteți auzi și despre schimbări importante fără să întrebați.</string>
+    <string name="home_description">Vorbește în timp real cu un asistent și ascultă descrieri ale lucrurilor pe care le vede camera. În funcție de model, puteți auzi și despre schimbări importante fără să întrebați.</string>
     <string name="start_call">Începe conversația</string>
     <string name="shortcut_short">Începe conversația</string>
     <string name="settings">Setări</string>
@@ -17,7 +17,7 @@
     <string name="key_field">cheie API</string>
     <string name="key_paste">Lipiți tasta din clipboard</string>
     <string name="key_pasted">Cheia lipită.</string>
-    <string name="use_api_key">Folosește această cheie</string>
+    <string name="welcome_start">Să începem</string>
     <string name="key_clipboard_error">Copiați o cheie API validă în clipboard și încercați din nou.</string>
     <string name="key_remove">Eliminați cheia salvată</string>
     <string name="key_invalid">Introduceți o cheie API validă fără spații.</string>
@@ -82,7 +82,7 @@
     <string name="settings_saved">Setările au fost salvate.</string>
     <string name="settings_save_error">Nu s-au putut salva setările.</string>
     <string name="welcome_title">Bine ați venit la Proactiview</string>
-    <string name="welcome_description">Vorbește cu un model și auzi descrierea a ceea ce vede camera. În funcție de model, puteți auzi și despre schimbări importante fără să întrebați.</string>
+    <string name="welcome_description">Vorbește în timp real cu un asistent și ascultă descrieri ale lucrurilor pe care le vede camera. În funcție de model, puteți auzi și despre schimbări importante fără să întrebați.</string>
     <string name="backup_heading">Backup de date</string>
     <string name="backup_notice">Puteți importa și exporta un fișier care conține istoricul conversațiilor și setările aplicației.</string>
     <string name="backup_import">Import istoric și setări</string>

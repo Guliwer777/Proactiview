@@ -1,6 +1,6 @@
 <resources>
     <string name="app_name">Proactiview</string>
-    <string name="home_description">Поговоріть з моделлю та почуйте описи того, що бачить камера. Залежно від моделі ви також можете почути про важливі зміни без запитань.</string>
+    <string name="home_description">Розмовляйте наживо з помічником і слухайте опис того, що бачить камера. Помічник може сам описати важливі зміни в кадрі, навіть якщо ви ні про що не запитуєте.</string>
     <string name="start_call">Почати розмову</string>
     <string name="shortcut_short">Почати розмову</string>
     <string name="settings">Налаштування</string>
@@ -101,7 +101,8 @@
     <string name="voice_saved">Голос Асистента збережено.</string>
     <string name="settings_saved">Налаштування збережено.</string>
     <string name="welcome_title">Ласкаво просимо до Proactiview</string>
-    <string name="welcome_description">Поговоріть з моделлю та почуйте описи того, що бачить камера. Залежно від моделі ви також можете почути про важливі зміни без запитань.</string>
+    <string name="welcome_start">Почнімо</string>
+    <string name="welcome_description">Розмовляйте наживо з помічником і слухайте опис того, що бачить камера. Помічник може сам описати важливі зміни в кадрі, навіть якщо ви ні про що не запитуєте.</string>
     <string name="backup_heading">Резервне копіювання даних</string>
     <string name="backup_notice">Ви можете імпортувати та експортувати файл, що містить історію розмов і налаштування програми.</string>
     <string name="backup_import">Імпорт історії та налаштувань</string>
@@ -165,7 +166,7 @@
     <string name="whats_new">Що нового</string>
     <string name="whats_new_version">Що нового в {0}</string>
     <string name="help_voice_examples">«Заверши дзвінок.»&#10;«Зроби фото зараз.»&#10;«Зроби фото, коли все моє обличчя буде в кадрі.»&#10;«Зроби знімок екрана.»&#10;«Дай знати, коли екран засвітиться.»&#10;«Знайди в інтернеті, де можна купити щось подібне.»</string>
-    <string name="release_notes">Gemini Live Duplex 1. Використовувати налаштування Gemini 4 Live.</string>
+    <string name="release_notes">Виберіть порядок моделей на екрані привітання. Після перемикання програма зчитування з екрана озвучує назву активної моделі. Виправлено аварійне завершення роботи програми під час відкриття налаштувань у Windows.</string>
     <string name="call_message">Повідомлення моделі</string>
     <string name="call_message_send">Надіслати</string>
     <string name="call_message_error">Не вдалося надіслати повідомлення.</string>

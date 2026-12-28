@@ -1,5 +1,5 @@
 <resources>
-    <string name="home_description">Pakigsulti sa usa ka modelo ug paminawa ang mga paghulagway kung unsa ang nakita sa camera. Depende sa modelo, makadungog ka usab bahin sa hinungdanon nga mga pagbag-o nga wala’y pangutana.</string>
+    <string name="home_description">Pakigsulti sa usa ka katabang sa aktuwal nga oras ug paminawa ang paghulagway sa makita sa kamera. Depende sa modelo, makadungog ka usab bahin sa hinungdanon nga mga pagbag-o nga wala’y pangutana.</string>
     <string name="start_call">Sugdi ang panag-istoryahanay</string>
     <string name="shortcut_short">Sugdi ang panag-istoryahanay</string>
     <string name="settings">Mga setting</string>
@@ -17,7 +17,7 @@
     <string name="key_field">yawe sa API</string>
     <string name="key_paste">Idikit ang yawe gikan sa clipboard</string>
     <string name="key_pasted">Gipapilit ang yawe.</string>
-    <string name="use_api_key">Gamita kini nga yawe</string>
+    <string name="welcome_start">Magsugod ta</string>
     <string name="key_clipboard_error">Kopyaha ang usa ka balido nga yawe sa API sa clipboard ug sulayi pag-usab.</string>
     <string name="key_remove">Kuhaa ang gitipigan nga yawe</string>
     <string name="key_invalid">Pagsulod ug balido nga yawe sa API nga walay mga luna.</string>
@@ -82,7 +82,7 @@
     <string name="settings_saved">Gitipigan ang mga setting.</string>
     <string name="settings_save_error">Dili ma-save ang mga setting.</string>
     <string name="welcome_title">Welcome sa Proactiview</string>
-    <string name="welcome_description">Pakigsulti sa usa ka modelo ug paminawa ang mga paghulagway kung unsa ang nakita sa camera. Depende sa modelo, makadungog ka usab bahin sa hinungdanon nga mga pagbag-o nga wala’y pangutana.</string>
+    <string name="welcome_description">Pakigsulti sa usa ka katabang sa aktuwal nga oras ug paminawa ang paghulagway sa makita sa kamera. Depende sa modelo, makadungog ka usab bahin sa hinungdanon nga mga pagbag-o nga wala’y pangutana.</string>
     <string name="backup_heading">Pag-backup sa datos</string>
     <string name="backup_notice">Mahimo nimong i-import ug i-export ang usa ka file nga adunay sulud sa imong kasaysayan sa panag-istoryahanay ug mga setting sa app.</string>
     <string name="backup_import">Pag-import sa kasaysayan ug mga setting</string>

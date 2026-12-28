@@ -1,5 +1,5 @@
 <resources>
-    <string name="home_description">Keskustele mallin kanssa ja kuule kuvauksia siitä, mitä kamera näkee. Mallista riippuen voit kuulla tärkeistä muutoksista myös kysymättä.</string>
+    <string name="home_description">Keskustele reaaliajassa avustajan kanssa ja kuuntele kuvauksia siitä, mitä kamera näkee. Mallista riippuen voit kuulla tärkeistä muutoksista myös kysymättä.</string>
     <string name="start_call">Aloita keskustelu</string>
     <string name="shortcut_short">Aloita keskustelu</string>
     <string name="settings">Asetukset</string>
@@ -17,7 +17,7 @@
     <string name="key_field">API-avain</string>
     <string name="key_paste">Liitä avain leikepöydältä</string>
     <string name="key_pasted">Avain liitetty.</string>
-    <string name="use_api_key">Käytä tätä avainta</string>
+    <string name="welcome_start">Aloitetaan</string>
     <string name="key_clipboard_error">Kopioi kelvollinen API-avain leikepöydälle ja yritä uudelleen.</string>
     <string name="key_remove">Poista tallennettu avain</string>
     <string name="key_invalid">Anna kelvollinen API-avain ilman välilyöntejä.</string>
@@ -82,7 +82,7 @@
     <string name="settings_saved">Asetukset tallennettu.</string>
     <string name="settings_save_error">Asetuksia ei voitu tallentaa.</string>
     <string name="welcome_title">Tervetuloa Proactiview:ään</string>
-    <string name="welcome_description">Keskustele mallin kanssa ja kuule kuvauksia siitä, mitä kamera näkee. Mallista riippuen voit kuulla tärkeistä muutoksista myös kysymättä.</string>
+    <string name="welcome_description">Keskustele reaaliajassa avustajan kanssa ja kuuntele kuvauksia siitä, mitä kamera näkee. Mallista riippuen voit kuulla tärkeistä muutoksista myös kysymättä.</string>
     <string name="backup_heading">Tietojen varmuuskopiointi</string>
     <string name="backup_notice">Voit tuoda ja viedä tiedoston, joka sisältää keskusteluhistoriasi ja sovellusasetukset.</string>
     <string name="backup_import">Tuo historia ja asetukset</string>

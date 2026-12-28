@@ -9,7 +9,7 @@
 "home.settings" = "Paramètres";
 "home.favorites" = "Conversations favorites";
 "home.subtitle" = "Maison";
-"home.description" = "Parlez à un modèle et écoutez les descriptions de ce que la caméra voit. Selon le modèle, vous pouvez également être informé des changements importants sans rien demander.";
+"home.description" = "Discutez en direct avec un assistant et écoutez la description de ce que voit la caméra. L’assistant peut décrire les changements importants dans l’image sans que vous ayez à poser de question.";
 "home.no_key" = "Enregistrez d'abord une clé API dans les paramètres.";
 "settings.api_key" = "Clé API";
 "settings.save_key" = "Enregistrer";
@@ -201,10 +201,10 @@
 "allow_openai_search" = "Autoriser la recherche sur le Web";
 "settings.version" = "Vous utilisez la version %@.";
 "openai_api_key" = "Clé API";
-"settings.key_use" = "Utiliser cette clé";
+"welcome_start" = "Commençons";
 "call.options" = "Autres commandes de conversation";
-"release_notes" = "Gemini Live Duplex 1. Utiliser les paramètres de Gemini 4 Live.";
-"welcome.description" = "Parlez à un modèle et écoutez les descriptions de ce que la caméra voit. Selon le modèle, vous pouvez également être informé des changements importants sans rien demander.";
+"release_notes" = "Choisissez l’ordre des modèles sur l’écran de bienvenue. Le lecteur d’écran annonce le nom du modèle après chaque changement. Un plantage à l’ouverture des paramètres sous Windows a été corrigé.";
+"welcome.description" = "Discutez en direct avec un assistant et écoutez la description de ce que voit la caméra. L’assistant peut décrire les changements importants dans l’image sans que vous ayez à poser de question.";
 "call.toggle_microphone" = "Couper le microphone / Réactiver le microphone";
 "call.toggle_camera" = "Activer la caméra / Désactiver la caméra";
 "call.toggle_light" = "Activer ou désactiver la lampe torche";

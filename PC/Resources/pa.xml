@@ -1,6 +1,6 @@
 <resources>
     <string name="app_name">Proactiview</string>
-    <string name="home_description">ਇੱਕ ਮਾਡਲ ਨਾਲ ਗੱਲ ਕਰੋ ਅਤੇ ਕੈਮਰਾ ਜੋ ਦੇਖਦਾ ਹੈ ਉਸ ਦੇ ਵਰਣਨ ਸੁਣੋ। ਮਾਡਲ 'ਤੇ ਨਿਰਭਰ ਕਰਦਿਆਂ, ਤੁਸੀਂ ਬਿਨਾਂ ਪੁੱਛੇ ਮਹੱਤਵਪੂਰਨ ਤਬਦੀਲੀਆਂ ਬਾਰੇ ਵੀ ਸੁਣ ਸਕਦੇ ਹੋ।</string>
+    <string name="home_description">ਇੱਕ ਸਹਾਇਕ ਨਾਲ ਲਾਈਵ ਗੱਲ ਕਰੋ ਅਤੇ ਕੈਮਰੇ ਵਿੱਚ ਦਿਸ ਰਹੇ ਦ੍ਰਿਸ਼ ਦਾ ਵੇਰਵਾ ਸੁਣੋ। ਮਾਡਲ 'ਤੇ ਨਿਰਭਰ ਕਰਦਿਆਂ, ਤੁਸੀਂ ਬਿਨਾਂ ਪੁੱਛੇ ਮਹੱਤਵਪੂਰਨ ਤਬਦੀਲੀਆਂ ਬਾਰੇ ਵੀ ਸੁਣ ਸਕਦੇ ਹੋ।</string>
     <string name="start_call">ਗੱਲਬਾਤ ਸ਼ੁਰੂ ਕਰੋ</string>
     <string name="shortcut_short">ਗੱਲਬਾਤ ਸ਼ੁਰੂ ਕਰੋ</string>
     <string name="settings">ਸੈਟਿੰਗਾਂ</string>
@@ -101,7 +101,8 @@
     <string name="voice_saved">ਸਹਾਇਕ ਦੀ ਅਵਾਜ਼ ਸੁਰੱਖਿਅਤ ਕੀਤੀ ਗਈ।</string>
     <string name="settings_saved">ਸੈਟਿੰਗਾਂ ਰੱਖਿਅਤ ਕੀਤੀਆਂ।</string>
     <string name="welcome_title">Proactiview ਵਿੱਚ ਸੁਆਗਤ ਹੈ</string>
-    <string name="welcome_description">ਇੱਕ ਮਾਡਲ ਨਾਲ ਗੱਲ ਕਰੋ ਅਤੇ ਕੈਮਰਾ ਜੋ ਦੇਖਦਾ ਹੈ ਉਸ ਦੇ ਵਰਣਨ ਸੁਣੋ। ਮਾਡਲ 'ਤੇ ਨਿਰਭਰ ਕਰਦਿਆਂ, ਤੁਸੀਂ ਬਿਨਾਂ ਪੁੱਛੇ ਮਹੱਤਵਪੂਰਨ ਤਬਦੀਲੀਆਂ ਬਾਰੇ ਵੀ ਸੁਣ ਸਕਦੇ ਹੋ।</string>
+    <string name="welcome_start">ਆਓ ਸ਼ੁਰੂ ਕਰੀਏ</string>
+    <string name="welcome_description">ਇੱਕ ਸਹਾਇਕ ਨਾਲ ਲਾਈਵ ਗੱਲ ਕਰੋ ਅਤੇ ਕੈਮਰੇ ਵਿੱਚ ਦਿਸ ਰਹੇ ਦ੍ਰਿਸ਼ ਦਾ ਵੇਰਵਾ ਸੁਣੋ। ਮਾਡਲ 'ਤੇ ਨਿਰਭਰ ਕਰਦਿਆਂ, ਤੁਸੀਂ ਬਿਨਾਂ ਪੁੱਛੇ ਮਹੱਤਵਪੂਰਨ ਤਬਦੀਲੀਆਂ ਬਾਰੇ ਵੀ ਸੁਣ ਸਕਦੇ ਹੋ।</string>
     <string name="backup_heading">ਡਾਟਾ ਬੈਕਅੱਪ</string>
     <string name="backup_notice">ਤੁਸੀਂ ਇੱਕ ਫਾਈਲ ਨੂੰ ਆਯਾਤ ਅਤੇ ਨਿਰਯਾਤ ਕਰ ਸਕਦੇ ਹੋ ਜਿਸ ਵਿੱਚ ਤੁਹਾਡੇ ਗੱਲਬਾਤ ਇਤਿਹਾਸ ਅਤੇ ਐਪ ਸੈਟਿੰਗਾਂ ਹਨ।</string>
     <string name="backup_import">ਇਤਿਹਾਸ ਅਤੇ ਸੈਟਿੰਗਾਂ ਆਯਾਤ ਕਰੋ</string>
@@ -165,7 +166,7 @@
     <string name="whats_new">ਨਵਾਂ ਕੀ ਹੈ</string>
     <string name="whats_new_version">{0} ਵਿੱਚ ਨਵਾਂ ਕੀ ਹੈ</string>
     <string name="help_voice_examples">"ਇਸ ਕਾਲ ਨੂੰ ਖਤਮ ਕਰੋ।"&#10;"ਹੁਣ ਇੱਕ ਫੋਟੋ ਖਿੱਚੋ।"&#10;"ਜਦੋਂ ਮੇਰਾ ਪੂਰਾ ਚਿਹਰਾ ਫਰੇਮ ਵਿੱਚ ਹੋਵੇ ਤਾਂ ਇੱਕ ਫੋਟੋ ਖਿੱਚੋ।"&#10;"ਸਕਰੀਨਸ਼ਾਟ ਲਓ।"&#10;"ਮੈਨੂੰ ਦੱਸੋ ਜਦੋਂ ਸਕ੍ਰੀਨ ਲਾਈਟ ਹੁੰਦੀ ਹੈ।"&#10;"ਵੈੱਬ 'ਤੇ ਖੋਜ ਕਰੋ ਜਿੱਥੇ ਮੈਂ ਇਸ ਤਰ੍ਹਾਂ ਦੀ ਕੋਈ ਚੀਜ਼ ਖਰੀਦ ਸਕਦਾ ਹਾਂ।"</string>
-    <string name="release_notes">Gemini Live Duplex 1. Gemini 4 Live ਦੀਆਂ ਸੈਟਿੰਗਾਂ ਵਰਤੋ.</string>
+    <string name="release_notes">ਸਵਾਗਤ ਸਕ੍ਰੀਨ ਉੱਤੇ ਮਾਡਲਾਂ ਦਾ ਕ੍ਰਮ ਚੁਣੋ।</string>
     <string name="call_message">ਮਾਡਲ ਨੂੰ ਸੁਨੇਹਾ</string>
     <string name="call_message_send">ਭੇਜੋ</string>
     <string name="call_message_error">ਸੁਨੇਹਾ ਭੇਜਿਆ ਨਹੀਂ ਜਾ ਸਕਿਆ।</string>

@@ -4,7 +4,7 @@
 "home.settings" = "Gosodiadau";
 "home.favorites" = "Hoff sgyrsiau";
 "home.subtitle" = "Cartref";
-"home.description" = "Siaradwch â model a chlywed disgrifiadau o'r hyn y mae'r camera yn ei weld. Yn dibynnu ar y model, gallwch hefyd glywed am newidiadau pwysig heb ofyn.";
+"home.description" = "Sgwrsiwch yn fyw â chynorthwyydd a gwrandewch ar ddisgrifiadau o'r hyn y mae'r camera'n ei weld. Yn dibynnu ar y model, gallwch hefyd glywed am newidiadau pwysig heb ofyn.";
 "home.no_key" = "Arbedwch allwedd API yn y Gosodiadau yn gyntaf.";
 "settings.api_key" = "Allwedd API";
 "settings.save_key" = "Arbedwch allwedd API";
@@ -182,10 +182,10 @@
 "allow_openai_search" = "Caniatáu chwiliad gwe";
 "settings.version" = "Rydych chi'n defnyddio fersiwn %@.";
 "openai_api_key" = "Allwedd API";
-"settings.key_use" = "Defnyddio’r allwedd hon";
+"welcome_start" = "Dechreuwn";
 "call.options" = "Mwy o reolaethau sgwrs";
-"release_notes" = "Gemini Live Duplex 1. Defnyddio gosodiadau Gemini 4 Live.";
-"welcome.description" = "Siaradwch â model a chlywed disgrifiadau o'r hyn y mae'r camera yn ei weld. Yn dibynnu ar y model, gallwch hefyd glywed am newidiadau pwysig heb ofyn.";
+"release_notes" = "Dewiswch drefn y modelau ar y sgrin groeso.";
+"welcome.description" = "Sgwrsiwch yn fyw â chynorthwyydd a gwrandewch ar ddisgrifiadau o'r hyn y mae'r camera'n ei weld. Yn dibynnu ar y model, gallwch hefyd glywed am newidiadau pwysig heb ofyn.";
 "call.toggle_microphone" = "Tewi meicroffon / Dad-dewi meicroffon";
 "call.toggle_camera" = "Trowch y camera ymlaen / Trowch y camera i ffwrdd";
 "call.toggle_light" = "Toggle flashlight";

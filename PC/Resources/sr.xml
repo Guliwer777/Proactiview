@@ -1,6 +1,6 @@
 <resources>
     <string name="app_name">Proactiview</string>
-    <string name="home_description">Разговарајте са моделом и чујте описе онога што камера види. У зависности од модела, о важним променама можете чути и без питања.</string>
+    <string name="home_description">Разговарајте уживо са асистентом и слушајте описе онога што камера види. У зависности од модела, о важним променама можете чути и без питања.</string>
     <string name="start_call">Започните разговор</string>
     <string name="shortcut_short">Започните разговор</string>
     <string name="settings">Подешавања</string>
@@ -101,7 +101,8 @@
     <string name="voice_saved">Глас помоћника је сачуван.</string>
     <string name="settings_saved">Подешавања су сачувана.</string>
     <string name="welcome_title">Добродошли у Proactiview</string>
-    <string name="welcome_description">Разговарајте са моделом и чујте описе онога што камера види. У зависности од модела, о важним променама можете чути и без питања.</string>
+    <string name="welcome_start">Почнимо</string>
+    <string name="welcome_description">Разговарајте уживо са асистентом и слушајте описе онога што камера види. У зависности од модела, о важним променама можете чути и без питања.</string>
     <string name="backup_heading">Резервна копија података</string>
     <string name="backup_notice">Можете да увезете и извезете датотеку која садржи историју разговора и подешавања апликације.</string>
     <string name="backup_import">Историја увоза и подешавања</string>
@@ -165,7 +166,7 @@
     <string name="whats_new">Шта је ново</string>
     <string name="whats_new_version">Шта је ново у {0}</string>
     <string name="help_voice_examples">„Заврши позив.“&#10;„Сликај сада.“&#10;„Сликај кад ми цело лице буде у кадру.“&#10;„Направи снимак екрана.“&#10;„Јави ми кад се екран упали.“&#10;„Потражи на интернету где могу да купим нешто слично.“</string>
-    <string name="release_notes">Gemini Live Duplex 1. Користи подешавања за Gemini 4 Live.</string>
+    <string name="release_notes">Изаберите редослед модела на екрану добродошлице.</string>
     <string name="call_message">Порука моделу</string>
     <string name="call_message_send">Пошаљи</string>
     <string name="call_message_error">Порука није могла бити послата.</string>

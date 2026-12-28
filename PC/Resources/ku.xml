@@ -1,6 +1,6 @@
 <resources>
     <string name="app_name">Proactiview</string>
-    <string name="home_description">Bi modelek re bipeyivin û ravekirina tiştên ku kamera dibîne bibihîzin. Bi modelê ve girêdayî, hûn dikarin bêyî pirsê li ser guhertinên girîng jî bibihîzin.</string>
+    <string name="home_description">Bi alîkarekî re zindî biaxive û guhdarî ravekirina tiştên ku kamera dibîne bike. Bi modelê ve girêdayî, hûn dikarin bêyî pirsê li ser guhertinên girîng jî bibihîzin.</string>
     <string name="start_call">Gotûbêjê dest pê bikin</string>
     <string name="shortcut_short">Gotûbêjê dest pê bikin</string>
     <string name="settings">Settings</string>
@@ -101,7 +101,8 @@
     <string name="voice_saved">Dengê alîkar xilas bû.</string>
     <string name="settings_saved">Mîhengên xilas kirin.</string>
     <string name="welcome_title">Bi xêr hatî Proactiview</string>
-    <string name="welcome_description">Bi modelek re bipeyivin û ravekirina tiştên ku kamera dibîne bibihîzin. Bi modelê ve girêdayî, hûn dikarin bêyî pirsê li ser guhertinên girîng jî bibihîzin.</string>
+    <string name="welcome_start">Dest pê bikin</string>
+    <string name="welcome_description">Bi alîkarekî re zindî biaxive û guhdarî ravekirina tiştên ku kamera dibîne bike. Bi modelê ve girêdayî, hûn dikarin bêyî pirsê li ser guhertinên girîng jî bibihîzin.</string>
     <string name="backup_heading">Backup Data</string>
     <string name="backup_notice">Hûn dikarin pelek ku dîroka danûstendina we û mîhengên sepanê vedihewîne têxin û derxînin.</string>
     <string name="backup_import">Dîrok û mîhengan Import</string>
@@ -165,7 +166,7 @@
     <string name="whats_new">Çi nû ye</string>
     <string name="whats_new_version">Di {0} de çi nû ye</string>
     <string name="help_voice_examples">"Dawî li vê bangê bînin."&#10;"Niha wêneyek bikişînin."&#10;"Gava ku tevahiya rûyê min di çarçoveyê de ye wêneyek bigire."&#10;"Screenshotek bikişîne."&#10;"Kengî ekran ronî bibe ji min re bêje."&#10;"Ji bo ku ez dikarim tiştek bi vî rengî bikirim li tevnê bigerim."</string>
-    <string name="release_notes">Gemini Live Duplex 1. Mîhengên Gemini 4 Live bi kar bîne.</string>
+    <string name="release_notes">Li ser ekrana bi xêr hatinê rêza modelan hilbijêre.</string>
     <string name="call_message">Peyam ji modelê re</string>
     <string name="call_message_send">Şandin</string>
     <string name="call_message_error">Peyam nehat şandin.</string>

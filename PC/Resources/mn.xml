@@ -1,6 +1,6 @@
 <resources>
     <string name="app_name">Proactiview</string>
-    <string name="home_description">Загвар өмсөгчтэй ярилцаж, камер харж буй зүйлийн тайлбарыг сонс. Загвараас хамааран чухал өөрчлөлтүүдийн талаар асуухгүйгээр сонсох боломжтой.</string>
+    <string name="home_description">туслахтай шууд ярилцаж, камер юу харж байгааг сонсоорой. Загвараас хамааран чухал өөрчлөлтүүдийн талаар асуухгүйгээр сонсох боломжтой.</string>
     <string name="start_call">Яриа эхлүүлэх</string>
     <string name="shortcut_short">Яриа эхлүүлэх</string>
     <string name="settings">Тохиргоо</string>
@@ -101,7 +101,8 @@
     <string name="voice_saved">Туслахын дуу хоолойг хадгалсан.</string>
     <string name="settings_saved">Тохиргоог хадгалсан.</string>
     <string name="welcome_title">Proactiview-д тавтай морил</string>
-    <string name="welcome_description">Загвар өмсөгчтэй ярилцаж, камер харж буй зүйлийн тайлбарыг сонс. Загвараас хамааран чухал өөрчлөлтүүдийн талаар асуухгүйгээр сонсох боломжтой.</string>
+    <string name="welcome_start">Эхэлцгээе</string>
+    <string name="welcome_description">туслахтай шууд ярилцаж, камер юу харж байгааг сонсоорой. Загвараас хамааран чухал өөрчлөлтүүдийн талаар асуухгүйгээр сонсох боломжтой.</string>
     <string name="backup_heading">Өгөгдлийн нөөц</string>
     <string name="backup_notice">Та харилцан ярианы түүх болон програмын тохиргоог агуулсан файлыг импортлох, экспортлох боломжтой.</string>
     <string name="backup_import">Түүх болон тохиргоог импортлох</string>
@@ -165,7 +166,7 @@
     <string name="whats_new">Шинэ юу байна</string>
     <string name="whats_new_version">{0}-д шинэ зүйл юу байна</string>
     <string name="help_voice_examples">"Энэ дуудлагыг дуусга."&#10;"Одоо зураг ав."&#10;"Миний нүүр бүхэлдээ хүрээн дотор байх үед зураг ав."&#10;"Дэлгэцийн зураг авах."&#10;"Дэлгэц асах үед надад хэлээч."&#10;"Иймэрхүү зүйлийг хаанаас худалдаж авахыг вэбээс хай."</string>
-    <string name="release_notes">Gemini Live Duplex 1. Gemini 4 Live-ийн тохиргоог ашиглах.</string>
+    <string name="release_notes">Тавтай морилох дэлгэц дээр загваруудын дарааллыг сонгоно уу.</string>
     <string name="call_message">Загвар руу мессеж илгээх</string>
     <string name="call_message_send">Илгээх</string>
     <string name="call_message_error">Зурвас илгээх боломжгүй.</string>

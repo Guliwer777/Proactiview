@@ -4,7 +4,7 @@
 "home.settings" = "Setări";
 "home.favorites" = "Conversații preferate";
 "home.subtitle" = "Acasă";
-"home.description" = "Vorbește cu un model și auzi descrierea a ceea ce vede camera. În funcție de model, puteți auzi și despre schimbări importante fără să întrebați.";
+"home.description" = "Vorbește în timp real cu un asistent și ascultă descrieri ale lucrurilor pe care le vede camera. În funcție de model, puteți auzi și despre schimbări importante fără să întrebați.";
 "home.no_key" = "Salvați mai întâi o cheie API în Setări.";
 "settings.api_key" = "cheie API";
 "settings.save_key" = "Salvați cheia API";
@@ -182,10 +182,10 @@
 "allow_openai_search" = "Permite căutarea pe web";
 "settings.version" = "Utilizați versiunea %@.";
 "openai_api_key" = "cheie API";
-"settings.key_use" = "Folosește această cheie";
+"welcome_start" = "Să începem";
 "call.options" = "Mai multe controale pentru conversație";
-"release_notes" = "Gemini Live Duplex 1. Folosește setările Gemini 4 Live.";
-"welcome.description" = "Vorbește cu un model și auzi descrierea a ceea ce vede camera. În funcție de model, puteți auzi și despre schimbări importante fără să întrebați.";
+"release_notes" = "Alege ordinea modelelor pe ecranul de bun venit.";
+"welcome.description" = "Vorbește în timp real cu un asistent și ascultă descrieri ale lucrurilor pe care le vede camera. În funcție de model, puteți auzi și despre schimbări importante fără să întrebați.";
 "call.toggle_microphone" = "Dezactivați microfonul / Activați microfonul";
 "call.toggle_camera" = "Porniți camera / Opriți camera";
 "call.toggle_light" = "Comutați lanterna";

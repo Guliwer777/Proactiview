@@ -1,5 +1,5 @@
 <resources>
-    <string name="home_description">Fale com um modelo e ouça descrições do que a câmara vê. Dependendo do modelo, também pode ouvir falar de alterações importantes sem perguntar.</string>
+    <string name="home_description">Converse em direto com um assistente e ouça descrições do que a câmara vê. O assistente pode descrever alterações importantes na imagem sem ter de perguntar.</string>
     <string name="start_call">Iniciar conversa</string>
     <string name="shortcut_short">Iniciar conversa</string>
     <string name="settings">Configurações</string>
@@ -17,7 +17,7 @@
     <string name="key_field">Chave API</string>
     <string name="key_paste">Colar chave da área de transferência</string>
     <string name="key_pasted">Chave colada.</string>
-    <string name="use_api_key">Utilizar esta chave</string>
+    <string name="welcome_start">Vamos começar</string>
     <string name="key_clipboard_error">Copie uma chave API válida para a área de transferência e tente novamente.</string>
     <string name="key_remove">Remover chave guardada</string>
     <string name="key_invalid">Introduza uma chave API válida sem espaços.</string>
@@ -82,7 +82,7 @@
     <string name="settings_saved">Configurações guardadas.</string>
     <string name="settings_save_error">Não foi possível guardar as definições.</string>
     <string name="welcome_title">Bem-vindo ao Proactiview</string>
-    <string name="welcome_description">Fale com um modelo e ouça descrições do que a câmara vê. Dependendo do modelo, também pode ouvir falar de alterações importantes sem perguntar.</string>
+    <string name="welcome_description">Converse em direto com um assistente e ouça descrições do que a câmara vê. O assistente pode descrever alterações importantes na imagem sem ter de perguntar.</string>
     <string name="backup_heading">Backup de dados</string>
     <string name="backup_notice">Pode importar e exportar um ficheiro contendo o seu histórico de conversas e as definições da aplicação.</string>
     <string name="backup_import">Importar histórico e definições</string>

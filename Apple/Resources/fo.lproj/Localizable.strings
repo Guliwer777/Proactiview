@@ -4,7 +4,7 @@
 "home.settings" = "Innstillingar";
 "home.favorites" = "Yndis samrøður";
 "home.subtitle" = "Heima";
-"home.description" = "Tosa við eina modell og hoyr lýsingar av tí, sum myndatólið sær. Alt eftir modellinum ber eisini til at hoyra um týðandi broytingar uttan at spyrja.";
+"home.description" = "Tosa beinleiðis við ein hjálpara og hoyr lýsingar av tí, sum myndatólið sær. Alt eftir modellinum ber eisini til at hoyra um týðandi broytingar uttan at spyrja.";
 "home.no_key" = "Goym ein API lykil í Innstillingum fyrst.";
 "settings.api_key" = "API lykil";
 "settings.save_key" = "Goym API lykilin";
@@ -182,10 +182,10 @@
 "allow_openai_search" = "Loyva leitan á netinum";
 "settings.version" = "Tú brúkar útgávuna %@.";
 "openai_api_key" = "API lykil";
-"settings.key_use" = "Brúka henda lykilin";
+"welcome_start" = "Lat okkum byrja";
 "call.options" = "Fleiri samrøðustýringar";
-"release_notes" = "Gemini Live Duplex 1. Brúka stillingarnar hjá Gemini 4 Live.";
-"welcome.description" = "Tosa við eina modell og hoyr lýsingar av tí, sum myndatólið sær. Alt eftir modellinum ber eisini til at hoyra um týðandi broytingar uttan at spyrja.";
+"release_notes" = "Vel raðfylgjuna á modellunum á vælkomuskíggjanum.";
+"welcome.description" = "Tosa beinleiðis við ein hjálpara og hoyr lýsingar av tí, sum myndatólið sær. Alt eftir modellinum ber eisini til at hoyra um týðandi broytingar uttan at spyrja.";
 "call.toggle_microphone" = "Sløkk mikrofonina / Tendra mikrofonina aftur";
 "call.toggle_camera" = "Tendra myndatólið / Sløkk myndatólið";
 "call.toggle_light" = "Skift vasaljós";

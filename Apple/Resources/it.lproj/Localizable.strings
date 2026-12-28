@@ -4,7 +4,7 @@
 "home.settings" = "Impostazioni";
 "home.favorites" = "Conversazioni preferite";
 "home.subtitle" = "Casa";
-"home.description" = "Parla con un modello e ascolta le descrizioni di ciò che vede la telecamera. A seconda del modello potrete anche venire a conoscenza di modifiche importanti senza chiedere nulla.";
+"home.description" = "Parla in diretta con un assistente e ascolta le descrizioni di ciò che vede la fotocamera. L’assistente può descrivere i cambiamenti importanti nell’immagine anche senza una domanda.";
 "home.no_key" = "Salva prima una chiave API in Impostazioni.";
 "settings.api_key" = "Chiave API";
 "settings.save_key" = "Salva la chiave API";
@@ -182,10 +182,10 @@
 "allow_openai_search" = "Consenti ricerca web";
 "settings.version" = "Stai utilizzando la versione %@.";
 "openai_api_key" = "Chiave API";
-"settings.key_use" = "Usa questa chiave";
+"welcome_start" = "Iniziamo";
 "call.options" = "Più controlli di conversazione";
-"release_notes" = "Gemini Live Duplex 1. Usa le impostazioni di Gemini 4 Live.";
-"welcome.description" = "Parla con un modello e ascolta le descrizioni di ciò che vede la telecamera. A seconda del modello potrete anche venire a conoscenza di modifiche importanti senza chiedere nulla.";
+"release_notes" = "Scegli l’ordine dei modelli nella schermata di benvenuto. Il lettore di schermo annuncia il nome del modello dopo ogni passaggio. Risolto un arresto anomalo all’apertura delle impostazioni su Windows.";
+"welcome.description" = "Parla in diretta con un assistente e ascolta le descrizioni di ciò che vede la fotocamera. L’assistente può descrivere i cambiamenti importanti nell’immagine anche senza una domanda.";
 "call.toggle_microphone" = "Microfono muto / Attiva il microfono";
 "call.toggle_camera" = "Accendi la fotocamera / Spegni la fotocamera";
 "call.toggle_light" = "Attiva/disattiva la torcia";

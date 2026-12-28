@@ -1,5 +1,5 @@
 <resources>
-    <string name="home_description">Snakk med en modell og hør beskrivelser av hva kameraet ser. Avhengig av modell kan du også høre om viktige endringer uten å spørre.</string>
+    <string name="home_description">Snakk direkte med en assistent, og hør beskrivelser av det kameraet ser. Avhengig av modell kan du også høre om viktige endringer uten å spørre.</string>
     <string name="start_call">Start samtale</string>
     <string name="shortcut_short">Start samtale</string>
     <string name="settings">Innstillinger</string>
@@ -17,7 +17,7 @@
     <string name="key_field">API-nøkkel</string>
     <string name="key_paste">Lim inn nøkkel fra utklippstavlen</string>
     <string name="key_pasted">Nøkkel limt inn.</string>
-    <string name="use_api_key">Bruk denne nøkkelen</string>
+    <string name="welcome_start">La oss komme i gang</string>
     <string name="key_clipboard_error">Kopier en gyldig API-nøkkel til utklippstavlen og prøv igjen.</string>
     <string name="key_remove">Fjern lagret nøkkel</string>
     <string name="key_invalid">Skriv inn en gyldig API-nøkkel uten mellomrom.</string>
@@ -82,7 +82,7 @@
     <string name="settings_saved">Innstillinger lagret.</string>
     <string name="settings_save_error">Kunne ikke lagre innstillingene.</string>
     <string name="welcome_title">Velkommen til Proactiview</string>
-    <string name="welcome_description">Snakk med en modell og hør beskrivelser av hva kameraet ser. Avhengig av modell kan du også høre om viktige endringer uten å spørre.</string>
+    <string name="welcome_description">Snakk direkte med en assistent, og hør beskrivelser av det kameraet ser. Avhengig av modell kan du også høre om viktige endringer uten å spørre.</string>
     <string name="backup_heading">Sikkerhetskopiering av data</string>
     <string name="backup_notice">Du kan importere og eksportere en fil som inneholder samtaleloggen og appinnstillingene.</string>
     <string name="backup_import">Importer historikk og innstillinger</string>

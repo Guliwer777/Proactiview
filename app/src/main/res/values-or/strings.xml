@@ -1,5 +1,5 @@
 <resources>
-    <string name="home_description">ଏକ ମଡେଲ ସହିତ କଥା ହୁଅ ଏବଂ କ୍ୟାମେରା ଯାହା ଦେଖେ ତାହାର ବର୍ଣ୍ଣନା ଶୁଣ | ମଡେଲ ଉପରେ ନିର୍ଭର କରି, ଆପଣ ବିନା ପ୍ରଶ୍ନରେ ଗୁରୁତ୍ୱପୂର୍ଣ୍ଣ ପରିବର୍ତ୍ତନ ବିଷୟରେ ମଧ୍ୟ ଶୁଣିପାରିବେ |</string>
+    <string name="home_description">ଜଣେ ସହାୟକଙ୍କ ସହିତ ସିଧାସଳଖ କଥା ହୁଅନ୍ତୁ ଏବଂ କ୍ୟାମେରାରେ ଯାହା ଦେଖାଯାଏ ତାହାର ବର୍ଣ୍ଣନା ଶୁଣନ୍ତୁ। ଆପଣ ନ ପଚାରିଲେ ମଧ୍ୟ ସହାୟକ ଚିତ୍ରର ଗୁରୁତ୍ୱପୂର୍ଣ୍ଣ ପରିବର୍ତ୍ତନ ବିଷୟରେ କହିପାରିବେ।</string>
     <string name="start_call">ବାର୍ତ୍ତାଳାପ ଆରମ୍ଭ କରନ୍ତୁ |</string>
     <string name="shortcut_short">ବାର୍ତ୍ତାଳାପ ଆରମ୍ଭ କରନ୍ତୁ |</string>
     <string name="settings">ସେଟିଂସମୂହ</string>
@@ -17,7 +17,7 @@
     <string name="key_field">API କି</string>
     <string name="key_paste">କ୍ଲିପବୋର୍ଡରୁ ଚାବି ଲେପନ କରନ୍ତୁ |</string>
     <string name="key_pasted">କି ପେଷ୍ଟ କରାଯାଇଛି।</string>
-    <string name="use_api_key">ଏହି କି ବ୍ୟବହାର କରନ୍ତୁ</string>
+    <string name="welcome_start">ଆସନ୍ତୁ ଆରମ୍ଭ କରିବା</string>
     <string name="key_clipboard_error">କ୍ଲିପବୋର୍ଡରେ ଏକ ବ valid ଧ API କି କପି କରନ୍ତୁ ଏବଂ ପୁନର୍ବାର ଚେଷ୍ଟା କରନ୍ତୁ |</string>
     <string name="key_remove">ସଞ୍ଚିତ ଚାବିକୁ ହଟାନ୍ତୁ |</string>
     <string name="key_invalid">ଖାଲି ସ୍ଥାନ ବିନା ଏକ ବ API ଧ API କି ପ୍ରବେଶ କରନ୍ତୁ |</string>
@@ -82,7 +82,7 @@
     <string name="settings_saved">ସେଟିଂସମୂହ ସଞ୍ଚୟ ହୋଇଛି |</string>
     <string name="settings_save_error">ସେଟିଂସମୂହ ସଞ୍ଚୟ କରିପାରିଲା ନାହିଁ |</string>
     <string name="welcome_title">Proactiview କୁ ସ୍ୱାଗତ |</string>
-    <string name="welcome_description">ଏକ ମଡେଲ ସହିତ କଥା ହୁଅ ଏବଂ କ୍ୟାମେରା ଯାହା ଦେଖେ ତାହାର ବର୍ଣ୍ଣନା ଶୁଣ | ମଡେଲ ଉପରେ ନିର୍ଭର କରି, ଆପଣ ବିନା ପ୍ରଶ୍ନରେ ଗୁରୁତ୍ୱପୂର୍ଣ୍ଣ ପରିବର୍ତ୍ତନ ବିଷୟରେ ମଧ୍ୟ ଶୁଣିପାରିବେ |</string>
+    <string name="welcome_description">ଜଣେ ସହାୟକଙ୍କ ସହିତ ସିଧାସଳଖ କଥା ହୁଅନ୍ତୁ ଏବଂ କ୍ୟାମେରାରେ ଯାହା ଦେଖାଯାଏ ତାହାର ବର୍ଣ୍ଣନା ଶୁଣନ୍ତୁ। ଆପଣ ନ ପଚାରିଲେ ମଧ୍ୟ ସହାୟକ ଚିତ୍ରର ଗୁରୁତ୍ୱପୂର୍ଣ୍ଣ ପରିବର୍ତ୍ତନ ବିଷୟରେ କହିପାରିବେ।</string>
     <string name="backup_heading">ଡାଟା ବ୍ୟାକଅପ୍ |</string>
     <string name="backup_notice">ତୁମର ବାର୍ତ୍ତାଳାପ ଇତିହାସ ଏବଂ ଆପ୍ ସେଟିଙ୍ଗ୍ ଧାରଣ କରିଥିବା ଏକ ଫାଇଲ୍ ଆମଦାନି ଏବଂ ରପ୍ତାନି କରିପାରିବ |</string>
     <string name="backup_import">ଇତିହାସ ଏବଂ ସେଟିଂସମୂହ ଆମଦାନୀ କରନ୍ତୁ |</string>

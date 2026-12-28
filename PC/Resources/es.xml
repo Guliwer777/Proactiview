@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
 <resources>
-    <string name="home_description">Habla con un modelo y escucha descripciones de lo que ve la cámara. Dependiendo del modelo, también podrás enterarte de cambios importantes sin necesidad de preguntar.</string>
+    <string name="home_description">Habla en directo con un asistente y escucha descripciones de lo que ve la cámara. El asistente puede describir cambios importantes en la imagen sin que tengas que preguntar.</string>
     <string name="start_call">Iniciar conversación</string>
     <string name="shortcut_short">Iniciar conversación</string>
     <string name="settings">Ajustes</string>
@@ -100,7 +100,8 @@
     <string name="voice_saved">Voz del asistente guardada.</string>
     <string name="settings_saved">Configuración guardada.</string>
     <string name="welcome_title">Te damos la bienvenida a Proactiview</string>
-    <string name="welcome_description">Habla con un modelo y escucha descripciones de lo que ve la cámara. Dependiendo del modelo, también podrás enterarte de cambios importantes sin necesidad de preguntar.</string>
+    <string name="welcome_start">Empecemos</string>
+    <string name="welcome_description">Habla en directo con un asistente y escucha descripciones de lo que ve la cámara. El asistente puede describir cambios importantes en la imagen sin que tengas que preguntar.</string>
     <string name="backup_heading">Copia de datos</string>
     <string name="backup_notice">Puedes importar y exportar un archivo con el historial de conversaciones y los ajustes de la aplicación.</string>
     <string name="backup_import">Importar historial y ajustes</string>
@@ -163,7 +164,7 @@
     <string name="whats_new">Novedades</string>
     <string name="whats_new_version">Novedades de la versión {0}</string>
     <string name="help_voice_examples">«Termina esta llamada».&#10;«Haz una foto ahora».&#10;«Haz una foto cuando aparezca toda mi cara».&#10;«Haz una captura de pantalla».&#10;«Avísame cuando se ilumine la pantalla».&#10;«Busca en Internet dónde puedo comprar algo así».</string>
-    <string name="release_notes">Gemini Live Duplex 1. Usar la configuración de Gemini 4 Live.</string>
+    <string name="release_notes">Elige el orden de los modelos en la pantalla de bienvenida. Al cambiar de modelo, el lector de pantalla anuncia su nombre. Se ha corregido un fallo que cerraba la aplicación al abrir los ajustes en Windows.</string>
     <string name="call_message">Mensaje a la modelo.</string>
     <string name="call_message_send">Enviar</string>
     <string name="call_message_error">No se pudo enviar el mensaje.</string>

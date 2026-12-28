@@ -4,7 +4,7 @@
 "home.settings" = "Nsiesiei a Wɔde Yɛ Adwuma";
 "home.favorites" = "Nkɔmmɔbɔ ahorow a m’ani gye ho";
 "home.subtitle" = "Fie";
-"home.description" = "Wo ne mfoniniyɛfo bi nkasa na tie nea mfoninitwa afiri no hu ho nkyerɛkyerɛmu. Ɛdenam nhwɛso no so no, wubetumi ate nsakrae a ɛho hia nso ho asɛm a wummisa.";
+"home.description" = "Wo ne ɔboafo nkasa tẽẽ na tie nea mfoninitwa mfiri no hu ho nkyerɛkyerɛmu. Ɛdenam nhwɛso no so no, wubetumi ate nsakrae a ɛho hia nso ho asɛm a wummisa.";
 "home.no_key" = "Fa API safoa bi sie wɔ Settings mu kan.";
 "settings.api_key" = "API safoa no";
 "settings.save_key" = "Sie API safoa no";
@@ -182,10 +182,10 @@
 "allow_openai_search" = "Ma kwan ma wɔhwehwɛ wɛb so";
 "settings.version" = "Wo de version %@ redi dwuma.";
 "openai_api_key" = "API safoa no";
-"settings.key_use" = "Fa saa safoa yi di dwuma";
+"welcome_start" = "Yɛnhyɛ ase";
 "call.options" = "Nkɔmmɔbɔ so tumidi pii";
-"release_notes" = "Gemini Live Duplex 1. Fa Gemini 4 Live nhyehyɛe no di dwuma.";
-"welcome.description" = "Wo ne mfoniniyɛfo bi nkasa na tie nea mfoninitwa afiri no hu ho nkyerɛkyerɛmu. Ɛdenam nhwɛso no so no, wubetumi ate nsakrae a ɛho hia nso ho asɛm a wummisa.";
+"release_notes" = "Paw sɛnea wopɛ sɛ nnwinnade no di so wɔ akwaaba kratafa no so.";
+"welcome.description" = "Wo ne ɔboafo nkasa tẽẽ na tie nea mfoninitwa mfiri no hu ho nkyerɛkyerɛmu. Ɛdenam nhwɛso no so no, wubetumi ate nsakrae a ɛho hia nso ho asɛm a wummisa.";
 "call.toggle_microphone" = "Fa afiri a wɔde kasa no yɛ mum / Sɔ afiri a wɔde kasa no bio";
 "call.toggle_camera" = "Dane mfoninitwa afiri no / Dum mfoninitwa afiri no";
 "call.toggle_light" = "Toggle kanea a wɔde tow kanea";

@@ -57,7 +57,7 @@ final class AccessibilityAuditTests: XCTestCase {
             XCTAssertTrue(app.textFields["Klucz API (OpenAI)"].exists)
             welcome.tap()
             welcome.typeText("UITestPlaceholder")
-            app.buttons["Użyj tego klucza"].tap()
+            app.buttons["Zaczynamy"].tap()
         }
     }
 

@@ -1,5 +1,5 @@
 <resources>
-    <string name="home_description">Bi modelek re bipeyivin û ravekirina tiştên ku kamera dibîne bibihîzin. Bi modelê ve girêdayî, hûn dikarin bêyî pirsê li ser guhertinên girîng jî bibihîzin.</string>
+    <string name="home_description">Bi alîkarekî re zindî biaxive û guhdarî ravekirina tiştên ku kamera dibîne bike. Bi modelê ve girêdayî, hûn dikarin bêyî pirsê li ser guhertinên girîng jî bibihîzin.</string>
     <string name="start_call">Gotûbêjê dest pê bikin</string>
     <string name="shortcut_short">Gotûbêjê dest pê bikin</string>
     <string name="settings">Settings</string>
@@ -17,7 +17,7 @@
     <string name="key_field">Mifteya API</string>
     <string name="key_paste">Bişkojka ji clipboardê bixin</string>
     <string name="key_pasted">Kilîda pêçayî.</string>
-    <string name="use_api_key">Vê kilîlê bi kar bîne</string>
+    <string name="welcome_start">Dest pê bikin</string>
     <string name="key_clipboard_error">Mifteyek API-ya derbasdar li klîpboardê kopî bikin û dîsa biceribînin.</string>
     <string name="key_remove">Mifteya tomarkirî rakin</string>
     <string name="key_invalid">Mifteyek API-ya derbasdar bêyî valahiyê têkevin.</string>
@@ -82,7 +82,7 @@
     <string name="settings_saved">Mîhengên xilas kirin.</string>
     <string name="settings_save_error">Nekarî mîhengan hilîne.</string>
     <string name="welcome_title">Bi xêr hatî Proactiview</string>
-    <string name="welcome_description">Bi modelek re bipeyivin û ravekirina tiştên ku kamera dibîne bibihîzin. Bi modelê ve girêdayî, hûn dikarin bêyî pirsê li ser guhertinên girîng jî bibihîzin.</string>
+    <string name="welcome_description">Bi alîkarekî re zindî biaxive û guhdarî ravekirina tiştên ku kamera dibîne bike. Bi modelê ve girêdayî, hûn dikarin bêyî pirsê li ser guhertinên girîng jî bibihîzin.</string>
     <string name="backup_heading">Backup Data</string>
     <string name="backup_notice">Hûn dikarin pelek ku dîroka danûstendina we û mîhengên sepanê vedihewîne têxin û derxînin.</string>
     <string name="backup_import">Dîrok û mîhengan Import</string>

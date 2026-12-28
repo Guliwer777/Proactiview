@@ -1,5 +1,5 @@
 <resources>
-    <string name="home_description">Fala cun modelo e escoita as descricións do que ve a cámara. Segundo o modelo, tamén podes escoitar sobre cambios importantes sen preguntar.</string>
+    <string name="home_description">Fala en directo cun asistente e escoita descricións do que ve a cámara. Segundo o modelo, tamén podes escoitar sobre cambios importantes sen preguntar.</string>
     <string name="start_call">Iniciar conversa</string>
     <string name="shortcut_short">Iniciar conversa</string>
     <string name="settings">Configuración</string>
@@ -17,7 +17,7 @@
     <string name="key_field">Chave API</string>
     <string name="key_paste">Pegar a tecla do portapapeis</string>
     <string name="key_pasted">Chave pegada.</string>
-    <string name="use_api_key">Usar esta chave</string>
+    <string name="welcome_start">Comezamos</string>
     <string name="key_clipboard_error">Copia unha clave API válida no portapapeis e téntao de novo.</string>
     <string name="key_remove">Eliminar a chave gardada</string>
     <string name="key_invalid">Introduce unha clave API válida sen espazos.</string>
@@ -82,7 +82,7 @@
     <string name="settings_saved">Configuración gardada.</string>
     <string name="settings_save_error">Non se puido gardar a configuración.</string>
     <string name="welcome_title">Benvido ao Proactiview</string>
-    <string name="welcome_description">Fala cun modelo e escoita as descricións do que ve a cámara. Segundo o modelo, tamén podes escoitar sobre cambios importantes sen preguntar.</string>
+    <string name="welcome_description">Fala en directo cun asistente e escoita descricións do que ve a cámara. Segundo o modelo, tamén podes escoitar sobre cambios importantes sen preguntar.</string>
     <string name="backup_heading">Copia de seguridade de datos</string>
     <string name="backup_notice">Podes importar e exportar un ficheiro que conteña o teu historial de conversas e a configuración da aplicación.</string>
     <string name="backup_import">Importar o historial e a configuración</string>

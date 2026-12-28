@@ -19,32 +19,52 @@ internal sealed partial class MainWindow
         heading.Inlines.Add(new Run(description) { FontSize = 16, FontWeight = FontWeights.Normal });
         AutomationProperties.SetName(heading, $"{title}. {description}");
         content.Children.Add(heading);
-        var provider = ProviderPicker();
-        content.Children.Add(FieldLabel(strings["live_model"], provider));
-        content.Children.Add(provider);
+        var order = settings.Order.ToList();
+        content.Children.Add(Heading(strings["model_order"], false));
+        AddModelOrder(content, order);
         var originalOpenAiKey = settings.KeyFor(true);
         var gemini = AddProviderKey(content, false, settings.ApiKey);
         var openAi = AddProviderKey(content, true, originalOpenAiKey);
-        var save = Button("save", () =>
+        var shared = SettingsCheckBox(content, "duplex_shared", settings.DuplexUseGemini);
+        var custom = Column();
+        content.Children.Add(custom);
+        var duplex = AddDuplexKey(custom);
+        void UpdateDuplex() => custom.Visibility = shared.IsChecked == true ? Visibility.Collapsed : Visibility.Visible;
+        shared.Click += (_, _) => UpdateDuplex();
+        UpdateDuplex();
+        var save = Button("welcome_start", () =>
         {
-            var selected = (string)provider.SelectedValue;
             var geminiKey = NormalizeKey(gemini.Text);
             var openAiKey = NormalizeKey(openAi.Text);
-            foreach (var (id, editor, key) in new[] { ("gemini", gemini, geminiKey), ("openai", openAi, openAiKey) })
+            var duplexKey = shared.IsChecked == true ? OpenAiCredential.Read(settings.ProtectedDuplexKey) : NormalizeKey(duplex.Text);
+            foreach (var (editor, key) in new[] { (gemini, geminiKey), (openAi, openAiKey), (duplex, duplexKey) })
             {
-                if (IsKeyFormat(key) && ((selected == "duplex" ? "gemini" : selected) != id || key.Length != 0)) continue;
-                SetStatus(strings[key.Length == 0 ? "key_missing" : "key_invalid"]);
+                if (IsKeyFormat(key)) continue;
+                Announce("key_invalid");
                 editor.Focus();
+                return;
+            }
+            if (geminiKey.Length == 0 && openAiKey.Length == 0 && (shared.IsChecked == true || duplexKey.Length == 0))
+            {
+                Announce("key_missing");
+                var firstEditor = order[0] switch
+                {
+                    "openai" => openAi,
+                    "duplex" when shared.IsChecked != true => duplex,
+                    _ => gemini
+                };
+                firstEditor.Focus();
                 return;
             }
             var draft = settings with
             {
                 ApiKey = geminiKey,
-                WindowsLiveProvider = selected,
-                ModelOrder = settings.Order.Prepend(selected).Distinct().ToArray(),
+                WindowsLiveProvider = order[0],
+                ModelOrder = order.ToArray(),
+                DuplexUseGemini = shared.IsChecked == true,
                 WelcomeCompleted = true
             };
-            if (!SaveCredentials(draft, openAiKey, originalOpenAiKey, OpenAiCredential.Read(settings.ProtectedDuplexKey))) return;
+            if (!SaveCredentials(draft, openAiKey, originalOpenAiKey, duplexKey)) return;
             ShowHome();
             if (startAfterSave) StartConversation();
         });
@@ -52,7 +72,7 @@ internal sealed partial class MainWindow
         actions.Children.Add(save);
         content.Children.Add(actions);
         AddBackupActions(content, welcome: true);
-        Display(Scroll(content), startAfterSave ? provider : heading, null);
+        Display(Scroll(content), startAfterSave ? gemini : heading, null);
 
     }
 

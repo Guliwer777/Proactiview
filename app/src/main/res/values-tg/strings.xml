@@ -1,5 +1,5 @@
 <resources>
-    <string name="home_description">Бо модел сӯҳбат кунед ва тавсифи он чизеро, ки камера мебинад, бишнавед. Вобаста аз модел, шумо инчунин метавонед дар бораи тағироти муҳим бидуни дархост бишнавед.</string>
+    <string name="home_description">Бо ёрдамчӣ мустақим суҳбат кунед ва шарҳи он чизеро, ки камера мебинад, гӯш кунед. Вобаста аз модел, шумо инчунин метавонед дар бораи тағироти муҳим бидуни дархост бишнавед.</string>
     <string name="start_call">Сӯҳбатро оғоз кунед</string>
     <string name="shortcut_short">Сӯҳбатро оғоз кунед</string>
     <string name="settings">Танзимотҳо</string>
@@ -17,7 +17,7 @@
     <string name="key_field">калиди API</string>
     <string name="key_paste">Калидро аз буфер часбонед</string>
     <string name="key_pasted">Калид часбонда шуд.</string>
-    <string name="use_api_key">Ин калидро истифода баред</string>
+    <string name="welcome_start">Биёед оғоз кунем</string>
     <string name="key_clipboard_error">Калиди дурусти API-ро ба буфер нусхабардорӣ кунед ва дубора кӯшиш кунед.</string>
     <string name="key_remove">Калиди захирашударо хориҷ кунед</string>
     <string name="key_invalid">Калиди дурусти API-ро бидуни фосила ворид кунед.</string>
@@ -82,7 +82,7 @@
     <string name="settings_saved">Танзимотҳо захира карда шуданд.</string>
     <string name="settings_save_error">Танзимотро захира карда натавонист.</string>
     <string name="welcome_title">Хуш омадед ба Proactiview</string>
-    <string name="welcome_description">Бо модел сӯҳбат кунед ва тавсифи он чизеро, ки камера мебинад, бишнавед. Вобаста аз модел, шумо инчунин метавонед дар бораи тағироти муҳим бидуни дархост бишнавед.</string>
+    <string name="welcome_description">Бо ёрдамчӣ мустақим суҳбат кунед ва шарҳи он чизеро, ки камера мебинад, гӯш кунед. Вобаста аз модел, шумо инчунин метавонед дар бораи тағироти муҳим бидуни дархост бишнавед.</string>
     <string name="backup_heading">Нусхаи эҳтиётии маълумот</string>
     <string name="backup_notice">Шумо метавонед файлеро, ки таърихи сӯҳбат ва танзимоти барномаро дар бар мегирад, ворид ва содир кунед.</string>
     <string name="backup_import">Таърих ва танзимоти воридотӣ</string>

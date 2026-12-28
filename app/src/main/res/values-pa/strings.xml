@@ -1,5 +1,5 @@
 <resources>
-    <string name="home_description">ਇੱਕ ਮਾਡਲ ਨਾਲ ਗੱਲ ਕਰੋ ਅਤੇ ਕੈਮਰਾ ਜੋ ਦੇਖਦਾ ਹੈ ਉਸ ਦੇ ਵਰਣਨ ਸੁਣੋ। ਮਾਡਲ \'ਤੇ ਨਿਰਭਰ ਕਰਦਿਆਂ, ਤੁਸੀਂ ਬਿਨਾਂ ਪੁੱਛੇ ਮਹੱਤਵਪੂਰਨ ਤਬਦੀਲੀਆਂ ਬਾਰੇ ਵੀ ਸੁਣ ਸਕਦੇ ਹੋ।</string>
+    <string name="home_description">ਇੱਕ ਸਹਾਇਕ ਨਾਲ ਲਾਈਵ ਗੱਲ ਕਰੋ ਅਤੇ ਕੈਮਰੇ ਵਿੱਚ ਦਿਸ ਰਹੇ ਦ੍ਰਿਸ਼ ਦਾ ਵੇਰਵਾ ਸੁਣੋ। ਮਾਡਲ \'ਤੇ ਨਿਰਭਰ ਕਰਦਿਆਂ, ਤੁਸੀਂ ਬਿਨਾਂ ਪੁੱਛੇ ਮਹੱਤਵਪੂਰਨ ਤਬਦੀਲੀਆਂ ਬਾਰੇ ਵੀ ਸੁਣ ਸਕਦੇ ਹੋ।</string>
     <string name="start_call">ਗੱਲਬਾਤ ਸ਼ੁਰੂ ਕਰੋ</string>
     <string name="shortcut_short">ਗੱਲਬਾਤ ਸ਼ੁਰੂ ਕਰੋ</string>
     <string name="settings">ਸੈਟਿੰਗਾਂ</string>
@@ -17,7 +17,7 @@
     <string name="key_field">API ਕੁੰਜੀ</string>
     <string name="key_paste">ਕਲਿੱਪਬੋਰਡ ਤੋਂ ਕੁੰਜੀ ਪੇਸਟ ਕਰੋ</string>
     <string name="key_pasted">ਕੁੰਜੀ ਪੇਸਟ ਕੀਤੀ ਗਈ।</string>
-    <string name="use_api_key">ਇਹ ਕੁੰਜੀ ਵਰਤੋ</string>
+    <string name="welcome_start">ਆਓ ਸ਼ੁਰੂ ਕਰੀਏ</string>
     <string name="key_clipboard_error">ਇੱਕ ਵੈਧ API ਕੁੰਜੀ ਨੂੰ ਕਲਿੱਪਬੋਰਡ ਵਿੱਚ ਕਾਪੀ ਕਰੋ ਅਤੇ ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ।</string>
     <string name="key_remove">ਸੁਰੱਖਿਅਤ ਕੀਤੀ ਕੁੰਜੀ ਨੂੰ ਹਟਾਓ</string>
     <string name="key_invalid">ਖਾਲੀ ਥਾਂਵਾਂ ਤੋਂ ਬਿਨਾਂ ਇੱਕ ਵੈਧ API ਕੁੰਜੀ ਦਰਜ ਕਰੋ।</string>
@@ -82,7 +82,7 @@
     <string name="settings_saved">ਸੈਟਿੰਗਾਂ ਰੱਖਿਅਤ ਕੀਤੀਆਂ।</string>
     <string name="settings_save_error">ਸੈਟਿੰਗਾਂ ਨੂੰ ਸੁਰੱਖਿਅਤ ਨਹੀਂ ਕੀਤਾ ਜਾ ਸਕਿਆ।</string>
     <string name="welcome_title">Proactiview ਵਿੱਚ ਸੁਆਗਤ ਹੈ</string>
-    <string name="welcome_description">ਇੱਕ ਮਾਡਲ ਨਾਲ ਗੱਲ ਕਰੋ ਅਤੇ ਕੈਮਰਾ ਜੋ ਦੇਖਦਾ ਹੈ ਉਸ ਦੇ ਵਰਣਨ ਸੁਣੋ। ਮਾਡਲ \'ਤੇ ਨਿਰਭਰ ਕਰਦਿਆਂ, ਤੁਸੀਂ ਬਿਨਾਂ ਪੁੱਛੇ ਮਹੱਤਵਪੂਰਨ ਤਬਦੀਲੀਆਂ ਬਾਰੇ ਵੀ ਸੁਣ ਸਕਦੇ ਹੋ।</string>
+    <string name="welcome_description">ਇੱਕ ਸਹਾਇਕ ਨਾਲ ਲਾਈਵ ਗੱਲ ਕਰੋ ਅਤੇ ਕੈਮਰੇ ਵਿੱਚ ਦਿਸ ਰਹੇ ਦ੍ਰਿਸ਼ ਦਾ ਵੇਰਵਾ ਸੁਣੋ। ਮਾਡਲ \'ਤੇ ਨਿਰਭਰ ਕਰਦਿਆਂ, ਤੁਸੀਂ ਬਿਨਾਂ ਪੁੱਛੇ ਮਹੱਤਵਪੂਰਨ ਤਬਦੀਲੀਆਂ ਬਾਰੇ ਵੀ ਸੁਣ ਸਕਦੇ ਹੋ।</string>
     <string name="backup_heading">ਡਾਟਾ ਬੈਕਅੱਪ</string>
     <string name="backup_notice">ਤੁਸੀਂ ਇੱਕ ਫਾਈਲ ਨੂੰ ਆਯਾਤ ਅਤੇ ਨਿਰਯਾਤ ਕਰ ਸਕਦੇ ਹੋ ਜਿਸ ਵਿੱਚ ਤੁਹਾਡੇ ਗੱਲਬਾਤ ਇਤਿਹਾਸ ਅਤੇ ਐਪ ਸੈਟਿੰਗਾਂ ਹਨ।</string>
     <string name="backup_import">ਇਤਿਹਾਸ ਅਤੇ ਸੈਟਿੰਗਾਂ ਆਯਾਤ ਕਰੋ</string>

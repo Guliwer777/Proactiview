@@ -1,5 +1,5 @@
 <resources>
-    <string name="home_description">Sprechen Sie mit einem Model und hören Sie Beschreibungen dessen, was die Kamera sieht. Je nach Modell können Sie sich auch unaufgefordert über wichtige Änderungen informieren.</string>
+    <string name="home_description">Sprich in Echtzeit mit einem Assistenten und lass dir beschreiben, was die Kamera sieht. Der Assistent kann wichtige Veränderungen im Bild auch von sich aus beschreiben.</string>
     <string name="start_call">Gespräch starten</string>
     <string name="shortcut_short">Gespräch starten</string>
     <string name="settings">Einstellungen</string>
@@ -17,7 +17,7 @@
     <string name="key_field">API-Schlüssel</string>
     <string name="key_paste">Schlüssel aus der Zwischenablage einfügen</string>
     <string name="key_pasted">Schlüssel eingefügt.</string>
-    <string name="use_api_key">Diesen Schlüssel verwenden</string>
+    <string name="welcome_start">Los geht’s</string>
     <string name="key_clipboard_error">Kopieren Sie einen gültigen API-Schlüssel in die Zwischenablage und versuchen Sie es erneut.</string>
     <string name="key_remove">Gespeicherten Schlüssel entfernen</string>
     <string name="key_invalid">Geben Sie einen gültigen API-Schlüssel ohne Leerzeichen ein.</string>
@@ -82,7 +82,7 @@
     <string name="settings_saved">Einstellungen gespeichert.</string>
     <string name="settings_save_error">Einstellungen konnten nicht gespeichert werden.</string>
     <string name="welcome_title">Willkommen bei Proactiview</string>
-    <string name="welcome_description">Sprechen Sie mit einem Model und hören Sie Beschreibungen dessen, was die Kamera sieht. Je nach Modell können Sie sich auch unaufgefordert über wichtige Änderungen informieren.</string>
+    <string name="welcome_description">Sprich in Echtzeit mit einem Assistenten und lass dir beschreiben, was die Kamera sieht. Der Assistent kann wichtige Veränderungen im Bild auch von sich aus beschreiben.</string>
     <string name="backup_heading">Datensicherung</string>
     <string name="backup_notice">Du kannst eine Datei mit dem Gesprächsverlauf und den App-Einstellungen importieren und exportieren.</string>
     <string name="backup_import">Verlauf und Einstellungen importieren</string>

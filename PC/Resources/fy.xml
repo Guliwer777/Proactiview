@@ -1,6 +1,6 @@
 <resources>
     <string name="app_name">Proactiview</string>
-    <string name="home_description">Praat mei in model en hear beskriuwingen fan wat de kamera sjocht. Ofhinklik fan it model kinne jo ek hearre oer wichtige feroarings sûnder te freegjen.</string>
+    <string name="home_description">Petearje live mei in assistint en harkje nei beskriuwingen fan wat de kamera sjocht. Ofhinklik fan it model kinne jo ek hearre oer wichtige feroarings sûnder te freegjen.</string>
     <string name="start_call">Begjin petear</string>
     <string name="shortcut_short">Begjin petear</string>
     <string name="settings">Ynstellings</string>
@@ -101,7 +101,8 @@
     <string name="voice_saved">Assistant stim bewarre.</string>
     <string name="settings_saved">Ynstellings bewarre.</string>
     <string name="welcome_title">Wolkom by Proactiview</string>
-    <string name="welcome_description">Praat mei in model en hear beskriuwingen fan wat de kamera sjocht. Ofhinklik fan it model kinne jo ek hearre oer wichtige feroarings sûnder te freegjen.</string>
+    <string name="welcome_start">Litte wy begjinne</string>
+    <string name="welcome_description">Petearje live mei in assistint en harkje nei beskriuwingen fan wat de kamera sjocht. Ofhinklik fan it model kinne jo ek hearre oer wichtige feroarings sûnder te freegjen.</string>
     <string name="backup_heading">Data backup</string>
     <string name="backup_notice">Jo kinne in bestân ymportearje en eksportearje mei jo konversaasjeskiednis en app-ynstellingen.</string>
     <string name="backup_import">Ymportearje skiednis en ynstellings</string>
@@ -165,7 +166,7 @@
     <string name="whats_new">Wat is nij</string>
     <string name="whats_new_version">Wat is nij yn {0}</string>
     <string name="help_voice_examples">"Beëinigje dizze oprop."&#10;"Nim in foto no."&#10;"Nim in foto as myn hiele gesicht yn it frame is."&#10;"Nim in skermôfbylding."&#10;"Fertel my as it skerm opljochtet."&#10;"Sykje op it web wêr't ik sa'n ding kin keapje."</string>
-    <string name="release_notes">Gemini Live Duplex 1. Brûk de ynstellingen fan Gemini 4 Live.</string>
+    <string name="release_notes">Kies de folchoarder fan de modellen op it wolkomskerm.</string>
     <string name="call_message">Berjocht oan it model</string>
     <string name="call_message_send">Stjoere</string>
     <string name="call_message_error">It berjocht koe net ferstjoerd wurde.</string>

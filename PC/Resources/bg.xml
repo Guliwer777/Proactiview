@@ -1,6 +1,6 @@
 <resources>
     <string name="app_name">Proactiview</string>
-    <string name="home_description">Говорете с модел и чуйте описания на това, което камерата вижда. В зависимост от модела можете също да чуете за важни промени, без да питате.</string>
+    <string name="home_description">Разговаряйте на живо с асистент и слушайте описания на това, което вижда камерата. В зависимост от модела можете също да чуете за важни промени, без да питате.</string>
     <string name="start_call">Започнете разговор</string>
     <string name="shortcut_short">Започнете разговор</string>
     <string name="settings">Настройки</string>
@@ -101,7 +101,8 @@
     <string name="voice_saved">Гласът на Асистент е запазен.</string>
     <string name="settings_saved">Настройките са запазени.</string>
     <string name="welcome_title">Добре дошли в Proactiview</string>
-    <string name="welcome_description">Говорете с модел и чуйте описания на това, което камерата вижда. В зависимост от модела можете също да чуете за важни промени, без да питате.</string>
+    <string name="welcome_start">Да започнем</string>
+    <string name="welcome_description">Разговаряйте на живо с асистент и слушайте описания на това, което вижда камерата. В зависимост от модела можете също да чуете за важни промени, без да питате.</string>
     <string name="backup_heading">Архивиране на данни</string>
     <string name="backup_notice">Можете да импортирате и експортирате файл, съдържащ историята на вашите разговори и настройките на приложението.</string>
     <string name="backup_import">Импортиране на история и настройки</string>
@@ -165,7 +166,7 @@
     <string name="whats_new">Какво е новото</string>
     <string name="whats_new_version">Какво е новото в {0}</string>
     <string name="help_voice_examples">„Приключи разговора.“&#10;„Направи снимка сега.“&#10;„Направи снимка, когато цялото ми лице е в кадър.“&#10;„Направи екранна снимка.“&#10;„Кажи ми, когато екранът светне.“&#10;„Потърси в интернет къде мога да купя нещо подобно.“</string>
-    <string name="release_notes">Gemini Live Duplex 1. Използване на настройките на Gemini 4 Live.</string>
+    <string name="release_notes">Изберете реда на моделите на началния екран.</string>
     <string name="call_message">Съобщение до модела</string>
     <string name="call_message_send">Изпратете</string>
     <string name="call_message_error">Съобщението не можа да бъде изпратено.</string>

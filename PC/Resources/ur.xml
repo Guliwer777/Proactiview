@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
 <resources>
-    <string name="home_description">کسی ماڈل سے بات کریں اور کیمرہ جو کچھ دیکھتا ہے اس کی تفصیل سنیں۔ ماڈل پر منحصر ہے، آپ بغیر پوچھے اہم تبدیلیوں کے بارے میں بھی سن سکتے ہیں۔</string>
+    <string name="home_description">ایک معاون کے ساتھ براہِ راست گفتگو کریں اور وہ تفصیل سنیں جو کیمرے میں دکھائی دیتی ہے۔ ماڈل پر منحصر ہے، آپ بغیر پوچھے اہم تبدیلیوں کے بارے میں بھی سن سکتے ہیں۔</string>
     <string name="start_call">گفتگو شروع کریں</string>
     <string name="shortcut_short">گفتگو شروع کریں</string>
     <string name="settings">ترتیبات</string>
@@ -100,7 +100,8 @@
     <string name="voice_saved">اسسٹنٹ کی آواز محفوظ ہو گئی۔</string>
     <string name="settings_saved">ترتیبات محفوظ ہو گئیں۔</string>
     <string name="welcome_title">Proactiview میں خوش آمدید</string>
-    <string name="welcome_description">کسی ماڈل سے بات کریں اور کیمرہ جو کچھ دیکھتا ہے اس کی تفصیل سنیں۔ ماڈل پر منحصر ہے، آپ بغیر پوچھے اہم تبدیلیوں کے بارے میں بھی سن سکتے ہیں۔</string>
+    <string name="welcome_start">آئیں شروع کریں</string>
+    <string name="welcome_description">ایک معاون کے ساتھ براہِ راست گفتگو کریں اور وہ تفصیل سنیں جو کیمرے میں دکھائی دیتی ہے۔ ماڈل پر منحصر ہے، آپ بغیر پوچھے اہم تبدیلیوں کے بارے میں بھی سن سکتے ہیں۔</string>
     <string name="backup_heading">ڈیٹا کا بیک اپ</string>
     <string name="backup_notice">آپ گفتگو کی سرگزشت اور ایپ کی ترتیبات پر مشتمل فائل درآمد اور برآمد کر سکتے ہیں۔</string>
     <string name="backup_import">سرگزشت اور ترتیبات درآمد کریں</string>
@@ -163,7 +164,7 @@
     <string name="whats_new">نیا کیا ہے</string>
     <string name="whats_new_version">ورژن {0} میں نیا کیا ہے</string>
     <string name="help_voice_examples">”یہ کال ختم کرو۔“&#10;”ابھی تصویر کھینچو۔“&#10;”جب میرا پورا چہرہ فریم میں ہو تو تصویر کھینچو۔“&#10;”اسکرین شاٹ لو۔“&#10;”اسکرین روشن ہو جائے تو مجھے بتاؤ۔“&#10;”انٹرنیٹ پر تلاش کرو کہ ایسی چیز کہاں خرید سکتا ہوں۔“</string>
-    <string name="release_notes">Gemini Live Duplex 1. Gemini 4 Live کی ترتیبات استعمال کریں.</string>
+    <string name="release_notes">خوش آمدید کی اسکرین پر ماڈلز کی ترتیب منتخب کریں۔</string>
     <string name="call_message">ماڈل کو پیغام</string>
     <string name="call_message_send">بھیجیں</string>
     <string name="call_message_error">پیغام نہیں بھیجا جا سکا۔</string>

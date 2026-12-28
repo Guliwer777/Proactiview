@@ -1,6 +1,6 @@
 <resources>
     <string name="app_name" translatable="false">Proactiview</string>
-    <string name="home_description">Talk to a model and hear descriptions of what the camera sees. Depending on the model, you can also hear about important changes without asking.</string>
+    <string name="home_description">Talk live with an assistant and hear descriptions of what the camera sees. The assistant can describe important changes in the image even before you ask.</string>
     <string name="start_call">Start conversation</string>
     <string name="shortcut_short">Start conversation</string>
     <string name="settings">Settings</string>
@@ -17,7 +17,7 @@
     <string name="key_field">API key</string>
     <string name="key_paste">Paste key from clipboard</string>
     <string name="key_pasted">Key pasted.</string>
-    <string name="use_api_key">Use this key</string>
+    <string name="welcome_start">Get started</string>
     <string name="key_clipboard_error">Copy a valid API key to the clipboard and try again.</string>
     <string name="key_remove">Remove saved key</string>
     <string name="key_invalid">Enter a valid API key without spaces.</string>
@@ -83,7 +83,7 @@
     <string name="settings_saved">Settings saved.</string>
     <string name="settings_save_error">Could not save settings.</string>
     <string name="welcome_title">Welcome to Proactiview</string>
-    <string name="welcome_description">Talk to a model and hear descriptions of what the camera sees. Depending on the model, you can also hear about important changes without asking.</string>
+    <string name="welcome_description">Talk live with an assistant and hear descriptions of what the camera sees. The assistant can describe important changes in the image even before you ask.</string>
     <string name="backup_heading">Data backup</string>
     <string name="backup_notice">You can import and export a file containing your conversation history and app settings.</string>
     <string name="backup_import">Import history and settings</string>

@@ -1,5 +1,5 @@
 <resources>
-    <string name="home_description">Модельмен сөйлесіп, камера көрген нәрселердің сипаттамасын тыңдаңыз. Үлгіге байланысты маңызды өзгерістер туралы сұрамай-ақ естуге болады.</string>
+    <string name="home_description">көмекшімен тікелей сөйлесіп, камера көріп тұрған нәрсенің сипаттамасын тыңдаңыз. Үлгіге байланысты маңызды өзгерістер туралы сұрамай-ақ естуге болады.</string>
     <string name="start_call">Әңгімені бастаңыз</string>
     <string name="shortcut_short">Әңгімені бастаңыз</string>
     <string name="settings">Параметрлер</string>
@@ -17,7 +17,7 @@
     <string name="key_field">API кілті</string>
     <string name="key_paste">Алмасу буферінен пернені қойыңыз</string>
     <string name="key_pasted">Кілт қойылды.</string>
-    <string name="use_api_key">Осы кілтті пайдалану</string>
+    <string name="welcome_start">Бастайық</string>
     <string name="key_clipboard_error">Жарамды API кілтін алмасу буферіне көшіріп, әрекетті қайталаңыз.</string>
     <string name="key_remove">Сақталған кілтті алып тастаңыз</string>
     <string name="key_invalid">Жарамды API кілтін бос орынсыз енгізіңіз.</string>
@@ -82,7 +82,7 @@
     <string name="settings_saved">Параметрлер сақталды.</string>
     <string name="settings_save_error">Параметрлерді сақтау мүмкін болмады.</string>
     <string name="welcome_title">Proactiview сайтына қош келдіңіз</string>
-    <string name="welcome_description">Модельмен сөйлесіп, камера көрген нәрселердің сипаттамасын тыңдаңыз. Үлгіге байланысты маңызды өзгерістер туралы сұрамай-ақ естуге болады.</string>
+    <string name="welcome_description">көмекшімен тікелей сөйлесіп, камера көріп тұрған нәрсенің сипаттамасын тыңдаңыз. Үлгіге байланысты маңызды өзгерістер туралы сұрамай-ақ естуге болады.</string>
     <string name="backup_heading">Деректердің сақтық көшірмесі</string>
     <string name="backup_notice">Әңгімелесу журналы мен қолданба параметрлері бар файлды импорттауға және экспорттауға болады.</string>
     <string name="backup_import">Импорттау журналы мен параметрлері</string>

@@ -1,6 +1,6 @@
 <resources>
     <string name="app_name">Proactiview</string>
-    <string name="home_description">Model bilan suhbatlashing va kamera ko'rgan narsalarning tavsiflarini tinglang. Modelga qarab, muhim o'zgarishlar haqida so'ramasdan ham eshitishingiz mumkin.</string>
+    <string name="home_description">Yordamchi bilan jonli suhbatlashing va kamera koʻrayotgan narsalar tavsifini tinglang. Modelga qarab, muhim o'zgarishlar haqida so'ramasdan ham eshitishingiz mumkin.</string>
     <string name="start_call">Suhbatni boshlang</string>
     <string name="shortcut_short">Suhbatni boshlang</string>
     <string name="settings">Sozlamalar</string>
@@ -101,7 +101,8 @@
     <string name="voice_saved">Assistent ovozi saqlandi.</string>
     <string name="settings_saved">Sozlamalar saqlandi.</string>
     <string name="welcome_title">Proactiview ga xush kelibsiz</string>
-    <string name="welcome_description">Model bilan suhbatlashing va kamera ko'rgan narsalarning tavsiflarini tinglang. Modelga qarab, muhim o'zgarishlar haqida so'ramasdan ham eshitishingiz mumkin.</string>
+    <string name="welcome_start">Boshlaymiz</string>
+    <string name="welcome_description">Yordamchi bilan jonli suhbatlashing va kamera koʻrayotgan narsalar tavsifini tinglang. Modelga qarab, muhim o'zgarishlar haqida so'ramasdan ham eshitishingiz mumkin.</string>
     <string name="backup_heading">Ma'lumotlarni zaxiralash</string>
     <string name="backup_notice">Siz suhbatlar tarixi va ilova sozlamalarini o'z ichiga olgan faylni import qilishingiz va eksport qilishingiz mumkin.</string>
     <string name="backup_import">Import tarixi va sozlamalari</string>
@@ -165,7 +166,7 @@
     <string name="whats_new">Nima yangiliklar</string>
     <string name="whats_new_version">{0}-da nima yangiliklar</string>
     <string name="help_voice_examples">"Ushbu qo'ng'iroqni tugating."&#10;"Hozir suratga oling."&#10;"Mening butun yuzim ramkada bo'lganda suratga oling."&#10;"Skrinshot oling."&#10;"Ekran qachon yonadi, menga ayting."&#10;"Shunday narsalarni qaerdan sotib olishim mumkinligini Internetda qidiring."</string>
-    <string name="release_notes">Gemini Live Duplex 1. Gemini 4 Live sozlamalaridan foydalanish.</string>
+    <string name="release_notes">Kutib olish ekranida modellar tartibini tanlang.</string>
     <string name="call_message">Modelga xabar</string>
     <string name="call_message_send">Yuborish</string>
     <string name="call_message_error">Xabarni jo‘natib bo‘lmadi.</string>

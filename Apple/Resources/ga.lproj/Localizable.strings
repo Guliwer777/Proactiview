@@ -4,7 +4,7 @@
 "home.settings" = "Socruithe";
 "home.favorites" = "Comhráite is fearr leat";
 "home.subtitle" = "Baile";
-"home.description" = "Labhair le mionsamhail agus éisteacht le cur síos ar a bhfeiceann an ceamara. Ag brath ar an tsamhail, is féidir leat a chloisteáil freisin faoi athruithe tábhachtacha gan iarraidh.";
+"home.description" = "Labhair beo le cúntóir agus éist le cur síos ar a bhfeiceann an ceamara. Ag brath ar an tsamhail, is féidir leat a chloisteáil freisin faoi athruithe tábhachtacha gan iarraidh.";
 "home.no_key" = "Sábháil eochair API sna Socruithe ar dtús.";
 "settings.api_key" = "Eochair API";
 "settings.save_key" = "Sábháil eochair API";
@@ -182,10 +182,10 @@
 "allow_openai_search" = "Ceadaigh cuardach gréasáin";
 "settings.version" = "Tá leagan %@ á úsáid agat.";
 "openai_api_key" = "Eochair API";
-"settings.key_use" = "Úsáid an eochair seo";
+"welcome_start" = "Tosaímis";
 "call.options" = "Tuilleadh rialuithe comhrá";
-"release_notes" = "Gemini Live Duplex 1. Úsáid socruithe Gemini 4 Live.";
-"welcome.description" = "Labhair le mionsamhail agus éisteacht le cur síos ar a bhfeiceann an ceamara. Ag brath ar an tsamhail, is féidir leat a chloisteáil freisin faoi athruithe tábhachtacha gan iarraidh.";
+"release_notes" = "Roghnaigh ord na samhlacha ar an scáileán fáilte.";
+"welcome.description" = "Labhair beo le cúntóir agus éist le cur síos ar a bhfeiceann an ceamara. Ag brath ar an tsamhail, is féidir leat a chloisteáil freisin faoi athruithe tábhachtacha gan iarraidh.";
 "call.toggle_microphone" = "Balbhaigh micreafón / Díbhalbhaigh micreafón";
 "call.toggle_camera" = "Cuir an ceamara ar siúl / Múch an ceamara";
 "call.toggle_light" = "Scoránaigh flashlight";

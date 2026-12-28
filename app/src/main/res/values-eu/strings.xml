@@ -1,5 +1,5 @@
 <resources>
-    <string name="home_description">Hitz egin modelo batekin eta entzun kamerak ikusten duenaren deskribapenak. Ereduaren arabera, aldaketa garrantzitsuen berri ere entzun dezakezu galdetu gabe.</string>
+    <string name="home_description">Hitz egin zuzenean laguntzaile batekin eta entzun kamerak ikusten duenaren deskribapena. Ereduaren arabera, aldaketa garrantzitsuen berri ere entzun dezakezu galdetu gabe.</string>
     <string name="start_call">Hasi elkarrizketa</string>
     <string name="shortcut_short">Hasi elkarrizketa</string>
     <string name="settings">Ezarpenak</string>
@@ -17,7 +17,7 @@
     <string name="key_field">API gakoa</string>
     <string name="key_paste">Itsatsi tekla arbeletik</string>
     <string name="key_pasted">Gakoa itsatsi da.</string>
-    <string name="use_api_key">Erabili gako hau</string>
+    <string name="welcome_start">Has gaitezen</string>
     <string name="key_clipboard_error">Kopiatu baliozko API gako bat arbelean eta saiatu berriro.</string>
     <string name="key_remove">Kendu gordetako gakoa</string>
     <string name="key_invalid">Sartu baliozko API gako bat zuriunerik gabe.</string>
@@ -82,7 +82,7 @@
     <string name="settings_saved">Ezarpenak gorde dira.</string>
     <string name="settings_save_error">Ezin izan dira gorde ezarpenak.</string>
     <string name="welcome_title">Ongi etorri Proactiview-ra</string>
-    <string name="welcome_description">Hitz egin modelo batekin eta entzun kamerak ikusten duenaren deskribapenak. Ereduaren arabera, aldaketa garrantzitsuen berri ere entzun dezakezu galdetu gabe.</string>
+    <string name="welcome_description">Hitz egin zuzenean laguntzaile batekin eta entzun kamerak ikusten duenaren deskribapena. Ereduaren arabera, aldaketa garrantzitsuen berri ere entzun dezakezu galdetu gabe.</string>
     <string name="backup_heading">Datuen babeskopia</string>
     <string name="backup_notice">Zure elkarrizketen historia eta aplikazioaren ezarpenak dituen fitxategi bat inportatu eta esportatu dezakezu.</string>
     <string name="backup_import">Inportatu historia eta ezarpenak</string>

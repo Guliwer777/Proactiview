@@ -4,7 +4,7 @@
 "home.settings" = "Beállítások elemre";
 "home.favorites" = "Kedvenc beszélgetések";
 "home.subtitle" = "Otthon";
-"home.description" = "Beszéljen egy modellel, és hallgassa meg a kamera által látott leírásokat. Modelltől függően kérés nélkül is hallhat fontos változásokról.";
+"home.description" = "Beszélgess élőben egy asszisztenssel, és hallgasd meg, mit lát a kamera. Modelltől függően kérés nélkül is hallhat fontos változásokról.";
 "home.no_key" = "Először mentsen el egy API-kulcsot a Beállításokban.";
 "settings.api_key" = "API kulcs";
 "settings.save_key" = "Mentse el a API kulcsot";
@@ -182,10 +182,10 @@
 "allow_openai_search" = "Webes keresés engedélyezése";
 "settings.version" = "Ön a %@ verziót használja.";
 "openai_api_key" = "API kulcs";
-"settings.key_use" = "Kulcs használata";
+"welcome_start" = "Kezdjük";
 "call.options" = "További beszélgetésvezérlők";
-"release_notes" = "Gemini Live Duplex 1. A Gemini 4 Live beállításainak használata.";
-"welcome.description" = "Beszéljen egy modellel, és hallgassa meg a kamera által látott leírásokat. Modelltől függően kérés nélkül is hallhat fontos változásokról.";
+"release_notes" = "Az üdvözlőképernyőn kiválaszthatja a modellek sorrendjét.";
+"welcome.description" = "Beszélgess élőben egy asszisztenssel, és hallgasd meg, mit lát a kamera. Modelltől függően kérés nélkül is hallhat fontos változásokról.";
 "call.toggle_microphone" = "Mikrofon némítása / Mikrofon némításának feloldása";
 "call.toggle_camera" = "Kapcsolja be a kamerát / Kapcsolja ki a kamerát";
 "call.toggle_light" = "Zseblámpa váltása";

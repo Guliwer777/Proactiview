@@ -4,7 +4,7 @@
 "home.settings" = "Eto";
 "home.favorites" = "Awọn ibaraẹnisọrọ ayanfẹ";
 "home.subtitle" = "Ile";
-"home.description" = "Sọrọ si awoṣe ki o gbọ awọn apejuwe ti ohun ti kamẹra rii. Ti o da lori awoṣe, o tun le gbọ nipa awọn ayipada pataki lai beere.";
+"home.description" = "Bá olùrànlọ́wọ́ sọ̀rọ̀ lójú ẹsẹ̀, kí o sì gbọ́ àpèjúwe ohun tí kámẹ́rà rí. Ti o da lori awoṣe, o tun le gbọ nipa awọn ayipada pataki lai beere.";
 "home.no_key" = "Ṣafipamọ bọtini API ni Eto akọkọ.";
 "settings.api_key" = "API bọtini";
 "settings.save_key" = "Fipamọ bọtini API";
@@ -182,10 +182,10 @@
 "allow_openai_search" = "Gba wiwa wẹẹbu laaye";
 "settings.version" = "O nlo ẹya %@.";
 "openai_api_key" = "API bọtini";
-"settings.key_use" = "Lo kọ́kọ́rọ́ yìí";
+"welcome_start" = "Ẹ jẹ́ ká bẹ̀rẹ̀";
 "call.options" = "Awọn iṣakoso ibaraẹnisọrọ diẹ sii";
-"release_notes" = "Gemini Live Duplex 1. Lo àwọn ètò Gemini 4 Live.";
-"welcome.description" = "Sọrọ si awoṣe ki o gbọ awọn apejuwe ti ohun ti kamẹra rii. Ti o da lori awoṣe, o tun le gbọ nipa awọn ayipada pataki lai beere.";
+"release_notes" = "Yan bí àwọn àwòṣe ṣe máa tẹ̀ lé ara wọn lórí ojú ìtẹ́wọ́gbà.";
+"welcome.description" = "Bá olùrànlọ́wọ́ sọ̀rọ̀ lójú ẹsẹ̀, kí o sì gbọ́ àpèjúwe ohun tí kámẹ́rà rí. Ti o da lori awoṣe, o tun le gbọ nipa awọn ayipada pataki lai beere.";
 "call.toggle_microphone" = "Pa gbohungbohun dakẹ / Tan gbohungbohun padà";
 "call.toggle_camera" = "Tan kamẹra / Pa kamẹra kuro";
 "call.toggle_light" = "Yipada flashlight";

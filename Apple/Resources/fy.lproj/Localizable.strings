@@ -4,7 +4,7 @@
 "home.settings" = "Ynstellings";
 "home.favorites" = "Favorite petearen";
 "home.subtitle" = "Thús";
-"home.description" = "Praat mei in model en hear beskriuwingen fan wat de kamera sjocht. Ofhinklik fan it model kinne jo ek hearre oer wichtige feroarings sûnder te freegjen.";
+"home.description" = "Petearje live mei in assistint en harkje nei beskriuwingen fan wat de kamera sjocht. Ofhinklik fan it model kinne jo ek hearre oer wichtige feroarings sûnder te freegjen.";
 "home.no_key" = "Bewarje earst in API-kaai yn Ynstellings.";
 "settings.api_key" = "API kaai";
 "settings.save_key" = "Bewarje API kaai";
@@ -182,10 +182,10 @@
 "allow_openai_search" = "Websykje tastean";
 "settings.version" = "Jo brûke ferzje %@.";
 "openai_api_key" = "API kaai";
-"settings.key_use" = "Brûk dizze kaai";
+"welcome_start" = "Litte wy begjinne";
 "call.options" = "Mear konversaasjekontrôles";
-"release_notes" = "Gemini Live Duplex 1. Brûk de ynstellingen fan Gemini 4 Live.";
-"welcome.description" = "Praat mei in model en hear beskriuwingen fan wat de kamera sjocht. Ofhinklik fan it model kinne jo ek hearre oer wichtige feroarings sûnder te freegjen.";
+"release_notes" = "Kies de folchoarder fan de modellen op it wolkomskerm.";
+"welcome.description" = "Petearje live mei in assistint en harkje nei beskriuwingen fan wat de kamera sjocht. Ofhinklik fan it model kinne jo ek hearre oer wichtige feroarings sûnder te freegjen.";
 "call.toggle_microphone" = "Dempe mikrofoan / Skeakelje de mikrofoan wer yn";
 "call.toggle_camera" = "Kamera oansette / Kamera útsette";
 "call.toggle_light" = "Skeakelje zaklamp";

@@ -4,7 +4,7 @@
 "home.settings" = "Stillingar";
 "home.favorites" = "Uppáhalds samtöl";
 "home.subtitle" = "Heim";
-"home.description" = "Talaðu við fyrirsætu og heyrðu lýsingar á því sem myndavélin sér. Það fer eftir líkaninu, þú getur líka heyrt um mikilvægar breytingar án þess að spyrja.";
+"home.description" = "Talaðu í beinni við aðstoðarmann og fáðu lýsingar á því sem myndavélin sér. Það fer eftir líkaninu, þú getur líka heyrt um mikilvægar breytingar án þess að spyrja.";
 "home.no_key" = "Vistaðu API lykil í stillingum fyrst.";
 "settings.api_key" = "API lykill";
 "settings.save_key" = "Vistaðu API lykilinn";
@@ -182,10 +182,10 @@
 "allow_openai_search" = "Leyfa vefleit";
 "settings.version" = "Þú ert að nota útgáfu %@.";
 "openai_api_key" = "API lykill";
-"settings.key_use" = "Nota þennan lykil";
+"welcome_start" = "Byrjum";
 "call.options" = "Fleiri samtalsstýringar";
-"release_notes" = "Gemini Live Duplex 1. Nota stillingar Gemini 4 Live.";
-"welcome.description" = "Talaðu við fyrirsætu og heyrðu lýsingar á því sem myndavélin sér. Það fer eftir líkaninu, þú getur líka heyrt um mikilvægar breytingar án þess að spyrja.";
+"release_notes" = "Veldu röð líkananna á upphafsskjánum.";
+"welcome.description" = "Talaðu í beinni við aðstoðarmann og fáðu lýsingar á því sem myndavélin sér. Það fer eftir líkaninu, þú getur líka heyrt um mikilvægar breytingar án þess að spyrja.";
 "call.toggle_microphone" = "Slökkva á hljóðnema / Kveikja á hljóðnema";
 "call.toggle_camera" = "Kveiktu á myndavélinni / Slökktu á myndavélinni";
 "call.toggle_light" = "Skiptu um vasaljós";

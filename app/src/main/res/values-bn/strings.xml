@@ -1,5 +1,5 @@
 <resources>
-    <string name="home_description">একটি মডেলের সাথে কথা বলুন এবং ক্যামেরা যা দেখে তার বর্ণনা শুনুন। মডেলের উপর নির্ভর করে, আপনি জিজ্ঞাসা না করে গুরুত্বপূর্ণ পরিবর্তনগুলি সম্পর্কেও শুনতে পারেন।</string>
+    <string name="home_description">একজন সহকারীর সঙ্গে সরাসরি কথা বলুন এবং ক্যামেরায় যা দেখা যাচ্ছে তার বর্ণনা শুনুন। মডেলের উপর নির্ভর করে, আপনি জিজ্ঞাসা না করে গুরুত্বপূর্ণ পরিবর্তনগুলি সম্পর্কেও শুনতে পারেন।</string>
     <string name="start_call">কথোপকথন শুরু করুন</string>
     <string name="shortcut_short">কথোপকথন শুরু করুন</string>
     <string name="settings">সেটিংস</string>
@@ -17,7 +17,7 @@
     <string name="key_field">API কী</string>
     <string name="key_paste">ক্লিপবোর্ড থেকে কী পেস্ট করুন</string>
     <string name="key_pasted">কী পেস্ট করা হয়েছে।</string>
-    <string name="use_api_key">এই কী ব্যবহার করুন</string>
+    <string name="welcome_start">শুরু করি</string>
     <string name="key_clipboard_error">ক্লিপবোর্ডে একটি বৈধ API কী অনুলিপি করুন এবং আবার চেষ্টা করুন।</string>
     <string name="key_remove">সংরক্ষিত কী সরান</string>
     <string name="key_invalid">স্পেস ছাড়া একটি বৈধ API কী লিখুন।</string>
@@ -82,7 +82,7 @@
     <string name="settings_saved">সেটিংস সংরক্ষিত হয়েছে।</string>
     <string name="settings_save_error">সেটিংস সংরক্ষণ করা যায়নি।</string>
     <string name="welcome_title">Proactiview-এ স্বাগতম</string>
-    <string name="welcome_description">একটি মডেলের সাথে কথা বলুন এবং ক্যামেরা যা দেখে তার বর্ণনা শুনুন। মডেলের উপর নির্ভর করে, আপনি জিজ্ঞাসা না করে গুরুত্বপূর্ণ পরিবর্তনগুলি সম্পর্কেও শুনতে পারেন।</string>
+    <string name="welcome_description">একজন সহকারীর সঙ্গে সরাসরি কথা বলুন এবং ক্যামেরায় যা দেখা যাচ্ছে তার বর্ণনা শুনুন। মডেলের উপর নির্ভর করে, আপনি জিজ্ঞাসা না করে গুরুত্বপূর্ণ পরিবর্তনগুলি সম্পর্কেও শুনতে পারেন।</string>
     <string name="backup_heading">ডেটার ব্যাকআপ</string>
     <string name="backup_notice">আপনি কথোপকথনের ইতিহাস ও অ্যাপের সেটিংসসহ একটি ফাইল ইমপোর্ট ও এক্সপোর্ট করতে পারেন।</string>
     <string name="backup_import">ইতিহাস ও সেটিংস ইমপোর্ট করুন</string>

@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
 <resources>
-    <string name="home_description">Bicaralah dengan model dan dengarkan deskripsi tentang apa yang dilihat kamera. Tergantung pada modelnya, Anda juga dapat mendengar perubahan penting tanpa bertanya.</string>
+    <string name="home_description">Ngobrol langsung dengan asisten dan dengarkan deskripsi yang dilihat kamera. Tergantung pada modelnya, Anda juga dapat mendengar perubahan penting tanpa bertanya.</string>
     <string name="start_call">Mulai percakapan</string>
     <string name="shortcut_short">Mulai percakapan</string>
     <string name="settings">Setelan</string>
@@ -100,7 +100,8 @@
     <string name="voice_saved">Suara asisten disimpan.</string>
     <string name="settings_saved">Setelan disimpan.</string>
     <string name="welcome_title">Selamat datang di Proactiview</string>
-    <string name="welcome_description">Bicaralah dengan model dan dengarkan deskripsi tentang apa yang dilihat kamera. Tergantung pada modelnya, Anda juga dapat mendengar perubahan penting tanpa bertanya.</string>
+    <string name="welcome_start">Mari mulai</string>
+    <string name="welcome_description">Ngobrol langsung dengan asisten dan dengarkan deskripsi yang dilihat kamera. Tergantung pada modelnya, Anda juga dapat mendengar perubahan penting tanpa bertanya.</string>
     <string name="backup_heading">Cadangan data</string>
     <string name="backup_notice">Anda dapat mengimpor dan mengekspor file yang berisi riwayat percakapan dan setelan aplikasi.</string>
     <string name="backup_import">Impor riwayat dan setelan</string>
@@ -163,7 +164,7 @@
     <string name="whats_new">Yang baru</string>
     <string name="whats_new_version">Yang baru di versi {0}</string>
     <string name="help_voice_examples">“Akhiri panggilan ini.”&#10;“Ambil foto sekarang.”&#10;“Ambil foto saat seluruh wajah saya terlihat.”&#10;“Ambil tangkapan layar.”&#10;“Beri tahu saya saat layar menyala.”&#10;“Cari di internet tempat membeli barang seperti ini.”</string>
-    <string name="release_notes">Gemini Live Duplex 1. Gunakan setelan Gemini 4 Live.</string>
+    <string name="release_notes">Pilih urutan model di layar sambutan.</string>
     <string name="call_message">Pesan untuk model</string>
     <string name="call_message_send">Kirim</string>
     <string name="call_message_error">Pesan tidak dapat dikirim.</string>

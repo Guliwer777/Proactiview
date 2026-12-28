@@ -4,7 +4,7 @@
 "home.settings" = "Nastavitve";
 "home.favorites" = "Priljubljeni pogovori";
 "home.subtitle" = "domov";
-"home.description" = "Pogovarjajte se z modelom in poslušajte opise tega, kar vidi kamera. Odvisno od modela lahko o pomembnih spremembah slišite tudi brez vprašanja.";
+"home.description" = "Pogovarjajte se v živo s pomočnikom in poslušajte opise tega, kar vidi kamera. Odvisno od modela lahko o pomembnih spremembah slišite tudi brez vprašanja.";
 "home.no_key" = "Najprej shranite ključ API v nastavitvah.";
 "settings.api_key" = "API ključ";
 "settings.save_key" = "Shrani ključ API";
@@ -182,10 +182,10 @@
 "allow_openai_search" = "Dovoli spletno iskanje";
 "settings.version" = "Uporabljate različico %@.";
 "openai_api_key" = "API ključ";
-"settings.key_use" = "Uporabi ta ključ";
+"welcome_start" = "Začnimo";
 "call.options" = "Več kontrolnikov za pogovor";
-"release_notes" = "Gemini Live Duplex 1. Uporabi nastavitve za Gemini 4 Live.";
-"welcome.description" = "Pogovarjajte se z modelom in poslušajte opise tega, kar vidi kamera. Odvisno od modela lahko o pomembnih spremembah slišite tudi brez vprašanja.";
+"release_notes" = "Na pozdravnem zaslonu izberite vrstni red modelov.";
+"welcome.description" = "Pogovarjajte se v živo s pomočnikom in poslušajte opise tega, kar vidi kamera. Odvisno od modela lahko o pomembnih spremembah slišite tudi brez vprašanja.";
 "call.toggle_microphone" = "Izklopi mikrofon / Vklopi mikrofon";
 "call.toggle_camera" = "Vklopi kamero / Izklopi fotoaparat";
 "call.toggle_light" = "Preklop svetilke";

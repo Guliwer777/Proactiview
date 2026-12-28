@@ -167,7 +167,7 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
         return order;
     }
 
-    private String providerName(String id) {
+    static String providerName(String id) {
         return switch (id) {
             case "openai" -> OpenAiLive.NAME;
             case "duplex" -> DuplexLive.NAME;
@@ -606,20 +606,6 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
 
     private boolean validOptionalKey(String value) { return value.isEmpty() || KEY_FORMAT.matcher(value).matches(); }
 
-    private RadioGroup addProviderPicker() {
-        add(content, heading(R.string.live_model, 20), 8);
-        RadioGroup providers = new RadioGroup(this);
-        for (String id : modelOrder()) {
-            RadioButton radio = lens(R.string.live_model);
-            radio.setText(providerName(id));
-            radio.setTag(id);
-            providers.addView(radio);
-            if (providers.getChildCount() == 1) providers.check(radio.getId());
-        }
-        add(content, providers, 4);
-        return providers;
-    }
-
     private EditText addDuplexKey() {
         EditText field = keyEditor();
         field.setHint(getString(R.string.key_field) + " (Gemini Live Duplex 1)");
@@ -651,32 +637,51 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
         screen(Screen.WELCOME, R.string.welcome_title, false);
         if (message != 0) setNotice(message);
         add(content, label(R.string.welcome_description, 17), 0);
-        RadioGroup providers = addProviderPicker();
+        List<String> order = modelOrder();
+        add(content, heading(R.string.model_order, 20), 12);
+        addModelOrder(order, false);
         EditText key = keyEditor();
         add(content, key, 18);
         addKeyActions(key, false);
         EditText openAiKey = addOpenAiEditor();
-        Button useKey = button(R.string.use_api_key, ButtonStyle.PRIMARY, null);
+        Switch shared = settingsSwitch(R.string.duplex_shared, preferences.getBoolean(SHARED, true), 12);
+        LinearLayout outer = content;
+        LinearLayout custom = column();
+        add(outer, custom, 0);
+        content = custom;
+        EditText duplex = addDuplexKey();
+        addKeyActions(duplex, "duplex");
+        content = outer;
+        shared.setOnCheckedChangeListener((view, checked) -> custom.setVisibility(checked ? View.GONE : View.VISIBLE));
+        custom.setVisibility(shared.isChecked() ? View.GONE : View.VISIBLE);
+        Button useKey = button(R.string.welcome_start, ButtonStyle.PRIMARY, null);
         useKey.setOnClickListener(view -> {
             if (backupBusy) return;
             String value = normalizeKey(key.getText());
             String valueOpenAi = normalizeKey(openAiKey.getText());
-            String chosen = (String) providers.findViewById(providers.getCheckedRadioButtonId()).getTag();
-            EditText primary = chosen.equals("openai") ? openAiKey : key;
+            boolean useShared = shared.isChecked();
+            String valueDuplex = useShared ? "" : normalizeKey(duplex.getText());
             EditText invalid = !validOptionalKey(value) ? key : !validOptionalKey(valueOpenAi) ? openAiKey
-                    : normalizeKey(primary.getText()).isEmpty() ? primary : null;
+                    : !validOptionalKey(valueDuplex) ? duplex : null;
+            if (invalid == null && value.isEmpty() && valueOpenAi.isEmpty() && valueDuplex.isEmpty()) {
+                invalid = switch (order.get(0)) {
+                    case "openai" -> openAiKey;
+                    case "duplex" -> useShared ? key : duplex;
+                    default -> key;
+                };
+            }
             if (invalid != null) {
                 invalid.setError(getText(invalid.length() == 0 ? R.string.key_missing : R.string.key_invalid));
                 invalid.requestFocus();
                 return;
             }
+            List<String> selectedOrder = List.copyOf(order);
             useKey.setEnabled(false);
             load(() -> {
                 SharedPreferences.Editor editor = preferences.edit().putBoolean(WELCOME_COMPLETE, true);
-                List<String> order = modelOrder();
-                order.remove(chosen);
-                order.add(0, chosen);
-                editor.putString(ORDER, String.join(",", order)).putString(LIVE_PROVIDER, chosen);
+                editor.putString(ORDER, String.join(",", selectedOrder)).putString(LIVE_PROVIDER, selectedOrder.get(0));
+                editor.putBoolean(SHARED, useShared);
+                if (!useShared) duplexKeys.update(editor, valueDuplex);
                 keys.update(editor, value);
                 openAiKeys.update(editor, valueOpenAi);
                 if (!editor.commit()) throw new IOException("Could not save credentials");
@@ -915,10 +920,13 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
 
     private void showModelOrder() {
         screen(Screen.MODEL_ORDER, R.string.model_order, true);
+        addModelOrder(modelOrder(), true);
+    }
+
+    private void addModelOrder(List<String> order, boolean saveImmediately) {
         TextView info = label(R.string.order_info, 17);
         info.setFocusable(true);
         add(content, info, 4);
-        List<String> order = modelOrder();
         List<Button> rows = new ArrayList<>();
         for (int i = 0; i < order.size(); i++) {
             int index = i;
@@ -931,7 +939,7 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
                         .setItems(labels, (dialog, selected) -> {
                             int target = index + (commands.get(selected) == R.string.move_up ? -1 : 1);
                             Collections.swap(order, index, target);
-                            saveOrder(order);
+                            if (saveImmediately) saveOrder(order);
                             for (int j = 0; j < order.size(); j++) rows.get(j).setText(providerName(order.get(j)));
                             rows.get(target).requestFocus();
                             rows.get(target).sendAccessibilityEvent(android.view.accessibility.AccessibilityEvent.TYPE_VIEW_FOCUSED);
@@ -2211,11 +2219,15 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
     }
 
     @Override
-    public void onModelFallback(String model, int cause, String code) {
+    public void onModelSwitched(String id, int cause, String code) {
         if (call == null) return;
-        String detail = code.isEmpty() ? "" : " (" + code + ")";
+        String message = getString(R.string.model_switched) + ". " + providerName(id);
+        if (code != null) {
+            String detail = code.isEmpty() ? "" : " (" + code + ")";
+            message = DuplexLive.NAME + ". " + getString(cause) + detail + " " + message;
+        }
         notice.setVisibility(View.VISIBLE);
-        notice.setText(model + ". " + getString(cause) + detail + " " + getString(R.string.model_switched));
+        notice.setText(message);
     }
 
     @Override

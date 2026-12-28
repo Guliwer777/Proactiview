@@ -949,7 +949,9 @@ final class AppModel: ObservableObject {
                 restoringModelAfterFailedSwitch = false
                 switchRollbackProvider = nil
                 switchConversation = nil
-                if !restored { AccessibilityAnnouncer.announce(L("model_switched")) }
+                if !restored {
+                    AccessibilityAnnouncer.announce(L("model_switched") + ". " + AppSettings.modelName(activeProvider))
+                }
             }
             geminiTechnicalState = "Połączono; klucz API zaakceptowany"
             microphoneTechnicalState = "Uruchamianie mikrofonu"

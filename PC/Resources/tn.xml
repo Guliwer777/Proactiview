@@ -1,6 +1,6 @@
 <resources>
     <string name="app_name">Proactiview</string>
-    <string name="home_description">Bua le sekao mme o utlwe ditlhaloso tsa se khamera e se bonang. Go ikaegile ka sekao, o ka utlwa gape ka diphetogo tsa botlhokwa ntle le go botsa.</string>
+    <string name="home_description">Bua ka tlhamalalo le mothusi mme o reetse tlhaloso ya se khamera e se bonang. Go ikaegile ka sekao, o ka utlwa gape ka diphetogo tsa botlhokwa ntle le go botsa.</string>
     <string name="start_call">Simolola motlotlo</string>
     <string name="shortcut_short">Simolola motlotlo</string>
     <string name="settings">Diseting</string>
@@ -101,7 +101,8 @@
     <string name="voice_saved">Lentswe la mothusi le bolokilwe.</string>
     <string name="settings_saved">Diseting di bolokilwe.</string>
     <string name="welcome_title">O amogetswe mo Proactiview</string>
-    <string name="welcome_description">Bua le sekao mme o utlwe ditlhaloso tsa se khamera e se bonang. Go ikaegile ka sekao, o ka utlwa gape ka diphetogo tsa botlhokwa ntle le go botsa.</string>
+    <string name="welcome_start">A re simololeng</string>
+    <string name="welcome_description">Bua ka tlhamalalo le mothusi mme o reetse tlhaloso ya se khamera e se bonang. Go ikaegile ka sekao, o ka utlwa gape ka diphetogo tsa botlhokwa ntle le go botsa.</string>
     <string name="backup_heading">Bekapo ya tshedimosetso</string>
     <string name="backup_notice">O ka reka le go romela ntle faele e e nang le hisitori ya motlotlo wa gago le diseting tsa tiriswa.</string>
     <string name="backup_import">Hisitori ya thomeloteng le diseting</string>
@@ -165,7 +166,7 @@
     <string name="whats_new">Ke eng se sesha</string>
     <string name="whats_new_version">Ke eng se sesha mo {0}</string>
     <string name="help_voice_examples">“Fedisa pitso ena.”&#10;“Tsaya senepe jaanong.”&#10;“Tsaya senepe fa sefatlhego sa me sotlhe se le mo foreimeng.”&#10;“Tsaya senepe sa sekerini.”&#10;“Mpolelele gore sekerini se bonesa leng.”&#10;“Batla mo webong gore nka reka kae sengwe se se tshwanang le seno.”</string>
-    <string name="release_notes">Gemini Live Duplex 1. Dirisa dipeakanyo tsa Gemini 4 Live.</string>
+    <string name="release_notes">Tlhopha tatelano ya dimotlolo mo sekirining sa kamogelo.</string>
     <string name="call_message">Molaetsa go sekao</string>
     <string name="call_message_send">Romela</string>
     <string name="call_message_error">Molaetsa ga o a kgona go romelwa.</string>

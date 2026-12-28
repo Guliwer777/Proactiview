@@ -1,5 +1,5 @@
 <resources>
-    <string name="home_description">Siaradwch â model a chlywed disgrifiadau o\'r hyn y mae\'r camera yn ei weld. Yn dibynnu ar y model, gallwch hefyd glywed am newidiadau pwysig heb ofyn.</string>
+    <string name="home_description">Sgwrsiwch yn fyw â chynorthwyydd a gwrandewch ar ddisgrifiadau o\'r hyn y mae\'r camera\'n ei weld. Yn dibynnu ar y model, gallwch hefyd glywed am newidiadau pwysig heb ofyn.</string>
     <string name="start_call">Dechrau sgwrs</string>
     <string name="shortcut_short">Dechrau sgwrs</string>
     <string name="settings">Gosodiadau</string>
@@ -17,7 +17,7 @@
     <string name="key_field">Allwedd API</string>
     <string name="key_paste">Gludo\'r allwedd o\'r clipfwrdd</string>
     <string name="key_pasted">Allwedd wedi\'i gludo.</string>
-    <string name="use_api_key">Defnyddio’r allwedd hon</string>
+    <string name="welcome_start">Dechreuwn</string>
     <string name="key_clipboard_error">Copïwch allwedd API ddilys i\'r clipfwrdd a cheisiwch eto.</string>
     <string name="key_remove">Dileu\'r allwedd sydd wedi\'i chadw</string>
     <string name="key_invalid">Rhowch allwedd API ddilys heb fylchau.</string>
@@ -82,7 +82,7 @@
     <string name="settings_saved">Gosodiadau wedi\'u cadw.</string>
     <string name="settings_save_error">Methu cadw gosodiadau.</string>
     <string name="welcome_title">Croeso i Proactiview</string>
-    <string name="welcome_description">Siaradwch â model a chlywed disgrifiadau o\'r hyn y mae\'r camera yn ei weld. Yn dibynnu ar y model, gallwch hefyd glywed am newidiadau pwysig heb ofyn.</string>
+    <string name="welcome_description">Sgwrsiwch yn fyw â chynorthwyydd a gwrandewch ar ddisgrifiadau o\'r hyn y mae\'r camera\'n ei weld. Yn dibynnu ar y model, gallwch hefyd glywed am newidiadau pwysig heb ofyn.</string>
     <string name="backup_heading">Data wrth gefn</string>
     <string name="backup_notice">Gallwch fewnforio ac allforio ffeil sy\'n cynnwys eich hanes sgwrs a gosodiadau ap.</string>
     <string name="backup_import">Mewnforio hanes a gosodiadau</string>

@@ -1,5 +1,5 @@
 <resources>
-    <string name="home_description">تحدث إلى عارضة الأزياء واستمع إلى أوصاف ما تراه الكاميرا. اعتمادًا على الطراز، يمكنك أيضًا سماع التغييرات المهمة دون أن تطلب ذلك.</string>
+    <string name="home_description">تحدّث مباشرة مع مساعد واستمع إلى وصف ما تلتقطه الكاميرا. اعتمادًا على الطراز، يمكنك أيضًا سماع التغييرات المهمة دون أن تطلب ذلك.</string>
     <string name="start_call">بدء محادثة</string>
     <string name="shortcut_short">بدء محادثة</string>
     <string name="settings">الإعدادات</string>
@@ -17,7 +17,7 @@
     <string name="key_field">مفتاح واجهة برمجة التطبيقات</string>
     <string name="key_paste">لصق المفتاح من الحافظة</string>
     <string name="key_pasted">تم لصق المفتاح.</string>
-    <string name="use_api_key">استخدم هذا المفتاح</string>
+    <string name="welcome_start">لنبدأ</string>
     <string name="key_clipboard_error">انسخ مفتاح API صالحًا إلى الحافظة وحاول مرة أخرى.</string>
     <string name="key_remove">إزالة المفتاح المحفوظ</string>
     <string name="key_invalid">أدخل مفتاح API صالحًا بدون مسافات.</string>
@@ -82,7 +82,7 @@
     <string name="settings_saved">تم حفظ الإعدادات.</string>
     <string name="settings_save_error">تعذّر حفظ الإعدادات.</string>
     <string name="welcome_title">مرحبًا بك في Proactiview</string>
-    <string name="welcome_description">تحدث إلى عارضة الأزياء واستمع إلى أوصاف ما تراه الكاميرا. اعتمادًا على الطراز، يمكنك أيضًا سماع التغييرات المهمة دون أن تطلب ذلك.</string>
+    <string name="welcome_description">تحدّث مباشرة مع مساعد واستمع إلى وصف ما تلتقطه الكاميرا. اعتمادًا على الطراز، يمكنك أيضًا سماع التغييرات المهمة دون أن تطلب ذلك.</string>
     <string name="backup_heading">نسخة احتياطية</string>
     <string name="backup_notice">يمكنك استيراد وتصدير ملف يحتوي على سجل المحادثات وإعدادات التطبيق.</string>
     <string name="backup_import">استيراد سجل المحادثات والإعدادات</string>

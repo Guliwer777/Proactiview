@@ -1,1 +1,1 @@
-Naprawiliśmy połączenia z Gemini Live Duplex 1. Na Androidzie aplikacja mogła od razu przełączyć się na kolejny model. Lista głosów Gemini otwiera się teraz od pozycji „Domyślny głos”. Duplex działa z bezpłatnymi i płatnymi kluczami Gemini.
+Na ekranie powitalnym możesz ustawić kolejność modeli. Po przełączeniu rozmowy czytnik ekranu podaje nazwę aktywnego modelu. W Windows przywróciliśmy poprzedni układ strony głównej i naprawiliśmy błąd, przez który aplikacja zamykała się przy otwieraniu ustawień.

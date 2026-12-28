@@ -1,6 +1,6 @@
 <resources>
     <string name="app_name">Proactiview</string>
-    <string name="home_description">మోడల్‌తో మాట్లాడండి మరియు కెమెరా ఏమి చూస్తుందో వివరణలను వినండి. మోడల్ ఆధారంగా, మీరు అడగకుండానే ముఖ్యమైన మార్పుల గురించి కూడా వినవచ్చు.</string>
+    <string name="home_description">సహాయకుడితో ప్రత్యక్షంగా మాట్లాడండి. కెమెరా చూసే దృశ్యం గురించి వివరణలు వినండి. మోడల్ ఆధారంగా, మీరు అడగకుండానే ముఖ్యమైన మార్పుల గురించి కూడా వినవచ్చు.</string>
     <string name="start_call">సంభాషణను ప్రారంభించండి</string>
     <string name="shortcut_short">సంభాషణను ప్రారంభించండి</string>
     <string name="settings">సెట్టింగ్‌లు</string>
@@ -101,7 +101,8 @@
     <string name="voice_saved">అసిస్టెంట్ వాయిస్ సేవ్ చేయబడింది.</string>
     <string name="settings_saved">సెట్టింగ్‌లు సేవ్ చేయబడ్డాయి.</string>
     <string name="welcome_title">Proactiviewకి స్వాగతం</string>
-    <string name="welcome_description">మోడల్‌తో మాట్లాడండి మరియు కెమెరా ఏమి చూస్తుందో వివరణలను వినండి. మోడల్ ఆధారంగా, మీరు అడగకుండానే ముఖ్యమైన మార్పుల గురించి కూడా వినవచ్చు.</string>
+    <string name="welcome_start">మొదలుపెడదాం</string>
+    <string name="welcome_description">సహాయకుడితో ప్రత్యక్షంగా మాట్లాడండి. కెమెరా చూసే దృశ్యం గురించి వివరణలు వినండి. మోడల్ ఆధారంగా, మీరు అడగకుండానే ముఖ్యమైన మార్పుల గురించి కూడా వినవచ్చు.</string>
     <string name="backup_heading">డేటా బ్యాకప్</string>
     <string name="backup_notice">మీరు మీ సంభాషణ చరిత్ర మరియు యాప్ సెట్టింగ్‌లను కలిగి ఉన్న ఫైల్‌ను దిగుమతి చేసుకోవచ్చు మరియు ఎగుమతి చేయవచ్చు.</string>
     <string name="backup_import">చరిత్ర మరియు సెట్టింగ్‌లను దిగుమతి చేయండి</string>
@@ -165,7 +166,7 @@
     <string name="whats_new">కొత్తవి ఏమిటి</string>
     <string name="whats_new_version">{0}లో కొత్తవి ఏమిటి</string>
     <string name="help_voice_examples">"ఈ కాల్ ముగించు."&#10;"ఇప్పుడే ఫోటో తీయండి."&#10;"నా ముఖం మొత్తం ఫ్రేమ్‌లో ఉన్నప్పుడు ఫోటో తీయండి."&#10;"స్క్రీన్ షాట్ తీయండి."&#10;"స్క్రీన్ వెలిగినప్పుడు చెప్పు."&#10;"నేను ఇలాంటివి ఎక్కడ కొనుగోలు చేయగలనో వెబ్‌లో వెతకండి."</string>
-    <string name="release_notes">Gemini Live Duplex 1. Gemini 4 Live సెట్టింగ్‌లను ఉపయోగించండి.</string>
+    <string name="release_notes">స్వాగత స్క్రీన్‌లో మోడల్‌ల క్రమాన్ని ఎంచుకోండి.</string>
     <string name="call_message">మోడల్‌కు సందేశం</string>
     <string name="call_message_send">పంపండి</string>
     <string name="call_message_error">సందేశాన్ని పంపడం సాధ్యం కాలేదు.</string>

@@ -4,7 +4,7 @@
 "home.settings" = "Sajoo";
 "home.favorites" = "Haasaawwan jaallataman";
 "home.subtitle" = "Mana";
-"home.description" = "Moodeela tokko waliin haasa'ii ibsa waan kaameraan arge dhaga'i. Moodeela irratti hundaa’uun jijjiirama barbaachisaa ta’es osoo hin gaafatin dhaga’uu dandeessu.";
+"home.description" = "gargaaraa waliin kallattiin haasa’i, ibsa waan kaameraan argus dhaggeeffadhu. Moodeela irratti hundaa’uun jijjiirama barbaachisaa ta’es osoo hin gaafatin dhaga’uu dandeessu.";
 "home.no_key" = "Dursa furtuu API Sajoo keessatti saagi.";
 "settings.api_key" = "Furtuu API";
 "settings.save_key" = "Furtuu API saagi";
@@ -182,10 +182,10 @@
 "allow_openai_search" = "Barbaacha weebsaayitii hayyamaa";
 "settings.version" = "Version %@ fayyadamaa jirta.";
 "openai_api_key" = "Furtuu API";
-"settings.key_use" = "Furtuu kana fayyadami";
+"welcome_start" = "Haa jalqabnu";
 "call.options" = "To’annoo haasawa dabalataa";
-"release_notes" = "Gemini Live Duplex 1. Qindaa’ina Gemini 4 Live fayyadami.";
-"welcome.description" = "Moodeela tokko waliin haasa'ii ibsa waan kaameraan arge dhaga'i. Moodeela irratti hundaa’uun jijjiirama barbaachisaa ta’es osoo hin gaafatin dhaga’uu dandeessu.";
+"release_notes" = "Fuula simannaa irratti tartiiba moodeelotaa filadhu.";
+"welcome.description" = "gargaaraa waliin kallattiin haasa’i, ibsa waan kaameraan argus dhaggeeffadhu. Moodeela irratti hundaa’uun jijjiirama barbaachisaa ta’es osoo hin gaafatin dhaga’uu dandeessu.";
 "call.toggle_microphone" = "Sagalee maaykiroofoonii cufi / Sagalee maaykiroofoonii deebisii bani";
 "call.toggle_camera" = "Kaameeraa ibsi / Kaameeraa cufaa";
 "call.toggle_light" = "Ifa harkaa jijjiiruu";

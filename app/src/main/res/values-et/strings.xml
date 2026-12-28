@@ -1,5 +1,5 @@
 <resources>
-    <string name="home_description">Rääkige modelliga ja kuulake kirjeldusi selle kohta, mida kaamera näeb. Olenevalt mudelist saad olulistest muudatustest kuulda ka küsimata.</string>
+    <string name="home_description">Vestle reaalajas abilisega ja kuula, mida kaamera näeb. Olenevalt mudelist saad olulistest muudatustest kuulda ka küsimata.</string>
     <string name="start_call">Alusta vestlust</string>
     <string name="shortcut_short">Alusta vestlust</string>
     <string name="settings">Seaded</string>
@@ -17,7 +17,7 @@
     <string name="key_field">API võti</string>
     <string name="key_paste">Kleepige võti lõikelaualt</string>
     <string name="key_pasted">Võti kleebitud.</string>
-    <string name="use_api_key">Kasuta seda võtit</string>
+    <string name="welcome_start">Alustame</string>
     <string name="key_clipboard_error">Kopeerige kehtiv API-võti lõikelauale ja proovige uuesti.</string>
     <string name="key_remove">Eemalda salvestatud võti</string>
     <string name="key_invalid">Sisestage kehtiv API-võti ilma tühikuteta.</string>
@@ -82,7 +82,7 @@
     <string name="settings_saved">Seaded salvestatud.</string>
     <string name="settings_save_error">Seadeid ei saanud salvestada.</string>
     <string name="welcome_title">Tere tulemast rakendusse Proactiview</string>
-    <string name="welcome_description">Rääkige modelliga ja kuulake kirjeldusi selle kohta, mida kaamera näeb. Olenevalt mudelist saad olulistest muudatustest kuulda ka küsimata.</string>
+    <string name="welcome_description">Vestle reaalajas abilisega ja kuula, mida kaamera näeb. Olenevalt mudelist saad olulistest muudatustest kuulda ka küsimata.</string>
     <string name="backup_heading">Andmete varundamine</string>
     <string name="backup_notice">Saate importida ja eksportida faili, mis sisaldab teie vestluste ajalugu ja rakenduse seadeid.</string>
     <string name="backup_import">Impordi ajalugu ja seaded</string>

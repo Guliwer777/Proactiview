@@ -1,6 +1,6 @@
 <resources>
     <string name="app_name">Proactiview</string>
-    <string name="home_description">Razgovarajte s modelom i čujte opise onoga što kamera vidi. Ovisno o modelu, o važnim promjenama možete čuti i bez pitanja.</string>
+    <string name="home_description">Razgovarajte uživo s asistentom i slušajte opise onoga što kamera vidi. Ovisno o modelu, o važnim promjenama možete čuti i bez pitanja.</string>
     <string name="start_call">Započni razgovor</string>
     <string name="shortcut_short">Započni razgovor</string>
     <string name="settings">Postavke</string>
@@ -101,7 +101,8 @@
     <string name="voice_saved">Glas Asistenta je spremljen.</string>
     <string name="settings_saved">Postavke su spremljene.</string>
     <string name="welcome_title">Dobrodošli u Proactiview</string>
-    <string name="welcome_description">Razgovarajte s modelom i čujte opise onoga što kamera vidi. Ovisno o modelu, o važnim promjenama možete čuti i bez pitanja.</string>
+    <string name="welcome_start">Počnimo</string>
+    <string name="welcome_description">Razgovarajte uživo s asistentom i slušajte opise onoga što kamera vidi. Ovisno o modelu, o važnim promjenama možete čuti i bez pitanja.</string>
     <string name="backup_heading">Sigurnosna kopija podataka</string>
     <string name="backup_notice">Možete uvesti i izvesti datoteku koja sadrži vašu povijest razgovora i postavke aplikacije.</string>
     <string name="backup_import">Uvoz povijesti i postavki</string>
@@ -165,7 +166,7 @@
     <string name="whats_new">Što je novo</string>
     <string name="whats_new_version">Što je novo u {0}</string>
     <string name="help_voice_examples">„Završi poziv.”&#10;„Fotografiraj sada.”&#10;„Fotografiraj kad mi cijelo lice bude u kadru.”&#10;„Napravi snimku zaslona.”&#10;„Javi mi kad se zaslon upali.”&#10;„Potraži na internetu gdje mogu kupiti nešto slično.”</string>
-    <string name="release_notes">Gemini Live Duplex 1. Koristi postavke modela Gemini 4 Live.</string>
+    <string name="release_notes">Odaberite redoslijed modela na zaslonu dobrodošlice.</string>
     <string name="call_message">Poruka modelu</string>
     <string name="call_message_send">Poslati</string>
     <string name="call_message_error">Poruka nije mogla biti poslana.</string>

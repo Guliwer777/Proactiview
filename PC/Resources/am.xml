@@ -1,6 +1,6 @@
 <resources>
     <string name="app_name">Proactiview</string>
-    <string name="home_description">ከአንድ ሞዴል ጋር ተነጋገሩ እና ካሜራው የሚያየውን መግለጫ ይስሙ። በአምሳያው ላይ በመመስረት, ሳይጠይቁ ስለ አስፈላጊ ለውጦችም መስማት ይችላሉ.</string>
+    <string name="home_description">ከረዳት ጋር በቀጥታ ይነጋገሩ፣ ካሜራው የሚያየውንም መግለጫ ያዳምጡ። በአምሳያው ላይ በመመስረት, ሳይጠይቁ ስለ አስፈላጊ ለውጦችም መስማት ይችላሉ.</string>
     <string name="start_call">ውይይት ጀምር</string>
     <string name="shortcut_short">ውይይት ጀምር</string>
     <string name="settings">ቅንብሮች</string>
@@ -101,7 +101,8 @@
     <string name="voice_saved">የረዳት ድምጽ ተቀምጧል።</string>
     <string name="settings_saved">ቅንብሮች ተቀምጠዋል።</string>
     <string name="welcome_title">ወደ Proactiview እንኳን በደህና መጡ</string>
-    <string name="welcome_description">ከአንድ ሞዴል ጋር ተነጋገሩ እና ካሜራው የሚያየውን መግለጫ ይስሙ። በአምሳያው ላይ በመመስረት, ሳይጠይቁ ስለ አስፈላጊ ለውጦችም መስማት ይችላሉ.</string>
+    <string name="welcome_start">እንጀምር</string>
+    <string name="welcome_description">ከረዳት ጋር በቀጥታ ይነጋገሩ፣ ካሜራው የሚያየውንም መግለጫ ያዳምጡ። በአምሳያው ላይ በመመስረት, ሳይጠይቁ ስለ አስፈላጊ ለውጦችም መስማት ይችላሉ.</string>
     <string name="backup_heading">የውሂብ ምትኬ</string>
     <string name="backup_notice">የውይይት ታሪክዎን እና የመተግበሪያ ቅንብሮችዎን የያዘ ፋይል ማስመጣት እና ወደ ውጭ መላክ ይችላሉ።</string>
     <string name="backup_import">ታሪክ እና ቅንብሮችን አስመጣ</string>
@@ -165,7 +166,7 @@
     <string name="whats_new">ምን አዲስ ነገር አለ</string>
     <string name="whats_new_version">በ{0} ውስጥ ምን አዲስ ነገር አለ?</string>
     <string name="help_voice_examples">"ይህን ጥሪ ጨርስ።"&#10;"አሁን ፎቶ አንሳ"&#10;"ፊቴ በሙሉ ፍሬም ውስጥ ሲሆን ፎቶ አንሳ።"&#10;"ቅጽበታዊ ገጽ እይታ ያንሱ።"&#10;"ስክሪኑ ሲበራ ንገረኝ"&#10;"እንዲህ ያለ ነገር የት እንደምገዛ ድሩን ፈልግ።"</string>
-    <string name="release_notes">Gemini Live Duplex 1. የGemini 4 Live ቅንብሮችን ተጠቀም.</string>
+    <string name="release_notes">በእንኳን ደህና መጡ ገጽ ላይ የሞዴሎቹን ቅደም ተከተል ይምረጡ።</string>
     <string name="call_message">ለአምሳያው መልእክት</string>
     <string name="call_message_send">ላክ</string>
     <string name="call_message_error">መልእክቱ መላክ አልተቻለም።</string>

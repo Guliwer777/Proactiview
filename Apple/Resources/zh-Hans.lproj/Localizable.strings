@@ -9,7 +9,7 @@
 "home.settings" = "设置";
 "home.favorites" = "收藏的对话";
 "home.subtitle" = "家";
-"home.description" = "与模特交谈并听取有关相机所见内容的描述。根据型号的不同，您无需询问也可以获悉重要的更改。";
+"home.description" = "与助手实时对话，并听取对摄像头所见内容的描述。助手还可以主动描述画面中的重要变化，无需你提问。";
 "home.no_key" = "首先在“设置”中保存 API 密钥。";
 "settings.api_key" = "API密钥";
 "settings.save_key" = "保存";
@@ -201,10 +201,10 @@
 "allow_openai_search" = "允许网络搜索";
 "settings.version" = "你正在使用 %@ 版。";
 "openai_api_key" = "API密钥";
-"settings.key_use" = "使用此密钥";
+"welcome_start" = "开始使用";
 "call.options" = "更多对话控制";
-"release_notes" = "Gemini Live Duplex 1. 使用 Gemini 4 Live 的设置.";
-"welcome.description" = "与模特交谈并听取有关相机所见内容的描述。根据型号的不同，您无需询问也可以获悉重要的更改。";
+"release_notes" = "现在可以在欢迎界面设置模型顺序。切换模型后，屏幕阅读器会读出当前模型的名称。修复了 Windows 版打开设置时崩溃的问题。";
+"welcome.description" = "与助手实时对话，并听取对摄像头所见内容的描述。助手还可以主动描述画面中的重要变化，无需你提问。";
 "call.toggle_microphone" = "将麦克风静音 / 取消麦克风静音";
 "call.toggle_camera" = "开启摄像头 / 关闭摄像头";
 "call.toggle_light" = "切换手电筒";

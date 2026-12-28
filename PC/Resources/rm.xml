@@ -1,6 +1,6 @@
 <resources>
     <string name="app_name">Proactiview</string>
-    <string name="home_description">Discurra cun in model e ta lascha descriver quai che la camera vesa. Tut tenor il model audas ti era da midadas impurtantas senza dumandar.</string>
+    <string name="home_description">Discurra directamain cun in assistent e ta lascha descriver quai che la camera vesa. Tut tenor il model audas ti era da midadas impurtantas senza dumandar.</string>
     <string name="start_call">Cumenzar in discurs</string>
     <string name="shortcut_short">Cumenzar in discurs</string>
     <string name="settings">Parameters</string>
@@ -101,7 +101,8 @@
     <string name="voice_saved">Assistent linguistic memorisà.</string>
     <string name="settings_saved">Pensums memorisads.</string>
     <string name="welcome_title">Bainvegni tar Proactiview.</string>
-    <string name="welcome_description">Discurra cun in model e ta lascha descriver quai che la camera vesa. Tut tenor il model audas ti era da midadas impurtantas senza dumandar.</string>
+    <string name="welcome_start">Cumenzain</string>
+    <string name="welcome_description">Discurra directamain cun in assistent e ta lascha descriver quai che la camera vesa. Tut tenor il model audas ti era da midadas impurtantas senza dumandar.</string>
     <string name="backup_heading">Segirada da datas</string>
     <string name="backup_notice">Vus pudais importar ed exportar ina datoteca che cuntegna l’andament dal chat e las preferenzas da l’app.</string>
     <string name="backup_import">Importai il decurs e las parameters.</string>
@@ -165,7 +166,7 @@
     <string name="whats_new">Tge è nov?</string>
     <string name="whats_new_version">Tge è nov tar {0}?</string>
     <string name="help_voice_examples">«Terminescha quest discurs.»&#10;«Fa ussa ina fotografia.»&#10;«Fa ina fotografia cur che mia fatscha è dal tuttafatg visibla en il maletg.»&#10;«Fa in maletg dal visur.»&#10;«Di a mai cur ch’il visur s’envida.»&#10;«Tschertga en l’internet nua che jau poss cumprar insatge sumegliant.»</string>
-    <string name="release_notes">Gemini Live Duplex 1. Duvrar las configuraziuns da Gemini 4 Live.</string>
+    <string name="release_notes">Tscherna la successiun dals models sin il visur da bainvegni.</string>
     <string name="call_message">Messadi al model</string>
     <string name="call_message_send">Emissiuns</string>
     <string name="call_message_error">Il messadi n’è betg vegnì emess.</string>

@@ -1,5 +1,5 @@
 <resources>
-    <string name="home_description">Waxtaan ak benn model nga déglu li kameraa bi di gis. Su jogee ci model bi, mën nga dégg coppite yu am solo te doo laaj.</string>
+    <string name="home_description">Waxtaanal ci saa si ak ab jàppalekat te déglu li kamera bi di gis. Su jogee ci model bi, mën nga dégg coppite yu am solo te doo laaj.</string>
     <string name="start_call">Tambalil waxtaan</string>
     <string name="shortcut_short">Tambalil waxtaan</string>
     <string name="settings">Jekkal</string>
@@ -17,7 +17,7 @@
     <string name="key_field">Caabi API</string>
     <string name="key_paste">Teg butoŋu clipboard</string>
     <string name="key_pasted">Taf nañu caabi bi.</string>
-    <string name="use_api_key">Jëfandikoo caabi bii</string>
+    <string name="welcome_start">Nanu tàmbali</string>
     <string name="key_clipboard_error">Kopie ab caabi API bu baax ci clipboard bi nga jéemaat.</string>
     <string name="key_remove">Dindi caabi biñ denc</string>
     <string name="key_invalid">Bindal ab caabi API bu baax te du am benn bayaal.</string>
@@ -82,7 +82,7 @@
     <string name="settings_saved">Dañu denc jekkal yi.</string>
     <string name="settings_save_error">Mënu ñu denc jekkal yi.</string>
     <string name="welcome_title">Nanga def ci Proactiview</string>
-    <string name="welcome_description">Waxtaan ak benn model nga déglu li kameraa bi di gis. Su jogee ci model bi, mën nga dégg coppite yu am solo te doo laaj.</string>
+    <string name="welcome_description">Waxtaanal ci saa si ak ab jàppalekat te déglu li kamera bi di gis. Su jogee ci model bi, mën nga dégg coppite yu am solo te doo laaj.</string>
     <string name="backup_heading">Sauvegarde de données</string>
     <string name="backup_notice">Mën nga indi wala génne ab fichier bu def sa jaar-jaaru waxtaan ak jekkal aplikaasioŋ bi.</string>
     <string name="backup_import">Dugal jaar-jaar ak jekkal</string>

@@ -1,6 +1,6 @@
 <resources>
     <string name="app_name">Proactiview</string>
-    <string name="home_description">Wo ne mfoniniyɛfo bi nkasa na tie nea mfoninitwa afiri no hu ho nkyerɛkyerɛmu. Ɛdenam nhwɛso no so no, wubetumi ate nsakrae a ɛho hia nso ho asɛm a wummisa.</string>
+    <string name="home_description">Wo ne ɔboafo nkasa tẽẽ na tie nea mfoninitwa mfiri no hu ho nkyerɛkyerɛmu. Ɛdenam nhwɛso no so no, wubetumi ate nsakrae a ɛho hia nso ho asɛm a wummisa.</string>
     <string name="start_call">Fi ase bɔ nkɔmmɔ</string>
     <string name="shortcut_short">Fi ase bɔ nkɔmmɔ</string>
     <string name="settings">Nsiesiei a Wɔde Yɛ Adwuma</string>
@@ -101,7 +101,8 @@
     <string name="voice_saved">Assistant nne a wɔakora so.</string>
     <string name="settings_saved">Nsiesiei ahorow a wɔakora so.</string>
     <string name="welcome_title">Yɛma wo akwaaba ba Proactiview</string>
-    <string name="welcome_description">Wo ne mfoniniyɛfo bi nkasa na tie nea mfoninitwa afiri no hu ho nkyerɛkyerɛmu. Ɛdenam nhwɛso no so no, wubetumi ate nsakrae a ɛho hia nso ho asɛm a wummisa.</string>
+    <string name="welcome_start">Yɛnhyɛ ase</string>
+    <string name="welcome_description">Wo ne ɔboafo nkasa tẽẽ na tie nea mfoninitwa mfiri no hu ho nkyerɛkyerɛmu. Ɛdenam nhwɛso no so no, wubetumi ate nsakrae a ɛho hia nso ho asɛm a wummisa.</string>
     <string name="backup_heading">Data a wɔde sie</string>
     <string name="backup_notice">Wubetumi de fael bi a wo nkɔmmɔbɔ abakɔsɛm ne app nhyehyɛe ahorow wom aba na wode akɔ amannɔne.</string>
     <string name="backup_import">Fa abakɔsɛm ne nhyehyɛe ahorow ba</string>
@@ -165,7 +166,7 @@
     <string name="whats_new">Nea ɛyɛ foforo</string>
     <string name="whats_new_version">Nea ɛyɛ foforo wɔ {0} mu</string>
     <string name="help_voice_examples">“Fa ɔfrɛ yi ba awiei.”&#10;“Twa mfonini mprempren.”&#10;“Twa mfonini bere a m’anim nyinaa wɔ frame no mu no.”&#10;“Twa mfonini a ɛwɔ screen so.”&#10;“Ka kyerɛ me bere a screen no hyerɛn.”&#10;“Hwehwɛ baabi a metumi atɔ biribi te sɛ eyi wɔ wɛbsaet no so.”</string>
-    <string name="release_notes">Gemini Live Duplex 1. Fa Gemini 4 Live nhyehyɛe no di dwuma.</string>
+    <string name="release_notes">Paw sɛnea wopɛ sɛ nnwinnade no di so wɔ akwaaba kratafa no so.</string>
     <string name="call_message">Nkrasɛm a wɔde kɔma model no</string>
     <string name="call_message_send">Mane</string>
     <string name="call_message_error">Wɔantumi amfa nkrasɛm no ankɔ.</string>

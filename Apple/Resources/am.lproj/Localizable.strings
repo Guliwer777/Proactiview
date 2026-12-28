@@ -4,7 +4,7 @@
 "home.settings" = "ቅንብሮች";
 "home.favorites" = "ተወዳጅ ንግግሮች";
 "home.subtitle" = "ቤት";
-"home.description" = "ከአንድ ሞዴል ጋር ተነጋገሩ እና ካሜራው የሚያየውን መግለጫ ይስሙ። በአምሳያው ላይ በመመስረት, ሳይጠይቁ ስለ አስፈላጊ ለውጦችም መስማት ይችላሉ.";
+"home.description" = "ከረዳት ጋር በቀጥታ ይነጋገሩ፣ ካሜራው የሚያየውንም መግለጫ ያዳምጡ። በአምሳያው ላይ በመመስረት, ሳይጠይቁ ስለ አስፈላጊ ለውጦችም መስማት ይችላሉ.";
 "home.no_key" = "መጀመሪያ በቅንብሮች ውስጥ የኤፒአይ ቁልፍ ያስቀምጡ።";
 "settings.api_key" = "የኤፒአይ ቁልፍ";
 "settings.save_key" = "የAPI ቁልፍን አስቀምጥ";
@@ -182,10 +182,10 @@
 "allow_openai_search" = "የድር ፍለጋ ፍቀድ";
 "settings.version" = "ስሪት %@ እየተጠቀሙ ነው።";
 "openai_api_key" = "የኤፒአይ ቁልፍ";
-"settings.key_use" = "ይህን ቁልፍ ተጠቀም";
+"welcome_start" = "እንጀምር";
 "call.options" = "ተጨማሪ የውይይት መቆጣጠሪያዎች";
-"release_notes" = "Gemini Live Duplex 1. የGemini 4 Live ቅንብሮችን ተጠቀም.";
-"welcome.description" = "ከአንድ ሞዴል ጋር ተነጋገሩ እና ካሜራው የሚያየውን መግለጫ ይስሙ። በአምሳያው ላይ በመመስረት, ሳይጠይቁ ስለ አስፈላጊ ለውጦችም መስማት ይችላሉ.";
+"release_notes" = "በእንኳን ደህና መጡ ገጽ ላይ የሞዴሎቹን ቅደም ተከተል ይምረጡ።";
+"welcome.description" = "ከረዳት ጋር በቀጥታ ይነጋገሩ፣ ካሜራው የሚያየውንም መግለጫ ያዳምጡ። በአምሳያው ላይ በመመስረት, ሳይጠይቁ ስለ አስፈላጊ ለውጦችም መስማት ይችላሉ.";
 "call.toggle_microphone" = "ማይክሮፎን ድምጸ-ከል አድርግ / የማይክሮፎን ድምጸ-ከል አንሳ";
 "call.toggle_camera" = "ካሜራውን ያብሩ / ካሜራውን ያጥፉ";
 "call.toggle_light" = "የባትሪ ብርሃን ቀያይር";

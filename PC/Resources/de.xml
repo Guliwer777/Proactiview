@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
 <resources>
-    <string name="home_description">Sprechen Sie mit einem Model und hören Sie Beschreibungen dessen, was die Kamera sieht. Je nach Modell können Sie sich auch unaufgefordert über wichtige Änderungen informieren.</string>
+    <string name="home_description">Sprich in Echtzeit mit einem Assistenten und lass dir beschreiben, was die Kamera sieht. Der Assistent kann wichtige Veränderungen im Bild auch von sich aus beschreiben.</string>
     <string name="start_call">Gespräch starten</string>
     <string name="shortcut_short">Gespräch starten</string>
     <string name="settings">Einstellungen</string>
@@ -100,7 +100,8 @@
     <string name="voice_saved">Stimme des Assistenten gespeichert.</string>
     <string name="settings_saved">Einstellungen gespeichert.</string>
     <string name="welcome_title">Willkommen bei Proactiview</string>
-    <string name="welcome_description">Sprechen Sie mit einem Model und hören Sie Beschreibungen dessen, was die Kamera sieht. Je nach Modell können Sie sich auch unaufgefordert über wichtige Änderungen informieren.</string>
+    <string name="welcome_start">Los geht’s</string>
+    <string name="welcome_description">Sprich in Echtzeit mit einem Assistenten und lass dir beschreiben, was die Kamera sieht. Der Assistent kann wichtige Veränderungen im Bild auch von sich aus beschreiben.</string>
     <string name="backup_heading">Datensicherung</string>
     <string name="backup_notice">Du kannst eine Datei mit dem Gesprächsverlauf und den App-Einstellungen importieren und exportieren.</string>
     <string name="backup_import">Verlauf und Einstellungen importieren</string>
@@ -163,7 +164,7 @@
     <string name="whats_new">Neuigkeiten</string>
     <string name="whats_new_version">Neu in Version {0}</string>
     <string name="help_voice_examples">„Beende das Gespräch.“&#10;„Mach jetzt ein Foto.“&#10;„Mach ein Foto, sobald mein ganzes Gesicht im Bild ist.“&#10;„Mach einen Screenshot.“&#10;„Sag mir Bescheid, sobald der Bildschirm heller wird.“&#10;„Suche im Internet, wo ich so etwas kaufen kann.“</string>
-    <string name="release_notes">Gemini Live Duplex 1. Einstellungen von Gemini 4 Live verwenden.</string>
+    <string name="release_notes">Auf dem Willkommensbildschirm können Sie die Reihenfolge der Modelle festlegen. Nach einem Wechsel liest der Screenreader den Namen des aktiven Modells vor. Unter Windows wurde ein Absturz beim Öffnen der Einstellungen behoben.</string>
     <string name="call_message">Nachricht an das Modell</string>
     <string name="call_message_send">Senden</string>
     <string name="call_message_error">Die Nachricht konnte nicht gesendet werden.</string>

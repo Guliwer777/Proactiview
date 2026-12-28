@@ -1,6 +1,6 @@
 <resources>
     <string name="app_name">Proactiview</string>
-    <string name="home_description">Разговарајте со модел и слушнете опис на она што камерата го гледа. Во зависност од моделот, можете да слушнете и за важни промени без да прашате.</string>
+    <string name="home_description">Разговарајте во живо со асистент и слушајте описи на она што го гледа камерата. Во зависност од моделот, можете да слушнете и за важни промени без да прашате.</string>
     <string name="start_call">Започнете разговор</string>
     <string name="shortcut_short">Започнете разговор</string>
     <string name="settings">Поставки</string>
@@ -101,7 +101,8 @@
     <string name="voice_saved">Гласот на „Помошникот“ е зачуван.</string>
     <string name="settings_saved">Поставките се зачувани.</string>
     <string name="welcome_title">Добредојдовте во Proactiview</string>
-    <string name="welcome_description">Разговарајте со модел и слушнете опис на она што камерата го гледа. Во зависност од моделот, можете да слушнете и за важни промени без да прашате.</string>
+    <string name="welcome_start">Да започнеме</string>
+    <string name="welcome_description">Разговарајте во живо со асистент и слушајте описи на она што го гледа камерата. Во зависност од моделот, можете да слушнете и за важни промени без да прашате.</string>
     <string name="backup_heading">Бекап на податоци</string>
     <string name="backup_notice">Можете да увезете и извезете датотека што ја содржи историјата на разговори и поставките за апликацијата.</string>
     <string name="backup_import">Увезете историја и поставки</string>
@@ -165,7 +166,7 @@
     <string name="whats_new">Што има ново</string>
     <string name="whats_new_version">Што има ново во {0}</string>
     <string name="help_voice_examples">„Завршете го овој повик“.&#10;„Фотографирајте сега“.&#10;„Фотографирајте кога целото мое лице е во кадарот“.&#10;„Направете слика од екранот“.&#10;„Кажи ми кога ќе светне екранот“.&#10;„Пребарај на интернет каде можам да купам вакво нешто“.</string>
-    <string name="release_notes">Gemini Live Duplex 1. Користи ги поставките на Gemini 4 Live.</string>
+    <string name="release_notes">Изберете редослед на моделите на екранот за добредојде.</string>
     <string name="call_message">Порака до моделот</string>
     <string name="call_message_send">Испрати</string>
     <string name="call_message_error">Пораката не можеше да се испрати.</string>

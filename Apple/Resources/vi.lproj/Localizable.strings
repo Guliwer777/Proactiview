@@ -4,7 +4,7 @@
 "home.settings" = "Cài đặt";
 "home.favorites" = "Cuộc trò chuyện yêu thích";
 "home.subtitle" = "Trang chủ";
-"home.description" = "Nói chuyện với người mẫu và nghe mô tả về những gì camera nhìn thấy. Tùy thuộc vào kiểu máy, bạn cũng có thể nghe về những thay đổi quan trọng mà không cần hỏi.";
+"home.description" = "Trò chuyện trực tiếp với trợ lý và nghe mô tả những gì camera nhìn thấy. Tùy thuộc vào kiểu máy, bạn cũng có thể nghe về những thay đổi quan trọng mà không cần hỏi.";
 "home.no_key" = "Trước tiên hãy lưu khóa API trong Cài đặt.";
 "settings.api_key" = "Khóa API";
 "settings.save_key" = "Lưu khóa API";
@@ -182,10 +182,10 @@
 "allow_openai_search" = "Cho phép tìm kiếm trên web";
 "settings.version" = "Bạn đang sử dụng phiên bản %@.";
 "openai_api_key" = "Khóa API";
-"settings.key_use" = "Dùng khóa này";
+"welcome_start" = "Bắt đầu";
 "call.options" = "Nhiều điều khiển cuộc trò chuyện hơn";
-"release_notes" = "Gemini Live Duplex 1. Dùng cài đặt của Gemini 4 Live.";
-"welcome.description" = "Nói chuyện với người mẫu và nghe mô tả về những gì camera nhìn thấy. Tùy thuộc vào kiểu máy, bạn cũng có thể nghe về những thay đổi quan trọng mà không cần hỏi.";
+"release_notes" = "Chọn thứ tự các mô hình trên màn hình chào mừng.";
+"welcome.description" = "Trò chuyện trực tiếp với trợ lý và nghe mô tả những gì camera nhìn thấy. Tùy thuộc vào kiểu máy, bạn cũng có thể nghe về những thay đổi quan trọng mà không cần hỏi.";
 "call.toggle_microphone" = "Tắt tiếng micrô / Bật tiếng micrô";
 "call.toggle_camera" = "Bật máy ảnh / Tắt máy ảnh";
 "call.toggle_light" = "Bật tắt đèn pin";

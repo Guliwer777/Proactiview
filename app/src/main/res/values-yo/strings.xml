@@ -1,5 +1,5 @@
 <resources>
-    <string name="home_description">Sọrọ si awoṣe ki o gbọ awọn apejuwe ti ohun ti kamẹra rii. Ti o da lori awoṣe, o tun le gbọ nipa awọn ayipada pataki lai beere.</string>
+    <string name="home_description">Bá olùrànlọ́wọ́ sọ̀rọ̀ lójú ẹsẹ̀, kí o sì gbọ́ àpèjúwe ohun tí kámẹ́rà rí. Ti o da lori awoṣe, o tun le gbọ nipa awọn ayipada pataki lai beere.</string>
     <string name="start_call">Bẹrẹ ibaraẹnisọrọ</string>
     <string name="shortcut_short">Bẹrẹ ibaraẹnisọrọ</string>
     <string name="settings">Eto</string>
@@ -17,7 +17,7 @@
     <string name="key_field">API bọtini</string>
     <string name="key_paste">Lẹẹmọ bọtini lati agekuru agekuru</string>
     <string name="key_pasted">Bọtini lẹẹmọ.</string>
-    <string name="use_api_key">Lo kọ́kọ́rọ́ yìí</string>
+    <string name="welcome_start">Ẹ jẹ́ ká bẹ̀rẹ̀</string>
     <string name="key_clipboard_error">Da bọtini API to wulo si agekuru agekuru naa ki o tun gbiyanju lẹẹkansi.</string>
     <string name="key_remove">Yọ bọtini ti o fipamọ kuro</string>
     <string name="key_invalid">Tẹ bọtini API to wulo laisi awọn alafo.</string>
@@ -82,7 +82,7 @@
     <string name="settings_saved">Eto ti a fipamọ.</string>
     <string name="settings_save_error">Ko le fi eto pamọ.</string>
     <string name="welcome_title">Kaabo si Proactiview</string>
-    <string name="welcome_description">Sọrọ si awoṣe ki o gbọ awọn apejuwe ti ohun ti kamẹra rii. Ti o da lori awoṣe, o tun le gbọ nipa awọn ayipada pataki lai beere.</string>
+    <string name="welcome_description">Bá olùrànlọ́wọ́ sọ̀rọ̀ lójú ẹsẹ̀, kí o sì gbọ́ àpèjúwe ohun tí kámẹ́rà rí. Ti o da lori awoṣe, o tun le gbọ nipa awọn ayipada pataki lai beere.</string>
     <string name="backup_heading">Afẹyinti data</string>
     <string name="backup_notice">O le gbe wọle ati gbejade faili kan ti o ni itan-akọọlẹ ibaraẹnisọrọ rẹ ati awọn eto app wọle.</string>
     <string name="backup_import">Gbe wọle itan ati eto</string>

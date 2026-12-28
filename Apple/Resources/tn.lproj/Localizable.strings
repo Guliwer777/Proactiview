@@ -4,7 +4,7 @@
 "home.settings" = "Diseting";
 "home.favorites" = "Dipuisano tse ke di ratang";
 "home.subtitle" = "Gae";
-"home.description" = "Bua le sekao mme o utlwe ditlhaloso tsa se khamera e se bonang. Go ikaegile ka sekao, o ka utlwa gape ka diphetogo tsa botlhokwa ntle le go botsa.";
+"home.description" = "Bua ka tlhamalalo le mothusi mme o reetse tlhaloso ya se khamera e se bonang. Go ikaegile ka sekao, o ka utlwa gape ka diphetogo tsa botlhokwa ntle le go botsa.";
 "home.no_key" = "Boloka senotlolo sa API mo Diseting pele.";
 "settings.api_key" = "Senotlolo sa API";
 "settings.save_key" = "Boloka senotlolo sa API";
@@ -182,10 +182,10 @@
 "allow_openai_search" = "Letla patlo ya webo";
 "settings.version" = "O dirisa mofuta wa %@.";
 "openai_api_key" = "Senotlolo sa API";
-"settings.key_use" = "Dirisa senotlolo seno";
+"welcome_start" = "A re simololeng";
 "call.options" = "Ditaolo tse dingwe tsa motlotlo";
-"release_notes" = "Gemini Live Duplex 1. Dirisa dipeakanyo tsa Gemini 4 Live.";
-"welcome.description" = "Bua le sekao mme o utlwe ditlhaloso tsa se khamera e se bonang. Go ikaegile ka sekao, o ka utlwa gape ka diphetogo tsa botlhokwa ntle le go botsa.";
+"release_notes" = "Tlhopha tatelano ya dimotlolo mo sekirining sa kamogelo.";
+"welcome.description" = "Bua ka tlhamalalo le mothusi mme o reetse tlhaloso ya se khamera e se bonang. Go ikaegile ka sekao, o ka utlwa gape ka diphetogo tsa botlhokwa ntle le go botsa.";
 "call.toggle_microphone" = "Didimatsa maekerofouno / Busetsa modumo wa maekerofouno";
 "call.toggle_camera" = "Tobetsa khamera / Tima khamera";
 "call.toggle_light" = "Fetola lebone";

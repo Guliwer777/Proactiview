@@ -4,7 +4,7 @@
 "home.settings" = "Settings";
 "home.favorites" = "Favorite conversations";
 "home.subtitle" = "Home";
-"home.description" = "Talk to a model and hear descriptions of what the camera sees. Depending on the model, you can also hear about important changes without asking.";
+"home.description" = "Talk live with an assistant and hear descriptions of what the camera sees. The assistant can describe important changes in the image even before you ask.";
 "home.no_key" = "Save an API key in Settings first.";
 "settings.api_key" = "API key";
 "settings.save_key" = "Save API key";
@@ -203,10 +203,10 @@
 "allow_openai_search" = "Allow web search";
 "settings.version" = "You’re using version %@.";
 "openai_api_key" = "API key";
-"settings.key_use" = "Use this key";
+"welcome_start" = "Get started";
 "call.options" = "More conversation controls";
-"release_notes" = "Fixed connections to Gemini Live Duplex 1. On Android, the app could immediately switch to another model. The Gemini voice list now opens at Default voice on Android. Duplex supports free and paid Gemini API keys.";
-"welcome.description" = "Talk to a model and hear descriptions of what the camera sees. Depending on the model, you can also hear about important changes without asking.";
+"release_notes" = "Choose the order of models during setup. Screen readers now announce the model that takes over a conversation. On Windows, we restored the home screen layout and fixed a crash when opening Settings.";
+"welcome.description" = "Talk live with an assistant and hear descriptions of what the camera sees. The assistant can describe important changes in the image even before you ask.";
 "call.toggle_microphone" = "Toggle microphone";
 "call.toggle_camera" = "Toggle camera";
 "call.toggle_light" = "Toggle flashlight";

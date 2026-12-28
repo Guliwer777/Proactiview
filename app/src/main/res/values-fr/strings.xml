@@ -1,5 +1,5 @@
 <resources>
-    <string name="home_description">Parlez à un modèle et écoutez les descriptions de ce que la caméra voit. Selon le modèle, vous pouvez également être informé des changements importants sans rien demander.</string>
+    <string name="home_description">Discutez en direct avec un assistant et écoutez la description de ce que voit la caméra. L’assistant peut décrire les changements importants dans l’image sans que vous ayez à poser de question.</string>
     <string name="start_call">Démarrer une conversation</string>
     <string name="shortcut_short">Démarrer une conversation</string>
     <string name="settings">Paramètres</string>
@@ -17,7 +17,7 @@
     <string name="key_field">Clé API</string>
     <string name="key_paste">Coller la clé depuis le presse-papiers</string>
     <string name="key_pasted">Clé collée.</string>
-    <string name="use_api_key">Utiliser cette clé</string>
+    <string name="welcome_start">Commençons</string>
     <string name="key_clipboard_error">Copiez une clé API valide dans le presse-papiers et réessayez.</string>
     <string name="key_remove">Supprimer la clé enregistrée</string>
     <string name="key_invalid">Saisissez une clé API valide sans espaces.</string>
@@ -82,7 +82,7 @@
     <string name="settings_saved">Paramètres enregistrés.</string>
     <string name="settings_save_error">Impossible d’enregistrer les paramètres.</string>
     <string name="welcome_title">Bienvenue dans Proactiview</string>
-    <string name="welcome_description">Parlez à un modèle et écoutez les descriptions de ce que la caméra voit. Selon le modèle, vous pouvez également être informé des changements importants sans rien demander.</string>
+    <string name="welcome_description">Discutez en direct avec un assistant et écoutez la description de ce que voit la caméra. L’assistant peut décrire les changements importants dans l’image sans que vous ayez à poser de question.</string>
     <string name="backup_heading">Sauvegarde des données</string>
     <string name="backup_notice">Vous pouvez importer et exporter un fichier contenant l’historique des conversations et les paramètres de l’application.</string>
     <string name="backup_import">Importer l’historique et les paramètres</string>

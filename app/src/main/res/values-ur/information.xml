@@ -11,7 +11,7 @@
     <string name="help_voice">کال کے دوران صوتی احکامات</string>
     <string name="help_voice_examples">”یہ کال ختم کرو۔“\n”ابھی تصویر کھینچو۔“\n”جب میرا پورا چہرہ فریم میں ہو تو تصویر کھینچو۔“\n”اسکرین شاٹ لو۔“\n”اسکرین روشن ہو جائے تو مجھے بتاؤ۔“\n”انٹرنیٹ پر تلاش کرو کہ ایسی چیز کہاں خرید سکتا ہوں۔“</string>
     <string name="help_voice_light">”ٹارچ آن کرو۔“\n”ٹارچ آف کرو۔“</string>
-    <string name="release_notes">Gemini Live Duplex 1. Gemini 4 Live کی ترتیبات استعمال کریں.</string>
+    <string name="release_notes">خوش آمدید کی اسکرین پر ماڈلز کی ترتیب منتخب کریں۔</string>
     <string name="call_message_open">پیغام لکھیں</string>
     <string name="call_message">ماڈل کو پیغام</string>
     <string name="call_message_send">بھیجیں</string>

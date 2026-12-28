@@ -9,7 +9,7 @@
 "home.settings" = "設定";
 "home.favorites" = "お気に入りの会話";
 "home.subtitle" = "家";
-"home.description" = "モデルに話しかけて、カメラが捉えているものの説明を聞きます。モデルによっては、重要な変更点について尋ねることなく聞くこともできます。";
+"home.description" = "アシスタントとリアルタイムで会話し、カメラに映っているものの説明を音声で聞けます。質問しなくても、アシスタントが映像の重要な変化を説明することがあります。";
 "home.no_key" = "最初に API キーを [設定] に保存します。";
 "settings.api_key" = "APIキー";
 "settings.save_key" = "保存";
@@ -201,10 +201,10 @@
 "allow_openai_search" = "Web検索を許可する";
 "settings.version" = "バージョン %@ を使用しています。";
 "openai_api_key" = "APIキー";
-"settings.key_use" = "このキーを使用";
+"welcome_start" = "始めましょう";
 "call.options" = "その他の会話操作";
-"release_notes" = "Gemini Live Duplex 1. Gemini 4 Live の設定を使用する.";
-"welcome.description" = "モデルに話しかけて、カメラが捉えているものの説明を聞きます。モデルによっては、重要な変更点について尋ねることなく聞くこともできます。";
+"release_notes" = "ようこそ画面でモデルの順序を設定できます。モデルの切り替え後にスクリーンリーダーがモデル名を読み上げます。Windowsで設定を開くとアプリが終了する問題を修正しました。";
+"welcome.description" = "アシスタントとリアルタイムで会話し、カメラに映っているものの説明を音声で聞けます。質問しなくても、アシスタントが映像の重要な変化を説明することがあります。";
 "call.toggle_microphone" = "マイクをミュート / マイクのミュートを解除";
 "call.toggle_camera" = "カメラをオンにする / カメラをオフにする";
 "call.toggle_light" = "懐中電灯のオンとオフを切り替える";

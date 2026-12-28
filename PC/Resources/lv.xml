@@ -1,6 +1,6 @@
 <resources>
     <string name="app_name">Proactiview</string>
-    <string name="home_description">Runājiet ar modeli un klausieties aprakstus par to, ko redz kamera. Atkarībā no modeļa par svarīgām izmaiņām varat dzirdēt arī bez prasīšanas.</string>
+    <string name="home_description">Runā tiešraidē ar asistentu un klausies aprakstus par to, ko redz kamera. Atkarībā no modeļa par svarīgām izmaiņām varat dzirdēt arī bez prasīšanas.</string>
     <string name="start_call">Sāciet sarunu</string>
     <string name="shortcut_short">Sāciet sarunu</string>
     <string name="settings">Iestatījumi</string>
@@ -101,7 +101,8 @@
     <string name="voice_saved">Asistenta balss saglabāta.</string>
     <string name="settings_saved">Iestatījumi saglabāti.</string>
     <string name="welcome_title">Laipni lūdzam Proactiview</string>
-    <string name="welcome_description">Runājiet ar modeli un klausieties aprakstus par to, ko redz kamera. Atkarībā no modeļa par svarīgām izmaiņām varat dzirdēt arī bez prasīšanas.</string>
+    <string name="welcome_start">Sāksim</string>
+    <string name="welcome_description">Runā tiešraidē ar asistentu un klausies aprakstus par to, ko redz kamera. Atkarībā no modeļa par svarīgām izmaiņām varat dzirdēt arī bez prasīšanas.</string>
     <string name="backup_heading">Datu dublēšana</string>
     <string name="backup_notice">Varat importēt un eksportēt failu, kurā ir jūsu sarunu vēsture un lietotņu iestatījumi.</string>
     <string name="backup_import">Importēt vēsturi un iestatījumus</string>
@@ -165,7 +166,7 @@
     <string name="whats_new">Kas jauns</string>
     <string name="whats_new_version">Kas jauns {0}</string>
     <string name="help_voice_examples">“Pabeidz zvanu.”&#10;“Nofotografē tagad.”&#10;“Nofotografē, kad visa mana seja būs kadrā.”&#10;“Uzņem ekrānuzņēmumu.”&#10;“Pasaki, kad ekrāns iedegsies.”&#10;“Sameklē internetā, kur es varu nopirkt kaut ko līdzīgu.”</string>
-    <string name="release_notes">Gemini Live Duplex 1. Izmantot Gemini 4 Live iestatījumus.</string>
+    <string name="release_notes">Izvēlieties modeļu secību sveiciena ekrānā.</string>
     <string name="call_message">Ziņa modelei</string>
     <string name="call_message_send">Sūtīt</string>
     <string name="call_message_error">Ziņojumu nevarēja nosūtīt.</string>

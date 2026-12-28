@@ -11,7 +11,7 @@
     <string name="help_voice">Balso komandos pokalbio metu</string>
     <string name="help_voice_examples">„Baik skambutį.“\n„Nufotografuok dabar.“\n„Nufotografuok, kai kadre bus visas mano veidas.“\n„Padaryk ekrano nuotrauką.“\n„Pranešk, kai ekranas įsijungs.“\n„Paieškok internete, kur galėčiau nusipirkti ką nors panašaus.“</string>
     <string name="help_voice_light">„Įjunk žibintuvėlį.“\n„Išjunk žibintuvėlį.“</string>
-    <string name="release_notes">Gemini Live Duplex 1. Naudoti „Gemini 4 Live“ nustatymus.</string>
+    <string name="release_notes">Pasirinkite modelių eilės tvarką pasisveikinimo ekrane.</string>
     <string name="call_message_open">Parašyk žinutę</string>
     <string name="call_message">Žinutė modeliui</string>
     <string name="call_message_send">Siųsti</string>

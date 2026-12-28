@@ -1,5 +1,5 @@
 <resources>
-    <string name="home_description">Bicaralah dengan model dan dengarkan deskripsi tentang apa yang dilihat kamera. Tergantung pada modelnya, Anda juga dapat mendengar perubahan penting tanpa bertanya.</string>
+    <string name="home_description">Ngobrol langsung dengan asisten dan dengarkan deskripsi yang dilihat kamera. Tergantung pada modelnya, Anda juga dapat mendengar perubahan penting tanpa bertanya.</string>
     <string name="start_call">Mulai percakapan</string>
     <string name="shortcut_short">Mulai percakapan</string>
     <string name="settings">Setelan</string>
@@ -17,7 +17,7 @@
     <string name="key_field">Kunci API</string>
     <string name="key_paste">Tempel kunci dari papan klip</string>
     <string name="key_pasted">Kunci ditempel.</string>
-    <string name="use_api_key">Gunakan kunci ini</string>
+    <string name="welcome_start">Mari mulai</string>
     <string name="key_clipboard_error">Salin kunci API yang valid ke clipboard dan coba lagi.</string>
     <string name="key_remove">Hapus kunci tersimpan</string>
     <string name="key_invalid">Masukkan kunci API yang valid tanpa spasi.</string>
@@ -82,7 +82,7 @@
     <string name="settings_saved">Setelan disimpan.</string>
     <string name="settings_save_error">Setelan tidak dapat disimpan.</string>
     <string name="welcome_title">Selamat datang di Proactiview</string>
-    <string name="welcome_description">Bicaralah dengan model dan dengarkan deskripsi tentang apa yang dilihat kamera. Tergantung pada modelnya, Anda juga dapat mendengar perubahan penting tanpa bertanya.</string>
+    <string name="welcome_description">Ngobrol langsung dengan asisten dan dengarkan deskripsi yang dilihat kamera. Tergantung pada modelnya, Anda juga dapat mendengar perubahan penting tanpa bertanya.</string>
     <string name="backup_heading">Cadangan data</string>
     <string name="backup_notice">Anda dapat mengimpor dan mengekspor file yang berisi riwayat percakapan dan setelan aplikasi.</string>
     <string name="backup_import">Impor riwayat dan setelan</string>

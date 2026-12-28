@@ -177,8 +177,8 @@ public final class CallService extends Service implements ActiveCall.Listener {
     }
 
     @Override
-    public void onModelFallback(String model, int cause, String code) {
-        if (observer != null) observer.onModelFallback(model, cause, code);
+    public void onModelSwitched(String id, int cause, String code) {
+        if (observer != null) observer.onModelSwitched(id, cause, code);
     }
 
     @Override

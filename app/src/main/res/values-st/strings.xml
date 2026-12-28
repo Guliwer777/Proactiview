@@ -1,5 +1,5 @@
 <resources>
-    <string name="home_description">Bua le moetsi \'me u utloe litlhaloso tsa seo khamera e se bonang. Ho itšetlehile ka mohlala, u ka boela ua utloa ka liphetoho tsa bohlokoa ntle le ho botsa.</string>
+    <string name="home_description">Buisana ka kotloloho le mothusi, ebe u mamela tlhaloso ea seo khamera e se bonang. Ho itšetlehile ka mohlala, u ka boela ua utloa ka liphetoho tsa bohlokoa ntle le ho botsa.</string>
     <string name="start_call">Qala moqoqo</string>
     <string name="shortcut_short">Qala moqoqo</string>
     <string name="settings">Litlhophiso</string>
@@ -17,7 +17,7 @@
     <string name="key_field">Senotlolo sa API</string>
     <string name="key_paste">Beha senotlolo ho clipboard</string>
     <string name="key_pasted">Senotlolo se peisitsoe.</string>
-    <string name="use_api_key">Sebelisa senotlolo sena</string>
+    <string name="welcome_start">Ha re qaleng</string>
     <string name="key_clipboard_error">Kopitsa konopo e nepahetseng ea API ho clipboard ebe o leka hape.</string>
     <string name="key_remove">Tlosa senotlolo se bolokiloeng</string>
     <string name="key_invalid">Kenya konopo e nepahetseng ea API ntle le libaka.</string>
@@ -82,7 +82,7 @@
     <string name="settings_saved">Litlhophiso li bolokiloe.</string>
     <string name="settings_save_error">Ha e khone ho boloka litlhophiso.</string>
     <string name="welcome_title">Rea u amohela ho Proactiview</string>
-    <string name="welcome_description">Bua le moetsi \'me u utloe litlhaloso tsa seo khamera e se bonang. Ho itšetlehile ka mohlala, u ka boela ua utloa ka liphetoho tsa bohlokoa ntle le ho botsa.</string>
+    <string name="welcome_description">Buisana ka kotloloho le mothusi, ebe u mamela tlhaloso ea seo khamera e se bonang. Ho itšetlehile ka mohlala, u ka boela ua utloa ka liphetoho tsa bohlokoa ntle le ho botsa.</string>
     <string name="backup_heading">Backup ya data</string>
     <string name="backup_notice">O ka kenya le ho romella faele e nang le nalane ea moqoqo oa hau le litlhophiso tsa app.</string>
     <string name="backup_import">Kenya nalane le litlhophiso</string>

@@ -1,6 +1,6 @@
 <resources>
     <string name="app_name">Proactiview</string>
-    <string name="home_description">এজন মডেলৰ লগত কথা পাতক আৰু কেমেৰাই দেখাৰ বৰ্ণনা শুনা। মডেলৰ ওপৰত নিৰ্ভৰ কৰি গুৰুত্বপূৰ্ণ পৰিৱৰ্তনৰ কথাও নোসোধাকৈ শুনিব পাৰি।</string>
+    <string name="home_description">এজন সহায়কৰ সৈতে পোনপটীয়াকৈ কথা পাতক আৰু কেমেৰাই দেখা বস্তুৰ বৰ্ণনা শুনক। মডেলৰ ওপৰত নিৰ্ভৰ কৰি গুৰুত্বপূৰ্ণ পৰিৱৰ্তনৰ কথাও নোসোধাকৈ শুনিব পাৰি।</string>
     <string name="start_call">কথা-বতৰা আৰম্ভ কৰক</string>
     <string name="shortcut_short">কথা-বতৰা আৰম্ভ কৰক</string>
     <string name="settings">ছেটিংছ</string>
@@ -101,7 +101,8 @@
     <string name="voice_saved">সহায়কৰ মাত সংৰক্ষণ কৰা হৈছে।</string>
     <string name="settings_saved">ছেটিংছ সংৰক্ষণ কৰা হৈছে।</string>
     <string name="welcome_title">Proactiview লৈ আপোনাক স্বাগতম</string>
-    <string name="welcome_description">এজন মডেলৰ লগত কথা পাতক আৰু কেমেৰাই দেখাৰ বৰ্ণনা শুনা। মডেলৰ ওপৰত নিৰ্ভৰ কৰি গুৰুত্বপূৰ্ণ পৰিৱৰ্তনৰ কথাও নোসোধাকৈ শুনিব পাৰি।</string>
+    <string name="welcome_start">আৰম্ভ কৰোঁ</string>
+    <string name="welcome_description">এজন সহায়কৰ সৈতে পোনপটীয়াকৈ কথা পাতক আৰু কেমেৰাই দেখা বস্তুৰ বৰ্ণনা শুনক। মডেলৰ ওপৰত নিৰ্ভৰ কৰি গুৰুত্বপূৰ্ণ পৰিৱৰ্তনৰ কথাও নোসোধাকৈ শুনিব পাৰি।</string>
     <string name="backup_heading">ডাটা বেকআপ</string>
     <string name="backup_notice">আপুনি আপোনাৰ কথোপকথনৰ ইতিহাস আৰু এপ ছেটিংছ থকা এটা ফাইল আমদানি আৰু ৰপ্তানি কৰিব পাৰে।</string>
     <string name="backup_import">ইতিহাস আৰু সংহতিসমূহ আমদানি কৰক</string>
@@ -165,7 +166,7 @@
     <string name="whats_new">নতুন কি আছে৷</string>
     <string name="whats_new_version">{0} ত নতুন কি আছে</string>
     <string name="help_voice_examples">“এই ফোনটো শেষ কৰক।”&#10;“এতিয়া ফটো এখন তুলি লোৱা।”&#10;“মোৰ গোটেই মুখখন ফ্ৰেমত থাকিলে ফটো এখন তুলি লোৱা।”&#10;“স্ক্ৰীণশ্বট এটা লওক।”&#10;“স্ক্ৰীণখন কেতিয়া পোহৰ হ’ব কোৱা।”&#10;“মই এনেকুৱা কিবা এটা ক’ৰ পৰা কিনিব পাৰো সেই বিষয়ে ৱেবত সন্ধান কৰক।”</string>
-    <string name="release_notes">Gemini Live Duplex 1. Gemini 4 Live ৰ ছেটিংছ ব্যৱহাৰ কৰক.</string>
+    <string name="release_notes">স্বাগতম পৰ্দাত মডেলসমূহৰ ক্ৰম বাছনি কৰক।</string>
     <string name="call_message">মডেললৈ বাৰ্তা</string>
     <string name="call_message_send">পঠোৱা</string>
     <string name="call_message_error">বাৰ্তাটো প্ৰেৰণ কৰিব পৰা নগ’ল।</string>

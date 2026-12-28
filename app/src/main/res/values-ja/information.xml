@@ -11,7 +11,7 @@
     <string name="help_voice">通話中の音声コマンド</string>
     <string name="help_voice_examples">「この通話を終了して」\n「今すぐ写真を撮って」\n「私の顔全体が画面に入ったら写真を撮って」\n「スクリーンショットを撮って」\n「画面が明るくなったら教えて」\n「インターネットでこれと似たものが買える場所を調べて」</string>
     <string name="help_voice_light">「ライトをつけて」\n「ライトを消して」</string>
-    <string name="release_notes">Gemini Live Duplex 1. Gemini 4 Live の設定を使用する.</string>
+    <string name="release_notes">ようこそ画面でモデルの順序を設定できます。モデルの切り替え後にスクリーンリーダーがモデル名を読み上げます。Windowsで設定を開くとアプリが終了する問題を修正しました。</string>
     <string name="call_message_open">メッセージを書く</string>
     <string name="call_message">モデルさんへのメッセージ</string>
     <string name="call_message_send">送信</string>

@@ -1,6 +1,6 @@
 <resources>
     <string name="app_name">Proactiview</string>
-    <string name="home_description">Parla amb un model i escolta descripcions del que veu la càmera. Depenent del model, també podeu escoltar canvis importants sense demanar-los.</string>
+    <string name="home_description">Parla en directe amb un assistent i escolta la descripció del que veu la càmera. Depenent del model, també podeu escoltar canvis importants sense demanar-los.</string>
     <string name="start_call">Inicia la conversa</string>
     <string name="shortcut_short">Inicia la conversa</string>
     <string name="settings">Configuració</string>
@@ -101,7 +101,8 @@
     <string name="voice_saved">S'ha desat la veu de l'Assistent.</string>
     <string name="settings_saved">S'ha desat la configuració.</string>
     <string name="welcome_title">Benvingut a Proactiview</string>
-    <string name="welcome_description">Parla amb un model i escolta descripcions del que veu la càmera. Depenent del model, també podeu escoltar canvis importants sense demanar-los.</string>
+    <string name="welcome_start">Comencem</string>
+    <string name="welcome_description">Parla en directe amb un assistent i escolta la descripció del que veu la càmera. Depenent del model, també podeu escoltar canvis importants sense demanar-los.</string>
     <string name="backup_heading">Còpia de seguretat de dades</string>
     <string name="backup_notice">Pots importar i exportar un fitxer que contingui l'historial de converses i la configuració de l'aplicació.</string>
     <string name="backup_import">Importa l'historial i la configuració</string>
@@ -165,7 +166,7 @@
     <string name="whats_new">Què hi ha de nou</string>
     <string name="whats_new_version">Novetats a {0}</string>
     <string name="help_voice_examples">«Acaba la trucada.»&#10;«Fes una foto ara.»&#10;«Fes una foto quan se’m vegi tota la cara a la imatge.»&#10;«Fes una captura de pantalla.»&#10;«Avisa’m quan s’encengui la pantalla.»&#10;«Busca a Internet on puc comprar una cosa semblant.»</string>
-    <string name="release_notes">Gemini Live Duplex 1. Utilitza la configuració de Gemini 4 Live.</string>
+    <string name="release_notes">Tria l’ordre dels models a la pantalla de benvinguda.</string>
     <string name="call_message">Missatge al model</string>
     <string name="call_message_send">Enviar</string>
     <string name="call_message_error">No s'ha pogut enviar el missatge.</string>

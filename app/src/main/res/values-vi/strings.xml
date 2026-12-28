@@ -1,5 +1,5 @@
 <resources>
-    <string name="home_description">Nói chuyện với người mẫu và nghe mô tả về những gì camera nhìn thấy. Tùy thuộc vào kiểu máy, bạn cũng có thể nghe về những thay đổi quan trọng mà không cần hỏi.</string>
+    <string name="home_description">Trò chuyện trực tiếp với trợ lý và nghe mô tả những gì camera nhìn thấy. Tùy thuộc vào kiểu máy, bạn cũng có thể nghe về những thay đổi quan trọng mà không cần hỏi.</string>
     <string name="start_call">Bắt đầu cuộc trò chuyện</string>
     <string name="shortcut_short">Bắt đầu cuộc trò chuyện</string>
     <string name="settings">Cài đặt</string>
@@ -17,7 +17,7 @@
     <string name="key_field">Khóa API</string>
     <string name="key_paste">Dán khóa từ bảng nhớ tạm</string>
     <string name="key_pasted">Đã dán chìa khóa.</string>
-    <string name="use_api_key">Dùng khóa này</string>
+    <string name="welcome_start">Bắt đầu</string>
     <string name="key_clipboard_error">Sao chép khóa API hợp lệ vào bảng nhớ tạm và thử lại.</string>
     <string name="key_remove">Xóa khóa đã lưu</string>
     <string name="key_invalid">Nhập khóa API hợp lệ không có dấu cách.</string>
@@ -82,7 +82,7 @@
     <string name="settings_saved">Đã lưu cài đặt.</string>
     <string name="settings_save_error">Không thể lưu cài đặt.</string>
     <string name="welcome_title">Chào mừng đến với Proactiview</string>
-    <string name="welcome_description">Nói chuyện với người mẫu và nghe mô tả về những gì camera nhìn thấy. Tùy thuộc vào kiểu máy, bạn cũng có thể nghe về những thay đổi quan trọng mà không cần hỏi.</string>
+    <string name="welcome_description">Trò chuyện trực tiếp với trợ lý và nghe mô tả những gì camera nhìn thấy. Tùy thuộc vào kiểu máy, bạn cũng có thể nghe về những thay đổi quan trọng mà không cần hỏi.</string>
     <string name="backup_heading">Sao lưu dữ liệu</string>
     <string name="backup_notice">Bạn có thể nhập và xuất tệp chứa lịch sử hội thoại và cài đặt ứng dụng của mình.</string>
     <string name="backup_import">Nhập lịch sử và cài đặt</string>

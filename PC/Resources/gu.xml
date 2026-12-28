@@ -1,6 +1,6 @@
 <resources>
     <string name="app_name">Proactiview</string>
-    <string name="home_description">મોડેલ સાથે વાત કરો અને કૅમેરા શું જુએ છે તેનું વર્ણન સાંભળો. મોડેલના આધારે, તમે પૂછ્યા વિના મહત્વપૂર્ણ ફેરફારો વિશે પણ સાંભળી શકો છો.</string>
+    <string name="home_description">સહાયક સાથે લાઇવ વાત કરો અને કૅમેરા જે જુએ તેનું વર્ણન સાંભળો. મોડેલના આધારે, તમે પૂછ્યા વિના મહત્વપૂર્ણ ફેરફારો વિશે પણ સાંભળી શકો છો.</string>
     <string name="start_call">વાતચીત શરૂ કરો</string>
     <string name="shortcut_short">વાતચીત શરૂ કરો</string>
     <string name="settings">સેટિંગ્સ</string>
@@ -101,7 +101,8 @@
     <string name="voice_saved">સહાયકનો અવાજ સાચવ્યો.</string>
     <string name="settings_saved">સેટિંગ્સ સાચવી.</string>
     <string name="welcome_title">Proactiview માં આપનું સ્વાગત છે</string>
-    <string name="welcome_description">મોડેલ સાથે વાત કરો અને કૅમેરા શું જુએ છે તેનું વર્ણન સાંભળો. મોડેલના આધારે, તમે પૂછ્યા વિના મહત્વપૂર્ણ ફેરફારો વિશે પણ સાંભળી શકો છો.</string>
+    <string name="welcome_start">ચાલો શરૂ કરીએ</string>
+    <string name="welcome_description">સહાયક સાથે લાઇવ વાત કરો અને કૅમેરા જે જુએ તેનું વર્ણન સાંભળો. મોડેલના આધારે, તમે પૂછ્યા વિના મહત્વપૂર્ણ ફેરફારો વિશે પણ સાંભળી શકો છો.</string>
     <string name="backup_heading">ડેટા બેકઅપ</string>
     <string name="backup_notice">તમે તમારા વાર્તાલાપ ઇતિહાસ અને એપ્લિકેશન સેટિંગ્સ ધરાવતી ફાઇલને આયાત અને નિકાસ કરી શકો છો.</string>
     <string name="backup_import">ઇતિહાસ અને સેટિંગ્સ આયાત કરો</string>
@@ -165,7 +166,7 @@
     <string name="whats_new">નવું શું છે</string>
     <string name="whats_new_version">{0} માં નવું શું છે</string>
     <string name="help_voice_examples">"આ કૉલ સમાપ્ત કરો."&#10;"હવે એક ફોટો લો."&#10;"જ્યારે મારો આખો ચહેરો ફ્રેમમાં હોય ત્યારે ફોટો લો."&#10;"સ્ક્રીનશોટ લો."&#10;"જ્યારે સ્ક્રીન લાઇટ થાય ત્યારે મને કહો."&#10;"હું આના જેવું કંઈક ક્યાંથી ખરીદી શકું તે માટે વેબ પર શોધો."</string>
-    <string name="release_notes">Gemini Live Duplex 1. Gemini 4 Liveની સેટિંગ્સ વાપરો.</string>
+    <string name="release_notes">સ્વાગત સ્ક્રીન પર મોડલનો ક્રમ પસંદ કરો.</string>
     <string name="call_message">મોડેલને સંદેશ</string>
     <string name="call_message_send">મોકલો</string>
     <string name="call_message_error">સંદેશ મોકલી શકાયો નથી.</string>

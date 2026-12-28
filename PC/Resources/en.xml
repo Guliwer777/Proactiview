@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='utf-8'?>
 <resources>
     <string name="app_name">Proactiview</string>
-    <string name="home_description">Talk to a model and hear descriptions of what the camera sees. Depending on the model, you can also hear about important changes without asking.</string>
+    <string name="home_description">Talk live with an assistant and hear descriptions of what the camera sees. The assistant can describe important changes in the image even before you ask.</string>
     <string name="start_call">Start conversation</string>
     <string name="shortcut_short">Start conversation</string>
     <string name="settings">Settings</string>
@@ -102,7 +102,8 @@
     <string name="voice_saved">Assistant voice saved.</string>
     <string name="settings_saved">Settings saved.</string>
     <string name="welcome_title">Welcome to Proactiview</string>
-    <string name="welcome_description">Talk to a model and hear descriptions of what the camera sees. Depending on the model, you can also hear about important changes without asking.</string>
+    <string name="welcome_start">Get started</string>
+    <string name="welcome_description">Talk live with an assistant and hear descriptions of what the camera sees. The assistant can describe important changes in the image even before you ask.</string>
     <string name="backup_heading">Data backup</string>
     <string name="backup_notice">You can import and export a file containing your conversation history and app settings.</string>
     <string name="backup_import">Import history and settings</string>
@@ -166,7 +167,7 @@
     <string name="whats_new">What’s new</string>
     <string name="whats_new_version">What’s new in {0}</string>
     <string name="help_voice_examples">“End this call.”&#10;“Take a photo now.”&#10;“Take a photo when my whole face is in the frame.”&#10;“Take a screenshot.”&#10;“Tell me when the screen lights up.”&#10;“Search the web for where I can buy something like this.”</string>
-    <string name="release_notes">Fixed connections to Gemini Live Duplex 1. On Android, the app could immediately switch to another model. The Gemini voice list now opens at Default voice on Android. Duplex supports free and paid Gemini API keys.</string>
+    <string name="release_notes">Choose the order of models during setup. Screen readers now announce the model that takes over a conversation. On Windows, we restored the home screen layout and fixed a crash when opening Settings.</string>
     <string name="call_message">Message to the model</string>
     <string name="call_message_send">Send</string>
     <string name="call_message_error">The message could not be sent.</string>

@@ -1,6 +1,6 @@
 <resources>
     <string name="app_name">Proactiview</string>
-    <string name="home_description">Vugana nicyitegererezo wumve ibisobanuro byibyo kamera ibona. Ukurikije icyitegererezo, urashobora kandi kumva kubyerekeye impinduka zingenzi utabajije.</string>
+    <string name="home_description">Ganira ako kanya n’umufasha maze wumve ibisobanuro by'ibyo kamera ibona. Ukurikije icyitegererezo, urashobora kandi kumva kubyerekeye impinduka zingenzi utabajije.</string>
     <string name="start_call">Tangira ikiganiro</string>
     <string name="shortcut_short">Tangira ikiganiro</string>
     <string name="settings">Igenamiterere</string>
@@ -101,7 +101,8 @@
     <string name="voice_saved">Ijwi ryungirije ryakijijwe.</string>
     <string name="settings_saved">Igenamiterere ryabitswe.</string>
     <string name="welcome_title">Murakaza neza kuri Proactiview</string>
-    <string name="welcome_description">Vugana nicyitegererezo wumve ibisobanuro byibyo kamera ibona. Ukurikije icyitegererezo, urashobora kandi kumva kubyerekeye impinduka zingenzi utabajije.</string>
+    <string name="welcome_start">Dutangiye</string>
+    <string name="welcome_description">Ganira ako kanya n’umufasha maze wumve ibisobanuro by'ibyo kamera ibona. Ukurikije icyitegererezo, urashobora kandi kumva kubyerekeye impinduka zingenzi utabajije.</string>
     <string name="backup_heading">Kubika amakuru</string>
     <string name="backup_notice">Urashobora gutumiza no kohereza hanze dosiye ikubiyemo amateka y'ibiganiro byawe hamwe nigenamiterere rya porogaramu.</string>
     <string name="backup_import">Kuzana amateka nigenamiterere</string>
@@ -165,7 +166,7 @@
     <string name="whats_new">Ni iki gishya</string>
     <string name="whats_new_version">Niki gishya muri {0}</string>
     <string name="help_voice_examples">“Kurangiza umuhamagaro.”&#10;“Fata ifoto ubu.”&#10;“Fata ifoto mugihe isura yanjye yose iri murwego.”&#10;“Fata ifoto y’ibiri kuri ecran.”&#10;“Mbwira igihe ecran yaka.”&#10;“Shakisha ku rubuga aho nshobora kugura ikintu nk'iki.”</string>
-    <string name="release_notes">Gemini Live Duplex 1. Koresha igenamiterere rya Gemini 4 Live.</string>
+    <string name="release_notes">Hitamo uko moderi zikurikirana kuri ecran y’ikaze.</string>
     <string name="call_message">Ubutumwa kuri moderi</string>
     <string name="call_message_send">Ohereza</string>
     <string name="call_message_error">Ubutumwa ntibushobora koherezwa.</string>

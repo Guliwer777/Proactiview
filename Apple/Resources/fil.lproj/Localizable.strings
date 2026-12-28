@@ -4,7 +4,7 @@
 "home.settings" = "Mga setting";
 "home.favorites" = "Mga paboritong pag-uusap";
 "home.subtitle" = "Bahay";
-"home.description" = "Makipag-usap sa isang modelo at marinig ang mga paglalarawan ng kung ano ang nakikita ng camera. Depende sa modelo, maaari mo ring marinig ang tungkol sa mahahalagang pagbabago nang hindi nagtatanong.";
+"home.description" = "Makipag-usap nang live sa isang katulong at pakinggan ang paglalarawan ng nakikita ng camera. Depende sa modelo, maaari mo ring marinig ang tungkol sa mahahalagang pagbabago nang hindi nagtatanong.";
 "home.no_key" = "Mag-save muna ng API key sa Mga Setting.";
 "settings.api_key" = "API key";
 "settings.save_key" = "I-save ang API key";
@@ -182,10 +182,10 @@
 "allow_openai_search" = "Payagan ang paghahanap sa web";
 "settings.version" = "Gumagamit ka ng bersyon %@.";
 "openai_api_key" = "API key";
-"settings.key_use" = "Gamitin ang susi na ito";
+"welcome_start" = "Magsimula na tayo";
 "call.options" = "Higit pang mga kontrol sa pag-uusap";
-"release_notes" = "Gemini Live Duplex 1. Gamitin ang mga setting ng Gemini 4 Live.";
-"welcome.description" = "Makipag-usap sa isang modelo at marinig ang mga paglalarawan ng kung ano ang nakikita ng camera. Depende sa modelo, maaari mo ring marinig ang tungkol sa mahahalagang pagbabago nang hindi nagtatanong.";
+"release_notes" = "Piliin ang pagkakasunod-sunod ng mga modelo sa welcome screen.";
+"welcome.description" = "Makipag-usap nang live sa isang katulong at pakinggan ang paglalarawan ng nakikita ng camera. Depende sa modelo, maaari mo ring marinig ang tungkol sa mahahalagang pagbabago nang hindi nagtatanong.";
 "call.toggle_microphone" = "I-mute ang mikropono / I-unmute ang mikropono";
 "call.toggle_camera" = "I-on ang camera / I-off ang camera";
 "call.toggle_light" = "I-toggle ang flashlight";

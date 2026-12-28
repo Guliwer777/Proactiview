@@ -1,5 +1,7 @@
-## Proactiview 5.3.1
+## Proactiview 5.3.2
 
-- Fixed Gemini Live Duplex 1 connections on Android, iPhone, iPad and Mac. On Android, the app could immediately switch to another model before contacting Google.
-- On Android, the Gemini voice list now opens at Default voice. If Duplex fails to connect, the app explains why it switched models when an error is available.
-- Gemini Live Duplex 1 supports free and paid Gemini API keys.
+- Choose the order of models on the welcome screen. Proactiview skips models without an API key.
+- Screen readers announce the name of the active model after a manual or automatic switch.
+- Restored the Windows home screen layout with direct access to Settings and Help.
+- Fixed a crash when opening Settings on Windows.
+- Updated the introduction to describe live camera assistance without naming specific models.

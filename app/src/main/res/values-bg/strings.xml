@@ -1,5 +1,5 @@
 <resources>
-    <string name="home_description">Говорете с модел и чуйте описания на това, което камерата вижда. В зависимост от модела можете също да чуете за важни промени, без да питате.</string>
+    <string name="home_description">Разговаряйте на живо с асистент и слушайте описания на това, което вижда камерата. В зависимост от модела можете също да чуете за важни промени, без да питате.</string>
     <string name="start_call">Започнете разговор</string>
     <string name="shortcut_short">Започнете разговор</string>
     <string name="settings">Настройки</string>
@@ -17,7 +17,7 @@
     <string name="key_field">API ключ</string>
     <string name="key_paste">Поставяне на ключ от клипборда</string>
     <string name="key_pasted">Ключът е поставен.</string>
-    <string name="use_api_key">Използвай този ключ</string>
+    <string name="welcome_start">Да започнем</string>
     <string name="key_clipboard_error">Копирайте валиден API ключ в клипборда и опитайте отново.</string>
     <string name="key_remove">Премахване на запазения ключ</string>
     <string name="key_invalid">Въведете валиден API ключ без интервали.</string>
@@ -82,7 +82,7 @@
     <string name="settings_saved">Настройките са запазени.</string>
     <string name="settings_save_error">Настройките не можаха да бъдат запазени.</string>
     <string name="welcome_title">Добре дошли в Proactiview</string>
-    <string name="welcome_description">Говорете с модел и чуйте описания на това, което камерата вижда. В зависимост от модела можете също да чуете за важни промени, без да питате.</string>
+    <string name="welcome_description">Разговаряйте на живо с асистент и слушайте описания на това, което вижда камерата. В зависимост от модела можете също да чуете за важни промени, без да питате.</string>
     <string name="backup_heading">Архивиране на данни</string>
     <string name="backup_notice">Можете да импортирате и експортирате файл, съдържащ историята на вашите разговори и настройките на приложението.</string>
     <string name="backup_import">Импортиране на история и настройки</string>

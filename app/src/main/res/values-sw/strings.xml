@@ -1,5 +1,5 @@
 <resources>
-    <string name="home_description">Zungumza na mwanamitindo na usikie maelezo ya kile kamera inachokiona. Kulingana na mfano, unaweza pia kusikia kuhusu mabadiliko muhimu bila kuuliza.</string>
+    <string name="home_description">Zungumza moja kwa moja na msaidizi na usikilize maelezo ya kile kamera inachoona. Kulingana na mfano, unaweza pia kusikia kuhusu mabadiliko muhimu bila kuuliza.</string>
     <string name="start_call">Anza mazungumzo</string>
     <string name="shortcut_short">Anza mazungumzo</string>
     <string name="settings">Mipangilio</string>
@@ -17,7 +17,7 @@
     <string name="key_field">Kitufe cha API</string>
     <string name="key_paste">Bandika ufunguo kutoka kwenye ubao wa kunakili</string>
     <string name="key_pasted">Ufunguo umebandikwa.</string>
-    <string name="use_api_key">Tumia ufunguo huu</string>
+    <string name="welcome_start">Tuanze</string>
     <string name="key_clipboard_error">Nakili ufunguo halali wa API kwenye ubao wa kunakili na ujaribu tena.</string>
     <string name="key_remove">Ondoa ufunguo uliohifadhiwa</string>
     <string name="key_invalid">Weka ufunguo halali wa API bila nafasi.</string>
@@ -82,7 +82,7 @@
     <string name="settings_saved">Mipangilio imehifadhiwa.</string>
     <string name="settings_save_error">Haikuweza kuhifadhi mipangilio.</string>
     <string name="welcome_title">Karibu na Proactiview</string>
-    <string name="welcome_description">Zungumza na mwanamitindo na usikie maelezo ya kile kamera inachokiona. Kulingana na mfano, unaweza pia kusikia kuhusu mabadiliko muhimu bila kuuliza.</string>
+    <string name="welcome_description">Zungumza moja kwa moja na msaidizi na usikilize maelezo ya kile kamera inachoona. Kulingana na mfano, unaweza pia kusikia kuhusu mabadiliko muhimu bila kuuliza.</string>
     <string name="backup_heading">Hifadhi nakala ya data</string>
     <string name="backup_notice">Unaweza kuleta na kuhamisha faili iliyo na historia ya mazungumzo yako na mipangilio ya programu.</string>
     <string name="backup_import">Ingiza historia na mipangilio</string>

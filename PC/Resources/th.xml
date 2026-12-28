@@ -1,6 +1,6 @@
 <resources>
     <string name="app_name">Proactiview</string>
-    <string name="home_description">พูดคุยกับนางแบบและฟังคำอธิบายเกี่ยวกับสิ่งที่กล้องมองเห็น คุณสามารถได้ยินเกี่ยวกับการเปลี่ยนแปลงที่สำคัญโดยไม่ต้องถาม ทั้งนี้ขึ้นอยู่กับรุ่น</string>
+    <string name="home_description">สนทนาสดกับผู้ช่วยและฟังคำบรรยายสิ่งที่กล้องมองเห็น ผู้ช่วยสามารถบอกการเปลี่ยนแปลงสำคัญในภาพได้เองโดยไม่ต้องถาม</string>
     <string name="start_call">เริ่มการสนทนา</string>
     <string name="shortcut_short">เริ่มการสนทนา</string>
     <string name="settings">การตั้งค่า</string>
@@ -101,7 +101,8 @@
     <string name="voice_saved">บันทึกเสียงของผู้ช่วยแล้ว</string>
     <string name="settings_saved">บันทึกการตั้งค่าแล้ว</string>
     <string name="welcome_title">ยินดีต้อนรับสู่ Proactiview</string>
-    <string name="welcome_description">พูดคุยกับนางแบบและฟังคำอธิบายเกี่ยวกับสิ่งที่กล้องมองเห็น คุณสามารถได้ยินเกี่ยวกับการเปลี่ยนแปลงที่สำคัญโดยไม่ต้องถาม ทั้งนี้ขึ้นอยู่กับรุ่น</string>
+    <string name="welcome_start">เริ่มกันเลย</string>
+    <string name="welcome_description">สนทนาสดกับผู้ช่วยและฟังคำบรรยายสิ่งที่กล้องมองเห็น ผู้ช่วยสามารถบอกการเปลี่ยนแปลงสำคัญในภาพได้เองโดยไม่ต้องถาม</string>
     <string name="backup_heading">การสำรองข้อมูล</string>
     <string name="backup_notice">คุณสามารถนำเข้าและส่งออกไฟล์ที่มีประวัติการสนทนาและการตั้งค่าแอปของคุณได้</string>
     <string name="backup_import">ประวัติการนำเข้าและการตั้งค่า</string>
@@ -165,7 +166,7 @@
     <string name="whats_new">มีอะไรใหม่</string>
     <string name="whats_new_version">มีอะไรใหม่ใน {0}</string>
     <string name="help_voice_examples">“วางสายนี้”&#10;“ถ่ายรูปตอนนี้เลย”&#10;“ถ่ายภาพโดยที่ใบหน้าของฉันอยู่ในกรอบทั้งหมด”&#10;“จับภาพหน้าจอ”&#10;“บอกฉันเมื่อหน้าจอสว่างขึ้น”&#10;“ค้นหาเว็บว่าฉันสามารถซื้อของแบบนี้ได้ที่ไหน”</string>
-    <string name="release_notes">Gemini Live Duplex 1. ใช้การตั้งค่าของ Gemini 4 Live.</string>
+    <string name="release_notes">เลือกลำดับโมเดลได้ที่หน้าจอต้อนรับ</string>
     <string name="call_message">ข้อความถึงนางแบบ</string>
     <string name="call_message_send">ส่ง</string>
     <string name="call_message_error">ไม่สามารถส่งข้อความได้</string>

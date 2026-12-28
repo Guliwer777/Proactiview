@@ -4,7 +4,7 @@
 "home.settings" = "Sozlamalar";
 "home.favorites" = "Sevimli suhbatlar";
 "home.subtitle" = "Uy";
-"home.description" = "Model bilan suhbatlashing va kamera ko'rgan narsalarning tavsiflarini tinglang. Modelga qarab, muhim o'zgarishlar haqida so'ramasdan ham eshitishingiz mumkin.";
+"home.description" = "Yordamchi bilan jonli suhbatlashing va kamera koʻrayotgan narsalar tavsifini tinglang. Modelga qarab, muhim o'zgarishlar haqida so'ramasdan ham eshitishingiz mumkin.";
 "home.no_key" = "Avval API kalitini Sozlamalarda saqlang.";
 "settings.api_key" = "API kaliti";
 "settings.save_key" = "API kalitini saqlang";
@@ -182,10 +182,10 @@
 "allow_openai_search" = "Veb-qidiruvga ruxsat bering";
 "settings.version" = "Siz %@ versiyasidan foydalanyapsiz.";
 "openai_api_key" = "API kaliti";
-"settings.key_use" = "Bu kalitdan foydalanish";
+"welcome_start" = "Boshlaymiz";
 "call.options" = "Koʻproq suhbat boshqaruvlari";
-"release_notes" = "Gemini Live Duplex 1. Gemini 4 Live sozlamalaridan foydalanish.";
-"welcome.description" = "Model bilan suhbatlashing va kamera ko'rgan narsalarning tavsiflarini tinglang. Modelga qarab, muhim o'zgarishlar haqida so'ramasdan ham eshitishingiz mumkin.";
+"release_notes" = "Kutib olish ekranida modellar tartibini tanlang.";
+"welcome.description" = "Yordamchi bilan jonli suhbatlashing va kamera koʻrayotgan narsalar tavsifini tinglang. Modelga qarab, muhim o'zgarishlar haqida so'ramasdan ham eshitishingiz mumkin.";
 "call.toggle_microphone" = "Mikrofon ovozini o'chirish / Mikrofon ovozini yoqish";
 "call.toggle_camera" = "Kamerani yoqing / Kamerani o'chiring";
 "call.toggle_light" = "Chiroqni yoqish yoki o‘chirish";

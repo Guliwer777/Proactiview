@@ -4,7 +4,7 @@
 "home.settings" = "Inställningar";
 "home.favorites" = "Favoritkonversationer";
 "home.subtitle" = "Hem";
-"home.description" = "Prata med en modell och hör beskrivningar av vad kameran ser. Beroende på modell kan du också höra om viktiga förändringar utan att fråga.";
+"home.description" = "Prata i realtid med en assistent och hör beskrivningar av vad kameran ser. Beroende på modell kan du också höra om viktiga förändringar utan att fråga.";
 "home.no_key" = "Spara en API-nyckel i Inställningar först.";
 "settings.api_key" = "API-nyckel";
 "settings.save_key" = "Spara API-nyckeln";
@@ -182,10 +182,10 @@
 "allow_openai_search" = "Tillåt webbsökning";
 "settings.version" = "Du använder version %@.";
 "openai_api_key" = "API-nyckel";
-"settings.key_use" = "Använd den här nyckeln";
+"welcome_start" = "Kom igång";
 "call.options" = "Fler konversationskontroller";
-"release_notes" = "Gemini Live Duplex 1. Använd inställningarna för Gemini 4 Live.";
-"welcome.description" = "Prata med en modell och hör beskrivningar av vad kameran ser. Beroende på modell kan du också höra om viktiga förändringar utan att fråga.";
+"release_notes" = "Välj modellernas ordning på välkomstskärmen.";
+"welcome.description" = "Prata i realtid med en assistent och hör beskrivningar av vad kameran ser. Beroende på modell kan du också höra om viktiga förändringar utan att fråga.";
 "call.toggle_microphone" = "Stäng av mikrofonen / Slå på mikrofonen";
 "call.toggle_camera" = "Slå på kameran / Stäng av kameran";
 "call.toggle_light" = "Växla ficklampa";

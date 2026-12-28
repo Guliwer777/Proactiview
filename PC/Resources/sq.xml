@@ -1,6 +1,6 @@
 <resources>
     <string name="app_name">Proactiview</string>
-    <string name="home_description">Flisni me një modele dhe dëgjoni përshkrimet e asaj që shikon kamera. Në varësi të modelit, mund të dëgjoni edhe për ndryshime të rëndësishme pa pyetur.</string>
+    <string name="home_description">Bisedo në kohë reale me një asistent dhe dëgjo përshkrime të asaj që sheh kamera. Në varësi të modelit, mund të dëgjoni edhe për ndryshime të rëndësishme pa pyetur.</string>
     <string name="start_call">Filloni bisedën</string>
     <string name="shortcut_short">Filloni bisedën</string>
     <string name="settings">Cilësimet</string>
@@ -101,7 +101,8 @@
     <string name="voice_saved">Zëri i "Asistentit" u ruajt.</string>
     <string name="settings_saved">Cilësimet u ruajtën.</string>
     <string name="welcome_title">Mirë se vini në Proactiview</string>
-    <string name="welcome_description">Flisni me një modele dhe dëgjoni përshkrimet e asaj që shikon kamera. Në varësi të modelit, mund të dëgjoni edhe për ndryshime të rëndësishme pa pyetur.</string>
+    <string name="welcome_start">Le të fillojmë</string>
+    <string name="welcome_description">Bisedo në kohë reale me një asistent dhe dëgjo përshkrime të asaj që sheh kamera. Në varësi të modelit, mund të dëgjoni edhe për ndryshime të rëndësishme pa pyetur.</string>
     <string name="backup_heading">Rezervimi i të dhënave</string>
     <string name="backup_notice">Mund të importoni dhe eksportoni një skedar që përmban historikun tuaj të bisedave dhe cilësimet e aplikacionit.</string>
     <string name="backup_import">Historiku dhe cilësimet e importit</string>
@@ -165,7 +166,7 @@
     <string name="whats_new">Çfarë ka të re</string>
     <string name="whats_new_version">Çfarë ka të re në {0}</string>
     <string name="help_voice_examples">"Përfundoni këtë telefonatë."&#10;"Bëni një foto tani."&#10;"Bëni një foto kur e gjithë fytyra ime është në kornizë."&#10;"Bëni një pamje nga ekrani."&#10;"Më thuaj kur të ndizet ekrani."&#10;"Kërko në ueb se ku mund të blej diçka të tillë."</string>
-    <string name="release_notes">Gemini Live Duplex 1. Përdor cilësimet e Gemini 4 Live.</string>
+    <string name="release_notes">Zgjidh rendin e modeleve në ekranin e mirëseardhjes.</string>
     <string name="call_message">Mesazh modeles</string>
     <string name="call_message_send">Dërgo</string>
     <string name="call_message_error">Mesazhi nuk mund të dërgohej.</string>

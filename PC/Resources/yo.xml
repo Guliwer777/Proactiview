@@ -1,6 +1,6 @@
 <resources>
     <string name="app_name">Proactiview</string>
-    <string name="home_description">Sọrọ si awoṣe ki o gbọ awọn apejuwe ti ohun ti kamẹra rii. Ti o da lori awoṣe, o tun le gbọ nipa awọn ayipada pataki lai beere.</string>
+    <string name="home_description">Bá olùrànlọ́wọ́ sọ̀rọ̀ lójú ẹsẹ̀, kí o sì gbọ́ àpèjúwe ohun tí kámẹ́rà rí. Ti o da lori awoṣe, o tun le gbọ nipa awọn ayipada pataki lai beere.</string>
     <string name="start_call">Bẹrẹ ibaraẹnisọrọ</string>
     <string name="shortcut_short">Bẹrẹ ibaraẹnisọrọ</string>
     <string name="settings">Eto</string>
@@ -101,7 +101,8 @@
     <string name="voice_saved">Ohùn Iranlọwọ ti fipamọ.</string>
     <string name="settings_saved">Eto ti a fipamọ.</string>
     <string name="welcome_title">Kaabo si Proactiview</string>
-    <string name="welcome_description">Sọrọ si awoṣe ki o gbọ awọn apejuwe ti ohun ti kamẹra rii. Ti o da lori awoṣe, o tun le gbọ nipa awọn ayipada pataki lai beere.</string>
+    <string name="welcome_start">Ẹ jẹ́ ká bẹ̀rẹ̀</string>
+    <string name="welcome_description">Bá olùrànlọ́wọ́ sọ̀rọ̀ lójú ẹsẹ̀, kí o sì gbọ́ àpèjúwe ohun tí kámẹ́rà rí. Ti o da lori awoṣe, o tun le gbọ nipa awọn ayipada pataki lai beere.</string>
     <string name="backup_heading">Afẹyinti data</string>
     <string name="backup_notice">O le gbe wọle ati gbejade faili kan ti o ni itan-akọọlẹ ibaraẹnisọrọ rẹ ati awọn eto app wọle.</string>
     <string name="backup_import">Gbe wọle itan ati eto</string>
@@ -165,7 +166,7 @@
     <string name="whats_new">Kini tuntun</string>
     <string name="whats_new_version">Kini tuntun ni {0}</string>
     <string name="help_voice_examples">"Pari ipe yii."&#10;"Ya fọto ni bayi."&#10;“Ya fọ́tò nígbà tí gbogbo ojú mi bá hàn nínú àwòrán.”&#10;"Ya sikirinifoto."&#10;"Sọ fun mi nigbati iboju ba tan."&#10;"Ṣawari aaye ayelujara fun ibiti mo ti le ra nkan bii eyi."</string>
-    <string name="release_notes">Gemini Live Duplex 1. Lo àwọn ètò Gemini 4 Live.</string>
+    <string name="release_notes">Yan bí àwọn àwòṣe ṣe máa tẹ̀ lé ara wọn lórí ojú ìtẹ́wọ́gbà.</string>
     <string name="call_message">Ifiranṣẹ si awoṣe</string>
     <string name="call_message_send">Firanṣẹ</string>
     <string name="call_message_error">A ko le fi ifiranṣẹ ranṣẹ.</string>

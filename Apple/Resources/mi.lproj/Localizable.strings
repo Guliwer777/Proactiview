@@ -4,7 +4,7 @@
 "home.settings" = "Tautuhinga";
 "home.favorites" = "Ko nga korero tino pai";
 "home.subtitle" = "Kainga";
-"home.description" = "Korero ki tetahi tauira me te whakarongo ki nga korero mo nga mea e kitea ana e te kamera. I runga i te tauira, ka rongo ano koe mo nga huringa nui me te kore patai.";
+"home.description" = "Kōrero mataora ki tētahi kaiāwhina, ka whakarongo ki ngā whakamārama o tā te kāmera e kite ana. I runga i te tauira, ka rongo ano koe mo nga huringa nui me te kore patai.";
 "home.no_key" = "Tiakina he matua API ki Tautuhinga i te tuatahi.";
 "settings.api_key" = "Kī API";
 "settings.save_key" = "Tiakina API kī";
@@ -182,10 +182,10 @@
 "allow_openai_search" = "Whakaaetia te rapu tukutuku";
 "settings.version" = "Kei te whakamahi koe i te putanga %@.";
 "openai_api_key" = "Kī API";
-"settings.key_use" = "Whakamahia tēnei kī";
+"welcome_start" = "Kia tīmata tātou";
 "call.options" = "He maha atu nga mana whakahaere korero";
-"release_notes" = "Gemini Live Duplex 1. Whakamahia ngā tautuhinga o Gemini 4 Live.";
-"welcome.description" = "Korero ki tetahi tauira me te whakarongo ki nga korero mo nga mea e kitea ana e te kamera. I runga i te tauira, ka rongo ano koe mo nga huringa nui me te kore patai.";
+"release_notes" = "Kōwhiria te raupapa o ngā tauira i te mata pōwhiri.";
+"welcome.description" = "Kōrero mataora ki tētahi kaiāwhina, ka whakarongo ki ngā whakamārama o tā te kāmera e kite ana. I runga i te tauira, ka rongo ano koe mo nga huringa nui me te kore patai.";
 "call.toggle_microphone" = "Wahangu hopuoro / Whakakā anō i te hopuoro";
 "call.toggle_camera" = "Whakakāhia te kāmera / Whakawetohia te kamera";
 "call.toggle_light" = "Takahurihia te rama rama";

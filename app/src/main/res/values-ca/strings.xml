@@ -1,5 +1,5 @@
 <resources>
-    <string name="home_description">Parla amb un model i escolta descripcions del que veu la càmera. Depenent del model, també podeu escoltar canvis importants sense demanar-los.</string>
+    <string name="home_description">Parla en directe amb un assistent i escolta la descripció del que veu la càmera. Depenent del model, també podeu escoltar canvis importants sense demanar-los.</string>
     <string name="start_call">Inicia la conversa</string>
     <string name="shortcut_short">Inicia la conversa</string>
     <string name="settings">Configuració</string>
@@ -17,7 +17,7 @@
     <string name="key_field">Clau de l\'API</string>
     <string name="key_paste">Enganxa la tecla del porta-retalls</string>
     <string name="key_pasted">Clau enganxada.</string>
-    <string name="use_api_key">Fes servir aquesta clau</string>
+    <string name="welcome_start">Comencem</string>
     <string name="key_clipboard_error">Copieu una clau API vàlida al porta-retalls i torneu-ho a provar.</string>
     <string name="key_remove">Elimina la clau desada</string>
     <string name="key_invalid">Introduïu una clau API vàlida sense espais.</string>
@@ -82,7 +82,7 @@
     <string name="settings_saved">S\'ha desat la configuració.</string>
     <string name="settings_save_error">No s\'ha pogut desar la configuració.</string>
     <string name="welcome_title">Benvingut a Proactiview</string>
-    <string name="welcome_description">Parla amb un model i escolta descripcions del que veu la càmera. Depenent del model, també podeu escoltar canvis importants sense demanar-los.</string>
+    <string name="welcome_description">Parla en directe amb un assistent i escolta la descripció del que veu la càmera. Depenent del model, també podeu escoltar canvis importants sense demanar-los.</string>
     <string name="backup_heading">Còpia de seguretat de dades</string>
     <string name="backup_notice">Pots importar i exportar un fitxer que contingui l\'historial de converses i la configuració de l\'aplicació.</string>
     <string name="backup_import">Importa l\'historial i la configuració</string>

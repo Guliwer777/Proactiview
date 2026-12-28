@@ -194,25 +194,32 @@ private struct WelcomeView: View {
     @EnvironmentObject private var model: AppModel
     @State private var gemini = ""
     @State private var openAi = ""
-    @State private var provider = "gemini"
+    @State private var duplex = ""
+    @State private var draft = AppSettings()
+    @State private var loadedDraft = false
     @State private var importing = false
 
     var body: some View {
         Form {
             Section(L("app.name")) {
                 Text(L("welcome.description"))
-                Picker(L("live_model"), selection: $provider) {
-                    Text("Gemini 4 Live").tag("gemini")
-                    Text(OpenAiLiveTransport.name).tag("openai")
-                    Text(DuplexProtocol.name).tag("duplex")
-                }
+                NavigationLink(L("model_order")) { ModelOrderView(draft: $draft) }
                 ProviderKeyField(title: L("settings.api_key") + " (Gemini)", key: $gemini, openAi: false)
                 ProviderKeyField(title: L("openai_api_key") + " (OpenAI)", key: $openAi, openAi: true)
-                Button(L("settings.key_use")) { save() }
+                Toggle(L("duplex_shared"), isOn: $draft.duplexUseGemini)
+                if !draft.duplexUseGemini {
+                    ProviderKeyField(title: L("settings.api_key") + " (" + DuplexProtocol.name + ")",
+                                     key: $duplex, openAi: false, duplex: true)
+                }
+                Button(L("welcome_start")) { save() }
                 Button(L("settings.import")) { importing = true }
             }
         }
-        .onAppear { provider = model.settings.liveProvider }
+        .onAppear {
+            guard !loadedDraft else { return }
+            draft = model.settings
+            loadedDraft = true
+        }
         .fileImporter(isPresented: $importing, allowedContentTypes: [.json]) { result in
             do {
                 let url = try result.get()
@@ -227,21 +234,23 @@ private struct WelcomeView: View {
     private func save() {
         let google = normalKey(gemini)
         let gpt = normalKey(openAi)
-        guard validKey(google), validKey(gpt) else { model.presentedError = L("settings.key_invalid"); return }
-        guard !(provider == "openai" ? gpt : google).isEmpty else {
+        let separate = draft.duplexUseGemini ? "" : normalKey(duplex)
+        guard validKey(google), validKey(gpt), validKey(separate) else {
+            model.presentedError = L("settings.key_invalid")
+            return
+        }
+        guard !google.isEmpty || !gpt.isEmpty || !separate.isEmpty else {
             model.presentedError = L("settings.key_empty")
             return
         }
         do {
             if !google.isEmpty { try model.keyStore.save(google) }
             if !gpt.isEmpty { try model.openAiKeyStore.save(gpt) }
-            var settings = model.settings
-            settings.modelOrder = AppSettings.normalizedOrder([provider] + settings.modelOrder)
-            settings.liveProvider = provider
+            if !separate.isEmpty { try model.duplexKeyStore.save(separate) }
+            var settings = draft
             settings.welcomeCompleted = true
             Task {
                 await model.saveSettings(settings)
-                model.refreshKeys()
             }
         } catch { model.presentedError = error.localizedDescription }
     }
@@ -370,7 +379,7 @@ private struct WhatsNewView: View {
 }
 
 private var installedAppVersion: String {
-    Bundle.main.object(forInfoDictionaryKey: "CFBundleShortVersionString") as? String ?? "5.3.1"
+    Bundle.main.object(forInfoDictionaryKey: "CFBundleShortVersionString") as? String ?? "5.3.2"
 }
 
 private struct HomeNavigationLabel: View {
@@ -1658,26 +1667,18 @@ private struct ModelOrderView: View {
     @State private var selected = 0
     @State private var showingActions = false
 
-    private func name(_ id: String) -> String {
-        switch id {
-        case "openai": OpenAiLiveTransport.name
-        case "duplex": DuplexProtocol.name
-        default: "Gemini 4 Live"
-        }
-    }
-
     var body: some View {
         List {
             Text(L("order_info"))
             ForEach(draft.modelOrder, id: \.self) { id in
-                Button(name(id)) {
+                Button(AppSettings.modelName(id)) {
                     selected = draft.modelOrder.firstIndex(of: id) ?? 0
                     showingActions = true
                 }
             }
         }
         .navigationTitle(L("model_order"))
-        .confirmationDialog(name(draft.modelOrder[selected]), isPresented: $showingActions, titleVisibility: .visible) {
+        .confirmationDialog(AppSettings.modelName(draft.modelOrder[selected]), isPresented: $showingActions, titleVisibility: .visible) {
             Button(L("move_up")) { move(-1) }.disabled(selected == 0)
             Button(L("move_down")) { move(1) }.disabled(selected == draft.modelOrder.count - 1)
             Button(L("common.cancel"), role: .cancel) {}

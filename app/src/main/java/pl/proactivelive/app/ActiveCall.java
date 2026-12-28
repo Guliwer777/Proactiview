@@ -39,9 +39,7 @@ final class ActiveCall implements GeminiLive.Listener {
     interface Listener {
         void onStateChanged();
         void onMediaNotice(int message);
-        default void onModelFallback(String model, int cause, String code) {
-            onMediaNotice(R.string.model_switched);
-        }
+        void onModelSwitched(String id, int cause, String code);
         void onTranscriptChanged();
         void onCallEnded(int status);
         default void onScreenSharingStopped() { }
@@ -62,6 +60,9 @@ final class ActiveCall implements GeminiLive.Listener {
     private int modelIndex;
     private int attempts = 1;
     private boolean sessionReady;
+    private boolean modelSwitchPending;
+    private int switchCause;
+    private String duplexError;
     private final CallSounds sounds;
     private final PhoneFlashlight flashlight;
     private volatile boolean echoProtection;
@@ -158,15 +159,15 @@ final class ActiveCall implements GeminiLive.Listener {
         restoreFlashlight |= flashlightOn();
         stopMicrophone();
         stopCamera();
-        String duplexError = gemini instanceof DuplexLive duplex && cause != 0 ? duplex.errorCode() : null;
+        duplexError = gemini instanceof DuplexLive duplex && cause != 0 ? duplex.errorCode() : null;
+        switchCause = cause;
+        modelSwitchPending = true;
         gemini.close();
         modelIndex = (modelIndex + 1) % models.size();
         model = models.get(modelIndex);
         gemini = transport();
         connectionCuePlayed = false;
         if (screenFeed != null) screenToken = gemini.replaceCamera();
-        if (duplexError != null) listener.onModelFallback(DuplexLive.NAME, cause, duplexError);
-        else listener.onMediaNotice(R.string.model_switched);
         start();
     }
 
@@ -670,6 +671,10 @@ final class ActiveCall implements GeminiLive.Listener {
         if (camera == null && wantsCamera()) startCamera();
         playConnectionCueWhenReady();
         listener.onStateChanged();
+        if (modelSwitchPending) {
+            modelSwitchPending = false;
+            listener.onModelSwitched(model.id, switchCause, duplexError);
+        }
     }
 
     private void playConnectionCueWhenReady() {

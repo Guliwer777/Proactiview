@@ -1,6 +1,6 @@
 <resources>
     <string name="app_name">Proactiview</string>
-    <string name="home_description">Praat met een model en hoor beschrijvingen van wat de camera ziet. Afhankelijk van het model kunt u ook zonder vragen over belangrijke wijzigingen horen.</string>
+    <string name="home_description">Praat live met een assistent en hoor beschrijvingen van wat de camera ziet. Afhankelijk van het model kunt u ook zonder vragen over belangrijke wijzigingen horen.</string>
     <string name="start_call">Begin een gesprek</string>
     <string name="shortcut_short">Begin een gesprek</string>
     <string name="settings">Instellingen</string>
@@ -101,7 +101,8 @@
     <string name="voice_saved">Assistentstem opgeslagen.</string>
     <string name="settings_saved">Instellingen opgeslagen.</string>
     <string name="welcome_title">Welkom bij Proactiview</string>
-    <string name="welcome_description">Praat met een model en hoor beschrijvingen van wat de camera ziet. Afhankelijk van het model kunt u ook zonder vragen over belangrijke wijzigingen horen.</string>
+    <string name="welcome_start">Aan de slag</string>
+    <string name="welcome_description">Praat live met een assistent en hoor beschrijvingen van wat de camera ziet. Afhankelijk van het model kunt u ook zonder vragen over belangrijke wijzigingen horen.</string>
     <string name="backup_heading">Gegevensback-up</string>
     <string name="backup_notice">U kunt een bestand importeren en exporteren met uw gespreksgeschiedenis en app-instellingen.</string>
     <string name="backup_import">Geschiedenis en instellingen importeren</string>
@@ -165,7 +166,7 @@
     <string name="whats_new">Wat is er nieuw</string>
     <string name="whats_new_version">Wat is er nieuw in de {0}</string>
     <string name="help_voice_examples">“Beëindig dit gesprek.”&#10;“Maak nu een foto.”&#10;“Maak een foto zodra mijn hele gezicht in beeld is.”&#10;“Maak een schermafbeelding.”&#10;“Laat het me weten als het scherm oplicht.”&#10;“Zoek op internet waar ik zoiets kan kopen.”</string>
-    <string name="release_notes">Gemini Live Duplex 1. Instellingen van Gemini 4 Live gebruiken.</string>
+    <string name="release_notes">Kies de volgorde van de modellen op het welkomstscherm.</string>
     <string name="call_message">Bericht aan het model</string>
     <string name="call_message_send">Versturen</string>
     <string name="call_message_error">Het bericht kon niet worden verzonden.</string>

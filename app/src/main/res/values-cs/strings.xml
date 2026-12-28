@@ -1,5 +1,5 @@
 <resources>
-    <string name="home_description">Promluvte si s modelem a poslouchejte popis toho, co kamera vidí. V závislosti na modelu můžete také bez ptaní slyšet o důležitých změnách.</string>
+    <string name="home_description">Mluvte živě s asistentem a poslechněte si popis toho, co vidí kamera. V závislosti na modelu můžete také bez ptaní slyšet o důležitých změnách.</string>
     <string name="start_call">Zahajte konverzaci</string>
     <string name="shortcut_short">Zahajte konverzaci</string>
     <string name="settings">Nastavení</string>
@@ -17,7 +17,7 @@
     <string name="key_field">API klíč</string>
     <string name="key_paste">Vložte klíč ze schránky</string>
     <string name="key_pasted">Klíč vložen.</string>
-    <string name="use_api_key">Použít tento klíč</string>
+    <string name="welcome_start">Začínáme</string>
     <string name="key_clipboard_error">Zkopírujte platný klíč API do schránky a zkuste to znovu.</string>
     <string name="key_remove">Odstraňte uložený klíč</string>
     <string name="key_invalid">Zadejte platný klíč API bez mezer.</string>
@@ -82,7 +82,7 @@
     <string name="settings_saved">Nastavení uloženo.</string>
     <string name="settings_save_error">Nastavení se nepodařilo uložit.</string>
     <string name="welcome_title">Vítejte v Proactiview</string>
-    <string name="welcome_description">Promluvte si s modelem a poslouchejte popis toho, co kamera vidí. V závislosti na modelu můžete také bez ptaní slyšet o důležitých změnách.</string>
+    <string name="welcome_description">Mluvte živě s asistentem a poslechněte si popis toho, co vidí kamera. V závislosti na modelu můžete také bez ptaní slyšet o důležitých změnách.</string>
     <string name="backup_heading">Zálohování dat</string>
     <string name="backup_notice">Můžete importovat a exportovat soubor obsahující historii konverzace a nastavení aplikace.</string>
     <string name="backup_import">Importovat historii a nastavení</string>

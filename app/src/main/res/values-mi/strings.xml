@@ -1,5 +1,5 @@
 <resources>
-    <string name="home_description">Korero ki tetahi tauira me te whakarongo ki nga korero mo nga mea e kitea ana e te kamera. I runga i te tauira, ka rongo ano koe mo nga huringa nui me te kore patai.</string>
+    <string name="home_description">Kōrero mataora ki tētahi kaiāwhina, ka whakarongo ki ngā whakamārama o tā te kāmera e kite ana. I runga i te tauira, ka rongo ano koe mo nga huringa nui me te kore patai.</string>
     <string name="start_call">Tīmatahia te korerorero</string>
     <string name="shortcut_short">Tīmatahia te korerorero</string>
     <string name="settings">Tautuhinga</string>
@@ -17,7 +17,7 @@
     <string name="key_field">Kī API</string>
     <string name="key_paste">Whakapirihia te taviri mai i te papatopenga</string>
     <string name="key_pasted">Kī whakapiri.</string>
-    <string name="use_api_key">Whakamahia tēnei kī</string>
+    <string name="welcome_start">Kia tīmata tātou</string>
     <string name="key_clipboard_error">Tāruahia he kī API whaimana ki te papatopenga ka ngana ano.</string>
     <string name="key_remove">Tango kī kua tiakina</string>
     <string name="key_invalid">Tāuruhia he kī API whaimana me te kore mokowā.</string>
@@ -82,7 +82,7 @@
     <string name="settings_saved">Tautuhinga kua tiakina.</string>
     <string name="settings_save_error">Kāore i taea te tiaki i ngā tautuhinga.</string>
     <string name="welcome_title">Nau mai ki te Proactiview</string>
-    <string name="welcome_description">Korero ki tetahi tauira me te whakarongo ki nga korero mo nga mea e kitea ana e te kamera. I runga i te tauira, ka rongo ano koe mo nga huringa nui me te kore patai.</string>
+    <string name="welcome_description">Kōrero mataora ki tētahi kaiāwhina, ka whakarongo ki ngā whakamārama o tā te kāmera e kite ana. I runga i te tauira, ka rongo ano koe mo nga huringa nui me te kore patai.</string>
     <string name="backup_heading">Pūrua raraunga</string>
     <string name="backup_notice">Ka taea e koe te kawemai me te kaweake i tetahi konae kei roto to hitori korero me to tautuhinga taupānga.</string>
     <string name="backup_import">Kawemai hītori me ngā tautuhinga</string>

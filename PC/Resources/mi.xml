@@ -1,6 +1,6 @@
 <resources>
     <string name="app_name">Proactiview</string>
-    <string name="home_description">Korero ki tetahi tauira me te whakarongo ki nga korero mo nga mea e kitea ana e te kamera. I runga i te tauira, ka rongo ano koe mo nga huringa nui me te kore patai.</string>
+    <string name="home_description">Kōrero mataora ki tētahi kaiāwhina, ka whakarongo ki ngā whakamārama o tā te kāmera e kite ana. I runga i te tauira, ka rongo ano koe mo nga huringa nui me te kore patai.</string>
     <string name="start_call">Tīmatahia te korerorero</string>
     <string name="shortcut_short">Tīmatahia te korerorero</string>
     <string name="settings">Tautuhinga</string>
@@ -101,7 +101,8 @@
     <string name="voice_saved">Kua tiakina te reo kaiawhina.</string>
     <string name="settings_saved">Tautuhinga kua tiakina.</string>
     <string name="welcome_title">Nau mai ki te Proactiview</string>
-    <string name="welcome_description">Korero ki tetahi tauira me te whakarongo ki nga korero mo nga mea e kitea ana e te kamera. I runga i te tauira, ka rongo ano koe mo nga huringa nui me te kore patai.</string>
+    <string name="welcome_start">Kia tīmata tātou</string>
+    <string name="welcome_description">Kōrero mataora ki tētahi kaiāwhina, ka whakarongo ki ngā whakamārama o tā te kāmera e kite ana. I runga i te tauira, ka rongo ano koe mo nga huringa nui me te kore patai.</string>
     <string name="backup_heading">Pūrua raraunga</string>
     <string name="backup_notice">Ka taea e koe te kawemai me te kaweake i tetahi konae kei roto to hitori korero me to tautuhinga taupānga.</string>
     <string name="backup_import">Kawemai hītori me ngā tautuhinga</string>
@@ -165,7 +166,7 @@
     <string name="whats_new">He aha te mea hou</string>
     <string name="whats_new_version">He aha nga mea hou i roto i te {0}</string>
     <string name="help_voice_examples">"Whakamutua tenei waea."&#10;"Tangohia he whakaahua inaianei."&#10;"Tangohia he whakaahua ina ko toku mata katoa kei roto i te anga."&#10;“Hopukina he whakaahua o te mata.”&#10;"Korero mai ki ahau ina whiti te mata."&#10;"Rapuhia te paetukutuku mo te waahi ka taea e au te hoko i tetahi mea penei."</string>
-    <string name="release_notes">Gemini Live Duplex 1. Whakamahia ngā tautuhinga o Gemini 4 Live.</string>
+    <string name="release_notes">Kōwhiria te raupapa o ngā tauira i te mata pōwhiri.</string>
     <string name="call_message">Karere ki te tauira</string>
     <string name="call_message_send">Tukua</string>
     <string name="call_message_error">Kāore i taea te tuku te karere.</string>

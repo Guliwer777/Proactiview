@@ -1,6 +1,6 @@
 <resources>
     <string name="app_name">Proactiview</string>
-    <string name="home_description">La hadal moodeel oo maqal sharraxaadaha waxa kamaradu aragto. Iyadoo ku xiran qaabka, waxaad sidoo kale maqli kartaa isbeddellada muhiimka ah adigoon weydiin.</string>
+    <string name="home_description">Si toos ah ula hadal kaaliye oo dhegayso sharraxaadda waxa kamaraddu aragto. Iyadoo ku xiran qaabka, waxaad sidoo kale maqli kartaa isbeddellada muhiimka ah adigoon weydiin.</string>
     <string name="start_call">Bilow wada hadalka</string>
     <string name="shortcut_short">Bilow wada hadalka</string>
     <string name="settings">Dejinta</string>
@@ -101,7 +101,8 @@
     <string name="voice_saved">Kaaliyaha codka la keydiyay</string>
     <string name="settings_saved">Dejinta waa la keydiyay</string>
     <string name="welcome_title">Ku soo dhawoow Proactiview</string>
-    <string name="welcome_description">La hadal moodeel oo maqal sharraxaadaha waxa kamaradu aragto. Iyadoo ku xiran qaabka, waxaad sidoo kale maqli kartaa isbeddellada muhiimka ah adigoon weydiin.</string>
+    <string name="welcome_start">Aan bilowno</string>
+    <string name="welcome_description">Si toos ah ula hadal kaaliye oo dhegayso sharraxaadda waxa kamaraddu aragto. Iyadoo ku xiran qaabka, waxaad sidoo kale maqli kartaa isbeddellada muhiimka ah adigoon weydiin.</string>
     <string name="backup_heading">Kaydinta xogta</string>
     <string name="backup_notice">Waxaad soo dejin kartaa oo dhoofin kartaa faylka ka kooban taariikhda sheekadaada iyo dejinta abka</string>
     <string name="backup_import">Soo dejinta taariikhda iyo dejinta</string>
@@ -165,7 +166,7 @@
     <string name="whats_new">Maxaa cusub</string>
     <string name="whats_new_version">Maxaa ka cusub {0}</string>
     <string name="help_voice_examples">"Dhamee wicitaankan."&#10;"Hadda sawir qaad."&#10;"Sawir ka qaad marka wejigayga oo dhan uu ku dhex jiro qaabka."&#10;“Ka qaad sawir shaashadda.”&#10;"Ii sheeg marka ay shaashadu iftiimiso."&#10;"Ka raadi shabakada meesha aan ka iibsan karo wax sidan oo kale ah."</string>
-    <string name="release_notes">Gemini Live Duplex 1. Adeegso dejimaha Gemini 4 Live.</string>
+    <string name="release_notes">Ka dooro kala horraynta moodooyinka shaashadda soo dhawaynta.</string>
     <string name="call_message">Fariinta ku socota qaabka</string>
     <string name="call_message_send">Dir</string>
     <string name="call_message_error">Fariinta waa la diri waayay</string>

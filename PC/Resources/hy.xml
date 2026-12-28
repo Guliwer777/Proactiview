@@ -1,6 +1,6 @@
 <resources>
     <string name="app_name">Proactiview</string>
-    <string name="home_description">Խոսեք մոդելի հետ և լսեք տեսախցիկի տեսածի նկարագրությունը: Կախված մոդելից, առանց հարցնելու կարող եք լսել նաև կարևոր փոփոխությունների մասին:</string>
+    <string name="home_description">Ուղիղ զրուցեք օգնականի հետ և լսեք, թե ինչ է տեսնում տեսախցիկը։ Օգնականը կարող է ինքնուրույն նկարագրել պատկերի կարևոր փոփոխությունները, նույնիսկ եթե հարց չեք տալիս։</string>
     <string name="start_call">Սկսել խոսակցությունը</string>
     <string name="shortcut_short">Սկսել խոսակցությունը</string>
     <string name="settings">Կարգավորումներ</string>
@@ -101,7 +101,8 @@
     <string name="voice_saved">Օգնականի ձայնը պահվեց:</string>
     <string name="settings_saved">Կարգավորումները պահված են:</string>
     <string name="welcome_title">Բարի գալուստ Proactiview</string>
-    <string name="welcome_description">Խոսեք մոդելի հետ և լսեք տեսախցիկի տեսածի նկարագրությունը: Կախված մոդելից, առանց հարցնելու կարող եք լսել նաև կարևոր փոփոխությունների մասին:</string>
+    <string name="welcome_start">Սկսենք</string>
+    <string name="welcome_description">Ուղիղ զրուցեք օգնականի հետ և լսեք, թե ինչ է տեսնում տեսախցիկը։ Օգնականը կարող է ինքնուրույն նկարագրել պատկերի կարևոր փոփոխությունները, նույնիսկ եթե հարց չեք տալիս։</string>
     <string name="backup_heading">Տվյալների կրկնօրինակում</string>
     <string name="backup_notice">Դուք կարող եք ներմուծել և արտահանել ձեր խոսակցության պատմությունը և հավելվածի կարգավորումները պարունակող ֆայլ:</string>
     <string name="backup_import">Ներմուծեք պատմությունը և կարգավորումները</string>
@@ -165,7 +166,7 @@
     <string name="whats_new">Ինչ նորություն կա</string>
     <string name="whats_new_version">Ինչ նորություն կա {0}-ում</string>
     <string name="help_voice_examples">«Վերջացրեք այս զանգը»:&#10;«Հիմա լուսանկարիր»:&#10;«Լուսանկարիր, երբ ամբողջ դեմքս կադրում է»:&#10;«Վերցրեք սքրինշոթ»:&#10;«Ասա ինձ, երբ էկրանը լուսավորվի»:&#10;«Որոնեք համացանցում, որտեղ կարող եմ նման բան գնել»:</string>
-    <string name="release_notes">Gemini Live Duplex 1. Օգտագործել Gemini 4 Live-ի կարգավորումները.</string>
+    <string name="release_notes">Բարի գալուստի էկրանին ընտրեք մոդելների հերթականությունը։</string>
     <string name="call_message">Հաղորդագրություն մոդելին</string>
     <string name="call_message_send">Ուղարկել</string>
     <string name="call_message_error">Հաղորդագրությունը չհաջողվեց ուղարկել:</string>

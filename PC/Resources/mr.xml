@@ -1,6 +1,6 @@
 <resources>
     <string name="app_name">Proactiview</string>
-    <string name="home_description">मॉडेलशी बोला आणि कॅमेरा काय पाहतो त्याचे वर्णन ऐका. मॉडेलवर अवलंबून, तुम्ही न विचारता महत्त्वपूर्ण बदलांबद्दल देखील ऐकू शकता.</string>
+    <string name="home_description">सहाय्यकाशी थेट बोला आणि कॅमेऱ्यात काय दिसते याचे वर्णन ऐका. मॉडेलवर अवलंबून, तुम्ही न विचारता महत्त्वपूर्ण बदलांबद्दल देखील ऐकू शकता.</string>
     <string name="start_call">संभाषण सुरू करा</string>
     <string name="shortcut_short">संभाषण सुरू करा</string>
     <string name="settings">सेटिंग्ज</string>
@@ -101,7 +101,8 @@
     <string name="voice_saved">असिस्टंटचा आवाज सेव्ह केला.</string>
     <string name="settings_saved">सेटिंग्ज सेव्ह केल्या.</string>
     <string name="welcome_title">Proactiview मध्ये आपले स्वागत आहे</string>
-    <string name="welcome_description">मॉडेलशी बोला आणि कॅमेरा काय पाहतो त्याचे वर्णन ऐका. मॉडेलवर अवलंबून, तुम्ही न विचारता महत्त्वपूर्ण बदलांबद्दल देखील ऐकू शकता.</string>
+    <string name="welcome_start">चला सुरू करूया</string>
+    <string name="welcome_description">सहाय्यकाशी थेट बोला आणि कॅमेऱ्यात काय दिसते याचे वर्णन ऐका. मॉडेलवर अवलंबून, तुम्ही न विचारता महत्त्वपूर्ण बदलांबद्दल देखील ऐकू शकता.</string>
     <string name="backup_heading">डेटा बॅकअप</string>
     <string name="backup_notice">तुमचा संभाषण इतिहास आणि ॲप सेटिंग्ज असलेली फाइल तुम्ही इंपोर्ट आणि एक्सपोर्ट करू शकता.</string>
     <string name="backup_import">इतिहास आणि सेटिंग्ज आयात करा</string>
@@ -165,7 +166,7 @@
     <string name="whats_new">नवीन काय आहे</string>
     <string name="whats_new_version">{0} मध्ये नवीन काय आहे</string>
     <string name="help_voice_examples">"हा कॉल संपवा."&#10;"आता एक फोटो काढा."&#10;"जेव्हा माझा संपूर्ण चेहरा फ्रेममध्ये असेल तेव्हा एक फोटो घ्या."&#10;"स्क्रीनशॉट घ्या."&#10;"स्क्रीन उजळेल तेव्हा मला सांगा."&#10;"मी असे काहीतरी कुठे खरेदी करू शकतो यासाठी वेबवर शोधा."</string>
-    <string name="release_notes">Gemini Live Duplex 1. Gemini 4 Live ची सेटिंग्ज वापरा.</string>
+    <string name="release_notes">स्वागत स्क्रीनवर मॉडेलचा क्रम निवडा.</string>
     <string name="call_message">मॉडेलला संदेश</string>
     <string name="call_message_send">पाठवा</string>
     <string name="call_message_error">संदेश पाठवता आला नाही.</string>

@@ -1,6 +1,6 @@
 <resources>
     <string name="app_name">Proactiview</string>
-    <string name="home_description">Keskustele mallin kanssa ja kuule kuvauksia siitä, mitä kamera näkee. Mallista riippuen voit kuulla tärkeistä muutoksista myös kysymättä.</string>
+    <string name="home_description">Keskustele reaaliajassa avustajan kanssa ja kuuntele kuvauksia siitä, mitä kamera näkee. Mallista riippuen voit kuulla tärkeistä muutoksista myös kysymättä.</string>
     <string name="start_call">Aloita keskustelu</string>
     <string name="shortcut_short">Aloita keskustelu</string>
     <string name="settings">Asetukset</string>
@@ -101,7 +101,8 @@
     <string name="voice_saved">Assistentin ääni tallennettu.</string>
     <string name="settings_saved">Asetukset tallennettu.</string>
     <string name="welcome_title">Tervetuloa Proactiview:ään</string>
-    <string name="welcome_description">Keskustele mallin kanssa ja kuule kuvauksia siitä, mitä kamera näkee. Mallista riippuen voit kuulla tärkeistä muutoksista myös kysymättä.</string>
+    <string name="welcome_start">Aloitetaan</string>
+    <string name="welcome_description">Keskustele reaaliajassa avustajan kanssa ja kuuntele kuvauksia siitä, mitä kamera näkee. Mallista riippuen voit kuulla tärkeistä muutoksista myös kysymättä.</string>
     <string name="backup_heading">Tietojen varmuuskopiointi</string>
     <string name="backup_notice">Voit tuoda ja viedä tiedoston, joka sisältää keskusteluhistoriasi ja sovellusasetukset.</string>
     <string name="backup_import">Tuo historia ja asetukset</string>
@@ -165,7 +166,7 @@
     <string name="whats_new">Mitä uutta</string>
     <string name="whats_new_version">Mitä uutta {0}:ssä</string>
     <string name="help_voice_examples">”Lopeta puhelu.”&#10;”Ota kuva nyt.”&#10;”Ota kuva, kun koko kasvoni näkyvät kuvassa.”&#10;”Ota kuvakaappaus.”&#10;”Kerro, kun näyttö syttyy.”&#10;”Etsi netistä, mistä voisin ostaa jotain tällaista.”</string>
-    <string name="release_notes">Gemini Live Duplex 1. Käytä Gemini 4 Liven asetuksia.</string>
+    <string name="release_notes">Valitse mallien järjestys tervetulonäytössä.</string>
     <string name="call_message">Viesti mallille</string>
     <string name="call_message_send">Lähetä</string>
     <string name="call_message_error">Viestiä ei voitu lähettää.</string>

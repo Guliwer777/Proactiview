@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
 <resources>
-    <string name="home_description">تحدث إلى عارضة الأزياء واستمع إلى أوصاف ما تراه الكاميرا. اعتمادًا على الطراز، يمكنك أيضًا سماع التغييرات المهمة دون أن تطلب ذلك.</string>
+    <string name="home_description">تحدّث مباشرة مع مساعد واستمع إلى وصف ما تلتقطه الكاميرا. اعتمادًا على الطراز، يمكنك أيضًا سماع التغييرات المهمة دون أن تطلب ذلك.</string>
     <string name="start_call">بدء محادثة</string>
     <string name="shortcut_short">بدء محادثة</string>
     <string name="settings">الإعدادات</string>
@@ -100,7 +100,8 @@
     <string name="voice_saved">تم حفظ صوت المساعد.</string>
     <string name="settings_saved">تم حفظ الإعدادات.</string>
     <string name="welcome_title">مرحبًا بك في Proactiview</string>
-    <string name="welcome_description">تحدث إلى عارضة الأزياء واستمع إلى أوصاف ما تراه الكاميرا. اعتمادًا على الطراز، يمكنك أيضًا سماع التغييرات المهمة دون أن تطلب ذلك.</string>
+    <string name="welcome_start">لنبدأ</string>
+    <string name="welcome_description">تحدّث مباشرة مع مساعد واستمع إلى وصف ما تلتقطه الكاميرا. اعتمادًا على الطراز، يمكنك أيضًا سماع التغييرات المهمة دون أن تطلب ذلك.</string>
     <string name="backup_heading">نسخة احتياطية</string>
     <string name="backup_notice">يمكنك استيراد وتصدير ملف يحتوي على سجل المحادثات وإعدادات التطبيق.</string>
     <string name="backup_import">استيراد سجل المحادثات والإعدادات</string>
@@ -163,7 +164,7 @@
     <string name="whats_new">ما الجديد</string>
     <string name="whats_new_version">ما الجديد في الإصدار {0}</string>
     <string name="help_voice_examples">«أنهِ هذه المكالمة».&#10;«التقط صورة الآن».&#10;«التقط صورة عندما يظهر وجهي بالكامل».&#10;«التقط لقطة شاشة».&#10;«أخبرني عندما تضيء الشاشة».&#10;«ابحث في الإنترنت عن مكان شراء شيء كهذا».</string>
-    <string name="release_notes">Gemini Live Duplex 1. استخدام إعدادات Gemini 4 Live.</string>
+    <string name="release_notes">يمكنك الآن اختيار ترتيب النماذج على شاشة الترحيب.</string>
     <string name="call_message">رسالة إلى النموذج</string>
     <string name="call_message_send">إرسال</string>
     <string name="call_message_error">تعذر إرسال الرسالة.</string>

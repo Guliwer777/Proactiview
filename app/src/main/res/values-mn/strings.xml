@@ -1,5 +1,5 @@
 <resources>
-    <string name="home_description">Загвар өмсөгчтэй ярилцаж, камер харж буй зүйлийн тайлбарыг сонс. Загвараас хамааран чухал өөрчлөлтүүдийн талаар асуухгүйгээр сонсох боломжтой.</string>
+    <string name="home_description">туслахтай шууд ярилцаж, камер юу харж байгааг сонсоорой. Загвараас хамааран чухал өөрчлөлтүүдийн талаар асуухгүйгээр сонсох боломжтой.</string>
     <string name="start_call">Яриа эхлүүлэх</string>
     <string name="shortcut_short">Яриа эхлүүлэх</string>
     <string name="settings">Тохиргоо</string>
@@ -17,7 +17,7 @@
     <string name="key_field">API түлхүүр</string>
     <string name="key_paste">Түр санах ойноос товчлуурыг буулгана уу</string>
     <string name="key_pasted">Түлхүүрийг буулгав.</string>
-    <string name="use_api_key">Энэ түлхүүрийг ашиглах</string>
+    <string name="welcome_start">Эхэлцгээе</string>
     <string name="key_clipboard_error">Хүчинтэй API түлхүүрийг санах ойд хуулаад дахин оролдоно уу.</string>
     <string name="key_remove">Хадгалсан түлхүүрийг устгана уу</string>
     <string name="key_invalid">Хүчинтэй API түлхүүрийг хоосон зайгүйгээр оруулна уу.</string>
@@ -82,7 +82,7 @@
     <string name="settings_saved">Тохиргоог хадгалсан.</string>
     <string name="settings_save_error">Тохиргоог хадгалж чадсангүй.</string>
     <string name="welcome_title">Proactiview-д тавтай морил</string>
-    <string name="welcome_description">Загвар өмсөгчтэй ярилцаж, камер харж буй зүйлийн тайлбарыг сонс. Загвараас хамааран чухал өөрчлөлтүүдийн талаар асуухгүйгээр сонсох боломжтой.</string>
+    <string name="welcome_description">туслахтай шууд ярилцаж, камер юу харж байгааг сонсоорой. Загвараас хамааран чухал өөрчлөлтүүдийн талаар асуухгүйгээр сонсох боломжтой.</string>
     <string name="backup_heading">Өгөгдлийн нөөц</string>
     <string name="backup_notice">Та харилцан ярианы түүх болон програмын тохиргоог агуулсан файлыг импортлох, экспортлох боломжтой.</string>
     <string name="backup_import">Түүх болон тохиргоог импортлох</string>

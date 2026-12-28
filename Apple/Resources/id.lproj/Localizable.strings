@@ -9,7 +9,7 @@
 "home.settings" = "Setelan";
 "home.favorites" = "Percakapan favorit";
 "home.subtitle" = "Rumah";
-"home.description" = "Bicaralah dengan model dan dengarkan deskripsi tentang apa yang dilihat kamera. Tergantung pada modelnya, Anda juga dapat mendengar perubahan penting tanpa bertanya.";
+"home.description" = "Ngobrol langsung dengan asisten dan dengarkan deskripsi yang dilihat kamera. Tergantung pada modelnya, Anda juga dapat mendengar perubahan penting tanpa bertanya.";
 "home.no_key" = "Simpan kunci API di Pengaturan terlebih dahulu.";
 "settings.api_key" = "Kunci API";
 "settings.save_key" = "Simpan";
@@ -201,10 +201,10 @@
 "allow_openai_search" = "Izinkan pencarian web";
 "settings.version" = "Anda menggunakan versi %@.";
 "openai_api_key" = "Kunci API";
-"settings.key_use" = "Gunakan kunci ini";
+"welcome_start" = "Mari mulai";
 "call.options" = "Kontrol percakapan lainnya";
-"release_notes" = "Gemini Live Duplex 1. Gunakan setelan Gemini 4 Live.";
-"welcome.description" = "Bicaralah dengan model dan dengarkan deskripsi tentang apa yang dilihat kamera. Tergantung pada modelnya, Anda juga dapat mendengar perubahan penting tanpa bertanya.";
+"release_notes" = "Pilih urutan model di layar sambutan.";
+"welcome.description" = "Ngobrol langsung dengan asisten dan dengarkan deskripsi yang dilihat kamera. Tergantung pada modelnya, Anda juga dapat mendengar perubahan penting tanpa bertanya.";
 "call.toggle_microphone" = "Bisukan mikrofon / Aktifkan mikrofon";
 "call.toggle_camera" = "Aktifkan kamera / Nonaktifkan kamera";
 "call.toggle_light" = "Aktifkan atau nonaktifkan senter";

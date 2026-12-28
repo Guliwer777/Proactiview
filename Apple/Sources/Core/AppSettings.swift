@@ -55,6 +55,14 @@ struct AppSettings: Codable, Equatable, Sendable {
     var openAiSystemInstruction: String
     var voiceName = ""
     var modelOrder = ["gemini", "openai", "duplex"]
+    static func modelName(_ id: String) -> String {
+        switch id {
+        case "openai": OpenAiLiveTransport.name
+        case "duplex": DuplexProtocol.name
+        default: "Gemini 4 Live"
+        }
+    }
+
     var liveProvider = "gemini"
     var duplexUseGemini = true
     var duplexSystemInstruction: String

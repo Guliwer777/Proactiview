@@ -9,7 +9,7 @@
 "home.settings" = "Configurações";
 "home.favorites" = "Conversas favoritas";
 "home.subtitle" = "Lar";
-"home.description" = "Fale com um modelo e ouça descrições do que a câmera vê. Dependendo do modelo, você também pode ouvir sobre mudanças importantes sem perguntar.";
+"home.description" = "Converse ao vivo com um assistente e ouça descrições do que a câmera vê. O assistente pode descrever mudanças importantes na imagem sem que você precise perguntar.";
 "home.no_key" = "Salve primeiro uma chave de API em Configurações.";
 "settings.api_key" = "Chave de API";
 "settings.save_key" = "Salvar";
@@ -201,10 +201,10 @@
 "allow_openai_search" = "Permitir pesquisa na web";
 "settings.version" = "Você está usando a versão %@.";
 "openai_api_key" = "Chave de API";
-"settings.key_use" = "Usar esta chave";
+"welcome_start" = "Vamos começar";
 "call.options" = "Mais controles da conversa";
-"release_notes" = "Gemini Live Duplex 1. Usar as configurações do Gemini 4 Live.";
-"welcome.description" = "Fale com um modelo e ouça descrições do que a câmera vê. Dependendo do modelo, você também pode ouvir sobre mudanças importantes sem perguntar.";
+"release_notes" = "Escolha a ordem dos modelos na tela de boas-vindas. O leitor de tela anuncia o nome do modelo após a troca. Corrigimos uma falha que fechava o aplicativo ao abrir as configurações no Windows.";
+"welcome.description" = "Converse ao vivo com um assistente e ouça descrições do que a câmera vê. O assistente pode descrever mudanças importantes na imagem sem que você precise perguntar.";
 "call.toggle_microphone" = "Silenciar microfone / Ativar microfone";
 "call.toggle_camera" = "Ativar câmera / Desativar câmera";
 "call.toggle_light" = "Ativar ou desativar a lanterna";

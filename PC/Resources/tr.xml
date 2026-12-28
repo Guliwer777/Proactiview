@@ -1,6 +1,6 @@
 <resources>
     <string name="app_name">Proactiview</string>
-    <string name="home_description">Bir modelle konuşun ve kameranın gördüklerinin açıklamalarını dinleyin. Modele bağlı olarak önemli değişiklikleri sormadan da duyabilirsiniz.</string>
+    <string name="home_description">Bir asistanla canlı konuşun ve kameranın gördüklerinin açıklamasını dinleyin. Modele bağlı olarak önemli değişiklikleri sormadan da duyabilirsiniz.</string>
     <string name="start_call">Konuşmayı başlat</string>
     <string name="shortcut_short">Konuşmayı başlat</string>
     <string name="settings">Ayarlar</string>
@@ -101,7 +101,8 @@
     <string name="voice_saved">Asistan sesi kaydedildi.</string>
     <string name="settings_saved">Ayarlar kaydedildi.</string>
     <string name="welcome_title">Proactiview'ye hoş geldiniz</string>
-    <string name="welcome_description">Bir modelle konuşun ve kameranın gördüklerinin açıklamalarını dinleyin. Modele bağlı olarak önemli değişiklikleri sormadan da duyabilirsiniz.</string>
+    <string name="welcome_start">Başlayalım</string>
+    <string name="welcome_description">Bir asistanla canlı konuşun ve kameranın gördüklerinin açıklamasını dinleyin. Modele bağlı olarak önemli değişiklikleri sormadan da duyabilirsiniz.</string>
     <string name="backup_heading">Veri yedekleme</string>
     <string name="backup_notice">Konuşma geçmişinizi ve uygulama ayarlarınızı içeren bir dosyayı içe ve dışa aktarabilirsiniz.</string>
     <string name="backup_import">Geçmişi ve ayarları içe aktar</string>
@@ -165,7 +166,7 @@
     <string name="whats_new">Ne var ne yok</string>
     <string name="whats_new_version">{0}'deki yenilikler</string>
     <string name="help_voice_examples">“Bu görüşmeyi bitir.”&#10;“Şimdi bir fotoğraf çek.”&#10;“Yüzümün tamamı kadraja girince fotoğraf çek.”&#10;“Ekran görüntüsü al.”&#10;“Ekran aydınlanınca bana haber ver.”&#10;“Buna benzer bir şeyi nereden alabileceğimi internette ara.”</string>
-    <string name="release_notes">Gemini Live Duplex 1. Gemini 4 Live ayarlarını kullan.</string>
+    <string name="release_notes">Karşılama ekranında modellerin sırasını seçin.</string>
     <string name="call_message">Modele mesaj</string>
     <string name="call_message_send">Göndermek</string>
     <string name="call_message_error">Mesaj gönderilemedi.</string>

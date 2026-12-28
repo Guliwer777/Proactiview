@@ -1,5 +1,5 @@
 <resources>
-    <string name="home_description">Makipag-usap sa isang modelo at marinig ang mga paglalarawan ng kung ano ang nakikita ng camera. Depende sa modelo, maaari mo ring marinig ang tungkol sa mahahalagang pagbabago nang hindi nagtatanong.</string>
+    <string name="home_description">Makipag-usap nang live sa isang katulong at pakinggan ang paglalarawan ng nakikita ng camera. Depende sa modelo, maaari mo ring marinig ang tungkol sa mahahalagang pagbabago nang hindi nagtatanong.</string>
     <string name="start_call">Simulan ang pag-uusap</string>
     <string name="shortcut_short">Simulan ang pag-uusap</string>
     <string name="settings">Mga setting</string>
@@ -17,7 +17,7 @@
     <string name="key_field">API key</string>
     <string name="key_paste">I-paste ang key mula sa clipboard</string>
     <string name="key_pasted">Na-paste ang susi.</string>
-    <string name="use_api_key">Gamitin ang susi na ito</string>
+    <string name="welcome_start">Magsimula na tayo</string>
     <string name="key_clipboard_error">Kopyahin ang isang wastong API key sa clipboard at subukang muli.</string>
     <string name="key_remove">Alisin ang naka-save na key</string>
     <string name="key_invalid">Maglagay ng wastong API key na walang mga puwang.</string>
@@ -82,7 +82,7 @@
     <string name="settings_saved">Na-save ang mga setting.</string>
     <string name="settings_save_error">Hindi ma-save ang mga setting.</string>
     <string name="welcome_title">Maligayang pagdating sa Proactiview</string>
-    <string name="welcome_description">Makipag-usap sa isang modelo at marinig ang mga paglalarawan ng kung ano ang nakikita ng camera. Depende sa modelo, maaari mo ring marinig ang tungkol sa mahahalagang pagbabago nang hindi nagtatanong.</string>
+    <string name="welcome_description">Makipag-usap nang live sa isang katulong at pakinggan ang paglalarawan ng nakikita ng camera. Depende sa modelo, maaari mo ring marinig ang tungkol sa mahahalagang pagbabago nang hindi nagtatanong.</string>
     <string name="backup_heading">Pag-backup ng data</string>
     <string name="backup_notice">Maaari kang mag-import at mag-export ng file na naglalaman ng iyong history ng pag-uusap at mga setting ng app.</string>
     <string name="backup_import">Mag-import ng kasaysayan at mga setting</string>

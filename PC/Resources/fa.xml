@@ -1,6 +1,6 @@
 <resources>
     <string name="app_name">Proactiview</string>
-    <string name="home_description">با یک مدل صحبت کنید و توضیحاتی درباره آنچه دوربین می بیند بشنوید. بسته به مدل، می‌توانید تغییرات مهم را بدون پرسیدن هم بشنوید.</string>
+    <string name="home_description">با یک دستیار زنده گفت‌وگو کنید و توضیح آنچه را دوربین می‌بیند بشنوید. بسته به مدل، می‌توانید تغییرات مهم را بدون پرسیدن هم بشنوید.</string>
     <string name="start_call">شروع مکالمه</string>
     <string name="shortcut_short">شروع مکالمه</string>
     <string name="settings">تنظیمات</string>
@@ -101,7 +101,8 @@
     <string name="voice_saved">صدای دستیار ذخیره شد.</string>
     <string name="settings_saved">تنظیمات ذخیره شد.</string>
     <string name="welcome_title">به Proactiview خوش آمدید</string>
-    <string name="welcome_description">با یک مدل صحبت کنید و توضیحاتی درباره آنچه دوربین می بیند بشنوید. بسته به مدل، می‌توانید تغییرات مهم را بدون پرسیدن هم بشنوید.</string>
+    <string name="welcome_start">شروع کنیم</string>
+    <string name="welcome_description">با یک دستیار زنده گفت‌وگو کنید و توضیح آنچه را دوربین می‌بیند بشنوید. بسته به مدل، می‌توانید تغییرات مهم را بدون پرسیدن هم بشنوید.</string>
     <string name="backup_heading">پشتیبان گیری از داده ها</string>
     <string name="backup_notice">می‌توانید فایلی حاوی سابقه مکالمه و تنظیمات برنامه را وارد و صادر کنید.</string>
     <string name="backup_import">تاریخچه و تنظیمات را وارد کنید</string>
@@ -165,7 +166,7 @@
     <string name="whats_new">چه چیزی جدید است</string>
     <string name="whats_new_version">آنچه در {0} جدید است</string>
     <string name="help_voice_examples">«این تماس را تمام کن.»&#10;«الان عکس بگیر.»&#10;«وقتی تمام صورتم در کادر بود، عکس بگیر.»&#10;«از صفحه عکس بگیر.»&#10;«وقتی صفحه روشن شد، به من خبر بده.»&#10;«در اینترنت بگرد و ببین از کجا می‌توانم چیزی شبیه این بخرم.»</string>
-    <string name="release_notes">Gemini Live Duplex 1. استفاده از تنظیمات Gemini 4 Live.</string>
+    <string name="release_notes">ترتیب مدل‌ها را در صفحهٔ خوشامدگویی انتخاب کنید.</string>
     <string name="call_message">پیام به مدل</string>
     <string name="call_message_send">ارسال کنید</string>
     <string name="call_message_error">پیام ارسال نشد.</string>

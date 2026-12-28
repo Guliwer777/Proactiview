@@ -1,6 +1,6 @@
 <resources>
     <string name="app_name">Proactiview</string>
-    <string name="home_description">Bir model bilen gürleşiň we kameranyň görýän zatlarynyň beýanyny diňläň. Modeliň görnüşine baglylykda, möhüm üýtgeşmeler hakda soraman hem eşidip bilersiňiz.</string>
+    <string name="home_description">Kömekçi bilen göni gürleşiň we kameranyň görýän zatlarynyň düşündirişini diňläň. Modeliň görnüşine baglylykda, möhüm üýtgeşmeler hakda soraman hem eşidip bilersiňiz.</string>
     <string name="start_call">Söhbetdeşlige başlaň</string>
     <string name="shortcut_short">Söhbetdeşlige başlaň</string>
     <string name="settings">Sazlamalar</string>
@@ -101,7 +101,8 @@
     <string name="voice_saved">Kömekçi ses saklandy.</string>
     <string name="settings_saved">Sazlamalar saklandy</string>
     <string name="welcome_title">Proactiview-e hoş geldiňiz</string>
-    <string name="welcome_description">Bir model bilen gürleşiň we kameranyň görýän zatlarynyň beýanyny diňläň. Modeliň görnüşine baglylykda, möhüm üýtgeşmeler hakda soraman hem eşidip bilersiňiz.</string>
+    <string name="welcome_start">Başlalyň</string>
+    <string name="welcome_description">Kömekçi bilen göni gürleşiň we kameranyň görýän zatlarynyň düşündirişini diňläň. Modeliň görnüşine baglylykda, möhüm üýtgeşmeler hakda soraman hem eşidip bilersiňiz.</string>
     <string name="backup_heading">Maglumatlaryň ätiýaçlyk nusgasy</string>
     <string name="backup_notice">Gepleşik taryhyňyzy we programma sazlamalaryny öz içine alýan faýly import edip we eksport edip bilersiňiz.</string>
     <string name="backup_import">Taryhy we sazlamalary import ediň</string>
@@ -165,7 +166,7 @@
     <string name="whats_new">Täzelik</string>
     <string name="whats_new_version">{0}-de täzelik</string>
     <string name="help_voice_examples">"Bu jaňy bes ediň."&#10;"Indi surata düşüň"&#10;"Faceüzüm çarçuwada bolanda surata düşüň."&#10;"Skrinshot alyň."&#10;"Ekranyň ýakylanda aýdyň."&#10;"Şuňa meňzeş zady satyn alyp boljak ýerimi internetden gözläň."</string>
-    <string name="release_notes">Gemini Live Duplex 1. Gemini 4 Live sazlamalaryny ulan.</string>
+    <string name="release_notes">Garşylaýyş ekranynda modelleriň tertibini saýlaň.</string>
     <string name="call_message">Modeliň habary</string>
     <string name="call_message_send">Iber</string>
     <string name="call_message_error">Habar iberilip bilinmedi</string>

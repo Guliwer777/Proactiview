@@ -4,7 +4,7 @@
 "home.settings" = "Nastavení";
 "home.favorites" = "Oblíbené rozhovory";
 "home.subtitle" = "Domov";
-"home.description" = "Promluvte si s modelem a poslouchejte popis toho, co kamera vidí. V závislosti na modelu můžete také bez ptaní slyšet o důležitých změnách.";
+"home.description" = "Mluvte živě s asistentem a poslechněte si popis toho, co vidí kamera. V závislosti na modelu můžete také bez ptaní slyšet o důležitých změnách.";
 "home.no_key" = "Nejprve uložte klíč API v Nastavení.";
 "settings.api_key" = "API klíč";
 "settings.save_key" = "Uložit klíč API";
@@ -182,10 +182,10 @@
 "allow_openai_search" = "Povolit vyhledávání na webu";
 "settings.version" = "Používáte verzi %@.";
 "openai_api_key" = "API klíč";
-"settings.key_use" = "Použít tento klíč";
+"welcome_start" = "Začínáme";
 "call.options" = "Více ovládacích prvků konverzace";
-"release_notes" = "Gemini Live Duplex 1. Použít nastavení modelu Gemini 4 Live.";
-"welcome.description" = "Promluvte si s modelem a poslouchejte popis toho, co kamera vidí. V závislosti na modelu můžete také bez ptaní slyšet o důležitých změnách.";
+"release_notes" = "Na uvítací obrazovce můžete zvolit pořadí modelů.";
+"welcome.description" = "Mluvte živě s asistentem a poslechněte si popis toho, co vidí kamera. V závislosti na modelu můžete také bez ptaní slyšet o důležitých změnách.";
 "call.toggle_microphone" = "Ztlumit mikrofon / Zapnout mikrofon";
 "call.toggle_camera" = "Zapněte fotoaparát / Vypněte fotoaparát";
 "call.toggle_light" = "Přepnout baterku";

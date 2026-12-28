@@ -1,5 +1,5 @@
 <resources>
-    <string name="home_description">Разговарајте со модел и слушнете опис на она што камерата го гледа. Во зависност од моделот, можете да слушнете и за важни промени без да прашате.</string>
+    <string name="home_description">Разговарајте во живо со асистент и слушајте описи на она што го гледа камерата. Во зависност од моделот, можете да слушнете и за важни промени без да прашате.</string>
     <string name="start_call">Започнете разговор</string>
     <string name="shortcut_short">Започнете разговор</string>
     <string name="settings">Поставки</string>
@@ -17,7 +17,7 @@
     <string name="key_field">API клуч</string>
     <string name="key_paste">Залепете го клучот од таблата со исечоци</string>
     <string name="key_pasted">Клучот е залепен.</string>
-    <string name="use_api_key">Користи го овој клуч</string>
+    <string name="welcome_start">Да започнеме</string>
     <string name="key_clipboard_error">Копирајте важечки API клуч на таблата со исечоци и обидете се повторно.</string>
     <string name="key_remove">Отстранете го зачуваниот клуч</string>
     <string name="key_invalid">Внесете важечки API клуч без празни места.</string>
@@ -82,7 +82,7 @@
     <string name="settings_saved">Поставките се зачувани.</string>
     <string name="settings_save_error">Не може да се зачуваат поставките.</string>
     <string name="welcome_title">Добредојдовте во Proactiview</string>
-    <string name="welcome_description">Разговарајте со модел и слушнете опис на она што камерата го гледа. Во зависност од моделот, можете да слушнете и за важни промени без да прашате.</string>
+    <string name="welcome_description">Разговарајте во живо со асистент и слушајте описи на она што го гледа камерата. Во зависност од моделот, можете да слушнете и за важни промени без да прашате.</string>
     <string name="backup_heading">Бекап на податоци</string>
     <string name="backup_notice">Можете да увезете и извезете датотека што ја содржи историјата на разговори и поставките за апликацијата.</string>
     <string name="backup_import">Увезете историја и поставки</string>

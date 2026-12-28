@@ -4,7 +4,7 @@
 "home.settings" = "Iestatījumi";
 "home.favorites" = "Mīļākās sarunas";
 "home.subtitle" = "Sākums";
-"home.description" = "Runājiet ar modeli un klausieties aprakstus par to, ko redz kamera. Atkarībā no modeļa par svarīgām izmaiņām varat dzirdēt arī bez prasīšanas.";
+"home.description" = "Runā tiešraidē ar asistentu un klausies aprakstus par to, ko redz kamera. Atkarībā no modeļa par svarīgām izmaiņām varat dzirdēt arī bez prasīšanas.";
 "home.no_key" = "Vispirms iestatījumos saglabājiet API atslēgu.";
 "settings.api_key" = "API atslēga";
 "settings.save_key" = "Saglabājiet atslēgu API";
@@ -182,10 +182,10 @@
 "allow_openai_search" = "Atļaut meklēšanu tīmeklī";
 "settings.version" = "Jūs izmantojat versiju %@.";
 "openai_api_key" = "API atslēga";
-"settings.key_use" = "Izmantot šo atslēgu";
+"welcome_start" = "Sāksim";
 "call.options" = "Vairāk sarunu vadīklu";
-"release_notes" = "Gemini Live Duplex 1. Izmantot Gemini 4 Live iestatījumus.";
-"welcome.description" = "Runājiet ar modeli un klausieties aprakstus par to, ko redz kamera. Atkarībā no modeļa par svarīgām izmaiņām varat dzirdēt arī bez prasīšanas.";
+"release_notes" = "Izvēlieties modeļu secību sveiciena ekrānā.";
+"welcome.description" = "Runā tiešraidē ar asistentu un klausies aprakstus par to, ko redz kamera. Atkarībā no modeļa par svarīgām izmaiņām varat dzirdēt arī bez prasīšanas.";
 "call.toggle_microphone" = "Izslēgt mikrofonu / Ieslēgt mikrofona skaņu";
 "call.toggle_camera" = "Ieslēdziet kameru / Izslēdziet kameru";
 "call.toggle_light" = "Pārslēgt lukturīti";

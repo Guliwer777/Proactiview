@@ -255,8 +255,11 @@ internal sealed partial class MainWindow : Window
         if (hasKey) content.Children.Add(start);
         content.Children.Add(Button("history", () => ShowHistory(false)));
         content.Children.Add(Button("favorites", () => ShowHistory(true)));
+        var settingsButton = Button("settings", () => ShowSettings());
+        content.Children.Add(settingsButton);
         content.Children.Add(Button("capture_open", OpenCaptures));
-        DisplayTab(Scroll(content), hasKey ? start : heading, "home_tab");
+        content.Children.Add(Button("help", ShowHelp));
+        Display(Scroll(content), hasKey ? start : settingsButton, null);
         escape = null;
         if (releaseNotesPending) ShowWhatsNew(true);
     }
@@ -271,7 +274,8 @@ internal sealed partial class MainWindow : Window
         var email = Button("help_contact", () => OpenUrl("mailto:paulinagajoch@gmail.com"));
         SetButtonText(email, "paulinagajoch@gmail.com");
         content.Children.Add(email);
-        DisplayTab(Scroll(content), tips, "help_contact");
+        content.Children.Add(Button("back", ShowHome));
+        Display(Scroll(content), tips, ShowHome);
     }
 
     private void ShowWhatsNew(bool automatic)
@@ -362,11 +366,11 @@ internal sealed partial class MainWindow : Window
         var call = new LiveCall(Dispatcher, store, callSettings, output, key, instruction, previous,
             new WindowInteropHelper(this).Handle, media);
         activeCall = call;
-        ShowCall(call, continuing ?? previous is not null, favorites, attempts);
+        ShowCall(call, continuing ?? previous is not null, favorites, attempts, provider != null);
         _ = call.RunAsync();
     }
 
-    private void ShowCall(LiveCall call, bool continuing, bool favorites, int attempts)
+    private void ShowCall(LiveCall call, bool continuing, bool favorites, int attempts, bool switched)
     {
         var openAi = call.UsesOpenAi;
         var switchRequested = false;
@@ -501,7 +505,6 @@ internal sealed partial class MainWindow : Window
                 var next = available[(Array.IndexOf(available, call.Provider) + 1) % available.Length];
                 StartConversation(call.Conversation, favorites, next, call.Media, switchRequested ? 1 : tried + 1,
                     continuing: continuing, echoProtection: call.EchoProtection);
-                SetStatus(strings["model_switched"] + " " + ModelName(next));
                 return;
             }
             outputIdle.Start();
@@ -529,6 +532,11 @@ internal sealed partial class MainWindow : Window
             devices.IsEnabled = call.Cameras.Length > 0 && !call.SharingScreen;
             devices.SelectedItem = call.SelectedCamera;
             var messages = new List<string>();
+            if (switched && call.HadConnection)
+            {
+                messages.Add(strings["model_switched"] + ". " + ModelName(call.Provider));
+                switched = false;
+            }
             if (call.HasMicrophoneError) messages.Add(strings["mic_error"]);
             if (call.VideoError is { } videoError) messages.Add(strings[videoError]);
             if (announceShortcutNotice)
@@ -588,30 +596,6 @@ internal sealed partial class MainWindow : Window
             case CallAction.ScreenShare: call.ToggleScreenShare(); break;
             case CallAction.TakePhoto: _ = call.TakePhotoAsync(); break;
             case CallAction.DisableMedia: call.DisableMedia(); break;
-        }
-    }
-
-    private void DisplayTab(FrameworkElement content, UIElement first, string selected, Action? back = null)
-    {
-        var layout = new DockPanel();
-        var tabs = new System.Windows.Controls.Primitives.UniformGrid { Columns = 3 };
-        DockPanel.SetDock(tabs, Dock.Bottom);
-        layout.Children.Add(tabs);
-        layout.Children.Add(content);
-        Add("home_tab", ShowHome);
-        Add("settings", () => ShowSettings());
-        Add("help_contact", ShowHelp);
-        Display(layout, first, back);
-
-        void Add(string id, Action navigate)
-        {
-            var tab = Button(id, () =>
-            {
-                if (id != selected && confirmSettingsExit?.Invoke() != false) navigate();
-            });
-            AutomationProperties.SetItemStatus(tab, id == selected ? strings[id] : "");
-            tab.FontWeight = id == selected ? FontWeights.Bold : FontWeights.Normal;
-            tabs.Children.Add(tab);
         }
     }
 

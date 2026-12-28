@@ -4,7 +4,7 @@
 "home.settings" = "Dejinta";
 "home.favorites" = "Sheekada la jecelyahay";
 "home.subtitle" = "Guriga";
-"home.description" = "La hadal moodeel oo maqal sharraxaadaha waxa kamaradu aragto. Iyadoo ku xiran qaabka, waxaad sidoo kale maqli kartaa isbeddellada muhiimka ah adigoon weydiin.";
+"home.description" = "Si toos ah ula hadal kaaliye oo dhegayso sharraxaadda waxa kamaraddu aragto. Iyadoo ku xiran qaabka, waxaad sidoo kale maqli kartaa isbeddellada muhiimka ah adigoon weydiin.";
 "home.no_key" = "Ku keydi furaha API Settings marka hore.";
 "settings.api_key" = "Furaha API";
 "settings.save_key" = "Keydi furaha API";
@@ -182,10 +182,10 @@
 "allow_openai_search" = "Oggolow raadinta shabakada";
 "settings.version" = "Waxaad isticmaalaysaa nooca %@.";
 "openai_api_key" = "Furaha API";
-"settings.key_use" = "Isticmaal furahan";
+"welcome_start" = "Aan bilowno";
 "call.options" = "Koontaroolada wada hadalka oo badan";
-"release_notes" = "Gemini Live Duplex 1. Adeegso dejimaha Gemini 4 Live.";
-"welcome.description" = "La hadal moodeel oo maqal sharraxaadaha waxa kamaradu aragto. Iyadoo ku xiran qaabka, waxaad sidoo kale maqli kartaa isbeddellada muhiimka ah adigoon weydiin.";
+"release_notes" = "Ka dooro kala horraynta moodooyinka shaashadda soo dhawaynta.";
+"welcome.description" = "Si toos ah ula hadal kaaliye oo dhegayso sharraxaadda waxa kamaraddu aragto. Iyadoo ku xiran qaabka, waxaad sidoo kale maqli kartaa isbeddellada muhiimka ah adigoon weydiin.";
 "call.toggle_microphone" = "Aamus makarafoonka / Daar makarafoonka mar kale";
 "call.toggle_camera" = "Daar kamarada / Dami kamarada";
 "call.toggle_light" = "Dabool toosh";

@@ -4,7 +4,7 @@
 "home.settings" = "Seaded";
 "home.favorites" = "Lemmikvestlused";
 "home.subtitle" = "Kodu";
-"home.description" = "Rääkige modelliga ja kuulake kirjeldusi selle kohta, mida kaamera näeb. Olenevalt mudelist saad olulistest muudatustest kuulda ka küsimata.";
+"home.description" = "Vestle reaalajas abilisega ja kuula, mida kaamera näeb. Olenevalt mudelist saad olulistest muudatustest kuulda ka küsimata.";
 "home.no_key" = "Esmalt salvestage seadetes API võti.";
 "settings.api_key" = "API võti";
 "settings.save_key" = "Salvestage võti API";
@@ -182,10 +182,10 @@
 "allow_openai_search" = "Luba veebiotsing";
 "settings.version" = "Kasutate versiooni %@.";
 "openai_api_key" = "API võti";
-"settings.key_use" = "Kasuta seda võtit";
+"welcome_start" = "Alustame";
 "call.options" = "Rohkem vestluse juhtelemente";
-"release_notes" = "Gemini Live Duplex 1. Kasuta Gemini 4 Live’i seadeid.";
-"welcome.description" = "Rääkige modelliga ja kuulake kirjeldusi selle kohta, mida kaamera näeb. Olenevalt mudelist saad olulistest muudatustest kuulda ka küsimata.";
+"release_notes" = "Valige tervituskuval mudelite järjekord.";
+"welcome.description" = "Vestle reaalajas abilisega ja kuula, mida kaamera näeb. Olenevalt mudelist saad olulistest muudatustest kuulda ka küsimata.";
 "call.toggle_microphone" = "Mikrofoni vaigistamine / Tühista mikrofoni vaigistus";
 "call.toggle_camera" = "Lülitage kaamera sisse / Lülitage kaamera välja";
 "call.toggle_light" = "Taskulambi sisse- ja väljalülitamine";

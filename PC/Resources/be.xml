@@ -1,6 +1,6 @@
 <resources>
     <string name="app_name">Proactiview</string>
-    <string name="home_description">Пагаворыце з мадэллю і пачуйце апісанне таго, што бачыць камера. У залежнасці ад мадэлі вы таксама можаце даведацца пра важныя змены без пытання.</string>
+    <string name="home_description">Размаўляйце ўжывую з памочнікам і слухайце апісанне таго, што бачыць камера. У залежнасці ад мадэлі вы таксама можаце даведацца пра важныя змены без пытання.</string>
     <string name="start_call">Пачаць размову</string>
     <string name="shortcut_short">Пачаць размову</string>
     <string name="settings">Налады</string>
@@ -101,7 +101,8 @@
     <string name="voice_saved">Голас Памочніка захаваны.</string>
     <string name="settings_saved">Налады захаваны.</string>
     <string name="welcome_title">Сардэчна запрашаем у Proactiview</string>
-    <string name="welcome_description">Пагаворыце з мадэллю і пачуйце апісанне таго, што бачыць камера. У залежнасці ад мадэлі вы таксама можаце даведацца пра важныя змены без пытання.</string>
+    <string name="welcome_start">Пачнём</string>
+    <string name="welcome_description">Размаўляйце ўжывую з памочнікам і слухайце апісанне таго, што бачыць камера. У залежнасці ад мадэлі вы таксама можаце даведацца пра важныя змены без пытання.</string>
     <string name="backup_heading">Рэзервовае капіраванне дадзеных</string>
     <string name="backup_notice">Вы можаце імпартаваць і экспартаваць файл, які змяшчае вашу гісторыю размоў і налады праграмы.</string>
     <string name="backup_import">Імпарт гісторыі і налад</string>
@@ -165,7 +166,7 @@
     <string name="whats_new">Што новага</string>
     <string name="whats_new_version">Што новага ў {0}</string>
     <string name="help_voice_examples">«Завяршы размову.»&#10;«Зрабі фота зараз.»&#10;«Зрабі фота, калі ўвесь мой твар будзе ў кадры.»&#10;«Зрабі здымак экрана.»&#10;«Дай знаць, калі экран загарыцца.»&#10;«Пашукай у інтэрнэце, дзе можна купіць нешта падобнае.»</string>
-    <string name="release_notes">Gemini Live Duplex 1. Выкарыстоўваць налады Gemini 4 Live.</string>
+    <string name="release_notes">Выберыце парадак мадэляў на экране прывітання.</string>
     <string name="call_message">Паведамленне мадэлі</string>
     <string name="call_message_send">Адправіць</string>
     <string name="call_message_error">Паведамленне не можа быць адпраўлена.</string>

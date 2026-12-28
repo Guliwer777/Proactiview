@@ -1,5 +1,5 @@
 <resources>
-    <string name="home_description">మోడల్‌తో మాట్లాడండి మరియు కెమెరా ఏమి చూస్తుందో వివరణలను వినండి. మోడల్ ఆధారంగా, మీరు అడగకుండానే ముఖ్యమైన మార్పుల గురించి కూడా వినవచ్చు.</string>
+    <string name="home_description">సహాయకుడితో ప్రత్యక్షంగా మాట్లాడండి. కెమెరా చూసే దృశ్యం గురించి వివరణలు వినండి. మోడల్ ఆధారంగా, మీరు అడగకుండానే ముఖ్యమైన మార్పుల గురించి కూడా వినవచ్చు.</string>
     <string name="start_call">సంభాషణను ప్రారంభించండి</string>
     <string name="shortcut_short">సంభాషణను ప్రారంభించండి</string>
     <string name="settings">సెట్టింగ్‌లు</string>
@@ -17,7 +17,7 @@
     <string name="key_field">API కీ</string>
     <string name="key_paste">క్లిప్‌బోర్డ్ నుండి కీని అతికించండి</string>
     <string name="key_pasted">కీ అతికించబడింది.</string>
-    <string name="use_api_key">ఈ కీని ఉపయోగించండి</string>
+    <string name="welcome_start">మొదలుపెడదాం</string>
     <string name="key_clipboard_error">చెల్లుబాటు అయ్యే API కీని క్లిప్‌బోర్డ్‌కి కాపీ చేసి, మళ్లీ ప్రయత్నించండి.</string>
     <string name="key_remove">సేవ్ చేసిన కీని తీసివేయండి</string>
     <string name="key_invalid">ఖాళీలు లేకుండా చెల్లుబాటు అయ్యే API కీని నమోదు చేయండి.</string>
@@ -82,7 +82,7 @@
     <string name="settings_saved">సెట్టింగ్‌లు సేవ్ చేయబడ్డాయి.</string>
     <string name="settings_save_error">సెట్టింగ్‌లను సేవ్ చేయడం సాధ్యపడలేదు.</string>
     <string name="welcome_title">Proactiviewకి స్వాగతం</string>
-    <string name="welcome_description">మోడల్‌తో మాట్లాడండి మరియు కెమెరా ఏమి చూస్తుందో వివరణలను వినండి. మోడల్ ఆధారంగా, మీరు అడగకుండానే ముఖ్యమైన మార్పుల గురించి కూడా వినవచ్చు.</string>
+    <string name="welcome_description">సహాయకుడితో ప్రత్యక్షంగా మాట్లాడండి. కెమెరా చూసే దృశ్యం గురించి వివరణలు వినండి. మోడల్ ఆధారంగా, మీరు అడగకుండానే ముఖ్యమైన మార్పుల గురించి కూడా వినవచ్చు.</string>
     <string name="backup_heading">డేటా బ్యాకప్</string>
     <string name="backup_notice">మీరు మీ సంభాషణ చరిత్ర మరియు యాప్ సెట్టింగ్‌లను కలిగి ఉన్న ఫైల్‌ను దిగుమతి చేసుకోవచ్చు మరియు ఎగుమతి చేయవచ్చు.</string>
     <string name="backup_import">చరిత్ర మరియు సెట్టింగ్‌లను దిగుమతి చేయండి</string>

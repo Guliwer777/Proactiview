@@ -1,5 +1,5 @@
 <resources>
-    <string name="home_description">Rozmawiaj z modelem i słuchaj opisów tego, co widzi kamera. Zależnie od modelu możesz też usłyszeć o istotnych zmianach bez zadawania pytań.</string>
+    <string name="home_description">Rozmawiaj na żywo z asystentem i słuchaj opisów tego, co widzi kamera. Asystent może samodzielnie opisać istotną zmianę w obrazie, nawet gdy o nic nie pytasz.</string>
     <string name="start_call">Rozpocznij rozmowę</string>
     <string name="shortcut_short">Rozpocznij rozmowę</string>
     <string name="settings">Ustawienia</string>
@@ -16,7 +16,7 @@
     <string name="key_field">Klucz API</string>
     <string name="key_paste">Wklej klucz ze schowka</string>
     <string name="key_pasted">Klucz został wklejony.</string>
-    <string name="use_api_key">Użyj tego klucza</string>
+    <string name="welcome_start">Zaczynamy</string>
     <string name="key_clipboard_error">Skopiuj prawidłowy klucz API do schowka i spróbuj ponownie.</string>
     <string name="key_remove">Usuń zapisany klucz</string>
     <string name="key_invalid">Wprowadź prawidłowy klucz API bez spacji.</string>
@@ -81,7 +81,7 @@
     <string name="settings_saved">Ustawienia zapisane.</string>
     <string name="settings_save_error">Nie udało się zapisać ustawień.</string>
     <string name="welcome_title">Witaj w Proactiview</string>
-    <string name="welcome_description">Rozmawiaj z modelem i słuchaj opisów tego, co widzi kamera. Zależnie od modelu możesz też usłyszeć o istotnych zmianach bez zadawania pytań.</string>
+    <string name="welcome_description">Rozmawiaj na żywo z asystentem i słuchaj opisów tego, co widzi kamera. Asystent może samodzielnie opisać istotną zmianę w obrazie, nawet gdy o nic nie pytasz.</string>
     <string name="backup_heading">Kopia danych</string>
     <string name="backup_notice">Możesz zaimportować oraz wyeksportować plik zawierający historię rozmów i ustawienia aplikacji.</string>
     <string name="backup_import">Zaimportuj historię i ustawienia</string>

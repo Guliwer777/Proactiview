@@ -1,5 +1,5 @@
 <resources>
-    <string name="home_description">د ماډل سره خبرې وکړئ او د هغه څه توضیحات واورئ چې کیمره یې ګوري. په موډل پورې اړه لري، تاسو کولی شئ پرته له پوښتنې پرته د مهمو بدلونونو په اړه واورئ.</string>
+    <string name="home_description">له یوه مرستیال سره ژوندۍ خبرې وکړئ او د هغه څه تشریح واورئ چې کمره یې ویني. په موډل پورې اړه لري، تاسو کولی شئ پرته له پوښتنې پرته د مهمو بدلونونو په اړه واورئ.</string>
     <string name="start_call">خبرې اترې پیل کړئ</string>
     <string name="shortcut_short">خبرې اترې پیل کړئ</string>
     <string name="settings">ترتیبات</string>
@@ -17,7 +17,7 @@
     <string name="key_field">د API کیلي</string>
     <string name="key_paste">د کلپ بورډ څخه کیلي پیسټ کړئ</string>
     <string name="key_pasted">کیلي پېسټ شوه.</string>
-    <string name="use_api_key">دا کیلي وکاروئ</string>
+    <string name="welcome_start">راځئ پیل وکړو</string>
     <string name="key_clipboard_error">کلپ بورډ ته د اعتبار وړ API کیلي کاپي کړئ او بیا هڅه وکړئ.</string>
     <string name="key_remove">خوندي شوي کیلي لرې کړئ</string>
     <string name="key_invalid">د ځای پرته د اعتبار وړ API کیلي دننه کړئ.</string>
@@ -82,7 +82,7 @@
     <string name="settings_saved">ترتیبات خوندي شوي.</string>
     <string name="settings_save_error">ترتیبات نشي خوندي کولی.</string>
     <string name="welcome_title">Proactiview ته ښه راغلاست</string>
-    <string name="welcome_description">د ماډل سره خبرې وکړئ او د هغه څه توضیحات واورئ چې کیمره یې ګوري. په موډل پورې اړه لري، تاسو کولی شئ پرته له پوښتنې پرته د مهمو بدلونونو په اړه واورئ.</string>
+    <string name="welcome_description">له یوه مرستیال سره ژوندۍ خبرې وکړئ او د هغه څه تشریح واورئ چې کمره یې ویني. په موډل پورې اړه لري، تاسو کولی شئ پرته له پوښتنې پرته د مهمو بدلونونو په اړه واورئ.</string>
     <string name="backup_heading">د معلوماتو بیک اپ</string>
     <string name="backup_notice">تاسو کولی شئ یو فایل وارد او صادر کړئ چې ستاسو د خبرو اترو تاریخ او د ایپ ترتیبات لري.</string>
     <string name="backup_import">تاریخ او ترتیبات وارد کړئ</string>

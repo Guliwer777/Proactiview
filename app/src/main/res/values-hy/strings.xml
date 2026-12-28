@@ -1,5 +1,5 @@
 <resources>
-    <string name="home_description">Խոսեք մոդելի հետ և լսեք տեսախցիկի տեսածի նկարագրությունը: Կախված մոդելից, առանց հարցնելու կարող եք լսել նաև կարևոր փոփոխությունների մասին:</string>
+    <string name="home_description">Ուղիղ զրուցեք օգնականի հետ և լսեք, թե ինչ է տեսնում տեսախցիկը։ Օգնականը կարող է ինքնուրույն նկարագրել պատկերի կարևոր փոփոխությունները, նույնիսկ եթե հարց չեք տալիս։</string>
     <string name="start_call">Սկսել խոսակցությունը</string>
     <string name="shortcut_short">Սկսել խոսակցությունը</string>
     <string name="settings">Կարգավորումներ</string>
@@ -17,7 +17,7 @@
     <string name="key_field">API բանալի</string>
     <string name="key_paste">Տեղադրեք ստեղնը clipboard-ից</string>
     <string name="key_pasted">Բանալին փակցված է:</string>
-    <string name="use_api_key">Օգտագործել այս բանալին</string>
+    <string name="welcome_start">Սկսենք</string>
     <string name="key_clipboard_error">Պատճենեք վավեր API բանալի clipboard-ում և նորից փորձեք:</string>
     <string name="key_remove">Հեռացնել պահված բանալին</string>
     <string name="key_invalid">Մուտքագրեք վավեր API բանալի առանց բացատների:</string>
@@ -82,7 +82,7 @@
     <string name="settings_saved">Կարգավորումները պահված են:</string>
     <string name="settings_save_error">Չհաջողվեց պահել կարգավորումները:</string>
     <string name="welcome_title">Բարի գալուստ Proactiview</string>
-    <string name="welcome_description">Խոսեք մոդելի հետ և լսեք տեսախցիկի տեսածի նկարագրությունը: Կախված մոդելից, առանց հարցնելու կարող եք լսել նաև կարևոր փոփոխությունների մասին:</string>
+    <string name="welcome_description">Ուղիղ զրուցեք օգնականի հետ և լսեք, թե ինչ է տեսնում տեսախցիկը։ Օգնականը կարող է ինքնուրույն նկարագրել պատկերի կարևոր փոփոխությունները, նույնիսկ եթե հարց չեք տալիս։</string>
     <string name="backup_heading">Տվյալների կրկնօրինակում</string>
     <string name="backup_notice">Դուք կարող եք ներմուծել և արտահանել ձեր խոսակցության պատմությունը և հավելվածի կարգավորումները պարունակող ֆայլ:</string>
     <string name="backup_import">Ներմուծեք պատմությունը և կարգավորումները</string>

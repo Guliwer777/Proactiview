@@ -1,5 +1,5 @@
 <resources>
-    <string name="home_description">मॉडेलशी बोला आणि कॅमेरा काय पाहतो त्याचे वर्णन ऐका. मॉडेलवर अवलंबून, तुम्ही न विचारता महत्त्वपूर्ण बदलांबद्दल देखील ऐकू शकता.</string>
+    <string name="home_description">सहाय्यकाशी थेट बोला आणि कॅमेऱ्यात काय दिसते याचे वर्णन ऐका. मॉडेलवर अवलंबून, तुम्ही न विचारता महत्त्वपूर्ण बदलांबद्दल देखील ऐकू शकता.</string>
     <string name="start_call">संभाषण सुरू करा</string>
     <string name="shortcut_short">संभाषण सुरू करा</string>
     <string name="settings">सेटिंग्ज</string>
@@ -17,7 +17,7 @@
     <string name="key_field">API की</string>
     <string name="key_paste">क्लिपबोर्डवरून की पेस्ट करा</string>
     <string name="key_pasted">की पेस्ट केली.</string>
-    <string name="use_api_key">ही की वापरा</string>
+    <string name="welcome_start">चला सुरू करूया</string>
     <string name="key_clipboard_error">क्लिपबोर्डवर वैध API की कॉपी करा आणि पुन्हा प्रयत्न करा.</string>
     <string name="key_remove">जतन केलेली की काढा</string>
     <string name="key_invalid">रिक्त स्थानांशिवाय वैध API की प्रविष्ट करा.</string>
@@ -82,7 +82,7 @@
     <string name="settings_saved">सेटिंग्ज सेव्ह केल्या.</string>
     <string name="settings_save_error">सेटिंग्ज सेव्ह करू शकलो नाही.</string>
     <string name="welcome_title">Proactiview मध्ये आपले स्वागत आहे</string>
-    <string name="welcome_description">मॉडेलशी बोला आणि कॅमेरा काय पाहतो त्याचे वर्णन ऐका. मॉडेलवर अवलंबून, तुम्ही न विचारता महत्त्वपूर्ण बदलांबद्दल देखील ऐकू शकता.</string>
+    <string name="welcome_description">सहाय्यकाशी थेट बोला आणि कॅमेऱ्यात काय दिसते याचे वर्णन ऐका. मॉडेलवर अवलंबून, तुम्ही न विचारता महत्त्वपूर्ण बदलांबद्दल देखील ऐकू शकता.</string>
     <string name="backup_heading">डेटा बॅकअप</string>
     <string name="backup_notice">तुमचा संभाषण इतिहास आणि ॲप सेटिंग्ज असलेली फाइल तुम्ही इंपोर्ट आणि एक्सपोर्ट करू शकता.</string>
     <string name="backup_import">इतिहास आणि सेटिंग्ज आयात करा</string>

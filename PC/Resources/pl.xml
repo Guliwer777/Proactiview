@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
 <resources>
-    <string name="home_description">Rozmawiaj z modelem i słuchaj opisów tego, co widzi kamera. Zależnie od modelu możesz też usłyszeć o istotnych zmianach bez zadawania pytań.</string>
+    <string name="home_description">Rozmawiaj na żywo z asystentem i słuchaj opisów tego, co widzi kamera. Asystent może samodzielnie opisać istotną zmianę w obrazie, nawet gdy o nic nie pytasz.</string>
     <string name="start_call">Rozpocznij rozmowę</string>
     <string name="shortcut_short">Rozpocznij rozmowę</string>
     <string name="settings">Ustawienia</string>
@@ -100,7 +100,8 @@
     <string name="voice_saved">Zapisano głos asystenta.</string>
     <string name="settings_saved">Ustawienia zapisane.</string>
     <string name="welcome_title">Witaj w Proactiview</string>
-    <string name="welcome_description">Rozmawiaj z modelem i słuchaj opisów tego, co widzi kamera. Zależnie od modelu możesz też usłyszeć o istotnych zmianach bez zadawania pytań.</string>
+    <string name="welcome_start">Zaczynamy</string>
+    <string name="welcome_description">Rozmawiaj na żywo z asystentem i słuchaj opisów tego, co widzi kamera. Asystent może samodzielnie opisać istotną zmianę w obrazie, nawet gdy o nic nie pytasz.</string>
     <string name="backup_heading">Kopia danych</string>
     <string name="backup_notice">Możesz zaimportować oraz wyeksportować plik zawierający historię rozmów i ustawienia aplikacji.</string>
     <string name="backup_import">Zaimportuj historię i ustawienia</string>
@@ -163,7 +164,7 @@
     <string name="whats_new">Co nowego</string>
     <string name="whats_new_version">Co nowego w wersji {0}</string>
     <string name="help_voice_examples">„Zakończ rozmowę”.&#10;„Zrób zdjęcie teraz”.&#10;„Zrób zdjęcie, gdy cała moja twarz będzie w kadrze”.&#10;„Zrób zrzut ekranu”.&#10;„Daj znać, kiedy ekran się rozjaśni”.&#10;„Zobacz w internecie, gdzie mogę kupić coś takiego”.</string>
-    <string name="release_notes">Naprawiliśmy połączenia z Gemini Live Duplex 1. Na Androidzie aplikacja mogła od razu przełączyć się na kolejny model. Lista głosów Gemini otwiera się teraz od pozycji „Domyślny głos”. Duplex działa z bezpłatnymi i płatnymi kluczami Gemini.</string>
+    <string name="release_notes">Na ekranie powitalnym możesz ustawić kolejność modeli. Po przełączeniu rozmowy czytnik ekranu podaje nazwę aktywnego modelu. W Windows przywróciliśmy poprzedni układ strony głównej i naprawiliśmy błąd, przez który aplikacja zamykała się przy otwieraniu ustawień.</string>
     <string name="call_message">Wiadomość do modelu</string>
     <string name="call_message_send">Wyślij</string>
     <string name="call_message_error">Nie udało się wysłać wiadomości.</string>

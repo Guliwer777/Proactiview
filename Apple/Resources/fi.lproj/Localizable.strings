@@ -4,7 +4,7 @@
 "home.settings" = "Asetukset";
 "home.favorites" = "Suosikkikeskustelut";
 "home.subtitle" = "Kotiin";
-"home.description" = "Keskustele mallin kanssa ja kuule kuvauksia siitä, mitä kamera näkee. Mallista riippuen voit kuulla tärkeistä muutoksista myös kysymättä.";
+"home.description" = "Keskustele reaaliajassa avustajan kanssa ja kuuntele kuvauksia siitä, mitä kamera näkee. Mallista riippuen voit kuulla tärkeistä muutoksista myös kysymättä.";
 "home.no_key" = "Tallenna ensin API-avain asetuksiin.";
 "settings.api_key" = "API-avain";
 "settings.save_key" = "Tallenna API-avain";
@@ -182,10 +182,10 @@
 "allow_openai_search" = "Salli verkkohaku";
 "settings.version" = "Käytät versiota %@.";
 "openai_api_key" = "API-avain";
-"settings.key_use" = "Käytä tätä avainta";
+"welcome_start" = "Aloitetaan";
 "call.options" = "Lisää keskustelun ohjausta";
-"release_notes" = "Gemini Live Duplex 1. Käytä Gemini 4 Liven asetuksia.";
-"welcome.description" = "Keskustele mallin kanssa ja kuule kuvauksia siitä, mitä kamera näkee. Mallista riippuen voit kuulla tärkeistä muutoksista myös kysymättä.";
+"release_notes" = "Valitse mallien järjestys tervetulonäytössä.";
+"welcome.description" = "Keskustele reaaliajassa avustajan kanssa ja kuuntele kuvauksia siitä, mitä kamera näkee. Mallista riippuen voit kuulla tärkeistä muutoksista myös kysymättä.";
 "call.toggle_microphone" = "Mykistä mikrofoni / Poista mikrofonin mykistys";
 "call.toggle_camera" = "Kytke kamera päälle / Sammuta kamera";
 "call.toggle_light" = "Taskulamppu päälle/pois";

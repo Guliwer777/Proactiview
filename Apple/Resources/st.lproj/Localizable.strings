@@ -4,7 +4,7 @@
 "home.settings" = "Litlhophiso";
 "home.favorites" = "Lipuisano tse ratoang";
 "home.subtitle" = "Lehae";
-"home.description" = "Bua le moetsi 'me u utloe litlhaloso tsa seo khamera e se bonang. Ho itšetlehile ka mohlala, u ka boela ua utloa ka liphetoho tsa bohlokoa ntle le ho botsa.";
+"home.description" = "Buisana ka kotloloho le mothusi, ebe u mamela tlhaloso ea seo khamera e se bonang. Ho itšetlehile ka mohlala, u ka boela ua utloa ka liphetoho tsa bohlokoa ntle le ho botsa.";
 "home.no_key" = "Boloka senotlolo sa API ho Litlhophiso pele.";
 "settings.api_key" = "Senotlolo sa API";
 "settings.save_key" = "Boloka senotlolo sa API";
@@ -182,10 +182,10 @@
 "allow_openai_search" = "Lumella ho batla marang-rang";
 "settings.version" = "U sebelisa mofuta oa %@.";
 "openai_api_key" = "Senotlolo sa API";
-"settings.key_use" = "Sebelisa senotlolo sena";
+"welcome_start" = "Ha re qaleng";
 "call.options" = "Litaolo tse ling tsa moqoqo";
-"release_notes" = "Gemini Live Duplex 1. Sebelisa litlhophiso tsa Gemini 4 Live.";
-"welcome.description" = "Bua le moetsi 'me u utloe litlhaloso tsa seo khamera e se bonang. Ho itšetlehile ka mohlala, u ka boela ua utloa ka liphetoho tsa bohlokoa ntle le ho botsa.";
+"release_notes" = "Khetha tatellano ea mehlala skrineng sa kamohelo.";
+"welcome.description" = "Buisana ka kotloloho le mothusi, ebe u mamela tlhaloso ea seo khamera e se bonang. Ho itšetlehile ka mohlala, u ka boela ua utloa ka liphetoho tsa bohlokoa ntle le ho botsa.";
 "call.toggle_microphone" = "Tlosa microphone / Bulela maekrofono hape";
 "call.toggle_camera" = "Bulela khamera / Tima khamera";
 "call.toggle_light" = "Fetola toche";

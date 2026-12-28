@@ -1,6 +1,6 @@
 <resources>
     <string name="app_name">Proactiview</string>
-    <string name="home_description">Moodeela tokko waliin haasa'ii ibsa waan kaameraan arge dhaga'i. Moodeela irratti hundaa’uun jijjiirama barbaachisaa ta’es osoo hin gaafatin dhaga’uu dandeessu.</string>
+    <string name="home_description">gargaaraa waliin kallattiin haasa’i, ibsa waan kaameraan argus dhaggeeffadhu. Moodeela irratti hundaa’uun jijjiirama barbaachisaa ta’es osoo hin gaafatin dhaga’uu dandeessu.</string>
     <string name="start_call">Haasaa jalqabi</string>
     <string name="shortcut_short">Haasaa jalqabi</string>
     <string name="settings">Sajoo</string>
@@ -101,7 +101,8 @@
     <string name="voice_saved">Sagalee gargaaraa qusatameera.</string>
     <string name="settings_saved">Sajoo qusatameera.</string>
     <string name="welcome_title">Baga gara Proactiview dhuftan</string>
-    <string name="welcome_description">Moodeela tokko waliin haasa'ii ibsa waan kaameraan arge dhaga'i. Moodeela irratti hundaa’uun jijjiirama barbaachisaa ta’es osoo hin gaafatin dhaga’uu dandeessu.</string>
+    <string name="welcome_start">Haa jalqabnu</string>
+    <string name="welcome_description">gargaaraa waliin kallattiin haasa’i, ibsa waan kaameraan argus dhaggeeffadhu. Moodeela irratti hundaa’uun jijjiirama barbaachisaa ta’es osoo hin gaafatin dhaga’uu dandeessu.</string>
     <string name="backup_heading">Duubdeebii deetaa</string>
     <string name="backup_notice">Faayila seenaa haasawa keessanii fi qindaa'inoota appii keessanii of keessaa qabu galchuu fi erguu dandeessu.</string>
     <string name="backup_import">Seenaa fi qindaa'inoota galchi</string>
@@ -165,7 +166,7 @@
     <string name="whats_new">Maaltu haaraa</string>
     <string name="whats_new_version">{0} keessatti maaltu haaraa ta’e</string>
     <string name="help_voice_examples">“Waamicha kana xumuraa.”&#10;“Amma suuraa kaasi.”&#10;“Fuulli koo guutuun suuraa keessatti yoo mul’ate, suuraa kaasi.”&#10;“Suuraa iskiriinii fudhadhu.”&#10;“Yommuu iskiriiniin ibsu natti himi.”&#10;“Eessaa akkan waan akkanaa bitachuu danda’u weebsaayitii irratti barbaadaa.”</string>
-    <string name="release_notes">Gemini Live Duplex 1. Qindaa’ina Gemini 4 Live fayyadami.</string>
+    <string name="release_notes">Fuula simannaa irratti tartiiba moodeelotaa filadhu.</string>
     <string name="call_message">Ergaa moodeelaaf</string>
     <string name="call_message_send">Erguu</string>
     <string name="call_message_error">Ergaan ergamuu hin dandeenye.</string>

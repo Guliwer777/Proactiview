@@ -1,5 +1,5 @@
 <resources>
-    <string name="home_description">Runājiet ar modeli un klausieties aprakstus par to, ko redz kamera. Atkarībā no modeļa par svarīgām izmaiņām varat dzirdēt arī bez prasīšanas.</string>
+    <string name="home_description">Runā tiešraidē ar asistentu un klausies aprakstus par to, ko redz kamera. Atkarībā no modeļa par svarīgām izmaiņām varat dzirdēt arī bez prasīšanas.</string>
     <string name="start_call">Sāciet sarunu</string>
     <string name="shortcut_short">Sāciet sarunu</string>
     <string name="settings">Iestatījumi</string>
@@ -17,7 +17,7 @@
     <string name="key_field">API atslēga</string>
     <string name="key_paste">Ielīmējiet atslēgu no starpliktuves</string>
     <string name="key_pasted">Atslēga ielīmēta.</string>
-    <string name="use_api_key">Izmantot šo atslēgu</string>
+    <string name="welcome_start">Sāksim</string>
     <string name="key_clipboard_error">Kopējiet derīgu API atslēgu starpliktuvē un mēģiniet vēlreiz.</string>
     <string name="key_remove">Noņemiet saglabāto atslēgu</string>
     <string name="key_invalid">Ievadiet derīgu API atslēgu bez atstarpēm.</string>
@@ -82,7 +82,7 @@
     <string name="settings_saved">Iestatījumi saglabāti.</string>
     <string name="settings_save_error">Nevarēja saglabāt iestatījumus.</string>
     <string name="welcome_title">Laipni lūdzam Proactiview</string>
-    <string name="welcome_description">Runājiet ar modeli un klausieties aprakstus par to, ko redz kamera. Atkarībā no modeļa par svarīgām izmaiņām varat dzirdēt arī bez prasīšanas.</string>
+    <string name="welcome_description">Runā tiešraidē ar asistentu un klausies aprakstus par to, ko redz kamera. Atkarībā no modeļa par svarīgām izmaiņām varat dzirdēt arī bez prasīšanas.</string>
     <string name="backup_heading">Datu dublēšana</string>
     <string name="backup_notice">Varat importēt un eksportēt failu, kurā ir jūsu sarunu vēsture un lietotņu iestatījumi.</string>
     <string name="backup_import">Importēt vēsturi un iestatījumus</string>

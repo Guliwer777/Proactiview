@@ -1,5 +1,5 @@
 <resources>
-    <string name="home_description">Moodeela tokko waliin haasa\'ii ibsa waan kaameraan arge dhaga\'i. Moodeela irratti hundaa’uun jijjiirama barbaachisaa ta’es osoo hin gaafatin dhaga’uu dandeessu.</string>
+    <string name="home_description">gargaaraa waliin kallattiin haasa’i, ibsa waan kaameraan argus dhaggeeffadhu. Moodeela irratti hundaa’uun jijjiirama barbaachisaa ta’es osoo hin gaafatin dhaga’uu dandeessu.</string>
     <string name="start_call">Haasaa jalqabi</string>
     <string name="shortcut_short">Haasaa jalqabi</string>
     <string name="settings">Sajoo</string>
@@ -17,7 +17,7 @@
     <string name="key_field">Furtuu API</string>
     <string name="key_paste">Furtuun gabatee kiliippii irraa maxxansi</string>
     <string name="key_pasted">Furtuun maxxaneera.</string>
-    <string name="use_api_key">Furtuu kana fayyadami</string>
+    <string name="welcome_start">Haa jalqabnu</string>
     <string name="key_clipboard_error">Furtuu API sirrii gara gabatee muraatti waraabiitii irra deebi\'ii yaali.</string>
     <string name="key_remove">Furtuu qusatame haqi</string>
     <string name="key_invalid">Furtuu API sirrii bakka hin qabne galchi.</string>
@@ -82,7 +82,7 @@
     <string name="settings_saved">Sajoo qusatameera.</string>
     <string name="settings_save_error">Sajoo qusachuu hin dandeenye.</string>
     <string name="welcome_title">Baga gara Proactiview dhuftan</string>
-    <string name="welcome_description">Moodeela tokko waliin haasa\'ii ibsa waan kaameraan arge dhaga\'i. Moodeela irratti hundaa’uun jijjiirama barbaachisaa ta’es osoo hin gaafatin dhaga’uu dandeessu.</string>
+    <string name="welcome_description">gargaaraa waliin kallattiin haasa’i, ibsa waan kaameraan argus dhaggeeffadhu. Moodeela irratti hundaa’uun jijjiirama barbaachisaa ta’es osoo hin gaafatin dhaga’uu dandeessu.</string>
     <string name="backup_heading">Duubdeebii deetaa</string>
     <string name="backup_notice">Faayila seenaa haasawa keessanii fi qindaa\'inoota appii keessanii of keessaa qabu galchuu fi erguu dandeessu.</string>
     <string name="backup_import">Seenaa fi qindaa\'inoota galchi</string>

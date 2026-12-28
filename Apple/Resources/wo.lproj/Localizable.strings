@@ -4,7 +4,7 @@
 "home.settings" = "Jekkal";
 "home.favorites" = "Waxtaan yi ma taamu";
 "home.subtitle" = "Ker";
-"home.description" = "Waxtaan ak benn model nga déglu li kameraa bi di gis. Su jogee ci model bi, mën nga dégg coppite yu am solo te doo laaj.";
+"home.description" = "Waxtaanal ci saa si ak ab jàppalekat te déglu li kamera bi di gis. Su jogee ci model bi, mën nga dégg coppite yu am solo te doo laaj.";
 "home.no_key" = "Dangay njëkka denc caabi API ci Jekkal yi.";
 "settings.api_key" = "Caabi API";
 "settings.save_key" = "Sanc caabi API";
@@ -182,10 +182,10 @@
 "allow_openai_search" = "Nangu seetlu ci web";
 "settings.version" = "Yaa ngi jëfandikoo xeetu %@.";
 "openai_api_key" = "Caabi API";
-"settings.key_use" = "Jëfandikoo caabi bii";
+"welcome_start" = "Nanu tàmbali";
 "call.options" = "Yeneen doxalinu waxtaan";
-"release_notes" = "Gemini Live Duplex 1. Jëfandikoo tëralinu Gemini 4 Live.";
-"welcome.description" = "Waxtaan ak benn model nga déglu li kameraa bi di gis. Su jogee ci model bi, mën nga dégg coppite yu am solo te doo laaj.";
+"release_notes" = "Tànnal ni model yi toppante ci seetu dalal jàmm.";
+"welcome.description" = "Waxtaanal ci saa si ak ab jàppalekat te déglu li kamera bi di gis. Su jogee ci model bi, mën nga dégg coppite yu am solo te doo laaj.";
 "call.toggle_microphone" = "Tëjal mikro bi / Ubbiwaat mikro bi";
 "call.toggle_camera" = "Taalal kamera bi / Fatt kamera bi";
 "call.toggle_light" = "Bayi làmp-tors";

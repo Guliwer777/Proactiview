@@ -4,7 +4,7 @@
 "home.settings" = "Mipangilio";
 "home.favorites" = "Mazungumzo unayopenda";
 "home.subtitle" = "Nyumbani";
-"home.description" = "Zungumza na mwanamitindo na usikie maelezo ya kile kamera inachokiona. Kulingana na mfano, unaweza pia kusikia kuhusu mabadiliko muhimu bila kuuliza.";
+"home.description" = "Zungumza moja kwa moja na msaidizi na usikilize maelezo ya kile kamera inachoona. Kulingana na mfano, unaweza pia kusikia kuhusu mabadiliko muhimu bila kuuliza.";
 "home.no_key" = "Hifadhi ufunguo wa API katika Mipangilio kwanza.";
 "settings.api_key" = "Kitufe cha API";
 "settings.save_key" = "Hifadhi kitufe cha API";
@@ -182,10 +182,10 @@
 "allow_openai_search" = "Ruhusu utafutaji wa wavuti";
 "settings.version" = "Unatumia toleo la %@.";
 "openai_api_key" = "Kitufe cha API";
-"settings.key_use" = "Tumia ufunguo huu";
+"welcome_start" = "Tuanze";
 "call.options" = "Vidhibiti zaidi vya mazungumzo";
-"release_notes" = "Gemini Live Duplex 1. Tumia mipangilio ya Gemini 4 Live.";
-"welcome.description" = "Zungumza na mwanamitindo na usikie maelezo ya kile kamera inachokiona. Kulingana na mfano, unaweza pia kusikia kuhusu mabadiliko muhimu bila kuuliza.";
+"release_notes" = "Chagua mpangilio wa modeli kwenye skrini ya kukaribisha.";
+"welcome.description" = "Zungumza moja kwa moja na msaidizi na usikilize maelezo ya kile kamera inachoona. Kulingana na mfano, unaweza pia kusikia kuhusu mabadiliko muhimu bila kuuliza.";
 "call.toggle_microphone" = "Zima maikrofoni / Washa maikrofoni";
 "call.toggle_camera" = "Washa kamera / Zima kamera";
 "call.toggle_light" = "Geuza tochi";

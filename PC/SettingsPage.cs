@@ -28,9 +28,6 @@ internal sealed partial class MainWindow
         _ => "Gemini 4 Live"
     };
 
-    private ComboBox ProviderPicker() => Picker("live_model",
-        settings.Order.Select(id => new Choice(id, ModelName(id))), settings.Order[0]);
-
     private TextBox AddDuplexKey(StackPanel panel)
     {
         var key = KeyEditor();
@@ -104,18 +101,12 @@ internal sealed partial class MainWindow
         }
     }
 
-    private void ShowSettings(bool focusKey = false)
+    private TextBlock AddModelOrder(StackPanel panel, List<string> order)
     {
-        var content = Column();
-        content.Children.Add(Heading(strings["settings"]));
-        var goBack = Button("back");
-        content.Children.Add(goBack);
-        var modelContent = Column();
-        var order = settings.Order.ToList();
         var info = new TextBlock { Text = strings["order_info"], TextWrapping = TextWrapping.Wrap, Focusable = true };
         KeyboardNavigation.SetIsTabStop(info, true);
         AutomationProperties.SetName(info, info.Text);
-        modelContent.Children.Add(info);
+        panel.Children.Add(info);
         var orderList = new ListBox { Margin = new Thickness(0, 6, 0, 8) };
         AutomationProperties.SetName(orderList, strings["model_order"] + ". " + strings["order_keys"]);
         AutomationProperties.SetHelpText(orderList, strings["order_keys"]);
@@ -134,7 +125,19 @@ internal sealed partial class MainWindow
             orderList.SelectedIndex = next;
             ((ListBoxItem)orderList.ItemContainerGenerator.ContainerFromIndex(next))?.Focus();
         };
-        modelContent.Children.Add(orderList);
+        panel.Children.Add(orderList);
+        return info;
+    }
+
+    private void ShowSettings(bool focusKey = false)
+    {
+        var content = Column();
+        content.Children.Add(Heading(strings["settings"]));
+        var goBack = Button("back");
+        content.Children.Add(goBack);
+        var modelContent = Column();
+        var order = settings.Order.ToList();
+        var info = AddModelOrder(modelContent, order);
         var openAi = settings.UsesOpenAi;
         var duplex = settings.UsesDuplex;
         var originalOpenAiKey = OpenAiCredential.Read(settings.ProtectedOpenAiKey);
@@ -153,8 +156,7 @@ internal sealed partial class MainWindow
         modelContent.Children.Add(providerTabs);
         var geminiEditor = AddProviderKey(geminiPanel, false, settings.ApiKey);
         var openAiEditor = AddProviderKey(openAiPanel, true, originalOpenAiKey);
-        var shared = SettingsCheckBox("duplex_shared", settings.DuplexUseGemini);
-        duplexPanel.Children.Add(shared);
+        var shared = SettingsCheckBox(duplexPanel, "duplex_shared", settings.DuplexUseGemini);
         var custom = Column();
         duplexPanel.Children.Add(custom);
         var duplexEditor = AddDuplexKey(custom);
@@ -169,8 +171,7 @@ internal sealed partial class MainWindow
                 SetButtonText(duplexVoiceButton, strings.Format("voice_button", choice.Label));
             }));
         custom.Children.Add(duplexVoiceButton);
-        var duplexSearch = SettingsCheckBox("allow_google_search", settings.AllowDuplexSearch);
-        custom.Children.Add(duplexSearch);
+        var duplexSearch = SettingsCheckBox(custom, "allow_google_search", settings.AllowDuplexSearch);
         var duplexPrompt = settings.DuplexSystemInstruction ?? strings["assistant_instruction"];
         TextBox SelectedKeyEditor() => duplex ? duplexEditor : openAi ? openAiEditor : geminiEditor;
         string OpenAiKey() => NormalizeKey(openAiEditor.Text);
@@ -257,8 +258,8 @@ internal sealed partial class MainWindow
         };
         var callShortcuts = EditCallShortcuts(content);
         var captureFolder = settings.CaptureFolder;
-        var friendlyNames = SettingsCheckBox("capture_friendly_names", settings.FriendlyCaptureNames);
-        var dateInName = SettingsCheckBox("capture_date_name", settings.CaptureNameDateTime);
+        var friendlyNames = SettingsCheckBox(content, "capture_friendly_names", settings.FriendlyCaptureNames);
+        var dateInName = SettingsCheckBox(content, "capture_date_name", settings.CaptureNameDateTime);
         var changeFolder = Button("capture_change", ChangeCaptures);
         var resetFolder = Button("capture_default", () =>
         {
@@ -325,18 +326,10 @@ internal sealed partial class MainWindow
             args.Handled = true;
             if (!args.IsRepeat) SaveAll();
         };
-        DisplayTab(layout, focusKey ? modelConfiguration : goBack, "settings", Leave);
+        Display(layout, focusKey ? modelConfiguration : goBack, Leave, Leave);
         confirmSettingsExit = ConfirmExit;
         if (focusKey) _ = Dispatcher.BeginInvoke(DispatcherPriority.ContextIdle,
             () => ShowModelConfiguration(true));
-
-        CheckBox SettingsCheckBox(string keyName, bool initial)
-        {
-            var option = new CheckBox { Content = strings[keyName], IsChecked = initial, Margin = new Thickness(0, 4, 0, 4) };
-            AutomationProperties.SetName(option, strings[keyName]);
-            content.Children.Add(option);
-            return option;
-        }
 
         void ChangeCaptures()
         {
@@ -539,6 +532,14 @@ internal sealed partial class MainWindow
                 else geminiVoice = choice.Value;
                 SetButtonText(button, strings.Format("voice_button", choice.Label));
             });
+    }
+
+    private CheckBox SettingsCheckBox(StackPanel panel, string keyName, bool initial)
+    {
+        var option = new CheckBox { Content = strings[keyName], IsChecked = initial, Margin = new Thickness(0, 4, 0, 4) };
+        AutomationProperties.SetName(option, strings[keyName]);
+        panel.Children.Add(option);
+        return option;
     }
 
     private MessageBoxResult ConfirmSettingsChanges()

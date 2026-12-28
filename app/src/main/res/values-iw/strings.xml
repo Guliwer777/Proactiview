@@ -1,5 +1,5 @@
 <resources>
-    <string name="home_description">דבר עם דוגמנית ושמע תיאורים של מה שהמצלמה רואה. בהתאם לדגם, תוכלו גם לשמוע על שינויים חשובים מבלי לשאול.</string>
+    <string name="home_description">שוחחו בזמן אמת עם עוזר והאזינו לתיאורים של מה שהמצלמה רואה. בהתאם לדגם, תוכלו גם לשמוע על שינויים חשובים מבלי לשאול.</string>
     <string name="start_call">התחל שיחה</string>
     <string name="shortcut_short">התחל שיחה</string>
     <string name="settings">הגדרות</string>
@@ -17,7 +17,7 @@
     <string name="key_field">מפתח API</string>
     <string name="key_paste">הדבק מקש מהלוח</string>
     <string name="key_pasted">המפתח הודבק.</string>
-    <string name="use_api_key">שימוש במפתח הזה</string>
+    <string name="welcome_start">בואו נתחיל</string>
     <string name="key_clipboard_error">העתק מפתח API חוקי ללוח ונסה שוב.</string>
     <string name="key_remove">הסר מפתח שמור</string>
     <string name="key_invalid">הזן מפתח API חוקי ללא רווחים.</string>
@@ -82,7 +82,7 @@
     <string name="settings_saved">ההגדרות נשמרו.</string>
     <string name="settings_save_error">לא ניתן לשמור הגדרות.</string>
     <string name="welcome_title">ברוכים הבאים ל-Proactiview</string>
-    <string name="welcome_description">דבר עם דוגמנית ושמע תיאורים של מה שהמצלמה רואה. בהתאם לדגם, תוכלו גם לשמוע על שינויים חשובים מבלי לשאול.</string>
+    <string name="welcome_description">שוחחו בזמן אמת עם עוזר והאזינו לתיאורים של מה שהמצלמה רואה. בהתאם לדגם, תוכלו גם לשמוע על שינויים חשובים מבלי לשאול.</string>
     <string name="backup_heading">גיבוי נתונים</string>
     <string name="backup_notice">אתה יכול לייבא ולייצא קובץ המכיל את היסטוריית השיחות והגדרות האפליקציה שלך.</string>
     <string name="backup_import">ייבוא ​​היסטוריה והגדרות</string>

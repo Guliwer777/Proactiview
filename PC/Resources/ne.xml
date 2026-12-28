@@ -1,6 +1,6 @@
 <resources>
     <string name="app_name">Proactiview</string>
-    <string name="home_description">मोडेलसँग कुरा गर्नुहोस् र क्यामेराले के देख्छ त्यसको विवरण सुन्नुहोस्। मोडेलमा निर्भर गर्दै, तपाईले महत्त्वपूर्ण परिवर्तनहरू बिना सोधी सुन्न सक्नुहुन्छ।</string>
+    <string name="home_description">सहायकसँग प्रत्यक्ष कुराकानी गर्नुहोस् र क्यामेराले देखेको कुराको वर्णन सुन्नुहोस्। मोडेलमा निर्भर गर्दै, तपाईले महत्त्वपूर्ण परिवर्तनहरू बिना सोधी सुन्न सक्नुहुन्छ।</string>
     <string name="start_call">कुराकानी सुरु गर्नुहोस्</string>
     <string name="shortcut_short">कुराकानी सुरु गर्नुहोस्</string>
     <string name="settings">सेटिङहरू</string>
@@ -101,7 +101,8 @@
     <string name="voice_saved">सहायकको आवाज सुरक्षित गरियो।</string>
     <string name="settings_saved">सेटिङहरू सुरक्षित गरियो।</string>
     <string name="welcome_title">Proactiview मा स्वागत छ</string>
-    <string name="welcome_description">मोडेलसँग कुरा गर्नुहोस् र क्यामेराले के देख्छ त्यसको विवरण सुन्नुहोस्। मोडेलमा निर्भर गर्दै, तपाईले महत्त्वपूर्ण परिवर्तनहरू बिना सोधी सुन्न सक्नुहुन्छ।</string>
+    <string name="welcome_start">सुरु गरौँ</string>
+    <string name="welcome_description">सहायकसँग प्रत्यक्ष कुराकानी गर्नुहोस् र क्यामेराले देखेको कुराको वर्णन सुन्नुहोस्। मोडेलमा निर्भर गर्दै, तपाईले महत्त्वपूर्ण परिवर्तनहरू बिना सोधी सुन्न सक्नुहुन्छ।</string>
     <string name="backup_heading">डाटा ब्याकअप</string>
     <string name="backup_notice">तपाईं आफ्नो कुराकानी इतिहास र एप सेटिङहरू समावेश भएको फाइल आयात र निर्यात गर्न सक्नुहुन्छ।</string>
     <string name="backup_import">इतिहास र सेटिङहरू आयात गर्नुहोस्</string>
@@ -165,7 +166,7 @@
     <string name="whats_new">नयाँ के छ</string>
     <string name="whats_new_version">{0} मा नयाँ के छ</string>
     <string name="help_voice_examples">"यो कल अन्त्य गर्नुहोस्।"&#10;"अहिले फोटो खिच्नुहोस्।"&#10;"मेरो पूरै अनुहार फ्रेममा हुँदा फोटो खिच्नुहोस्।"&#10;"स्क्रिनसट लिनुहोस्।"&#10;"स्क्रिन उज्यालो हुँदा मलाई भन्नुहोस्।"&#10;"वेबमा खोज्नुहोस् जहाँ म यस्तो चीज किन्न सक्छु।"</string>
-    <string name="release_notes">Gemini Live Duplex 1. Gemini 4 Live का सेटिङहरू प्रयोग गर्नुहोस्.</string>
+    <string name="release_notes">स्वागत स्क्रिनमा मोडेलहरूको क्रम छान्नुहोस्।</string>
     <string name="call_message">मोडेललाई सन्देश</string>
     <string name="call_message_send">पठाउनुहोस्</string>
     <string name="call_message_error">सन्देश पठाउन सकिएन।</string>

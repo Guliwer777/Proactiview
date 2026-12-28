@@ -1,5 +1,5 @@
 <resources>
-    <string name="home_description">Wo ne mfoniniyɛfo bi nkasa na tie nea mfoninitwa afiri no hu ho nkyerɛkyerɛmu. Ɛdenam nhwɛso no so no, wubetumi ate nsakrae a ɛho hia nso ho asɛm a wummisa.</string>
+    <string name="home_description">Wo ne ɔboafo nkasa tẽẽ na tie nea mfoninitwa mfiri no hu ho nkyerɛkyerɛmu. Ɛdenam nhwɛso no so no, wubetumi ate nsakrae a ɛho hia nso ho asɛm a wummisa.</string>
     <string name="start_call">Fi ase bɔ nkɔmmɔ</string>
     <string name="shortcut_short">Fi ase bɔ nkɔmmɔ</string>
     <string name="settings">Nsiesiei a Wɔde Yɛ Adwuma</string>
@@ -17,7 +17,7 @@
     <string name="key_field">API safoa no</string>
     <string name="key_paste">Fa safoa no hyɛ clipboard so</string>
     <string name="key_pasted">Wɔde safoa ahyɛ mu.</string>
-    <string name="use_api_key">Fa saa safoa yi di dwuma</string>
+    <string name="welcome_start">Yɛnhyɛ ase</string>
     <string name="key_clipboard_error">Kɔpi API safoa a ɛfata kɔ clipboard no so na sɔ hwɛ bio.</string>
     <string name="key_remove">Yi safoa a wɔakora so no fi hɔ</string>
     <string name="key_invalid">Hyehyɛ API safoa a ɛfata a enni ahunmu.</string>
@@ -82,7 +82,7 @@
     <string name="settings_saved">Nsiesiei ahorow a wɔakora so.</string>
     <string name="settings_save_error">Entumi nkora nhyehyɛe ahorow so.</string>
     <string name="welcome_title">Yɛma wo akwaaba ba Proactiview</string>
-    <string name="welcome_description">Wo ne mfoniniyɛfo bi nkasa na tie nea mfoninitwa afiri no hu ho nkyerɛkyerɛmu. Ɛdenam nhwɛso no so no, wubetumi ate nsakrae a ɛho hia nso ho asɛm a wummisa.</string>
+    <string name="welcome_description">Wo ne ɔboafo nkasa tẽẽ na tie nea mfoninitwa mfiri no hu ho nkyerɛkyerɛmu. Ɛdenam nhwɛso no so no, wubetumi ate nsakrae a ɛho hia nso ho asɛm a wummisa.</string>
     <string name="backup_heading">Data a wɔde sie</string>
     <string name="backup_notice">Wubetumi de fael bi a wo nkɔmmɔbɔ abakɔsɛm ne app nhyehyɛe ahorow wom aba na wode akɔ amannɔne.</string>
     <string name="backup_import">Fa abakɔsɛm ne nhyehyɛe ahorow ba</string>

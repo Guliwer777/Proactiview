@@ -1,5 +1,5 @@
 <resources>
-    <string name="home_description">Beszéljen egy modellel, és hallgassa meg a kamera által látott leírásokat. Modelltől függően kérés nélkül is hallhat fontos változásokról.</string>
+    <string name="home_description">Beszélgess élőben egy asszisztenssel, és hallgasd meg, mit lát a kamera. Modelltől függően kérés nélkül is hallhat fontos változásokról.</string>
     <string name="start_call">Indítsa el a beszélgetést</string>
     <string name="shortcut_short">Indítsa el a beszélgetést</string>
     <string name="settings">Beállítások elemre</string>
@@ -17,7 +17,7 @@
     <string name="key_field">API kulcs</string>
     <string name="key_paste">Kulcs beillesztése a vágólapról</string>
     <string name="key_pasted">Kulcs beillesztve.</string>
-    <string name="use_api_key">Kulcs használata</string>
+    <string name="welcome_start">Kezdjük</string>
     <string name="key_clipboard_error">Másoljon egy érvényes API-kulcsot a vágólapra, és próbálja újra.</string>
     <string name="key_remove">Elmentett kulcs eltávolítása</string>
     <string name="key_invalid">Adjon meg egy érvényes API-kulcsot szóközök nélkül.</string>
@@ -82,7 +82,7 @@
     <string name="settings_saved">A beállítások mentve.</string>
     <string name="settings_save_error">Nem sikerült menteni a beállításokat.</string>
     <string name="welcome_title">Üdvözöljük a Proactiview-ben</string>
-    <string name="welcome_description">Beszéljen egy modellel, és hallgassa meg a kamera által látott leírásokat. Modelltől függően kérés nélkül is hallhat fontos változásokról.</string>
+    <string name="welcome_description">Beszélgess élőben egy asszisztenssel, és hallgasd meg, mit lát a kamera. Modelltől függően kérés nélkül is hallhat fontos változásokról.</string>
     <string name="backup_heading">Adatmentés</string>
     <string name="backup_notice">Importálhat és exportálhat egy fájlt, amely a beszélgetési előzményeket és az alkalmazásbeállításokat tartalmazza.</string>
     <string name="backup_import">Előzmények és beállítások importálása</string>

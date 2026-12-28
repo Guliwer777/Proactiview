@@ -1,6 +1,6 @@
 <resources>
     <string name="app_name">Proactiview</string>
-    <string name="home_description">Бо модел сӯҳбат кунед ва тавсифи он чизеро, ки камера мебинад, бишнавед. Вобаста аз модел, шумо инчунин метавонед дар бораи тағироти муҳим бидуни дархост бишнавед.</string>
+    <string name="home_description">Бо ёрдамчӣ мустақим суҳбат кунед ва шарҳи он чизеро, ки камера мебинад, гӯш кунед. Вобаста аз модел, шумо инчунин метавонед дар бораи тағироти муҳим бидуни дархост бишнавед.</string>
     <string name="start_call">Сӯҳбатро оғоз кунед</string>
     <string name="shortcut_short">Сӯҳбатро оғоз кунед</string>
     <string name="settings">Танзимотҳо</string>
@@ -101,7 +101,8 @@
     <string name="voice_saved">Овози ассистент захира карда шуд.</string>
     <string name="settings_saved">Танзимотҳо захира карда шуданд.</string>
     <string name="welcome_title">Хуш омадед ба Proactiview</string>
-    <string name="welcome_description">Бо модел сӯҳбат кунед ва тавсифи он чизеро, ки камера мебинад, бишнавед. Вобаста аз модел, шумо инчунин метавонед дар бораи тағироти муҳим бидуни дархост бишнавед.</string>
+    <string name="welcome_start">Биёед оғоз кунем</string>
+    <string name="welcome_description">Бо ёрдамчӣ мустақим суҳбат кунед ва шарҳи он чизеро, ки камера мебинад, гӯш кунед. Вобаста аз модел, шумо инчунин метавонед дар бораи тағироти муҳим бидуни дархост бишнавед.</string>
     <string name="backup_heading">Нусхаи эҳтиётии маълумот</string>
     <string name="backup_notice">Шумо метавонед файлеро, ки таърихи сӯҳбат ва танзимоти барномаро дар бар мегирад, ворид ва содир кунед.</string>
     <string name="backup_import">Таърих ва танзимоти воридотӣ</string>
@@ -165,7 +166,7 @@
     <string name="whats_new">Чӣ чизи нав</string>
     <string name="whats_new_version">Дар {0} чӣ нав аст</string>
     <string name="help_voice_examples">"Ин зангро хотима диҳед."&#10;"Ҳозир акс гиред."&#10;"Вақте ки тамоми чеҳраи ман дар чаҳорчӯба аст, акс гиред."&#10;"Скриншот гиред."&#10;"Ба ман бигӯед, ки экран кай фурӯзон мешавад."&#10;"Дар веб ҷустуҷӯ кунед, ки аз куҷо ман метавонам чунин чизе бихарам."</string>
-    <string name="release_notes">Gemini Live Duplex 1. Танзимоти Gemini 4 Live-ро истифода баред.</string>
+    <string name="release_notes">Тартиби моделҳоро дар экрани истиқбол интихоб кунед.</string>
     <string name="call_message">Паём ба модел</string>
     <string name="call_message_send">Ирсол</string>
     <string name="call_message_error">Паём фиристода нашуд.</string>

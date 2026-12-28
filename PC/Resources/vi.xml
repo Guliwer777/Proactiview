@@ -1,6 +1,6 @@
 <resources>
     <string name="app_name">Proactiview</string>
-    <string name="home_description">Nói chuyện với người mẫu và nghe mô tả về những gì camera nhìn thấy. Tùy thuộc vào kiểu máy, bạn cũng có thể nghe về những thay đổi quan trọng mà không cần hỏi.</string>
+    <string name="home_description">Trò chuyện trực tiếp với trợ lý và nghe mô tả những gì camera nhìn thấy. Tùy thuộc vào kiểu máy, bạn cũng có thể nghe về những thay đổi quan trọng mà không cần hỏi.</string>
     <string name="start_call">Bắt đầu cuộc trò chuyện</string>
     <string name="shortcut_short">Bắt đầu cuộc trò chuyện</string>
     <string name="settings">Cài đặt</string>
@@ -101,7 +101,8 @@
     <string name="voice_saved">Đã lưu giọng nói của trợ lý.</string>
     <string name="settings_saved">Đã lưu cài đặt.</string>
     <string name="welcome_title">Chào mừng đến với Proactiview</string>
-    <string name="welcome_description">Nói chuyện với người mẫu và nghe mô tả về những gì camera nhìn thấy. Tùy thuộc vào kiểu máy, bạn cũng có thể nghe về những thay đổi quan trọng mà không cần hỏi.</string>
+    <string name="welcome_start">Bắt đầu</string>
+    <string name="welcome_description">Trò chuyện trực tiếp với trợ lý và nghe mô tả những gì camera nhìn thấy. Tùy thuộc vào kiểu máy, bạn cũng có thể nghe về những thay đổi quan trọng mà không cần hỏi.</string>
     <string name="backup_heading">Sao lưu dữ liệu</string>
     <string name="backup_notice">Bạn có thể nhập và xuất tệp chứa lịch sử hội thoại và cài đặt ứng dụng của mình.</string>
     <string name="backup_import">Nhập lịch sử và cài đặt</string>
@@ -165,7 +166,7 @@
     <string name="whats_new">Có gì mới</string>
     <string name="whats_new_version">Có gì mới trong {0}</string>
     <string name="help_voice_examples">“Kết thúc cuộc gọi này.”&#10;“Chụp ảnh ngay bây giờ.”&#10;“Chụp ảnh khi cả khuôn mặt tôi nằm trong khung hình.”&#10;“Chụp ảnh màn hình.”&#10;“Báo cho tôi khi màn hình sáng lên.”&#10;“Tìm trên mạng xem tôi có thể mua đồ tương tự ở đâu.”</string>
-    <string name="release_notes">Gemini Live Duplex 1. Dùng cài đặt của Gemini 4 Live.</string>
+    <string name="release_notes">Chọn thứ tự các mô hình trên màn hình chào mừng.</string>
     <string name="call_message">Tin nhắn cho người mẫu</string>
     <string name="call_message_send">Gửi</string>
     <string name="call_message_error">Tin nhắn không thể được gửi đi.</string>

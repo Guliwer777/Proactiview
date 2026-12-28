@@ -1,5 +1,5 @@
 <resources>
-    <string name="home_description">Bir modelle konuşun ve kameranın gördüklerinin açıklamalarını dinleyin. Modele bağlı olarak önemli değişiklikleri sormadan da duyabilirsiniz.</string>
+    <string name="home_description">Bir asistanla canlı konuşun ve kameranın gördüklerinin açıklamasını dinleyin. Modele bağlı olarak önemli değişiklikleri sormadan da duyabilirsiniz.</string>
     <string name="start_call">Konuşmayı başlat</string>
     <string name="shortcut_short">Konuşmayı başlat</string>
     <string name="settings">Ayarlar</string>
@@ -17,7 +17,7 @@
     <string name="key_field">API anahtarı</string>
     <string name="key_paste">Anahtarı panodan yapıştır</string>
     <string name="key_pasted">Anahtar yapıştırıldı.</string>
-    <string name="use_api_key">Bu anahtarı kullan</string>
+    <string name="welcome_start">Başlayalım</string>
     <string name="key_clipboard_error">Geçerli bir API anahtarını panoya kopyalayın ve tekrar deneyin.</string>
     <string name="key_remove">Kaydedilen anahtarı kaldır</string>
     <string name="key_invalid">Geçerli bir API anahtarını boşluksuz girin.</string>
@@ -82,7 +82,7 @@
     <string name="settings_saved">Ayarlar kaydedildi.</string>
     <string name="settings_save_error">Ayarlar kaydedilemedi.</string>
     <string name="welcome_title">Proactiview\'ye hoş geldiniz</string>
-    <string name="welcome_description">Bir modelle konuşun ve kameranın gördüklerinin açıklamalarını dinleyin. Modele bağlı olarak önemli değişiklikleri sormadan da duyabilirsiniz.</string>
+    <string name="welcome_description">Bir asistanla canlı konuşun ve kameranın gördüklerinin açıklamasını dinleyin. Modele bağlı olarak önemli değişiklikleri sormadan da duyabilirsiniz.</string>
     <string name="backup_heading">Veri yedekleme</string>
     <string name="backup_notice">Konuşma geçmişinizi ve uygulama ayarlarınızı içeren bir dosyayı içe ve dışa aktarabilirsiniz.</string>
     <string name="backup_import">Geçmişi ve ayarları içe aktar</string>

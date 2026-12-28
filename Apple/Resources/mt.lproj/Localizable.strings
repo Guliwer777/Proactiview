@@ -4,7 +4,7 @@
 "home.settings" = "Settings";
 "home.favorites" = "Konversazzjonijiet favoriti";
 "home.subtitle" = "Dar";
-"home.description" = "Kellem ma' mudell u isma' deskrizzjonijiet ta' dak li tara l-kamera. Skont il-mudell, tista 'wkoll tisma' dwar bidliet importanti mingħajr ma tistaqsi.";
+"home.description" = "Tkellem direttament ma’ assistent u isma’ deskrizzjonijiet ta’ dak li tara l-kamera. Skont il-mudell, tista 'wkoll tisma' dwar bidliet importanti mingħajr ma tistaqsi.";
 "home.no_key" = "L-ewwel issejvja ċavetta API fis-Settings.";
 "settings.api_key" = "Ċavetta API";
 "settings.save_key" = "Ħlief API ċavetta";
@@ -182,10 +182,10 @@
 "allow_openai_search" = "Ħalli t-tfittxija fuq il-web";
 "settings.version" = "Qed tuża l-verżjoni %@.";
 "openai_api_key" = "Ċavetta API";
-"settings.key_use" = "Uża din iċ-ċavetta";
+"welcome_start" = "Nibdew";
 "call.options" = "Aktar kontrolli tal-konversazzjoni";
-"release_notes" = "Gemini Live Duplex 1. Uża s-settings ta’ Gemini 4 Live.";
-"welcome.description" = "Kellem ma' mudell u isma' deskrizzjonijiet ta' dak li tara l-kamera. Skont il-mudell, tista 'wkoll tisma' dwar bidliet importanti mingħajr ma tistaqsi.";
+"release_notes" = "Agħżel l-ordni tal-mudelli fuq l-iskrin ta’ merħba.";
+"welcome.description" = "Tkellem direttament ma’ assistent u isma’ deskrizzjonijiet ta’ dak li tara l-kamera. Skont il-mudell, tista 'wkoll tisma' dwar bidliet importanti mingħajr ma tistaqsi.";
 "call.toggle_microphone" = "Mikrofonu mute / Attiva l-mikrofonu";
 "call.toggle_camera" = "Ixgħel il-kamera / Itfi l-kamera";
 "call.toggle_light" = "Toggle flashlight";

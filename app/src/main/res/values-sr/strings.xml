@@ -1,5 +1,5 @@
 <resources>
-    <string name="home_description">Разговарајте са моделом и чујте описе онога што камера види. У зависности од модела, о важним променама можете чути и без питања.</string>
+    <string name="home_description">Разговарајте уживо са асистентом и слушајте описе онога што камера види. У зависности од модела, о важним променама можете чути и без питања.</string>
     <string name="start_call">Започните разговор</string>
     <string name="shortcut_short">Започните разговор</string>
     <string name="settings">Подешавања</string>
@@ -17,7 +17,7 @@
     <string name="key_field">АПИ кључ</string>
     <string name="key_paste">Налепите кључ из међуспремника</string>
     <string name="key_pasted">Кључ је залепљен.</string>
-    <string name="use_api_key">Користи овај кључ</string>
+    <string name="welcome_start">Почнимо</string>
     <string name="key_clipboard_error">Копирајте важећи АПИ кључ у међуспремник и покушајте поново.</string>
     <string name="key_remove">Уклоните сачувани кључ</string>
     <string name="key_invalid">Унесите важећи АПИ кључ без размака.</string>
@@ -82,7 +82,7 @@
     <string name="settings_saved">Подешавања су сачувана.</string>
     <string name="settings_save_error">Није могуће сачувати подешавања.</string>
     <string name="welcome_title">Добродошли у Proactiview</string>
-    <string name="welcome_description">Разговарајте са моделом и чујте описе онога што камера види. У зависности од модела, о важним променама можете чути и без питања.</string>
+    <string name="welcome_description">Разговарајте уживо са асистентом и слушајте описе онога што камера види. У зависности од модела, о важним променама можете чути и без питања.</string>
     <string name="backup_heading">Резервна копија података</string>
     <string name="backup_notice">Можете да увезете и извезете датотеку која садржи историју разговора и подешавања апликације.</string>
     <string name="backup_import">Историја увоза и подешавања</string>

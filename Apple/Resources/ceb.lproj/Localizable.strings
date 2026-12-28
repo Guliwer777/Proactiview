@@ -4,7 +4,7 @@
 "home.settings" = "Mga setting";
 "home.favorites" = "Paboritong panag-istoryahanay";
 "home.subtitle" = "Balay";
-"home.description" = "Pakigsulti sa usa ka modelo ug paminawa ang mga paghulagway kung unsa ang nakita sa camera. Depende sa modelo, makadungog ka usab bahin sa hinungdanon nga mga pagbag-o nga wala’y pangutana.";
+"home.description" = "Pakigsulti sa usa ka katabang sa aktuwal nga oras ug paminawa ang paghulagway sa makita sa kamera. Depende sa modelo, makadungog ka usab bahin sa hinungdanon nga mga pagbag-o nga wala’y pangutana.";
 "home.no_key" = "I-save una ang API key sa Settings.";
 "settings.api_key" = "yawe sa API";
 "settings.save_key" = "I-save ang API nga yawe";
@@ -182,10 +182,10 @@
 "allow_openai_search" = "Tugoti ang pagpangita sa web";
 "settings.version" = "Gigamit nimo ang bersyon %@.";
 "openai_api_key" = "yawe sa API";
-"settings.key_use" = "Gamita kini nga yawe";
+"welcome_start" = "Magsugod ta";
 "call.options" = "Dugang nga kontrol sa panag-istoryahanay";
-"release_notes" = "Gemini Live Duplex 1. Gamita ang mga setting sa Gemini 4 Live.";
-"welcome.description" = "Pakigsulti sa usa ka modelo ug paminawa ang mga paghulagway kung unsa ang nakita sa camera. Depende sa modelo, makadungog ka usab bahin sa hinungdanon nga mga pagbag-o nga wala’y pangutana.";
+"release_notes" = "Pilia ang han-ay sa mga modelo sa welcome screen.";
+"welcome.description" = "Pakigsulti sa usa ka katabang sa aktuwal nga oras ug paminawa ang paghulagway sa makita sa kamera. Depende sa modelo, makadungog ka usab bahin sa hinungdanon nga mga pagbag-o nga wala’y pangutana.";
 "call.toggle_microphone" = "Ihilum ang mikropono / I-unmute ang mikropono";
 "call.toggle_camera" = "I-on ang camera / I-off ang camera";
 "call.toggle_light" = "I-toggle ang flashlight";

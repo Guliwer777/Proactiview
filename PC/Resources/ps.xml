@@ -1,6 +1,6 @@
 <resources>
     <string name="app_name">Proactiview</string>
-    <string name="home_description">د ماډل سره خبرې وکړئ او د هغه څه توضیحات واورئ چې کیمره یې ګوري. په موډل پورې اړه لري، تاسو کولی شئ پرته له پوښتنې پرته د مهمو بدلونونو په اړه واورئ.</string>
+    <string name="home_description">له یوه مرستیال سره ژوندۍ خبرې وکړئ او د هغه څه تشریح واورئ چې کمره یې ویني. په موډل پورې اړه لري، تاسو کولی شئ پرته له پوښتنې پرته د مهمو بدلونونو په اړه واورئ.</string>
     <string name="start_call">خبرې اترې پیل کړئ</string>
     <string name="shortcut_short">خبرې اترې پیل کړئ</string>
     <string name="settings">ترتیبات</string>
@@ -101,7 +101,8 @@
     <string name="voice_saved">د معاون غږ خوندي شو.</string>
     <string name="settings_saved">ترتیبات خوندي شوي.</string>
     <string name="welcome_title">Proactiview ته ښه راغلاست</string>
-    <string name="welcome_description">د ماډل سره خبرې وکړئ او د هغه څه توضیحات واورئ چې کیمره یې ګوري. په موډل پورې اړه لري، تاسو کولی شئ پرته له پوښتنې پرته د مهمو بدلونونو په اړه واورئ.</string>
+    <string name="welcome_start">راځئ پیل وکړو</string>
+    <string name="welcome_description">له یوه مرستیال سره ژوندۍ خبرې وکړئ او د هغه څه تشریح واورئ چې کمره یې ویني. په موډل پورې اړه لري، تاسو کولی شئ پرته له پوښتنې پرته د مهمو بدلونونو په اړه واورئ.</string>
     <string name="backup_heading">د معلوماتو بیک اپ</string>
     <string name="backup_notice">تاسو کولی شئ یو فایل وارد او صادر کړئ چې ستاسو د خبرو اترو تاریخ او د ایپ ترتیبات لري.</string>
     <string name="backup_import">تاریخ او ترتیبات وارد کړئ</string>
@@ -165,7 +166,7 @@
     <string name="whats_new">څه نوي دي</string>
     <string name="whats_new_version">په {0} کې څه نوي دي</string>
     <string name="help_voice_examples">"دا کال پای ته ورسوئ."&#10;"اوس یو عکس واخلئ."&#10;"کله چې زما ټول مخ په چوکاټ کې وي عکس واخلئ."&#10;"یو سکرین شاټ واخلئ."&#10;"ما ته ووایاست کله چې سکرین روښانه شي."&#10;"د ویب پاڼې لټون وکړئ چیرې چې زه کولی شم داسې یو څه واخلم."</string>
-    <string name="release_notes">Gemini Live Duplex 1. د Gemini 4 Live امستنې وکاروئ.</string>
+    <string name="release_notes">د ښه راغلاست په پرده کې د ماډلونو ترتیب وټاکئ.</string>
     <string name="call_message">ماډل ته پیغام</string>
     <string name="call_message_send">لیږل</string>
     <string name="call_message_error">پیغام نشي لیږلی.</string>

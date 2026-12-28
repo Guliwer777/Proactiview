@@ -4,7 +4,7 @@
 "home.settings" = "Ezarpenak";
 "home.favorites" = "Elkarrizketa gogokoenak";
 "home.subtitle" = "Hasiera";
-"home.description" = "Hitz egin modelo batekin eta entzun kamerak ikusten duenaren deskribapenak. Ereduaren arabera, aldaketa garrantzitsuen berri ere entzun dezakezu galdetu gabe.";
+"home.description" = "Hitz egin zuzenean laguntzaile batekin eta entzun kamerak ikusten duenaren deskribapena. Ereduaren arabera, aldaketa garrantzitsuen berri ere entzun dezakezu galdetu gabe.";
 "home.no_key" = "Gorde lehenik API gako bat Ezarpenak atalean.";
 "settings.api_key" = "API gakoa";
 "settings.save_key" = "Gorde API gakoa";
@@ -182,10 +182,10 @@
 "allow_openai_search" = "Onartu web bilaketak";
 "settings.version" = "%@ bertsioa erabiltzen ari zara.";
 "openai_api_key" = "API gakoa";
-"settings.key_use" = "Erabili gako hau";
+"welcome_start" = "Has gaitezen";
 "call.options" = "Elkarrizketa-kontrol gehiago";
-"release_notes" = "Gemini Live Duplex 1. Erabili Gemini 4 Live-ren ezarpenak.";
-"welcome.description" = "Hitz egin modelo batekin eta entzun kamerak ikusten duenaren deskribapenak. Ereduaren arabera, aldaketa garrantzitsuen berri ere entzun dezakezu galdetu gabe.";
+"release_notes" = "Aukeratu ereduen ordena ongietorri pantailan.";
+"welcome.description" = "Hitz egin zuzenean laguntzaile batekin eta entzun kamerak ikusten duenaren deskribapena. Ereduaren arabera, aldaketa garrantzitsuen berri ere entzun dezakezu galdetu gabe.";
 "call.toggle_microphone" = "Isilarazi mikrofonoa / Aktibatu mikrofonoa berriro";
 "call.toggle_camera" = "Piztu kamera / Itzali kamera";
 "call.toggle_light" = "Aldatu linterna";

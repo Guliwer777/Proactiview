@@ -1,5 +1,5 @@
 <resources>
-    <string name="home_description">Bua le sekao mme o utlwe ditlhaloso tsa se khamera e se bonang. Go ikaegile ka sekao, o ka utlwa gape ka diphetogo tsa botlhokwa ntle le go botsa.</string>
+    <string name="home_description">Bua ka tlhamalalo le mothusi mme o reetse tlhaloso ya se khamera e se bonang. Go ikaegile ka sekao, o ka utlwa gape ka diphetogo tsa botlhokwa ntle le go botsa.</string>
     <string name="start_call">Simolola motlotlo</string>
     <string name="shortcut_short">Simolola motlotlo</string>
     <string name="settings">Diseting</string>
@@ -17,7 +17,7 @@
     <string name="key_field">Senotlolo sa API</string>
     <string name="key_paste">Kgomaretsa senotlolo go tswa mo lebokosong la peeletso</string>
     <string name="key_pasted">Senotlolo se kgomareditswe.</string>
-    <string name="use_api_key">Dirisa senotlolo seno</string>
+    <string name="welcome_start">A re simololeng</string>
     <string name="key_clipboard_error">Kopolola senotlolo sa API se se dirang mo peeletsomaneng o bo o leka gape.</string>
     <string name="key_remove">Tlosa senotlolo se se bolokilweng</string>
     <string name="key_invalid">Tsenya selotlolo sa API se se dirang kwantle ga diphatlha.</string>
@@ -82,7 +82,7 @@
     <string name="settings_saved">Diseting di bolokilwe.</string>
     <string name="settings_save_error">Ga e kgone go boloka diseting.</string>
     <string name="welcome_title">O amogetswe mo Proactiview</string>
-    <string name="welcome_description">Bua le sekao mme o utlwe ditlhaloso tsa se khamera e se bonang. Go ikaegile ka sekao, o ka utlwa gape ka diphetogo tsa botlhokwa ntle le go botsa.</string>
+    <string name="welcome_description">Bua ka tlhamalalo le mothusi mme o reetse tlhaloso ya se khamera e se bonang. Go ikaegile ka sekao, o ka utlwa gape ka diphetogo tsa botlhokwa ntle le go botsa.</string>
     <string name="backup_heading">Bekapo ya tshedimosetso</string>
     <string name="backup_notice">O ka reka le go romela ntle faele e e nang le hisitori ya motlotlo wa gago le diseting tsa tiriswa.</string>
     <string name="backup_import">Hisitori ya thomeloteng le diseting</string>

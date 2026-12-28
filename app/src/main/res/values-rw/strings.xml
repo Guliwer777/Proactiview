@@ -1,5 +1,5 @@
 <resources>
-    <string name="home_description">Vugana nicyitegererezo wumve ibisobanuro byibyo kamera ibona. Ukurikije icyitegererezo, urashobora kandi kumva kubyerekeye impinduka zingenzi utabajije.</string>
+    <string name="home_description">Ganira ako kanya n’umufasha maze wumve ibisobanuro by\'ibyo kamera ibona. Ukurikije icyitegererezo, urashobora kandi kumva kubyerekeye impinduka zingenzi utabajije.</string>
     <string name="start_call">Tangira ikiganiro</string>
     <string name="shortcut_short">Tangira ikiganiro</string>
     <string name="settings">Igenamiterere</string>
@@ -17,7 +17,7 @@
     <string name="key_field">Urufunguzo rwa API</string>
     <string name="key_paste">Shyira urufunguzo muri clip clip</string>
     <string name="key_pasted">Urufunguzo rwometse.</string>
-    <string name="use_api_key">Koresha uru rufunguzo</string>
+    <string name="welcome_start">Dutangiye</string>
     <string name="key_clipboard_error">Gukoporora urufunguzo rwa API rwemewe kuri clip clip hanyuma ugerageze.</string>
     <string name="key_remove">Kuraho urufunguzo rwabitswe</string>
     <string name="key_invalid">Injira urufunguzo rwa API rwemewe rudafite umwanya.</string>
@@ -82,7 +82,7 @@
     <string name="settings_saved">Igenamiterere ryabitswe.</string>
     <string name="settings_save_error">Ntushobora kubika igenamiterere.</string>
     <string name="welcome_title">Murakaza neza kuri Proactiview</string>
-    <string name="welcome_description">Vugana nicyitegererezo wumve ibisobanuro byibyo kamera ibona. Ukurikije icyitegererezo, urashobora kandi kumva kubyerekeye impinduka zingenzi utabajije.</string>
+    <string name="welcome_description">Ganira ako kanya n’umufasha maze wumve ibisobanuro by\'ibyo kamera ibona. Ukurikije icyitegererezo, urashobora kandi kumva kubyerekeye impinduka zingenzi utabajije.</string>
     <string name="backup_heading">Kubika amakuru</string>
     <string name="backup_notice">Urashobora gutumiza no kohereza hanze dosiye ikubiyemo amateka y\'ibiganiro byawe hamwe nigenamiterere rya porogaramu.</string>
     <string name="backup_import">Kuzana amateka nigenamiterere</string>

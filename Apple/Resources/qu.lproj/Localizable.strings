@@ -4,7 +4,7 @@
 "home.settings" = "Ajustes nisqa";
 "home.favorites" = "Munasqa rimanakuykuna";
 "home.subtitle" = "Wasi";
-"home.description" = "Huk modelowan rimay hinaspa uyariy descripcionkunata cámarapa qawasqanmanta. Modeloman hinataqmi uyariwaq importante cambiokunamanta mana tapuspalla.";
+"home.description" = "yanapakuqwan kikin pachapi rimay, hinaspa imatachus cámara rikun chaypa willakuyninta uyariy. Modeloman hinataqmi uyariwaq importante cambiokunamanta mana tapuspalla.";
 "home.no_key" = "Ñawpaqta huk API llaveta Ajustes kaqpi waqaychay.";
 "settings.api_key" = "API llave";
 "settings.save_key" = "Llave API waqaychay";
@@ -182,10 +182,10 @@
 "allow_openai_search" = "Web maskanapaq saqiy";
 "settings.version" = "%@ nisqa laya llamk’achkanki.";
 "openai_api_key" = "API llave";
-"settings.key_use" = "Kay kichanata llamk’achiy";
+"welcome_start" = "Qallarisun";
 "call.options" = "Aswan rimanakuy kamachiy";
-"release_notes" = "Gemini Live Duplex 1. Gemini 4 Live nisqapa churanankunata llamk’achiy.";
-"welcome.description" = "Huk modelowan rimay hinaspa uyariy descripcionkunata cámarapa qawasqanmanta. Modeloman hinataqmi uyariwaq importante cambiokunamanta mana tapuspalla.";
+"release_notes" = "Chaskikuy pantallapi modelokunapa ñiqinta akllay.";
+"welcome.description" = "yanapakuqwan kikin pachapi rimay, hinaspa imatachus cámara rikun chaypa willakuyninta uyariy. Modeloman hinataqmi uyariwaq importante cambiokunamanta mana tapuspalla.";
 "call.toggle_microphone" = "Micrófono upallachiy / Micrófonota mana upallachiy";
 "call.toggle_camera" = "Camarata llank’achiy / Camarata wañuchiy";
 "call.toggle_light" = "Linterna cambiay";

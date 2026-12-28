@@ -1,5 +1,5 @@
 <resources>
-    <string name="home_description">Bir model bilen gürleşiň we kameranyň görýän zatlarynyň beýanyny diňläň. Modeliň görnüşine baglylykda, möhüm üýtgeşmeler hakda soraman hem eşidip bilersiňiz.</string>
+    <string name="home_description">Kömekçi bilen göni gürleşiň we kameranyň görýän zatlarynyň düşündirişini diňläň. Modeliň görnüşine baglylykda, möhüm üýtgeşmeler hakda soraman hem eşidip bilersiňiz.</string>
     <string name="start_call">Söhbetdeşlige başlaň</string>
     <string name="shortcut_short">Söhbetdeşlige başlaň</string>
     <string name="settings">Sazlamalar</string>
@@ -17,7 +17,7 @@
     <string name="key_field">API açary</string>
     <string name="key_paste">Düwmäni buferden goýuň</string>
     <string name="key_pasted">Açar goýuldy.</string>
-    <string name="use_api_key">Şu açary ulan</string>
+    <string name="welcome_start">Başlalyň</string>
     <string name="key_clipboard_error">Buferde dogry API açaryny göçüriň we gaýtadan synanyşyň.</string>
     <string name="key_remove">Saklanan açary aýyryň</string>
     <string name="key_invalid">Boş ýerler bolmazdan dogry API açaryny giriziň.</string>
@@ -82,7 +82,7 @@
     <string name="settings_saved">Sazlamalar saklandy</string>
     <string name="settings_save_error">Sazlamalary saklap bolmady</string>
     <string name="welcome_title">Proactiview-e hoş geldiňiz</string>
-    <string name="welcome_description">Bir model bilen gürleşiň we kameranyň görýän zatlarynyň beýanyny diňläň. Modeliň görnüşine baglylykda, möhüm üýtgeşmeler hakda soraman hem eşidip bilersiňiz.</string>
+    <string name="welcome_description">Kömekçi bilen göni gürleşiň we kameranyň görýän zatlarynyň düşündirişini diňläň. Modeliň görnüşine baglylykda, möhüm üýtgeşmeler hakda soraman hem eşidip bilersiňiz.</string>
     <string name="backup_heading">Maglumatlaryň ätiýaçlyk nusgasy</string>
     <string name="backup_notice">Gepleşik taryhyňyzy we programma sazlamalaryny öz içine alýan faýly import edip we eksport edip bilersiňiz.</string>
     <string name="backup_import">Taryhy we sazlamalary import ediň</string>

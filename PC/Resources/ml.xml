@@ -1,6 +1,6 @@
 <resources>
     <string name="app_name">Proactiview</string>
-    <string name="home_description">ഒരു മോഡലുമായി സംസാരിക്കുകയും ക്യാമറ എന്താണ് കാണുന്നത് എന്നതിൻ്റെ വിവരണങ്ങൾ കേൾക്കുകയും ചെയ്യുക. മോഡലിനെ ആശ്രയിച്ച്, ചോദിക്കാതെ തന്നെ പ്രധാനപ്പെട്ട മാറ്റങ്ങളെക്കുറിച്ചും നിങ്ങൾക്ക് കേൾക്കാനാകും.</string>
+    <string name="home_description">ഒരു സഹായിയുമായി തത്സമയം സംസാരിക്കുകയും ക്യാമറ കാണുന്നതിന്റെ വിവരണം കേൾക്കുകയും ചെയ്യൂ. മോഡലിനെ ആശ്രയിച്ച്, ചോദിക്കാതെ തന്നെ പ്രധാനപ്പെട്ട മാറ്റങ്ങളെക്കുറിച്ചും നിങ്ങൾക്ക് കേൾക്കാനാകും.</string>
     <string name="start_call">സംഭാഷണം ആരംഭിക്കുക</string>
     <string name="shortcut_short">സംഭാഷണം ആരംഭിക്കുക</string>
     <string name="settings">ക്രമീകരണങ്ങൾ</string>
@@ -101,7 +101,8 @@
     <string name="voice_saved">അസിസ്റ്റൻ്റ് ശബ്ദം സംരക്ഷിച്ചു.</string>
     <string name="settings_saved">ക്രമീകരണങ്ങൾ സംരക്ഷിച്ചു.</string>
     <string name="welcome_title">Proactiview-ലേക്ക് സ്വാഗതം</string>
-    <string name="welcome_description">ഒരു മോഡലുമായി സംസാരിക്കുകയും ക്യാമറ എന്താണ് കാണുന്നത് എന്നതിൻ്റെ വിവരണങ്ങൾ കേൾക്കുകയും ചെയ്യുക. മോഡലിനെ ആശ്രയിച്ച്, ചോദിക്കാതെ തന്നെ പ്രധാനപ്പെട്ട മാറ്റങ്ങളെക്കുറിച്ചും നിങ്ങൾക്ക് കേൾക്കാനാകും.</string>
+    <string name="welcome_start">തുടങ്ങാം</string>
+    <string name="welcome_description">ഒരു സഹായിയുമായി തത്സമയം സംസാരിക്കുകയും ക്യാമറ കാണുന്നതിന്റെ വിവരണം കേൾക്കുകയും ചെയ്യൂ. മോഡലിനെ ആശ്രയിച്ച്, ചോദിക്കാതെ തന്നെ പ്രധാനപ്പെട്ട മാറ്റങ്ങളെക്കുറിച്ചും നിങ്ങൾക്ക് കേൾക്കാനാകും.</string>
     <string name="backup_heading">ഡാറ്റ ബാക്കപ്പ്</string>
     <string name="backup_notice">നിങ്ങളുടെ സംഭാഷണ ചരിത്രവും ആപ്പ് ക്രമീകരണങ്ങളും അടങ്ങിയ ഒരു ഫയൽ നിങ്ങൾക്ക് ഇറക്കുമതി ചെയ്യാനും കയറ്റുമതി ചെയ്യാനും കഴിയും.</string>
     <string name="backup_import">ചരിത്രവും ക്രമീകരണങ്ങളും ഇറക്കുമതി ചെയ്യുക</string>
@@ -165,7 +166,7 @@
     <string name="whats_new">പുതിയതെന്താണ്</string>
     <string name="whats_new_version">{0}-ൽ എന്താണ് പുതിയത്</string>
     <string name="help_voice_examples">"ഈ കോൾ അവസാനിപ്പിക്കുക."&#10;"ഇപ്പോൾ ഒരു ഫോട്ടോ എടുക്കൂ."&#10;"എൻ്റെ മുഖം മുഴുവൻ ഫ്രെയിമിൽ ആയിരിക്കുമ്പോൾ ഒരു ഫോട്ടോ എടുക്കുക."&#10;"ഒരു സ്ക്രീൻഷോട്ട് എടുക്കുക."&#10;"സ്ക്രീൻ പ്രകാശിക്കുമ്പോൾ എന്നോട് പറയൂ."&#10;"ഇതുപോലുള്ള എന്തെങ്കിലും എനിക്ക് എവിടെ നിന്ന് വാങ്ങാൻ കഴിയുമെന്ന് വെബിൽ തിരയുക."</string>
-    <string name="release_notes">Gemini Live Duplex 1. Gemini 4 Live-ന്റെ ക്രമീകരണങ്ങൾ ഉപയോഗിക്കുക.</string>
+    <string name="release_notes">സ്വാഗത സ്ക്രീനിൽ മോഡലുകളുടെ ക്രമം തിരഞ്ഞെടുക്കുക.</string>
     <string name="call_message">മോഡലിന് സന്ദേശം</string>
     <string name="call_message_send">അയക്കുക</string>
     <string name="call_message_error">സന്ദേശം അയയ്ക്കാൻ കഴിഞ്ഞില്ല.</string>

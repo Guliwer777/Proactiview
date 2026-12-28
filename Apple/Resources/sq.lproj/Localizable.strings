@@ -4,7 +4,7 @@
 "home.settings" = "Cilësimet";
 "home.favorites" = "Bisedat e preferuara";
 "home.subtitle" = "Shtëpi";
-"home.description" = "Flisni me një modele dhe dëgjoni përshkrimet e asaj që shikon kamera. Në varësi të modelit, mund të dëgjoni edhe për ndryshime të rëndësishme pa pyetur.";
+"home.description" = "Bisedo në kohë reale me një asistent dhe dëgjo përshkrime të asaj që sheh kamera. Në varësi të modelit, mund të dëgjoni edhe për ndryshime të rëndësishme pa pyetur.";
 "home.no_key" = "Ruani fillimisht një çelës API te \"Cilësimet\".";
 "settings.api_key" = "Tasti API";
 "settings.save_key" = "Ruani çelësin API";
@@ -182,10 +182,10 @@
 "allow_openai_search" = "Lejo kërkimin në ueb";
 "settings.version" = "Po përdorni versionin %@.";
 "openai_api_key" = "Tasti API";
-"settings.key_use" = "Përdor këtë çelës";
+"welcome_start" = "Le të fillojmë";
 "call.options" = "Më shumë kontrolle bisedash";
-"release_notes" = "Gemini Live Duplex 1. Përdor cilësimet e Gemini 4 Live.";
-"welcome.description" = "Flisni me një modele dhe dëgjoni përshkrimet e asaj që shikon kamera. Në varësi të modelit, mund të dëgjoni edhe për ndryshime të rëndësishme pa pyetur.";
+"release_notes" = "Zgjidh rendin e modeleve në ekranin e mirëseardhjes.";
+"welcome.description" = "Bisedo në kohë reale me një asistent dhe dëgjo përshkrime të asaj që sheh kamera. Në varësi të modelit, mund të dëgjoni edhe për ndryshime të rëndësishme pa pyetur.";
 "call.toggle_microphone" = "Çaktivizo mikrofonin / Riaktivizo mikrofonin";
 "call.toggle_camera" = "Aktivizo kamerën / Fike kamerën";
 "call.toggle_light" = "Ndrysho elektrik dore";

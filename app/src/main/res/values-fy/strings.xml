@@ -1,5 +1,5 @@
 <resources>
-    <string name="home_description">Praat mei in model en hear beskriuwingen fan wat de kamera sjocht. Ofhinklik fan it model kinne jo ek hearre oer wichtige feroarings sûnder te freegjen.</string>
+    <string name="home_description">Petearje live mei in assistint en harkje nei beskriuwingen fan wat de kamera sjocht. Ofhinklik fan it model kinne jo ek hearre oer wichtige feroarings sûnder te freegjen.</string>
     <string name="start_call">Begjin petear</string>
     <string name="shortcut_short">Begjin petear</string>
     <string name="settings">Ynstellings</string>
@@ -17,7 +17,7 @@
     <string name="key_field">API kaai</string>
     <string name="key_paste">Plak kaai fan klamboerd</string>
     <string name="key_pasted">Key plakt.</string>
-    <string name="use_api_key">Brûk dizze kaai</string>
+    <string name="welcome_start">Litte wy begjinne</string>
     <string name="key_clipboard_error">Kopiearje in jildige API-kaai nei it klamboerd en besykje it nochris.</string>
     <string name="key_remove">Fuortsmite bewarre kaai</string>
     <string name="key_invalid">Fier in jildige API-kaai yn sûnder spaasjes.</string>
@@ -82,7 +82,7 @@
     <string name="settings_saved">Ynstellings bewarre.</string>
     <string name="settings_save_error">Koe de ynstellings net bewarje.</string>
     <string name="welcome_title">Wolkom by Proactiview</string>
-    <string name="welcome_description">Praat mei in model en hear beskriuwingen fan wat de kamera sjocht. Ofhinklik fan it model kinne jo ek hearre oer wichtige feroarings sûnder te freegjen.</string>
+    <string name="welcome_description">Petearje live mei in assistint en harkje nei beskriuwingen fan wat de kamera sjocht. Ofhinklik fan it model kinne jo ek hearre oer wichtige feroarings sûnder te freegjen.</string>
     <string name="backup_heading">Data backup</string>
     <string name="backup_notice">Jo kinne in bestân ymportearje en eksportearje mei jo konversaasjeskiednis en app-ynstellingen.</string>
     <string name="backup_import">Ymportearje skiednis en ynstellings</string>

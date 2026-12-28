@@ -4,7 +4,7 @@
 "home.settings" = "Configuració";
 "home.favorites" = "Converses preferides";
 "home.subtitle" = "Casa";
-"home.description" = "Parla amb un model i escolta descripcions del que veu la càmera. Depenent del model, també podeu escoltar canvis importants sense demanar-los.";
+"home.description" = "Parla en directe amb un assistent i escolta la descripció del que veu la càmera. Depenent del model, també podeu escoltar canvis importants sense demanar-los.";
 "home.no_key" = "Deseu primer una clau d'API a Configuració.";
 "settings.api_key" = "Clau de l'API";
 "settings.save_key" = "Desa la clau API";
@@ -182,10 +182,10 @@
 "allow_openai_search" = "Permet la cerca web";
 "settings.version" = "Esteu utilitzant la versió %@.";
 "openai_api_key" = "Clau de l'API";
-"settings.key_use" = "Fes servir aquesta clau";
+"welcome_start" = "Comencem";
 "call.options" = "Més controls de conversa";
-"release_notes" = "Gemini Live Duplex 1. Utilitza la configuració de Gemini 4 Live.";
-"welcome.description" = "Parla amb un model i escolta descripcions del que veu la càmera. Depenent del model, també podeu escoltar canvis importants sense demanar-los.";
+"release_notes" = "Tria l’ordre dels models a la pantalla de benvinguda.";
+"welcome.description" = "Parla en directe amb un assistent i escolta la descripció del que veu la càmera. Depenent del model, també podeu escoltar canvis importants sense demanar-los.";
 "call.toggle_microphone" = "Silencia el micròfon / Activa el micròfon";
 "call.toggle_camera" = "Enceneu la càmera / Apagueu la càmera";
 "call.toggle_light" = "Commuta la llanterna";

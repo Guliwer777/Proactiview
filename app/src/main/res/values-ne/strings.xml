@@ -1,5 +1,5 @@
 <resources>
-    <string name="home_description">मोडेलसँग कुरा गर्नुहोस् र क्यामेराले के देख्छ त्यसको विवरण सुन्नुहोस्। मोडेलमा निर्भर गर्दै, तपाईले महत्त्वपूर्ण परिवर्तनहरू बिना सोधी सुन्न सक्नुहुन्छ।</string>
+    <string name="home_description">सहायकसँग प्रत्यक्ष कुराकानी गर्नुहोस् र क्यामेराले देखेको कुराको वर्णन सुन्नुहोस्। मोडेलमा निर्भर गर्दै, तपाईले महत्त्वपूर्ण परिवर्तनहरू बिना सोधी सुन्न सक्नुहुन्छ।</string>
     <string name="start_call">कुराकानी सुरु गर्नुहोस्</string>
     <string name="shortcut_short">कुराकानी सुरु गर्नुहोस्</string>
     <string name="settings">सेटिङहरू</string>
@@ -17,7 +17,7 @@
     <string name="key_field">API कुञ्जी</string>
     <string name="key_paste">क्लिपबोर्डबाट कुञ्जी टाँस्नुहोस्</string>
     <string name="key_pasted">कुञ्जी टाँसियो।</string>
-    <string name="use_api_key">यो कुञ्जी प्रयोग गर्नुहोस्</string>
+    <string name="welcome_start">सुरु गरौँ</string>
     <string name="key_clipboard_error">क्लिपबोर्डमा मान्य API कुञ्जी प्रतिलिपि गर्नुहोस् र पुन: प्रयास गर्नुहोस्।</string>
     <string name="key_remove">बचत गरिएको कुञ्जी हटाउनुहोस्</string>
     <string name="key_invalid">खाली ठाउँ बिना मान्य API कुञ्जी प्रविष्ट गर्नुहोस्।</string>
@@ -82,7 +82,7 @@
     <string name="settings_saved">सेटिङहरू सुरक्षित गरियो।</string>
     <string name="settings_save_error">सेटिङहरू सुरक्षित गर्न सकिएन।</string>
     <string name="welcome_title">Proactiview मा स्वागत छ</string>
-    <string name="welcome_description">मोडेलसँग कुरा गर्नुहोस् र क्यामेराले के देख्छ त्यसको विवरण सुन्नुहोस्। मोडेलमा निर्भर गर्दै, तपाईले महत्त्वपूर्ण परिवर्तनहरू बिना सोधी सुन्न सक्नुहुन्छ।</string>
+    <string name="welcome_description">सहायकसँग प्रत्यक्ष कुराकानी गर्नुहोस् र क्यामेराले देखेको कुराको वर्णन सुन्नुहोस्। मोडेलमा निर्भर गर्दै, तपाईले महत्त्वपूर्ण परिवर्तनहरू बिना सोधी सुन्न सक्नुहुन्छ।</string>
     <string name="backup_heading">डाटा ब्याकअप</string>
     <string name="backup_notice">तपाईं आफ्नो कुराकानी इतिहास र एप सेटिङहरू समावेश भएको फाइल आयात र निर्यात गर्न सक्नुहुन्छ।</string>
     <string name="backup_import">इतिहास र सेटिङहरू आयात गर्नुहोस्</string>

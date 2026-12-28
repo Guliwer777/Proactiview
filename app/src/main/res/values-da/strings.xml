@@ -1,5 +1,5 @@
 <resources>
-    <string name="home_description">Tal med en model og hør beskrivelser af, hvad kameraet ser. Afhængigt af modellen kan du også høre om vigtige ændringer uden at spørge.</string>
+    <string name="home_description">Tal med en assistent i realtid, og få beskrevet det, kameraet ser. Afhængigt af modellen kan du også høre om vigtige ændringer uden at spørge.</string>
     <string name="start_call">Start samtale</string>
     <string name="shortcut_short">Start samtale</string>
     <string name="settings">Indstillinger</string>
@@ -17,7 +17,7 @@
     <string name="key_field">API nøgle</string>
     <string name="key_paste">Indsæt nøgle fra udklipsholder</string>
     <string name="key_pasted">Nøgle indsat.</string>
-    <string name="use_api_key">Brug denne nøgle</string>
+    <string name="welcome_start">Lad os komme i gang</string>
     <string name="key_clipboard_error">Kopiér en gyldig API-nøgle til udklipsholderen, og prøv igen.</string>
     <string name="key_remove">Fjern gemt nøgle</string>
     <string name="key_invalid">Indtast en gyldig API-nøgle uden mellemrum.</string>
@@ -82,7 +82,7 @@
     <string name="settings_saved">Indstillinger gemt.</string>
     <string name="settings_save_error">Indstillingerne kunne ikke gemmes.</string>
     <string name="welcome_title">Velkommen til Proactiview</string>
-    <string name="welcome_description">Tal med en model og hør beskrivelser af, hvad kameraet ser. Afhængigt af modellen kan du også høre om vigtige ændringer uden at spørge.</string>
+    <string name="welcome_description">Tal med en assistent i realtid, og få beskrevet det, kameraet ser. Afhængigt af modellen kan du også høre om vigtige ændringer uden at spørge.</string>
     <string name="backup_heading">Data backup</string>
     <string name="backup_notice">Du kan importere og eksportere en fil, der indeholder din samtalehistorik og appindstillinger.</string>
     <string name="backup_import">Importer historik og indstillinger</string>

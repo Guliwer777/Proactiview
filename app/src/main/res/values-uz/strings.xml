@@ -1,5 +1,5 @@
 <resources>
-    <string name="home_description">Model bilan suhbatlashing va kamera ko\'rgan narsalarning tavsiflarini tinglang. Modelga qarab, muhim o\'zgarishlar haqida so\'ramasdan ham eshitishingiz mumkin.</string>
+    <string name="home_description">Yordamchi bilan jonli suhbatlashing va kamera koʻrayotgan narsalar tavsifini tinglang. Modelga qarab, muhim o\'zgarishlar haqida so\'ramasdan ham eshitishingiz mumkin.</string>
     <string name="start_call">Suhbatni boshlang</string>
     <string name="shortcut_short">Suhbatni boshlang</string>
     <string name="settings">Sozlamalar</string>
@@ -17,7 +17,7 @@
     <string name="key_field">API kaliti</string>
     <string name="key_paste">Kalitni vaqtinchalik xotiradan joylang</string>
     <string name="key_pasted">Kalit joylashtirildi.</string>
-    <string name="use_api_key">Bu kalitdan foydalanish</string>
+    <string name="welcome_start">Boshlaymiz</string>
     <string name="key_clipboard_error">Yaroqli API kalitini vaqtinchalik xotiraga nusxalash va qaytadan urinib ko‘ring.</string>
     <string name="key_remove">Saqlangan kalitni olib tashlang</string>
     <string name="key_invalid">Boʻsh joy qoldirmasdan toʻgʻri API kalitini kiriting.</string>
@@ -82,7 +82,7 @@
     <string name="settings_saved">Sozlamalar saqlandi.</string>
     <string name="settings_save_error">Sozlamalarni saqlab bo‘lmadi.</string>
     <string name="welcome_title">Proactiview ga xush kelibsiz</string>
-    <string name="welcome_description">Model bilan suhbatlashing va kamera ko\'rgan narsalarning tavsiflarini tinglang. Modelga qarab, muhim o\'zgarishlar haqida so\'ramasdan ham eshitishingiz mumkin.</string>
+    <string name="welcome_description">Yordamchi bilan jonli suhbatlashing va kamera koʻrayotgan narsalar tavsifini tinglang. Modelga qarab, muhim o\'zgarishlar haqida so\'ramasdan ham eshitishingiz mumkin.</string>
     <string name="backup_heading">Ma\'lumotlarni zaxiralash</string>
     <string name="backup_notice">Siz suhbatlar tarixi va ilova sozlamalarini o\'z ichiga olgan faylni import qilishingiz va eksport qilishingiz mumkin.</string>
     <string name="backup_import">Import tarixi va sozlamalari</string>

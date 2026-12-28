@@ -1,5 +1,5 @@
 <resources>
-    <string name="home_description">Пагаворыце з мадэллю і пачуйце апісанне таго, што бачыць камера. У залежнасці ад мадэлі вы таксама можаце даведацца пра важныя змены без пытання.</string>
+    <string name="home_description">Размаўляйце ўжывую з памочнікам і слухайце апісанне таго, што бачыць камера. У залежнасці ад мадэлі вы таксама можаце даведацца пра важныя змены без пытання.</string>
     <string name="start_call">Пачаць размову</string>
     <string name="shortcut_short">Пачаць размову</string>
     <string name="settings">Налады</string>
@@ -17,7 +17,7 @@
     <string name="key_field">Ключ API</string>
     <string name="key_paste">Уставіць ключ з буфера абмену</string>
     <string name="key_pasted">Ключ устаўлены.</string>
-    <string name="use_api_key">Выкарыстаць гэты ключ</string>
+    <string name="welcome_start">Пачнём</string>
     <string name="key_clipboard_error">Скапіруйце сапраўдны ключ API у буфер абмену і паўтарыце спробу.</string>
     <string name="key_remove">Выдаліць захаваны ключ</string>
     <string name="key_invalid">Увядзіце сапраўдны ключ API без прабелаў.</string>
@@ -82,7 +82,7 @@
     <string name="settings_saved">Налады захаваны.</string>
     <string name="settings_save_error">Не ўдалося захаваць налады.</string>
     <string name="welcome_title">Сардэчна запрашаем у Proactiview</string>
-    <string name="welcome_description">Пагаворыце з мадэллю і пачуйце апісанне таго, што бачыць камера. У залежнасці ад мадэлі вы таксама можаце даведацца пра важныя змены без пытання.</string>
+    <string name="welcome_description">Размаўляйце ўжывую з памочнікам і слухайце апісанне таго, што бачыць камера. У залежнасці ад мадэлі вы таксама можаце даведацца пра важныя змены без пытання.</string>
     <string name="backup_heading">Рэзервовае капіраванне дадзеных</string>
     <string name="backup_notice">Вы можаце імпартаваць і экспартаваць файл, які змяшчае вашу гісторыю размоў і налады праграмы.</string>
     <string name="backup_import">Імпарт гісторыі і налад</string>

@@ -9,7 +9,7 @@
 "home.settings" = "Einstellungen";
 "home.favorites" = "Favorisierte Gespräche";
 "home.subtitle" = "Heim";
-"home.description" = "Sprechen Sie mit einem Model und hören Sie Beschreibungen dessen, was die Kamera sieht. Je nach Modell können Sie sich auch unaufgefordert über wichtige Änderungen informieren.";
+"home.description" = "Sprich in Echtzeit mit einem Assistenten und lass dir beschreiben, was die Kamera sieht. Der Assistent kann wichtige Veränderungen im Bild auch von sich aus beschreiben.";
 "home.no_key" = "Speichern Sie zunächst einen API-Schlüssel in den Einstellungen.";
 "settings.api_key" = "API-Schlüssel";
 "settings.save_key" = "Speichern";
@@ -201,10 +201,10 @@
 "allow_openai_search" = "Websuche zulassen";
 "settings.version" = "Du verwendest Version %@.";
 "openai_api_key" = "API-Schlüssel";
-"settings.key_use" = "Diesen Schlüssel verwenden";
+"welcome_start" = "Los geht’s";
 "call.options" = "Weitere Gesprächsaktionen";
-"release_notes" = "Gemini Live Duplex 1. Einstellungen von Gemini 4 Live verwenden.";
-"welcome.description" = "Sprechen Sie mit einem Model und hören Sie Beschreibungen dessen, was die Kamera sieht. Je nach Modell können Sie sich auch unaufgefordert über wichtige Änderungen informieren.";
+"release_notes" = "Auf dem Willkommensbildschirm können Sie die Reihenfolge der Modelle festlegen. Nach einem Wechsel liest der Screenreader den Namen des aktiven Modells vor. Unter Windows wurde ein Absturz beim Öffnen der Einstellungen behoben.";
+"welcome.description" = "Sprich in Echtzeit mit einem Assistenten und lass dir beschreiben, was die Kamera sieht. Der Assistent kann wichtige Veränderungen im Bild auch von sich aus beschreiben.";
 "call.toggle_microphone" = "Mikrofon stummschalten / Mikrofon einschalten";
 "call.toggle_camera" = "Kamera einschalten / Kamera ausschalten";
 "call.toggle_light" = "Taschenlampe umschalten";

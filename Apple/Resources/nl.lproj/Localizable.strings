@@ -4,7 +4,7 @@
 "home.settings" = "Instellingen";
 "home.favorites" = "Favoriete gesprekken";
 "home.subtitle" = "Thuis";
-"home.description" = "Praat met een model en hoor beschrijvingen van wat de camera ziet. Afhankelijk van het model kunt u ook zonder vragen over belangrijke wijzigingen horen.";
+"home.description" = "Praat live met een assistent en hoor beschrijvingen van wat de camera ziet. Afhankelijk van het model kunt u ook zonder vragen over belangrijke wijzigingen horen.";
 "home.no_key" = "Sla eerst een API-sleutel op in Instellingen.";
 "settings.api_key" = "API-sleutel";
 "settings.save_key" = "Bewaar de API-sleutel";
@@ -182,10 +182,10 @@
 "allow_openai_search" = "Zoeken op internet toestaan";
 "settings.version" = "U gebruikt versie %@.";
 "openai_api_key" = "API-sleutel";
-"settings.key_use" = "Deze sleutel gebruiken";
+"welcome_start" = "Aan de slag";
 "call.options" = "Meer gespreksbediening";
-"release_notes" = "Gemini Live Duplex 1. Instellingen van Gemini 4 Live gebruiken.";
-"welcome.description" = "Praat met een model en hoor beschrijvingen van wat de camera ziet. Afhankelijk van het model kunt u ook zonder vragen over belangrijke wijzigingen horen.";
+"release_notes" = "Kies de volgorde van de modellen op het welkomstscherm.";
+"welcome.description" = "Praat live met een assistent en hoor beschrijvingen van wat de camera ziet. Afhankelijk van het model kunt u ook zonder vragen over belangrijke wijzigingen horen.";
 "call.toggle_microphone" = "Microfoon dempen / Microfoon weer inschakelen";
 "call.toggle_camera" = "Zet de camera aan / Schakel de camera uit";
 "call.toggle_light" = "Schakel zaklamp in";

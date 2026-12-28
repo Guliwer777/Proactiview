@@ -4,7 +4,7 @@
 "home.settings" = "Settings";
 "home.favorites" = "Axaftinên bijare";
 "home.subtitle" = "Xane";
-"home.description" = "Bi modelek re bipeyivin û ravekirina tiştên ku kamera dibîne bibihîzin. Bi modelê ve girêdayî, hûn dikarin bêyî pirsê li ser guhertinên girîng jî bibihîzin.";
+"home.description" = "Bi alîkarekî re zindî biaxive û guhdarî ravekirina tiştên ku kamera dibîne bike. Bi modelê ve girêdayî, hûn dikarin bêyî pirsê li ser guhertinên girîng jî bibihîzin.";
 "home.no_key" = "Pêşî mifteyek API-ê di Mîhengan de hilînin.";
 "settings.api_key" = "Mifteya API";
 "settings.save_key" = "Bişkojka API tomar bike";
@@ -182,10 +182,10 @@
 "allow_openai_search" = "Destûrê bide lêgerîna webê";
 "settings.version" = "Hûn guhertoya %@ bikar tînin.";
 "openai_api_key" = "Mifteya API";
-"settings.key_use" = "Vê kilîlê bi kar bîne";
+"welcome_start" = "Dest pê bikin";
 "call.options" = "Zêdetir kontrolên danûstendinê";
-"release_notes" = "Gemini Live Duplex 1. Mîhengên Gemini 4 Live bi kar bîne.";
-"welcome.description" = "Bi modelek re bipeyivin û ravekirina tiştên ku kamera dibîne bibihîzin. Bi modelê ve girêdayî, hûn dikarin bêyî pirsê li ser guhertinên girîng jî bibihîzin.";
+"release_notes" = "Li ser ekrana bi xêr hatinê rêza modelan hilbijêre.";
+"welcome.description" = "Bi alîkarekî re zindî biaxive û guhdarî ravekirina tiştên ku kamera dibîne bike. Bi modelê ve girêdayî, hûn dikarin bêyî pirsê li ser guhertinên girîng jî bibihîzin.";
 "call.toggle_microphone" = "Mîkrofonê qut bike / Mîkrofonê vekin";
 "call.toggle_camera" = "Kamera veke / Kamera vemirînin";
 "call.toggle_light" = "Ronayê biguherîne";

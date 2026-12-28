@@ -1,5 +1,5 @@
 <resources>
-    <string name="home_description">Поговоріть з моделлю та почуйте описи того, що бачить камера. Залежно від моделі ви також можете почути про важливі зміни без запитань.</string>
+    <string name="home_description">Розмовляйте наживо з помічником і слухайте опис того, що бачить камера. Помічник може сам описати важливі зміни в кадрі, навіть якщо ви ні про що не запитуєте.</string>
     <string name="start_call">Почати розмову</string>
     <string name="shortcut_short">Почати розмову</string>
     <string name="settings">Налаштування</string>
@@ -17,7 +17,7 @@
     <string name="key_field">Ключ API</string>
     <string name="key_paste">Вставити ключ із буфера обміну</string>
     <string name="key_pasted">Ключ вклеєний.</string>
-    <string name="use_api_key">Використати цей ключ</string>
+    <string name="welcome_start">Почнімо</string>
     <string name="key_clipboard_error">Скопіюйте дійсний ключ API у буфер обміну та повторіть спробу.</string>
     <string name="key_remove">Видалити збережений ключ</string>
     <string name="key_invalid">Введіть дійсний ключ API без пробілів.</string>
@@ -82,7 +82,7 @@
     <string name="settings_saved">Налаштування збережено.</string>
     <string name="settings_save_error">Не вдалося зберегти налаштування.</string>
     <string name="welcome_title">Ласкаво просимо до Proactiview</string>
-    <string name="welcome_description">Поговоріть з моделлю та почуйте описи того, що бачить камера. Залежно від моделі ви також можете почути про важливі зміни без запитань.</string>
+    <string name="welcome_description">Розмовляйте наживо з помічником і слухайте опис того, що бачить камера. Помічник може сам описати важливі зміни в кадрі, навіть якщо ви ні про що не запитуєте.</string>
     <string name="backup_heading">Резервне копіювання даних</string>
     <string name="backup_notice">Ви можете імпортувати та експортувати файл, що містить історію розмов і налаштування програми.</string>
     <string name="backup_import">Імпорт історії та налаштувань</string>

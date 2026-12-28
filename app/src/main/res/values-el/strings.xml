@@ -1,5 +1,5 @@
 <resources>
-    <string name="home_description">Μιλήστε με ένα μοντέλο και ακούστε περιγραφές για το τι βλέπει η κάμερα. Ανάλογα με το μοντέλο, μπορείτε επίσης να ακούσετε για σημαντικές αλλαγές χωρίς να ρωτήσετε.</string>
+    <string name="home_description">Μιλήστε ζωντανά με έναν βοηθό και ακούστε περιγραφές για όσα βλέπει η κάμερα. Ανάλογα με το μοντέλο, μπορείτε επίσης να ακούσετε για σημαντικές αλλαγές χωρίς να ρωτήσετε.</string>
     <string name="start_call">Ξεκινήστε τη συνομιλία</string>
     <string name="shortcut_short">Ξεκινήστε τη συνομιλία</string>
     <string name="settings">Ρυθμίσεις</string>
@@ -17,7 +17,7 @@
     <string name="key_field">Κλειδί API</string>
     <string name="key_paste">Επικόλληση κλειδιού από το πρόχειρο</string>
     <string name="key_pasted">Κλειδί επικολλημένο.</string>
-    <string name="use_api_key">Χρήση αυτού του κλειδιού</string>
+    <string name="welcome_start">Ας ξεκινήσουμε</string>
     <string name="key_clipboard_error">Αντιγράψτε ένα έγκυρο κλειδί API στο πρόχειρο και δοκιμάστε ξανά.</string>
     <string name="key_remove">Αφαιρέστε το αποθηκευμένο κλειδί</string>
     <string name="key_invalid">Εισαγάγετε ένα έγκυρο κλειδί API χωρίς κενά.</string>
@@ -82,7 +82,7 @@
     <string name="settings_saved">Οι ρυθμίσεις αποθηκεύτηκαν.</string>
     <string name="settings_save_error">Δεν ήταν δυνατή η αποθήκευση των ρυθμίσεων.</string>
     <string name="welcome_title">Καλώς ήρθατε στο Proactiview</string>
-    <string name="welcome_description">Μιλήστε με ένα μοντέλο και ακούστε περιγραφές για το τι βλέπει η κάμερα. Ανάλογα με το μοντέλο, μπορείτε επίσης να ακούσετε για σημαντικές αλλαγές χωρίς να ρωτήσετε.</string>
+    <string name="welcome_description">Μιλήστε ζωντανά με έναν βοηθό και ακούστε περιγραφές για όσα βλέπει η κάμερα. Ανάλογα με το μοντέλο, μπορείτε επίσης να ακούσετε για σημαντικές αλλαγές χωρίς να ρωτήσετε.</string>
     <string name="backup_heading">Δημιουργία αντιγράφων ασφαλείας δεδομένων</string>
     <string name="backup_notice">Μπορείτε να εισαγάγετε και να εξαγάγετε ένα αρχείο που περιέχει το ιστορικό συνομιλιών και τις ρυθμίσεις της εφαρμογής σας.</string>
     <string name="backup_import">Εισαγωγή ιστορικού και ρυθμίσεων</string>

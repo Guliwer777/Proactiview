@@ -1,6 +1,6 @@
 <resources>
     <string name="app_name">Proactiview</string>
-    <string name="home_description">Kellem ma' mudell u isma' deskrizzjonijiet ta' dak li tara l-kamera. Skont il-mudell, tista 'wkoll tisma' dwar bidliet importanti mingħajr ma tistaqsi.</string>
+    <string name="home_description">Tkellem direttament ma’ assistent u isma’ deskrizzjonijiet ta’ dak li tara l-kamera. Skont il-mudell, tista 'wkoll tisma' dwar bidliet importanti mingħajr ma tistaqsi.</string>
     <string name="start_call">Ibda konversazzjoni</string>
     <string name="shortcut_short">Ibda konversazzjoni</string>
     <string name="settings">Settings</string>
@@ -101,7 +101,8 @@
     <string name="voice_saved">Il-vuċi ta' l-assistent ġiet salvata.</string>
     <string name="settings_saved">Settings salvati.</string>
     <string name="welcome_title">Merħba għal Proactiview</string>
-    <string name="welcome_description">Kellem ma' mudell u isma' deskrizzjonijiet ta' dak li tara l-kamera. Skont il-mudell, tista 'wkoll tisma' dwar bidliet importanti mingħajr ma tistaqsi.</string>
+    <string name="welcome_start">Nibdew</string>
+    <string name="welcome_description">Tkellem direttament ma’ assistent u isma’ deskrizzjonijiet ta’ dak li tara l-kamera. Skont il-mudell, tista 'wkoll tisma' dwar bidliet importanti mingħajr ma tistaqsi.</string>
     <string name="backup_heading">Backup tad-dejta</string>
     <string name="backup_notice">Tista' timporta u tesporta fajl li jkun fih l-istorja tal-konversazzjoni u s-settings tal-app tiegħek.</string>
     <string name="backup_import">Storja ta 'importazzjoni u settings</string>
@@ -165,7 +166,7 @@
     <string name="whats_new">X'hemm ġdid</string>
     <string name="whats_new_version">X'hemm ġdid f'{0}</string>
     <string name="help_voice_examples">"Itemm din is-sejħa."&#10;"Ħu ritratt issa."&#10;"Ħu ritratt meta wiċċi kollu jkun fil-qafas."&#10;"Ħu screenshot."&#10;"Għidli meta l-iskrin jixgħel."&#10;"Fittex fuq il-web fejn nista' nixtri xi ħaġa bħal din."</string>
-    <string name="release_notes">Gemini Live Duplex 1. Uża s-settings ta’ Gemini 4 Live.</string>
+    <string name="release_notes">Agħżel l-ordni tal-mudelli fuq l-iskrin ta’ merħba.</string>
     <string name="call_message">Messaġġ lill-mudell</string>
     <string name="call_message_send">Ibgħat</string>
     <string name="call_message_error">Il-messaġġ ma setax jintbagħat.</string>

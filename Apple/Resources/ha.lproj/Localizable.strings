@@ -4,7 +4,7 @@
 "home.settings" = "Saituna";
 "home.favorites" = "Tattaunawar da aka fi so";
 "home.subtitle" = "Gida";
-"home.description" = "Yi magana da samfurin kuma ku ji bayanin abin da kamara ke gani. Dangane da samfurin, zaka iya kuma ji game da muhimman canje-canje ba tare da tambaya ba.";
+"home.description" = "Yi hira kai tsaye da mataimaki, ka saurari bayanin abin da kyamara take gani. Dangane da samfurin, zaka iya kuma ji game da muhimman canje-canje ba tare da tambaya ba.";
 "home.no_key" = "Ajiye maɓallin API a cikin Saituna da farko.";
 "settings.api_key" = "API key";
 "settings.save_key" = "Ajiye maɓallin API";
@@ -182,10 +182,10 @@
 "allow_openai_search" = "Bada izinin binciken yanar gizo";
 "settings.version" = "Kuna amfani da sigar %@.";
 "openai_api_key" = "API key";
-"settings.key_use" = "Yi amfani da wannan maɓalli";
+"welcome_start" = "Mu fara";
 "call.options" = "Ƙarin sarrafa tattaunawa";
-"release_notes" = "Gemini Live Duplex 1. Yi amfani da saitunan Gemini 4 Live.";
-"welcome.description" = "Yi magana da samfurin kuma ku ji bayanin abin da kamara ke gani. Dangane da samfurin, zaka iya kuma ji game da muhimman canje-canje ba tare da tambaya ba.";
+"release_notes" = "Zaɓi jerin samfura a allon maraba.";
+"welcome.description" = "Yi hira kai tsaye da mataimaki, ka saurari bayanin abin da kyamara take gani. Dangane da samfurin, zaka iya kuma ji game da muhimman canje-canje ba tare da tambaya ba.";
 "call.toggle_microphone" = "A kashe makirufo / Kunna makirufo ɗin";
 "call.toggle_camera" = "Kunna kamara / Kashe kamara";
 "call.toggle_light" = "Juya hasken walƙiya";

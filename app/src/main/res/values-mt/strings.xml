@@ -1,5 +1,5 @@
 <resources>
-    <string name="home_description">Kellem ma\' mudell u isma\' deskrizzjonijiet ta\' dak li tara l-kamera. Skont il-mudell, tista \'wkoll tisma\' dwar bidliet importanti mingħajr ma tistaqsi.</string>
+    <string name="home_description">Tkellem direttament ma’ assistent u isma’ deskrizzjonijiet ta’ dak li tara l-kamera. Skont il-mudell, tista \'wkoll tisma\' dwar bidliet importanti mingħajr ma tistaqsi.</string>
     <string name="start_call">Ibda konversazzjoni</string>
     <string name="shortcut_short">Ibda konversazzjoni</string>
     <string name="settings">Settings</string>
@@ -17,7 +17,7 @@
     <string name="key_field">Ċavetta API</string>
     <string name="key_paste">Paste ċavetta mill-clipboard</string>
     <string name="key_pasted">Iċ-ċavetta twaħħlet.</string>
-    <string name="use_api_key">Uża din iċ-ċavetta</string>
+    <string name="welcome_start">Nibdew</string>
     <string name="key_clipboard_error">Ikkopja ċavetta API valida fil-clipboard u erġa\' pprova.</string>
     <string name="key_remove">Neħħi ċ-ċavetta ssejvjata</string>
     <string name="key_invalid">Daħħal ċavetta API valida mingħajr spazji.</string>
@@ -82,7 +82,7 @@
     <string name="settings_saved">Settings salvati.</string>
     <string name="settings_save_error">Ma setgħetx tissejvja s-settings.</string>
     <string name="welcome_title">Merħba għal Proactiview</string>
-    <string name="welcome_description">Kellem ma\' mudell u isma\' deskrizzjonijiet ta\' dak li tara l-kamera. Skont il-mudell, tista \'wkoll tisma\' dwar bidliet importanti mingħajr ma tistaqsi.</string>
+    <string name="welcome_description">Tkellem direttament ma’ assistent u isma’ deskrizzjonijiet ta’ dak li tara l-kamera. Skont il-mudell, tista \'wkoll tisma\' dwar bidliet importanti mingħajr ma tistaqsi.</string>
     <string name="backup_heading">Backup tad-dejta</string>
     <string name="backup_notice">Tista\' timporta u tesporta fajl li jkun fih l-istorja tal-konversazzjoni u s-settings tal-app tiegħek.</string>
     <string name="backup_import">Storja ta \'importazzjoni u settings</string>

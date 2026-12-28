@@ -1,5 +1,5 @@
 <resources>
-    <string name="home_description">Modellə danışın və kameranın gördüklərinin təsvirini eşidin. Modeldən asılı olaraq, vacib dəyişiklikləri soruşmadan da eşidə bilərsiniz.</string>
+    <string name="home_description">köməkçi ilə canlı danışın və kameranın gördüklərinin təsvirini dinləyin. Modeldən asılı olaraq, vacib dəyişiklikləri soruşmadan da eşidə bilərsiniz.</string>
     <string name="start_call">Söhbətə başlayın</string>
     <string name="shortcut_short">Söhbətə başlayın</string>
     <string name="settings">Parametrlər</string>
@@ -17,7 +17,7 @@
     <string name="key_field">API açarı</string>
     <string name="key_paste">Düyməni buferdən yapışdırın</string>
     <string name="key_pasted">Açar yapışdırıldı.</string>
-    <string name="use_api_key">Bu açardan istifadə et</string>
+    <string name="welcome_start">Başlayaq</string>
     <string name="key_clipboard_error">Etibarlı API açarını mübadilə buferinə kopyalayın və yenidən cəhd edin.</string>
     <string name="key_remove">Saxlanmış açarı çıxarın</string>
     <string name="key_invalid">Boşluq olmadan etibarlı API açarını daxil edin.</string>
@@ -82,7 +82,7 @@
     <string name="settings_saved">Parametrlər yadda saxlanıldı.</string>
     <string name="settings_save_error">Parametrləri saxlamaq mümkün olmadı.</string>
     <string name="welcome_title">Proactiview-ə xoş gəlmisiniz</string>
-    <string name="welcome_description">Modellə danışın və kameranın gördüklərinin təsvirini eşidin. Modeldən asılı olaraq, vacib dəyişiklikləri soruşmadan da eşidə bilərsiniz.</string>
+    <string name="welcome_description">köməkçi ilə canlı danışın və kameranın gördüklərinin təsvirini dinləyin. Modeldən asılı olaraq, vacib dəyişiklikləri soruşmadan da eşidə bilərsiniz.</string>
     <string name="backup_heading">Məlumatların ehtiyat nüsxəsi</string>
     <string name="backup_notice">Siz söhbət tarixçənizi və proqram parametrlərini ehtiva edən faylı idxal və ixrac edə bilərsiniz.</string>
     <string name="backup_import">İdxal tarixçəsi və parametrlər</string>

@@ -1,5 +1,5 @@
 <resources>
-    <string name="home_description">ھڪڙي نموني سان ڳالهايو ۽ ٻڌو بيان جيڪي ڪئميرا ڏسي ٿو. ماڊل تي مدار رکندي، توهان پڇڻ کان سواء اهم تبديلين بابت پڻ ٻڌي سگهو ٿا.</string>
+    <string name="home_description">مددگار سان سڌي ڳالهه ٻولهه ڪريو ۽ ڪئميرا جيڪو ڏسي ٿي ان جو بيان ٻڌو. ماڊل تي مدار رکندي، توهان پڇڻ کان سواء اهم تبديلين بابت پڻ ٻڌي سگهو ٿا.</string>
     <string name="start_call">گفتگو شروع ڪريو</string>
     <string name="shortcut_short">گفتگو شروع ڪريو</string>
     <string name="settings">سيٽنگون</string>
@@ -17,7 +17,7 @@
     <string name="key_field">API چيڪ</string>
     <string name="key_paste">ڪلپ بورڊ مان چيڪ پيسٽ ڪريو</string>
     <string name="key_pasted">چاٻي پيسٽ ڪئي وئي.</string>
-    <string name="use_api_key">هيءَ چاٻي استعمال ڪريو</string>
+    <string name="welcome_start">اچو ته شروع ڪريون</string>
     <string name="key_clipboard_error">ڪلپ بورڊ تي صحيح API ڪيپي نقل ڪريو ۽ ٻيهر ڪوشش ڪريو.</string>
     <string name="key_remove">محفوظ ڪيل چاٻي کي هٽايو</string>
     <string name="key_invalid">خالي جاءِ کان سواءِ صحيح API چيڪ داخل ڪريو.</string>
@@ -82,7 +82,7 @@
     <string name="settings_saved">سيٽنگون محفوظ ڪيون ويون.</string>
     <string name="settings_save_error">سيٽنگون محفوظ نه ٿي سگھيون.</string>
     <string name="welcome_title">ڀلي ڪري آيا Proactiview</string>
-    <string name="welcome_description">ھڪڙي نموني سان ڳالهايو ۽ ٻڌو بيان جيڪي ڪئميرا ڏسي ٿو. ماڊل تي مدار رکندي، توهان پڇڻ کان سواء اهم تبديلين بابت پڻ ٻڌي سگهو ٿا.</string>
+    <string name="welcome_description">مددگار سان سڌي ڳالهه ٻولهه ڪريو ۽ ڪئميرا جيڪو ڏسي ٿي ان جو بيان ٻڌو. ماڊل تي مدار رکندي، توهان پڇڻ کان سواء اهم تبديلين بابت پڻ ٻڌي سگهو ٿا.</string>
     <string name="backup_heading">ڊيٽا بيڪ اپ</string>
     <string name="backup_notice">توهان هڪ فائل درآمد ۽ برآمد ڪري سگهو ٿا جنهن ۾ توهان جي گفتگو جي تاريخ ۽ ايپ سيٽنگون شامل آهن.</string>
     <string name="backup_import">تاريخ ۽ سيٽنگون درآمد ڪريو</string>

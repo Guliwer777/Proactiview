@@ -11,7 +11,7 @@
     <string name="help_voice">Röstkommandon under ett samtal</string>
     <string name="help_voice_examples">”Avsluta samtalet.”\n”Ta ett foto nu.”\n”Ta ett foto när hela mitt ansikte är med i bilden.”\n”Ta en skärmdump.”\n”Säg till när skärmen tänds.”\n”Sök på nätet efter var jag kan köpa något liknande.”</string>
     <string name="help_voice_light">\"Tänd ficklampan.\"\n\"Stäng av ficklampan.\"</string>
-    <string name="release_notes">Gemini Live Duplex 1. Använd inställningarna för Gemini 4 Live.</string>
+    <string name="release_notes">Välj modellernas ordning på välkomstskärmen.</string>
     <string name="call_message_open">Skriv ett meddelande</string>
     <string name="call_message">Meddelande till modellen</string>
     <string name="call_message_send">Skicka</string>

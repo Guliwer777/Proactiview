@@ -4,7 +4,7 @@
 "home.settings" = "Parametrlər";
 "home.favorites" = "Sevimli söhbətlər";
 "home.subtitle" = "Ev";
-"home.description" = "Modellə danışın və kameranın gördüklərinin təsvirini eşidin. Modeldən asılı olaraq, vacib dəyişiklikləri soruşmadan da eşidə bilərsiniz.";
+"home.description" = "köməkçi ilə canlı danışın və kameranın gördüklərinin təsvirini dinləyin. Modeldən asılı olaraq, vacib dəyişiklikləri soruşmadan da eşidə bilərsiniz.";
 "home.no_key" = "Əvvəlcə Parametrlərdə API açarını yadda saxlayın.";
 "settings.api_key" = "API açarı";
 "settings.save_key" = "API açarını yadda saxlayın";
@@ -182,10 +182,10 @@
 "allow_openai_search" = "Veb axtarışına icazə verin";
 "settings.version" = "%@ versiyasından istifadə edirsiniz.";
 "openai_api_key" = "API açarı";
-"settings.key_use" = "Bu açardan istifadə et";
+"welcome_start" = "Başlayaq";
 "call.options" = "Daha çox söhbət nəzarəti";
-"release_notes" = "Gemini Live Duplex 1. Gemini 4 Live ayarlarından istifadə et.";
-"welcome.description" = "Modellə danışın və kameranın gördüklərinin təsvirini eşidin. Modeldən asılı olaraq, vacib dəyişiklikləri soruşmadan da eşidə bilərsiniz.";
+"release_notes" = "Qarşılama ekranında modellərin sırasını seçin.";
+"welcome.description" = "köməkçi ilə canlı danışın və kameranın gördüklərinin təsvirini dinləyin. Modeldən asılı olaraq, vacib dəyişiklikləri soruşmadan da eşidə bilərsiniz.";
 "call.toggle_microphone" = "Mikrofonu susdur / Mikrofonun səsini açın";
 "call.toggle_camera" = "Kameranı yandırın / Kameranı söndürün";
 "call.toggle_light" = "Fənəri dəyişin";

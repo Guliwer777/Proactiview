@@ -1,5 +1,5 @@
 <resources>
-    <string name="home_description">ესაუბრეთ მოდელს და მოისმინეთ აღწერილობები იმის შესახებ, თუ რას ხედავს კამერა. მოდელიდან გამომდინარე, ასევე შეგიძლიათ მოისმინოთ მნიშვნელოვანი ცვლილებების შესახებ კითხვის გარეშე.</string>
+    <string name="home_description">პირდაპირ ესაუბრეთ ასისტენტს და მოისმინეთ აღწერა იმისა, რასაც კამერა ხედავს. მოდელიდან გამომდინარე, ასევე შეგიძლიათ მოისმინოთ მნიშვნელოვანი ცვლილებების შესახებ კითხვის გარეშე.</string>
     <string name="start_call">Დაიწყეთ საუბარი</string>
     <string name="shortcut_short">Დაიწყეთ საუბარი</string>
     <string name="settings">Პარამეტრები</string>
@@ -17,7 +17,7 @@
     <string name="key_field">API გასაღები</string>
     <string name="key_paste">Ჩასვით გასაღები ბუფერიდან</string>
     <string name="key_pasted">Გასაღები ჩასმულია.</string>
-    <string name="use_api_key">ამ გასაღების გამოყენება</string>
+    <string name="welcome_start">დავიწყოთ</string>
     <string name="key_clipboard_error">დააკოპირეთ სწორი API გასაღები ბუფერში და სცადეთ ხელახლა.</string>
     <string name="key_remove">Ამოიღეთ შენახული გასაღები</string>
     <string name="key_invalid">შეიყვანეთ მოქმედი API გასაღები სივრცეების გარეშე.</string>
@@ -82,7 +82,7 @@
     <string name="settings_saved">Პარამეტრები შენახულია.</string>
     <string name="settings_save_error">Პარამეტრების შენახვა ვერ მოხერხდა.</string>
     <string name="welcome_title">Კეთილი იყოს თქვენი მობრძანება Proactiview-ში</string>
-    <string name="welcome_description">ესაუბრეთ მოდელს და მოისმინეთ აღწერილობები იმის შესახებ, თუ რას ხედავს კამერა. მოდელიდან გამომდინარე, ასევე შეგიძლიათ მოისმინოთ მნიშვნელოვანი ცვლილებების შესახებ კითხვის გარეშე.</string>
+    <string name="welcome_description">პირდაპირ ესაუბრეთ ასისტენტს და მოისმინეთ აღწერა იმისა, რასაც კამერა ხედავს. მოდელიდან გამომდინარე, ასევე შეგიძლიათ მოისმინოთ მნიშვნელოვანი ცვლილებების შესახებ კითხვის გარეშე.</string>
     <string name="backup_heading">Მონაცემთა სარეზერვო</string>
     <string name="backup_notice">Შეგიძლიათ თქვენი საუბრის ისტორია და აპის პარამეტრების შემცველი ფაილის იმპორტი და ექსპორტი.</string>
     <string name="backup_import">Ისტორიისა და პარამეტრების იმპორტი</string>

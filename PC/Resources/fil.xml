@@ -1,6 +1,6 @@
 <resources>
     <string name="app_name">Proactiview</string>
-    <string name="home_description">Makipag-usap sa isang modelo at marinig ang mga paglalarawan ng kung ano ang nakikita ng camera. Depende sa modelo, maaari mo ring marinig ang tungkol sa mahahalagang pagbabago nang hindi nagtatanong.</string>
+    <string name="home_description">Makipag-usap nang live sa isang katulong at pakinggan ang paglalarawan ng nakikita ng camera. Depende sa modelo, maaari mo ring marinig ang tungkol sa mahahalagang pagbabago nang hindi nagtatanong.</string>
     <string name="start_call">Simulan ang pag-uusap</string>
     <string name="shortcut_short">Simulan ang pag-uusap</string>
     <string name="settings">Mga setting</string>
@@ -101,7 +101,8 @@
     <string name="voice_saved">Na-save ang boses ng Assistant.</string>
     <string name="settings_saved">Na-save ang mga setting.</string>
     <string name="welcome_title">Maligayang pagdating sa Proactiview</string>
-    <string name="welcome_description">Makipag-usap sa isang modelo at marinig ang mga paglalarawan ng kung ano ang nakikita ng camera. Depende sa modelo, maaari mo ring marinig ang tungkol sa mahahalagang pagbabago nang hindi nagtatanong.</string>
+    <string name="welcome_start">Magsimula na tayo</string>
+    <string name="welcome_description">Makipag-usap nang live sa isang katulong at pakinggan ang paglalarawan ng nakikita ng camera. Depende sa modelo, maaari mo ring marinig ang tungkol sa mahahalagang pagbabago nang hindi nagtatanong.</string>
     <string name="backup_heading">Pag-backup ng data</string>
     <string name="backup_notice">Maaari kang mag-import at mag-export ng file na naglalaman ng iyong history ng pag-uusap at mga setting ng app.</string>
     <string name="backup_import">Mag-import ng kasaysayan at mga setting</string>
@@ -165,7 +166,7 @@
     <string name="whats_new">Ano ang bago</string>
     <string name="whats_new_version">Ano ang bago sa {0}</string>
     <string name="help_voice_examples">"Tapusin mo ang tawag na ito."&#10;"Kumuha ng litrato ngayon."&#10;"Kumuha ng larawan kapag ang buong mukha ko ay nasa frame."&#10;"Kumuha ng screenshot."&#10;"Sabihin mo sa akin kapag umilaw ang screen."&#10;"Hanapin sa web kung saan ako makakabili ng ganito."</string>
-    <string name="release_notes">Gemini Live Duplex 1. Gamitin ang mga setting ng Gemini 4 Live.</string>
+    <string name="release_notes">Piliin ang pagkakasunod-sunod ng mga modelo sa welcome screen.</string>
     <string name="call_message">Mensahe sa modelo</string>
     <string name="call_message_send">Ipadala</string>
     <string name="call_message_error">Hindi maipadala ang mensahe.</string>

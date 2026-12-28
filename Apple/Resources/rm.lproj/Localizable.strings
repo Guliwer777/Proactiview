@@ -4,7 +4,7 @@
 "home.settings" = "Parameters";
 "home.favorites" = "Discurs preferids";
 "home.subtitle" = "Pagina principala";
-"home.description" = "Discurra cun in model e ta lascha descriver quai che la camera vesa. Tut tenor il model audas ti era da midadas impurtantas senza dumandar.";
+"home.description" = "Discurra directamain cun in assistent e ta lascha descriver quai che la camera vesa. Tut tenor il model audas ti era da midadas impurtantas senza dumandar.";
 "home.no_key" = "Memorisescha l’emprim ina clav API en las opziuns.";
 "settings.api_key" = "Clav API";
 "settings.save_key" = "Memorisar la clav API.";
@@ -182,10 +182,10 @@
 "allow_openai_search" = "Permetter la tschertga en l'internet";
 "settings.version" = "Ellas dovran la versiun %@.";
 "openai_api_key" = "Clav API";
-"settings.key_use" = "Duvrar questa clav";
+"welcome_start" = "Cumenzain";
 "call.options" = "Elements supplementars per diriger il discurs";
-"release_notes" = "Gemini Live Duplex 1. Duvrar las configuraziuns da Gemini 4 Live.";
-"welcome.description" = "Discurra cun in model e ta lascha descriver quai che la camera vesa. Tut tenor il model audas ti era da midadas impurtantas senza dumandar.";
+"release_notes" = "Tscherna la successiun dals models sin il visur da bainvegni.";
+"welcome.description" = "Discurra directamain cun in assistent e ta lascha descriver quai che la camera vesa. Tut tenor il model audas ti era da midadas impurtantas senza dumandar.";
 "call.toggle_microphone" = "Deactivar il microfon / Activar il microfon";
 "call.toggle_camera" = "Envidar la camera. / Envidai la camera.";
 "call.toggle_light" = "Stizzar la lampa da giaglioffa.\nActivar/deactivar il maletg liber.";

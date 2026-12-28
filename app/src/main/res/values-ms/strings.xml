@@ -1,5 +1,5 @@
 <resources>
-    <string name="home_description">Bercakap dengan model dan dengar penerangan tentang perkara yang kamera lihat. Bergantung pada model, anda juga boleh mendengar tentang perubahan penting tanpa bertanya.</string>
+    <string name="home_description">Berbual secara langsung dengan pembantu dan dengar penerangan tentang apa yang dilihat kamera. Bergantung pada model, anda juga boleh mendengar tentang perubahan penting tanpa bertanya.</string>
     <string name="start_call">Mulakan perbualan</string>
     <string name="shortcut_short">Mulakan perbualan</string>
     <string name="settings">Tetapan</string>
@@ -17,7 +17,7 @@
     <string name="key_field">kunci API</string>
     <string name="key_paste">Tampal kekunci dari papan keratan</string>
     <string name="key_pasted">Kunci ditampal.</string>
-    <string name="use_api_key">Gunakan kunci ini</string>
+    <string name="welcome_start">Mari mula</string>
     <string name="key_clipboard_error">Salin kunci API yang sah ke papan keratan dan cuba lagi.</string>
     <string name="key_remove">Alih keluar kunci yang disimpan</string>
     <string name="key_invalid">Masukkan kunci API yang sah tanpa ruang.</string>
@@ -82,7 +82,7 @@
     <string name="settings_saved">Tetapan disimpan.</string>
     <string name="settings_save_error">Tidak dapat menyimpan tetapan.</string>
     <string name="welcome_title">Selamat datang ke Proactiview</string>
-    <string name="welcome_description">Bercakap dengan model dan dengar penerangan tentang perkara yang kamera lihat. Bergantung pada model, anda juga boleh mendengar tentang perubahan penting tanpa bertanya.</string>
+    <string name="welcome_description">Berbual secara langsung dengan pembantu dan dengar penerangan tentang apa yang dilihat kamera. Bergantung pada model, anda juga boleh mendengar tentang perubahan penting tanpa bertanya.</string>
     <string name="backup_heading">Sandaran data</string>
     <string name="backup_notice">Anda boleh mengimport dan mengeksport fail yang mengandungi sejarah perbualan dan tetapan apl anda.</string>
     <string name="backup_import">Import sejarah dan tetapan</string>

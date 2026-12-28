@@ -1,6 +1,6 @@
 <resources>
     <string name="app_name">Proactiview</string>
-    <string name="home_description">Yi magana da samfurin kuma ku ji bayanin abin da kamara ke gani. Dangane da samfurin, zaka iya kuma ji game da muhimman canje-canje ba tare da tambaya ba.</string>
+    <string name="home_description">Yi hira kai tsaye da mataimaki, ka saurari bayanin abin da kyamara take gani. Dangane da samfurin, zaka iya kuma ji game da muhimman canje-canje ba tare da tambaya ba.</string>
     <string name="start_call">Fara tattaunawa</string>
     <string name="shortcut_short">Fara tattaunawa</string>
     <string name="settings">Saituna</string>
@@ -101,7 +101,8 @@
     <string name="voice_saved">An ajiye muryar mataimakin.</string>
     <string name="settings_saved">Ajiye saituna.</string>
     <string name="welcome_title">Barka da zuwa Proactiview</string>
-    <string name="welcome_description">Yi magana da samfurin kuma ku ji bayanin abin da kamara ke gani. Dangane da samfurin, zaka iya kuma ji game da muhimman canje-canje ba tare da tambaya ba.</string>
+    <string name="welcome_start">Mu fara</string>
+    <string name="welcome_description">Yi hira kai tsaye da mataimaki, ka saurari bayanin abin da kyamara take gani. Dangane da samfurin, zaka iya kuma ji game da muhimman canje-canje ba tare da tambaya ba.</string>
     <string name="backup_heading">Ajiyayyen bayanai</string>
     <string name="backup_notice">Kuna iya shigo da fitar da fayil mai ɗauke da tarihin tattaunawar ku da saitunan app.</string>
     <string name="backup_import">Shigo tarihi da saituna</string>
@@ -165,7 +166,7 @@
     <string name="whats_new">Me ke faruwa</string>
     <string name="whats_new_version">Menene sabo a cikin {0}</string>
     <string name="help_voice_examples">"Karshen wannan kiran."&#10;"Dauki hoto yanzu."&#10;"Ɗauki hoto lokacin da gaba ɗaya fuskata ke cikin firam."&#10;"Dauki screenshot."&#10;"Fada min lokacin da allon ya haskaka."&#10;"Bincika gidan yanar gizon inda zan iya siyan wani abu kamar wannan."</string>
-    <string name="release_notes">Gemini Live Duplex 1. Yi amfani da saitunan Gemini 4 Live.</string>
+    <string name="release_notes">Zaɓi jerin samfura a allon maraba.</string>
     <string name="call_message">Saƙo ga samfurin</string>
     <string name="call_message_send">Aika</string>
     <string name="call_message_error">Ba a iya aika saƙon ba.</string>

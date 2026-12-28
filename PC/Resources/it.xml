@@ -1,6 +1,6 @@
 <resources>
     <string name="app_name">Proactiview</string>
-    <string name="home_description">Parla con un modello e ascolta le descrizioni di ciò che vede la telecamera. A seconda del modello potrete anche venire a conoscenza di modifiche importanti senza chiedere nulla.</string>
+    <string name="home_description">Parla in diretta con un assistente e ascolta le descrizioni di ciò che vede la fotocamera. L’assistente può descrivere i cambiamenti importanti nell’immagine anche senza una domanda.</string>
     <string name="start_call">Inizia la conversazione</string>
     <string name="shortcut_short">Inizia la conversazione</string>
     <string name="settings">Impostazioni</string>
@@ -101,7 +101,8 @@
     <string name="voice_saved">Voce dell'assistente salvata.</string>
     <string name="settings_saved">Impostazioni salvate.</string>
     <string name="welcome_title">Benvenuti in Proactiview</string>
-    <string name="welcome_description">Parla con un modello e ascolta le descrizioni di ciò che vede la telecamera. A seconda del modello potrete anche venire a conoscenza di modifiche importanti senza chiedere nulla.</string>
+    <string name="welcome_start">Iniziamo</string>
+    <string name="welcome_description">Parla in diretta con un assistente e ascolta le descrizioni di ciò che vede la fotocamera. L’assistente può descrivere i cambiamenti importanti nell’immagine anche senza una domanda.</string>
     <string name="backup_heading">Backup dei dati</string>
     <string name="backup_notice">Puoi importare ed esportare un file contenente la cronologia delle conversazioni e le impostazioni dell'app.</string>
     <string name="backup_import">Importa cronologia e impostazioni</string>
@@ -165,7 +166,7 @@
     <string name="whats_new">Cosa c'è di nuovo</string>
     <string name="whats_new_version">Novità in {0}</string>
     <string name="help_voice_examples">«Termina la chiamata.»&#10;«Scatta una foto adesso.»&#10;«Scatta una foto quando il mio viso è interamente nell’inquadratura.»&#10;«Fai uno screenshot.»&#10;«Avvisami quando si accende lo schermo.»&#10;«Cerca su Internet dove posso comprare qualcosa del genere.»</string>
-    <string name="release_notes">Gemini Live Duplex 1. Usa le impostazioni di Gemini 4 Live.</string>
+    <string name="release_notes">Scegli l’ordine dei modelli nella schermata di benvenuto. Il lettore di schermo annuncia il nome del modello dopo ogni passaggio. Risolto un arresto anomalo all’apertura delle impostazioni su Windows.</string>
     <string name="call_message">Messaggio al modello</string>
     <string name="call_message_send">Inviare</string>
     <string name="call_message_error">Impossibile inviare il messaggio.</string>

@@ -1,5 +1,5 @@
 <resources>
-    <string name="home_description">නිරූපිකාවක් සමඟ කතා කර කැමරාව දකින දේ පිළිබඳ විස්තර අසන්න. ආකෘතිය අනුව, ඔබට විමසීමකින් තොරව වැදගත් වෙනස්කම් ගැන ද ඇසීමට හැකිය.</string>
+    <string name="home_description">සහායකයෙකු සමඟ සජීවීව කතා කර කැමරාවට පෙනෙන දේ පිළිබඳ විස්තර අසන්න. ආකෘතිය අනුව, ඔබට විමසීමකින් තොරව වැදගත් වෙනස්කම් ගැන ද ඇසීමට හැකිය.</string>
     <string name="start_call">සංවාදය ආරම්භ කරන්න</string>
     <string name="shortcut_short">සංවාදය ආරම්භ කරන්න</string>
     <string name="settings">සැකසීම්</string>
@@ -17,7 +17,7 @@
     <string name="key_field">API යතුර</string>
     <string name="key_paste">පසුරු පුවරුවෙන් යතුර අලවන්න</string>
     <string name="key_pasted">යතුර අලවා ඇත.</string>
-    <string name="use_api_key">මෙම යතුර භාවිත කරන්න</string>
+    <string name="welcome_start">අපි පටන් ගනිමු</string>
     <string name="key_clipboard_error">වලංගු API යතුරක් පසුරු පුවරුවට පිටපත් කර නැවත උත්සාහ කරන්න.</string>
     <string name="key_remove">සුරකින ලද යතුර ඉවත් කරන්න</string>
     <string name="key_invalid">හිස්තැන් නොමැතිව වලංගු API යතුරක් ඇතුළු කරන්න.</string>
@@ -82,7 +82,7 @@
     <string name="settings_saved">සැකසීම් සුරකින ලදී.</string>
     <string name="settings_save_error">සැකසීම් සුරැකීමට නොහැකි විය.</string>
     <string name="welcome_title">Proactiview වෙත සාදරයෙන් පිළිගනිමු</string>
-    <string name="welcome_description">නිරූපිකාවක් සමඟ කතා කර කැමරාව දකින දේ පිළිබඳ විස්තර අසන්න. ආකෘතිය අනුව, ඔබට විමසීමකින් තොරව වැදගත් වෙනස්කම් ගැන ද ඇසීමට හැකිය.</string>
+    <string name="welcome_description">සහායකයෙකු සමඟ සජීවීව කතා කර කැමරාවට පෙනෙන දේ පිළිබඳ විස්තර අසන්න. ආකෘතිය අනුව, ඔබට විමසීමකින් තොරව වැදගත් වෙනස්කම් ගැන ද ඇසීමට හැකිය.</string>
     <string name="backup_heading">දත්ත උපස්ථය</string>
     <string name="backup_notice">ඔබට ඔබගේ සංවාද ඉතිහාසය සහ යෙදුම් සැකසීම් අඩංගු ගොනුවක් ආයාත කර නිර්යාත කළ හැක.</string>
     <string name="backup_import">ආයාත ඉතිහාසය සහ සැකසුම්</string>

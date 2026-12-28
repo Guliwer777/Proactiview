@@ -4,7 +4,7 @@
 "home.settings" = "Ustawienia";
 "home.favorites" = "Ulubione rozmowy";
 "home.subtitle" = "Strona główna";
-"home.description" = "Rozmawiaj z modelem i słuchaj opisów tego, co widzi kamera. Zależnie od modelu możesz też usłyszeć o istotnych zmianach bez zadawania pytań.";
+"home.description" = "Rozmawiaj na żywo z asystentem i słuchaj opisów tego, co widzi kamera. Asystent może samodzielnie opisać istotną zmianę w obrazie, nawet gdy o nic nie pytasz.";
 "home.no_key" = "Najpierw zapisz klucz API w ustawieniach.";
 "settings.api_key" = "Klucz API";
 "settings.save_key" = "Zapisz klucz API";
@@ -203,10 +203,10 @@
 "allow_openai_search" = "Zezwalaj na wyszukiwanie w internecie";
 "settings.version" = "Używasz wersji %@.";
 "openai_api_key" = "Klucz API";
-"settings.key_use" = "Użyj tego klucza";
+"welcome_start" = "Zaczynamy";
 "call.options" = "Więcej opcji sterowania rozmową";
-"release_notes" = "Naprawiliśmy połączenia z Gemini Live Duplex 1. Na Androidzie aplikacja mogła od razu przełączyć się na kolejny model. Lista głosów Gemini otwiera się teraz od pozycji „Domyślny głos”. Duplex działa z bezpłatnymi i płatnymi kluczami Gemini.";
-"welcome.description" = "Rozmawiaj z modelem i słuchaj opisów tego, co widzi kamera. Zależnie od modelu możesz też usłyszeć o istotnych zmianach bez zadawania pytań.";
+"release_notes" = "Na ekranie powitalnym możesz ustawić kolejność modeli. Po przełączeniu rozmowy czytnik ekranu podaje nazwę aktywnego modelu. W Windows przywróciliśmy poprzedni układ strony głównej i naprawiliśmy błąd, przez który aplikacja zamykała się przy otwieraniu ustawień.";
+"welcome.description" = "Rozmawiaj na żywo z asystentem i słuchaj opisów tego, co widzi kamera. Asystent może samodzielnie opisać istotną zmianę w obrazie, nawet gdy o nic nie pytasz.";
 "call.toggle_microphone" = "Przełącz mikrofon";
 "call.toggle_camera" = "Przełącz kamerę";
 "call.toggle_light" = "Przełącz latarkę";

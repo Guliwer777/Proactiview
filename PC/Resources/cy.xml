@@ -1,6 +1,6 @@
 <resources>
     <string name="app_name">Proactiview</string>
-    <string name="home_description">Siaradwch â model a chlywed disgrifiadau o'r hyn y mae'r camera yn ei weld. Yn dibynnu ar y model, gallwch hefyd glywed am newidiadau pwysig heb ofyn.</string>
+    <string name="home_description">Sgwrsiwch yn fyw â chynorthwyydd a gwrandewch ar ddisgrifiadau o'r hyn y mae'r camera'n ei weld. Yn dibynnu ar y model, gallwch hefyd glywed am newidiadau pwysig heb ofyn.</string>
     <string name="start_call">Dechrau sgwrs</string>
     <string name="shortcut_short">Dechrau sgwrs</string>
     <string name="settings">Gosodiadau</string>
@@ -101,7 +101,8 @@
     <string name="voice_saved">Llais Cynorthwyydd wedi'i gadw.</string>
     <string name="settings_saved">Gosodiadau wedi'u cadw.</string>
     <string name="welcome_title">Croeso i Proactiview</string>
-    <string name="welcome_description">Siaradwch â model a chlywed disgrifiadau o'r hyn y mae'r camera yn ei weld. Yn dibynnu ar y model, gallwch hefyd glywed am newidiadau pwysig heb ofyn.</string>
+    <string name="welcome_start">Dechreuwn</string>
+    <string name="welcome_description">Sgwrsiwch yn fyw â chynorthwyydd a gwrandewch ar ddisgrifiadau o'r hyn y mae'r camera'n ei weld. Yn dibynnu ar y model, gallwch hefyd glywed am newidiadau pwysig heb ofyn.</string>
     <string name="backup_heading">Data wrth gefn</string>
     <string name="backup_notice">Gallwch fewnforio ac allforio ffeil sy'n cynnwys eich hanes sgwrs a gosodiadau ap.</string>
     <string name="backup_import">Mewnforio hanes a gosodiadau</string>
@@ -165,7 +166,7 @@
     <string name="whats_new">Beth sy'n newydd</string>
     <string name="whats_new_version">Beth sy'n newydd yn {0}</string>
     <string name="help_voice_examples">“Dod â’r alwad hon i ben.”&#10;“Tynnwch lun nawr.”&#10;“Tynnwch lun pan fydd fy wyneb cyfan yn y ffrâm.”&#10;“Cymerwch sgrinlun.”&#10;“Dywedwch wrthyf pan fydd y sgrin yn goleuo.”&#10;“Chwiliwch ar y we am le alla i brynu rhywbeth fel hyn.”</string>
-    <string name="release_notes">Gemini Live Duplex 1. Defnyddio gosodiadau Gemini 4 Live.</string>
+    <string name="release_notes">Dewiswch drefn y modelau ar y sgrin groeso.</string>
     <string name="call_message">Neges i'r model</string>
     <string name="call_message_send">Anfon</string>
     <string name="call_message_error">Nid oedd modd anfon y neges.</string>

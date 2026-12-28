@@ -1,6 +1,6 @@
 <resources>
     <string name="app_name">Proactiview</string>
-    <string name="home_description">Μιλήστε με ένα μοντέλο και ακούστε περιγραφές για το τι βλέπει η κάμερα. Ανάλογα με το μοντέλο, μπορείτε επίσης να ακούσετε για σημαντικές αλλαγές χωρίς να ρωτήσετε.</string>
+    <string name="home_description">Μιλήστε ζωντανά με έναν βοηθό και ακούστε περιγραφές για όσα βλέπει η κάμερα. Ανάλογα με το μοντέλο, μπορείτε επίσης να ακούσετε για σημαντικές αλλαγές χωρίς να ρωτήσετε.</string>
     <string name="start_call">Ξεκινήστε τη συνομιλία</string>
     <string name="shortcut_short">Ξεκινήστε τη συνομιλία</string>
     <string name="settings">Ρυθμίσεις</string>
@@ -101,7 +101,8 @@
     <string name="voice_saved">Η φωνή του βοηθού αποθηκεύτηκε.</string>
     <string name="settings_saved">Οι ρυθμίσεις αποθηκεύτηκαν.</string>
     <string name="welcome_title">Καλώς ήρθατε στο Proactiview</string>
-    <string name="welcome_description">Μιλήστε με ένα μοντέλο και ακούστε περιγραφές για το τι βλέπει η κάμερα. Ανάλογα με το μοντέλο, μπορείτε επίσης να ακούσετε για σημαντικές αλλαγές χωρίς να ρωτήσετε.</string>
+    <string name="welcome_start">Ας ξεκινήσουμε</string>
+    <string name="welcome_description">Μιλήστε ζωντανά με έναν βοηθό και ακούστε περιγραφές για όσα βλέπει η κάμερα. Ανάλογα με το μοντέλο, μπορείτε επίσης να ακούσετε για σημαντικές αλλαγές χωρίς να ρωτήσετε.</string>
     <string name="backup_heading">Δημιουργία αντιγράφων ασφαλείας δεδομένων</string>
     <string name="backup_notice">Μπορείτε να εισαγάγετε και να εξαγάγετε ένα αρχείο που περιέχει το ιστορικό συνομιλιών και τις ρυθμίσεις της εφαρμογής σας.</string>
     <string name="backup_import">Εισαγωγή ιστορικού και ρυθμίσεων</string>
@@ -165,7 +166,7 @@
     <string name="whats_new">Τι νέο υπάρχει</string>
     <string name="whats_new_version">Τι νέο υπάρχει στο {0}</string>
     <string name="help_voice_examples">«Τερμάτισε την κλήση.»&#10;«Βγάλε μια φωτογραφία τώρα.»&#10;«Βγάλε μια φωτογραφία όταν φαίνεται ολόκληρο το πρόσωπό μου στο κάδρο.»&#10;«Τράβηξε ένα στιγμιότυπο οθόνης.»&#10;«Ειδοποίησέ με όταν ανάψει η οθόνη.»&#10;«Ψάξε στο διαδίκτυο πού μπορώ να αγοράσω κάτι παρόμοιο.»</string>
-    <string name="release_notes">Gemini Live Duplex 1. Χρήση των ρυθμίσεων του Gemini 4 Live.</string>
+    <string name="release_notes">Επιλέξτε τη σειρά των μοντέλων στην οθόνη υποδοχής.</string>
     <string name="call_message">Μήνυμα στο μοντέλο</string>
     <string name="call_message_send">Στέλνω</string>
     <string name="call_message_error">Δεν ήταν δυνατή η αποστολή του μηνύματος.</string>

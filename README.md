@@ -2,6 +2,10 @@
 
 Proactiview is an Android, Windows, iPhone, iPad, and Mac app for live voice conversations with Gemini 4 Live, GPT-Live-1.2 and Gemini Live Duplex 1. It is designed for blind and low-vision users. With Proactive Video, Gemini can speak when it notices a useful change in the camera view. It can describe where something is and suggest how to reposition the camera when it needs a clearer view. [Gemini Live API documentation](https://aistudio.google.com/docs/live-api/capabilities#proactive-video) · [GPT-Live-1.2](https://developers.openai.com/api/docs/models/gpt-live-1.2)
 
+## Privacy and support
+
+Read the [privacy policy](https://paoscripts.github.io/privacy.html), [terms of service](https://paoscripts.github.io/terms.html) and [data deletion instructions](https://paoscripts.github.io/delete-data.html). Platform-specific policies are available for [Android](https://paoscripts.github.io/privacy-android.html) and [Apple platforms](https://paoscripts.github.io/privacy-apple.html).
+
 ## Download
 
 - [Latest Android version (APK)](https://github.com/paoscripts/Proactiview/releases/latest/download/Proactiview-Android.apk)

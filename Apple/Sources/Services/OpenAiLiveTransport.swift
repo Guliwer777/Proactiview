@@ -8,8 +8,8 @@ import AppKit
 
 @MainActor
 final class OpenAiLiveTransport: NSObject, WKScriptMessageHandler, WKNavigationDelegate, WKUIDelegate {
-    static let model = "gpt-live-1.2"
-    static let name = "GPT-Live-1.2"
+    nonisolated static let model = "gpt-live-1.2"
+    nonisolated static let name = "GPT-Live-1.2"
     static func voicesFor(_ language: String) -> [String] {
         switch language.components(separatedBy: "-").first {
             case "ar": return "nader yomna".components(separatedBy: " ")

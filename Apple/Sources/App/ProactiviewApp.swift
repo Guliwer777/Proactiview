@@ -7,7 +7,8 @@ struct ProactiviewApp: App {
     @UIApplicationDelegateAdaptor(ProactiviewAppDelegate.self) private var appDelegate
     @StateObject private var model = IOSCallShortcutBridge.model
     #else
-    @StateObject private var model = AppModel()
+    @NSApplicationDelegateAdaptor(ProactiviewMacAppDelegate.self) private var appDelegate
+    @StateObject private var model = MacAppBridge.model
     #endif
 
     var body: some Scene {
@@ -32,6 +33,75 @@ struct ProactiviewApp: App {
         #endif
     }
 }
+
+#if os(macOS)
+@MainActor
+private enum MacAppBridge {
+    static let model = AppModel()
+}
+
+@MainActor
+final class ProactiviewMacAppDelegate: NSObject, NSApplicationDelegate {
+    private var fallbackWindow: NSWindow?
+
+    func applicationDidFinishLaunching(_ notification: Notification) {
+        DispatchQueue.main.asyncAfter(deadline: .now() + 0.5) { [weak self] in
+            self?.openWindowIfNeeded(NSApplication.shared)
+        }
+    }
+
+    func applicationShouldTerminateAfterLastWindowClosed(_ sender: NSApplication) -> Bool {
+        true
+    }
+
+    func applicationShouldRestoreState(_ app: NSApplication) -> Bool {
+        false
+    }
+
+    func applicationShouldHandleReopen(_ sender: NSApplication, hasVisibleWindows flag: Bool) -> Bool {
+        guard !flag else { return true }
+        openWindowIfNeeded(sender)
+        return true
+    }
+
+    private func openWindowIfNeeded(_ application: NSApplication) {
+        if let window = application.windows.first(where: { $0.canBecomeMain && !$0.isMiniaturized }) {
+            window.collectionBehavior.insert(.moveToActiveSpace)
+            application.activate(ignoringOtherApps: true)
+            window.makeKeyAndOrderFront(nil)
+            return
+        }
+
+        _ = application.sendAction(Selector(("newWindow:")), to: nil, from: nil)
+        DispatchQueue.main.async { [weak self, weak application] in
+            guard let self, let application,
+                  !application.windows.contains(where: { $0.canBecomeMain }) else { return }
+            self.openFallbackWindow()
+        }
+    }
+
+    private func openFallbackWindow() {
+        let model = MacAppBridge.model
+        let locale = Locale(identifier: model.settings.languageCode)
+        let rootView = RootView()
+            .environmentObject(model)
+            .environment(\.locale, locale)
+            .environment(\.layoutDirection, locale.language.characterDirection == .rightToLeft ? .rightToLeft : .leftToRight)
+            .task { await model.load() }
+        let window = NSWindow(
+            contentRect: NSRect(x: 0, y: 0, width: 720, height: 620),
+            styleMask: [.titled, .closable, .miniaturizable, .resizable],
+            backing: .buffered,
+            defer: false
+        )
+        window.title = "Proactiview"
+        window.contentViewController = NSHostingController(rootView: rootView)
+        window.center()
+        window.makeKeyAndOrderFront(nil)
+        fallbackWindow = window
+    }
+}
+#endif
 
 #if os(iOS)
 final class ProactiviewAppDelegate: NSObject, UIApplicationDelegate {

@@ -187,7 +187,7 @@
 "help.voice_examples" = "“End this call.”\n“Take a photo now.”\n“Tell me when the screen lights up.”\n“Search the web for where I can buy something like this.”";
 "help.accessibility" = "Accessibility tips";
 "help.accessibility_text" = "Use VoiceOver actions on conversations to continue, rename, favorite or delete them. During a call, the controls have stable labels and announce their current state.";
-"help.privacy" = "Save a key for each model you want to use. You can switch models during a conversation. Search settings are separate for each provider. When search is enabled, your query may be sent to a search service.";
+"help.privacy" = "Models, API keys, and search";
 "help.search_privacy" = "Save a key for each model you want to use. You can switch models during a conversation. Search settings are separate for each provider. When search is enabled, your query may be sent to a search service.";
 "whats_new.share" = "Share saved conversations as plain text.";
 "whats_new.message" = "Write a message during a conversation.";

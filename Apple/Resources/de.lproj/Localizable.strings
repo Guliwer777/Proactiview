@@ -185,7 +185,7 @@
 "help.voice_examples" = "„Beende das Gespräch.“\\n„Mach jetzt ein Foto.“\\n„Mach ein Foto, sobald mein ganzes Gesicht im Bild ist.“\\n„Mach einen Screenshot.“\\n„Sag mir Bescheid, sobald der Bildschirm heller wird.“\\n„Suche im Internet, wo ich so etwas kaufen kann.“";
 "help.accessibility" = "Tipps für Mobilgeräte";
 "help.accessibility_text" = "Nutze im Verlauf oder in den Favoriten die Screenreader-Aktionen oder halte ein Gespräch gedrückt. Du kannst es fortsetzen, umbenennen, teilen, als Favorit markieren, löschen oder mehrere auswählen.\n\nUnter „Weitere Gesprächsaktionen“ kannst du fotografieren, die Taschenlampe schalten und die Bildschirmfreigabe starten oder beenden. Über die Screenreader-Aktionen an dieser Schaltfläche kannst du die Funktionen direkt ausführen, ohne das Menü zu öffnen. Du kannst auch aus dem Menü oder den Screenreader-Aktionen eine Nachricht schreiben.";
-"help.privacy" = "Speichern Sie für jedes Modell, das Sie verwenden möchten, einen Schlüssel. Sie können während eines Gesprächs das Modell wechseln. Die Sucheinstellungen sind für jeden Anbieter separat. Wenn die Suche aktiviert ist, wird Ihre Anfrage möglicherweise an einen Suchdienst gesendet.";
+"help.privacy" = "Modelle und API-Schlüsselkonfiguration";
 "help.search_privacy" = "Speichern Sie für jedes Modell, das Sie verwenden möchten, einen Schlüssel. Sie können während eines Gesprächs das Modell wechseln. Die Sucheinstellungen sind für jeden Anbieter separat. Wenn die Suche aktiviert ist, wird Ihre Anfrage möglicherweise an einen Suchdienst gesendet.";
 "whats_new.share" = "Gespräch teilen";
 "whats_new.message" = "Schreiben Sie während eines Gesprächs eine Nachricht.";

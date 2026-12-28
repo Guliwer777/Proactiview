@@ -205,4 +205,43 @@ final class PortableArchiveTests: XCTestCase {
         let declarations = try XCTUnwrap(tools.first?["functionDeclarations"] as? [[String: Any]])
         XCTAssertEqual(declarations.compactMap { $0["name"] as? String }, ["end_call", "search_web"])
     }
+
+    func testKonfiguracjaDuplexJestZgodnaZInterfejsemInteractions() throws {
+        let configuration = GeminiLiveConfiguration(
+            instruction: "Pomagaj zwięźle.",
+            voiceName: "Kore",
+            history: [TranscriptEntry(gemini: false, text: "Poprzednie pytanie")],
+            videoEnabled: true,
+            lightControlEnabled: true,
+            allowGoogleSearch: true,
+            useDuplex: true
+        )
+        let root = try XCTUnwrap(
+            JSONSerialization.jsonObject(with: DuplexProtocol.setup(configuration)) as? [String: Any]
+        )
+
+        XCTAssertEqual(root["event_type"] as? String, "interaction.create")
+        XCTAssertEqual(root["model"] as? String, "gemini-live-duplex-1")
+        XCTAssertEqual(root["store"] as? Bool, false)
+        XCTAssertTrue((root["system_instruction"] as? String)?.contains("Poprzednie pytanie") == true)
+
+        let generation = try XCTUnwrap(root["generation_config"] as? [String: Any])
+        XCTAssertEqual(generation["thinking_level"] as? String, "low")
+        let speech = try XCTUnwrap(generation["speech_config"] as? [[String: Any]])
+        let selectedVoice = speech.first?["voice"] as? String
+        XCTAssertEqual(selectedVoice, "Kore")
+
+        let tools = try XCTUnwrap(root["tools"] as? [[String: Any]])
+        XCTAssertTrue(tools.contains { $0["type"] as? String == "google_search" })
+        let functions = tools.filter { $0["type"] as? String == "function" }
+        XCTAssertEqual(functions.compactMap { $0["name"] as? String }, ["get_device_light", "set_device_light", "end_call"])
+        XCTAssertTrue(functions.allSatisfy { $0["behavior"] == nil })
+    }
+
+    func testKolejnoscModeliUsuwaDuplikatyIUzupełniaBraki() {
+        XCTAssertEqual(
+            AppSettings.normalizedOrder(["openai", "openai", "nieznany"], preferred: "gemini"),
+            ["openai", "gemini", "duplex"]
+        )
+    }
 }

@@ -185,7 +185,7 @@
 "help.voice_examples" = "«Encerre esta chamada.»\\n«Tire uma foto agora.»\\n«Tire uma foto quando todo o meu rosto estiver no quadro.»\\n«Faça uma captura de tela.»\\n«Avise quando a tela se iluminar.»\\n«Pesquise na internet onde posso comprar algo assim.»";
 "help.accessibility" = "Dicas para dispositivos móveis";
 "help.accessibility_text" = "No histórico ou nos favoritos, use as ações do leitor de tela ou toque e segure uma conversa. É possível retomar, renomear, compartilhar, gerenciar favoritos, excluir ou selecionar várias conversas.\n\nEm «Mais controles de conversa» é possível tirar uma foto, controlar a lanterna e iniciar ou parar o compartilhamento de tela. As ações do leitor de tela nesse botão permitem usar os controles diretamente, sem abrir o menu. Também é possível escrever uma mensagem pelo menu ou pelas ações do leitor de tela.";
-"help.privacy" = "Salve uma chave para cada modelo que deseja usar. Você pode trocar de modelo durante uma conversa. As configurações de pesquisa são separadas para cada provedor. Quando a pesquisa está habilitada, sua consulta pode ser enviada para um serviço de pesquisa.";
+"help.privacy" = "Configuração de modelos e chave de API";
 "help.search_privacy" = "Salve uma chave para cada modelo que deseja usar. Você pode trocar de modelo durante uma conversa. As configurações de pesquisa são separadas para cada provedor. Quando a pesquisa está habilitada, sua consulta pode ser enviada para um serviço de pesquisa.";
 "whats_new.share" = "Compartilhar conversa";
 "whats_new.message" = "Escreva uma mensagem durante uma conversa.";

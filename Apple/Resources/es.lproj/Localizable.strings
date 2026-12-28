@@ -185,7 +185,7 @@
 "help.voice_examples" = "«Termina esta llamada».\\n«Haz una foto ahora».\\n«Haz una foto cuando aparezca toda mi cara».\\n«Haz una captura de pantalla».\\n«Avísame cuando se ilumine la pantalla».\\n«Busca en Internet dónde puedo comprar algo así».";
 "help.accessibility" = "Consejos para el móvil";
 "help.accessibility_text" = "En Historial o Favoritos, usa las acciones del lector de pantalla o mantén pulsada una conversación. Puedes continuarla, cambiarle el nombre, compartirla, gestionar favoritos, borrarla o seleccionar varias.\n\nEn «Más controles de conversación» puedes tomar una foto, cambiar el estado de la linterna e iniciar o detener el uso compartido de pantalla. Las acciones del lector de pantalla en ese botón permiten usar los controles directamente sin abrir el menú. También puedes escribir un mensaje desde el menú o las acciones del lector de pantalla.";
-"help.privacy" = "Guarde una clave para cada modelo que desee utilizar. Puede cambiar de modelo durante una conversación. La configuración de búsqueda es independiente para cada proveedor. Cuando la búsqueda está habilitada, su consulta puede enviarse a un servicio de búsqueda.";
+"help.privacy" = "Modelos y configuración de claves API.";
 "help.search_privacy" = "Guarde una clave para cada modelo que desee utilizar. Puede cambiar de modelo durante una conversación. La configuración de búsqueda es independiente para cada proveedor. Cuando la búsqueda está habilitada, su consulta puede enviarse a un servicio de búsqueda.";
 "whats_new.share" = "Compartir conversación";
 "whats_new.message" = "Escribir un mensaje durante una conversación.";

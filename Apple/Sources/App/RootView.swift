@@ -24,6 +24,7 @@ struct RootView: View {
                 VStack(spacing: 0) {
                     NavigationStack(path: $navigationPath) {
                         switch selectedTab {
+                        case "home.history": HistoryView(favoritesOnly: false)
                         case "home.settings": SettingsView()
                         case "help_contact": HelpView()
                         default:
@@ -38,8 +39,9 @@ struct RootView: View {
                     Divider()
                     HStack(spacing: 0) {
                         tab("home_tab", icon: "house")
-                        tab("home.settings", icon: "gear")
+                        tab("home.history", icon: "text.bubble")
                         tab("help_contact", icon: "questionmark.circle")
+                        tab("home.settings", icon: "gear")
                     }
                     .padding(.vertical, 4)
                 }
@@ -74,15 +76,21 @@ struct RootView: View {
         } label: {
             VStack(spacing: 3) {
                 Image(systemName: icon)
-                Text(L(title)).font(.caption).multilineTextAlignment(.center)
+                Text(L(title))
+                    .font(.caption)
+                    .multilineTextAlignment(.center)
+                    .fixedSize(horizontal: false, vertical: true)
+                    .padding(.vertical, 2)
+                Capsule()
+                    .fill(selectedTab == title ? Color.primary : Color.clear)
+                    .frame(width: 32, height: 3)
+                    .accessibilityHidden(true)
             }
             .frame(maxWidth: .infinity, minHeight: 48)
             .contentShape(Rectangle())
         }
         .buttonStyle(.plain)
         .foregroundStyle(Color.primary)
-        .fontWeight(selectedTab == title ? .bold : .regular)
-        .underline(selectedTab == title)
         .accessibilityLabel(L(title))
         .accessibilityAddTraits(selectedTab == title ? .isSelected : [])
     }
@@ -127,15 +135,6 @@ struct RootView: View {
                     .accessibilityHint(isCallActive
                         ? model.callStatusDescription
                         : L("call.start_hint"))
-
-                    NavigationLink {
-                        HistoryView(favoritesOnly: false)
-                    } label: {
-                        HomeNavigationLabel(
-                            title: L("home.history"),
-                            systemImage: "clock"
-                        )
-                    }
 
                     NavigationLink {
                         HistoryView(favoritesOnly: true)

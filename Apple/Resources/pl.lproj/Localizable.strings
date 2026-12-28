@@ -187,7 +187,7 @@
 "help.voice_examples" = "Możesz sterować rozmową bez dodatkowego klikania. Przykłady:\n„Zakończ rozmowę.”\n„Zrób zdjęcie.”\n„Powiedz mi, gdy ekran się rozjaśni.”\n„Wyszukaj w internecie, gdzie mogę kupić coś takiego.”";
 "help.accessibility" = "Wskazówki dostępności";
 "help.accessibility_text" = "Użyj czynności VoiceOver na rozmowie, aby ją kontynuować, zmienić nazwę, dodać do ulubionych lub usunąć. Kontrolki rozmowy mają stałe etykiety i informują o swoim stanie. Na iPhonie i iPadzie możesz skonfigurować dwa skróty rozmowy i uruchamiać je z opcji sterowania, czynności VoiceOver albo aplikacji Skróty.";
-"help.privacy" = "Zapisz klucz dla każdego modelu, z którego chcesz korzystać. W trakcie rozmowy możesz przełączać modele. Każdy dostawca ma osobne ustawienia wyszukiwania. Gdy wyszukiwanie jest włączone, zapytanie może trafić do usługi wyszukiwania.";
+"help.privacy" = "Modele, klucze API i wyszukiwanie";
 "help.search_privacy" = "Zapisz klucz dla każdego modelu, z którego chcesz korzystać. W trakcie rozmowy możesz przełączać modele. Każdy dostawca ma osobne ustawienia wyszukiwania. Gdy wyszukiwanie jest włączone, zapytanie może trafić do usługi wyszukiwania.";
 "whats_new.share" = "Udostępniaj zapisane rozmowy jako zwykły tekst.";
 "whats_new.message" = "Napisz wiadomość podczas rozmowy.";

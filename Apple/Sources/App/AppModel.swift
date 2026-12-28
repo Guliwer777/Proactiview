@@ -429,7 +429,7 @@ final class AppModel: ObservableObject {
 
     func renameConversation(_ id: UUID, name: String) async {
         let normalized = name.trimmingCharacters(in: .whitespacesAndNewlines)
-        guard !usesDuplex, !normalized.isEmpty,
+        guard !normalized.isEmpty,
               let index = conversations.firstIndex(where: { $0.id == id }) else { return }
         conversations[index].name = normalized
         conversations[index].updatedAt = Int64(Date().timeIntervalSince1970 * 1_000)
@@ -1194,7 +1194,7 @@ final class AppModel: ObservableObject {
         let url = diagnosticURL
         if FileManager.default.fileExists(atPath: url.path),
            let file = try? FileHandle(forWritingTo: url) {
-            try? file.seekToEnd()
+            _ = try? file.seekToEnd()
             try? file.write(contentsOf: line)
             try? file.close()
         } else {

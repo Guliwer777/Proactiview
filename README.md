@@ -16,8 +16,6 @@ Install the APK on Android 8.0 or later. The GitHub and Google Play downloads us
 
 The Windows GitHub build checks for updates at startup, including newer builds of the same version. It downloads a newer release in the background and verifies the file against the SHA-256 digest published by GitHub. Open the downloaded update from the app, close Proactiview, and extract the ZIP into the existing app folder to keep your `settings.json` there.
 
-On Android, iPhone and iPad, the bottom tabs are Home, Conversation history, Help and contact, and Settings. On Windows, select **Help** on the home screen. The help section shows the installed version, build number and contributors.
-
 ## Start a conversation
 
 1. On the welcome screen, set the model order, enter at least one API key and select **Get started**. You can also import a Proactiview data file. [Gemini API keys](https://aistudio.google.com/apikey) · [OpenAI Platform API keys](https://platform.openai.com/api-keys)
@@ -31,14 +29,6 @@ Open a saved conversation and select **Continue conversation** to give the selec
 All three models accept live audio and camera input. To use GPT-Live-1.2, enter an OpenAI Platform project key with access to GPT-Live. On Windows, GPT-Live uses Microsoft Edge WebView2 Runtime. [GPT-Live-1.2 documentation](https://developers.openai.com/api/docs/models/gpt-live-1.2) · [WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/)
 
 In **Settings > Models and API key configuration > Model order**, put your preferred model first. Select a model to move it up or down. On Windows, focus the list and use **Shift+Up** or **Shift+Down**, then save Settings. Proactiview skips models without credentials and tries the next configured model if a connection fails or the provider reports a quota limit. **Switch model** moves to the next configured model during a call and passes recent messages as context.
-
-Open the voice picker in **Settings** to choose a GPT-Live voice and play a preview. The app uses your OpenAI API key to generate previews. On Windows, it can also play OpenAI’s published recordings for Vesper, Ripple, Willow, Brise, Nira, and Harema. The app remembers a voice and a web search setting for each provider.
-
-## Gemini Live features
-
-With Gemini 4 Live, Proactive Video can describe useful changes in the camera view without waiting for a question. For example, say “Tell me when the screen lights up.” [Gemini Live API documentation](https://aistudio.google.com/docs/live-api/capabilities#proactive-video)
-
-Gemini Live Duplex 1 is experimental. It listens and watches while speaking. It uses the Gemini 4 Live API key, system instruction, voice and Google Search preference by default. In model configuration, clear “Use Gemini 4 Live settings” to configure them separately. Duplex supports free and paid Gemini API keys. Google optimizes this model for English. During a call, use voice input. The WebSocket streams digital silence while the microphone is muted, which counts toward session time. [Live Interactions API](https://aistudio.google.com/docs/live-api/live-interactions)
 
 ## Conversation controls
 

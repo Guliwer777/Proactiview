@@ -35,4 +35,4 @@
 - iPhone: VoiceOver, Dynamic Type 200%, orientacja pionowa i pozioma, słuchawki Bluetooth, przerwanie rozmowy telefonicznej;
 - iPad: Split View i klawiatura sprzętowa;
 - Mac: VoiceOver, pełny dostęp z klawiatury, zmiana źródła audio, odmowa TCC dla mikrofonu, kamery i nagrywania ekranu;
-- obie platformy: brak sieci, utrata WebSocketu, limit API, przerwanie odpowiedzi Gemini i wznowienie sesji.
+- obie platformy: brak sieci, utrata WebSocketu, limit API, przerwanie odpowiedzi wybranego modelu i wznowienie sesji.

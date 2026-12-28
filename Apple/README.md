@@ -1,18 +1,18 @@
 # Proactiview for Apple platforms
 
-This directory contains the SwiftUI implementation of Proactiview for iPhone, iPad, and Mac. It supports live voice and camera conversations with Gemini 4 Live and GPT-Live-1.2.
+This directory contains the SwiftUI implementation of Proactiview for iPhone, iPad and Mac. It supports live voice and camera conversations with Google’s Gemini 4 Live and Gemini Live Duplex 1, and OpenAI’s GPT-Live-1.2.
 
 ## Install the Apple beta
 
 Proactiview uses TestFlight for iPhone, iPad, and Mac betas. Install TestFlight on a device with iOS or iPadOS 17 or later or macOS 14 or later, then open your Proactiview invitation and select **Install**. Existing testers can open Proactiview in TestFlight and select **Update** when a new build is available. [Apple’s TestFlight instructions](https://testflight.apple.com/)
 
-A version tag triggers the TestFlight workflow for the shared iPhone and iPad build and the separate Mac build. Both use the same release version. Apple reviews builds for external testing before they become available to external testers. [GitHub Releases](https://github.com/paoscripts/Proactiview/releases/latest) · [TestFlight publishing workflow](../.github/workflows/apple-testflight.yml) · [Release guide](../.github/RELEASING.md)
+The TestFlight workflow builds the shared iPhone and iPad app and the separate Mac app. Both use the same release version. Apple reviews builds for external testing before they become available to external testers. [GitHub Releases](https://github.com/paoscripts/Proactiview/releases/latest) · [TestFlight publishing workflow](../.github/workflows/apple-testflight.yml) · [Release guide](../.github/RELEASING.md)
 
 ## Highlights
 
-- Live conversations with Gemini 4 Live and GPT-Live-1.2.
+- Live conversations with Gemini 4 Live, Gemini Live Duplex 1 and GPT-Live-1.2.
 - Camera streaming, camera switching, flashlight control, and photo capture on iPhone and iPad.
-- Primary-screen sharing, photo capture, and configurable call shortcuts on Mac.
+- Screen sharing on iPhone, iPad and Mac, with configurable call shortcuts on Mac.
 - **Open captured images** on the home screen shows Proactiview captures from the Photos library on iPhone and iPad and opens their folder in Finder on Mac.
 - Background audio conversations on iPhone and iPad, subject to iOS camera suspension rules.
 - Local conversation history, favorites, portable archives, and conversation continuation.
@@ -23,11 +23,11 @@ A version tag triggers the TestFlight workflow for the shared iPhone and iPad bu
 
 ## Choose a model
 
-On the welcome screen, choose a model and enter its API key. Under **Settings > Models and API key configuration > Model order**, select a model to move it up or down. If a connection fails or the provider reports a quota limit, Proactiview tries the next configured model. Use **Switch model** under **More conversation controls** to switch manually. The new session receives recent messages as context. [Gemini API keys](https://aistudio.google.com/apikey) [OpenAI Platform API keys](https://platform.openai.com/api-keys)
+On the welcome screen, set the model order, enter at least one API key and select **Get started**. To change the order later, use **Settings > Models and API key configuration > Model order**. Proactiview skips models without a key. If a connection fails or the provider reports a quota limit, Proactiview tries the next configured model. Use **Switch model** under **More conversation controls** to switch manually. The new session receives recent messages as context. [Gemini API keys](https://aistudio.google.com/apikey) · [OpenAI Platform API keys](https://platform.openai.com/api-keys)
 
 Gemini Live Duplex 1 supports free and paid Gemini API keys. It uses Gemini 4 Live settings by default. Clear “Use Gemini 4 Live settings” to configure it separately.
 
-On iPhone and iPad, open **Proactiview** in the Shortcuts app and run **Start conversation** to open the app and start a call with the configured model. During a call, **More conversation controls** opens a menu with a **Back** button.
+On iPhone and iPad, open **Proactiview** in Shortcuts and run **Start conversation**. Use **More conversation controls** on the call screen to access additional commands.
 
 GPT-Live requires an OpenAI Platform project with access to `gpt-live-1.2`. Its audio and video use WebRTC through WebKit. Choose a voice and play a preview in Settings. The preview uses the OpenAI API. [GPT-Live-1.2 documentation](https://developers.openai.com/api/docs/models/gpt-live-1.2)
 

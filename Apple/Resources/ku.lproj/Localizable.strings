@@ -184,7 +184,7 @@
 "openai_api_key" = "Mifteya API";
 "welcome_start" = "Dest pê bikin";
 "call.options" = "Zêdetir kontrolên danûstendinê";
-"release_notes" = "Li ser ekrana bi xêr hatinê rêza modelan hilbijêre.";
+"release_notes" = "Koma navneteweyî ya nû ya Proactiview li ser Telegramê.";
 "welcome.description" = "Bi alîkarekî re zindî biaxive û guhdarî ravekirina tiştên ku kamera dibîne bike. Bi modelê ve girêdayî, hûn dikarin bêyî pirsê li ser guhertinên girîng jî bibihîzin.";
 "call.toggle_microphone" = "Mîkrofonê qut bike / Mîkrofonê vekin";
 "call.toggle_camera" = "Kamera veke / Kamera vemirînin";
@@ -223,6 +223,8 @@
 "move_up" = "Derketina jor";
 "move_down" = "Biçe jêr";
 "home_tab" = "Xane";
+"help_github" = "Depoya kodê Proactiview · GitHub";
+"help_telegram" = "Civaka navneteweyî Proactiview · Telegram";
 "help_contact" = "Alîkarî û têkilî";
 "tips" = "Serişteyên Bikaranîna";
 "duplex_shared" = "Mîhengên Gemini 4 Live bi kar bîne";

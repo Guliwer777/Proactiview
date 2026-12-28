@@ -166,7 +166,7 @@
     <string name="whats_new">Beth sy'n newydd</string>
     <string name="whats_new_version">Beth sy'n newydd yn {0}</string>
     <string name="help_voice_examples">“Dod â’r alwad hon i ben.”&#10;“Tynnwch lun nawr.”&#10;“Tynnwch lun pan fydd fy wyneb cyfan yn y ffrâm.”&#10;“Cymerwch sgrinlun.”&#10;“Dywedwch wrthyf pan fydd y sgrin yn goleuo.”&#10;“Chwiliwch ar y we am le alla i brynu rhywbeth fel hyn.”</string>
-    <string name="release_notes">Dewiswch drefn y modelau ar y sgrin groeso.</string>
+    <string name="release_notes">Grŵp rhyngwladol newydd Proactiview ar Telegram.</string>
     <string name="call_message">Neges i'r model</string>
     <string name="call_message_send">Anfon</string>
     <string name="call_message_error">Nid oedd modd anfon y neges.</string>
@@ -188,6 +188,8 @@
     <string name="move_up">Symud i fyny</string>
     <string name="move_down">Symud i lawr</string>
     <string name="home_tab">Cartref</string>
+    <string name="help_github">Ystorfa Proactiview · GitHub</string>
+    <string name="help_telegram">Cymuned ryngwladol Proactiview · Telegram</string>
     <string name="help_contact">Help a chyswllt</string>
     <string name="tips">Awgrymiadau defnydd</string>
     <string name="duplex_shared">Defnyddio gosodiadau Gemini 4 Live</string>

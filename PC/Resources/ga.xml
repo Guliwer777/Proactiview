@@ -166,7 +166,7 @@
     <string name="whats_new">Cad atá nua</string>
     <string name="whats_new_version">Cad atá nua i {0}</string>
     <string name="help_voice_examples">“Cuir deireadh leis an nglao seo.”&#10;“Glac grianghraf anois.”&#10;"Glac grianghraf nuair atá m'aghaidh iomlán sa fhráma."&#10;“Tóg seat scáileáin.”&#10;"Inis dom nuair a lasann an scáileán."&#10;“Cuardaigh an gréasán áit ar féidir liom rud éigin mar seo a cheannach.”</string>
-    <string name="release_notes">Roghnaigh ord na samhlacha ar an scáileán fáilte.</string>
+    <string name="release_notes">Grúpa idirnáisiúnta nua Proactiview ar Telegram.</string>
     <string name="call_message">Teachtaireacht chuig an tsamhail</string>
     <string name="call_message_send">Seol</string>
     <string name="call_message_error">Níorbh fhéidir an teachtaireacht a sheoladh.</string>
@@ -188,6 +188,8 @@
     <string name="move_up">Bog suas</string>
     <string name="move_down">Bog síos</string>
     <string name="home_tab">Baile</string>
+    <string name="help_github">Stór cód Proactiview · GitHub</string>
+    <string name="help_telegram">Pobal idirnáisiúnta Proactiview · Telegram</string>
     <string name="help_contact">Cabhair agus teagmháil</string>
     <string name="tips">Leideanna úsáide</string>
     <string name="duplex_shared">Úsáid socruithe Gemini 4 Live</string>

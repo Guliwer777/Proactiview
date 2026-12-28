@@ -166,7 +166,7 @@
     <string name="whats_new">Ni iki gishya</string>
     <string name="whats_new_version">Niki gishya muri {0}</string>
     <string name="help_voice_examples">“Kurangiza umuhamagaro.”&#10;“Fata ifoto ubu.”&#10;“Fata ifoto mugihe isura yanjye yose iri murwego.”&#10;“Fata ifoto y’ibiri kuri ecran.”&#10;“Mbwira igihe ecran yaka.”&#10;“Shakisha ku rubuga aho nshobora kugura ikintu nk'iki.”</string>
-    <string name="release_notes">Hitamo uko moderi zikurikirana kuri ecran y’ikaze.</string>
+    <string name="release_notes">Itsinda rishya mpuzamahanga rya Proactiview kuri Telegram.</string>
     <string name="call_message">Ubutumwa kuri moderi</string>
     <string name="call_message_send">Ohereza</string>
     <string name="call_message_error">Ubutumwa ntibushobora koherezwa.</string>
@@ -188,6 +188,8 @@
     <string name="move_up">Zamuka</string>
     <string name="move_down">Manuka hepfo</string>
     <string name="home_tab">Murugo</string>
+    <string name="help_github">Ububiko bwa kode Proactiview · GitHub</string>
+    <string name="help_telegram">Umuryango mpuzamahanga Proactiview · Telegram</string>
     <string name="help_contact">Gufasha no kuvugana</string>
     <string name="tips">Inama zikoreshwa</string>
     <string name="duplex_shared">Koresha igenamiterere rya Gemini 4 Live</string>

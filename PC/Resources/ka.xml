@@ -166,7 +166,7 @@
     <string name="whats_new">Რა არის ახალი</string>
     <string name="whats_new_version">Რა არის ახალი {0}-ში</string>
     <string name="help_voice_examples">"დაასრულეთ ეს ზარი."&#10;"ახლავე გადაიღე ფოტო."&#10;"გადაიღე ფოტო, როცა მთელი ჩემი სახე ჩარჩოშია."&#10;"სკრინშოტის გადაღება."&#10;"მითხარი, როცა ეკრანი ანათებს."&#10;"მოძებნე ინტერნეტში, სადაც შემიძლია ვიყიდო მსგავსი რამ."</string>
-    <string name="release_notes">აირჩიეთ მოდელების თანმიმდევრობა მისასალმებელ ეკრანზე.</string>
+    <string name="release_notes">Proactiview-ის ახალი საერთაშორისო ჯგუფი Telegram-ზე.</string>
     <string name="call_message">შეტყობინება მოდელს</string>
     <string name="call_message_send">Გაგზავნა</string>
     <string name="call_message_error">Შეტყობინების გაგზავნა ვერ მოხერხდა.</string>
@@ -188,6 +188,8 @@
     <string name="move_up">ზევით გადაადგილება</string>
     <string name="move_down">ქვევით გადაადგილება</string>
     <string name="home_tab">მთავარი</string>
+    <string name="help_github">კოდის საცავი Proactiview · GitHub</string>
+    <string name="help_telegram">საერთაშორისო საზოგადოება Proactiview · Telegram</string>
     <string name="help_contact">დახმარება და დაკავშირება</string>
     <string name="tips">გამოყენების რჩევები</string>
     <string name="duplex_shared">Gemini 4 Live-ის პარამეტრების გამოყენება</string>

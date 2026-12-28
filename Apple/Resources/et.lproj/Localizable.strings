@@ -184,7 +184,7 @@
 "openai_api_key" = "API võti";
 "welcome_start" = "Alustame";
 "call.options" = "Rohkem vestluse juhtelemente";
-"release_notes" = "Valige tervituskuval mudelite järjekord.";
+"release_notes" = "Uus rahvusvaheline Proactiviewi grupp Telegramis.";
 "welcome.description" = "Vestle reaalajas abilisega ja kuula, mida kaamera näeb. Olenevalt mudelist saad olulistest muudatustest kuulda ka küsimata.";
 "call.toggle_microphone" = "Mikrofoni vaigistamine / Tühista mikrofoni vaigistus";
 "call.toggle_camera" = "Lülitage kaamera sisse / Lülitage kaamera välja";
@@ -223,6 +223,8 @@
 "move_up" = "Liigu üles";
 "move_down" = "Liigu alla";
 "home_tab" = "Kodu";
+"help_github" = "Koodihoidla Proactiview · GitHub";
+"help_telegram" = "Rahvusvaheline kogukond Proactiview · Telegram";
 "help_contact" = "Abi ja kontakt";
 "tips" = "Kasutusnõuanded";
 "duplex_shared" = "Kasuta Gemini 4 Live’i seadeid";

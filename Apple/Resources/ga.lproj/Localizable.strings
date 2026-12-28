@@ -184,7 +184,7 @@
 "openai_api_key" = "Eochair API";
 "welcome_start" = "Tosaímis";
 "call.options" = "Tuilleadh rialuithe comhrá";
-"release_notes" = "Roghnaigh ord na samhlacha ar an scáileán fáilte.";
+"release_notes" = "Grúpa idirnáisiúnta nua Proactiview ar Telegram.";
 "welcome.description" = "Labhair beo le cúntóir agus éist le cur síos ar a bhfeiceann an ceamara. Ag brath ar an tsamhail, is féidir leat a chloisteáil freisin faoi athruithe tábhachtacha gan iarraidh.";
 "call.toggle_microphone" = "Balbhaigh micreafón / Díbhalbhaigh micreafón";
 "call.toggle_camera" = "Cuir an ceamara ar siúl / Múch an ceamara";
@@ -223,6 +223,8 @@
 "move_up" = "Bog suas";
 "move_down" = "Bog síos";
 "home_tab" = "Baile";
+"help_github" = "Stór cód Proactiview · GitHub";
+"help_telegram" = "Pobal idirnáisiúnta Proactiview · Telegram";
 "help_contact" = "Cabhair agus teagmháil";
 "tips" = "Leideanna úsáide";
 "duplex_shared" = "Úsáid socruithe Gemini 4 Live";

@@ -184,7 +184,7 @@
 "openai_api_key" = "API bọtini";
 "welcome_start" = "Ẹ jẹ́ ká bẹ̀rẹ̀";
 "call.options" = "Awọn iṣakoso ibaraẹnisọrọ diẹ sii";
-"release_notes" = "Yan bí àwọn àwòṣe ṣe máa tẹ̀ lé ara wọn lórí ojú ìtẹ́wọ́gbà.";
+"release_notes" = "Ẹgbẹ́ Proactiview àgbáyé tuntun lórí Telegram.";
 "welcome.description" = "Bá olùrànlọ́wọ́ sọ̀rọ̀ lójú ẹsẹ̀, kí o sì gbọ́ àpèjúwe ohun tí kámẹ́rà rí. Ti o da lori awoṣe, o tun le gbọ nipa awọn ayipada pataki lai beere.";
 "call.toggle_microphone" = "Pa gbohungbohun dakẹ / Tan gbohungbohun padà";
 "call.toggle_camera" = "Tan kamẹra / Pa kamẹra kuro";
@@ -223,6 +223,8 @@
 "move_up" = "Gbe soke";
 "move_down" = "Yi lọ si isalẹ";
 "home_tab" = "Ile";
+"help_github" = "Ibi ìpamọ́ kóòdù Proactiview · GitHub";
+"help_telegram" = "Àwùjọ àgbáyé Proactiview · Telegram";
 "help_contact" = "Iranlọwọ ati olubasọrọ";
 "tips" = "Awọn imọran lilo";
 "duplex_shared" = "Lo àwọn ètò Gemini 4 Live";

@@ -187,6 +187,8 @@
     <string name="move_up">Жоғары жылжытыңыз</string>
     <string name="move_down">Төмен жылжытыңыз</string>
     <string name="home_tab">Үй</string>
+    <string name="help_github">Код қоймасы Proactiview · GitHub</string>
+    <string name="help_telegram">Халықаралық қауымдастық Proactiview · Telegram</string>
     <string name="help_contact">Көмек және байланыс</string>
     <string name="tips">Қолдану бойынша кеңестер</string>
     <string name="speaker_gemini">Үлгі</string>

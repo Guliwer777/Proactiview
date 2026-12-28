@@ -184,7 +184,7 @@
 "openai_api_key" = "Khóa API";
 "welcome_start" = "Bắt đầu";
 "call.options" = "Nhiều điều khiển cuộc trò chuyện hơn";
-"release_notes" = "Chọn thứ tự các mô hình trên màn hình chào mừng.";
+"release_notes" = "Nhóm Proactiview quốc tế mới trên Telegram.";
 "welcome.description" = "Trò chuyện trực tiếp với trợ lý và nghe mô tả những gì camera nhìn thấy. Tùy thuộc vào kiểu máy, bạn cũng có thể nghe về những thay đổi quan trọng mà không cần hỏi.";
 "call.toggle_microphone" = "Tắt tiếng micrô / Bật tiếng micrô";
 "call.toggle_camera" = "Bật máy ảnh / Tắt máy ảnh";
@@ -223,6 +223,8 @@
 "move_up" = "Di chuyển lên";
 "move_down" = "Di chuyển xuống";
 "home_tab" = "Trang chủ";
+"help_github" = "Kho mã nguồn Proactiview · GitHub";
+"help_telegram" = "Cộng đồng quốc tế Proactiview · Telegram";
 "help_contact" = "Trợ giúp và liên hệ";
 "tips" = "Mẹo sử dụng";
 "duplex_shared" = "Dùng cài đặt của Gemini 4 Live";

@@ -187,6 +187,8 @@
     <string name="move_up">Siirrä ylös</string>
     <string name="move_down">Siirry alas</string>
     <string name="home_tab">Kotiin</string>
+    <string name="help_github">Koodivarasto Proactiview · GitHub</string>
+    <string name="help_telegram">Kansainvälinen yhteisö Proactiview · Telegram</string>
     <string name="help_contact">Apua ja yhteydenotto</string>
     <string name="tips">Käyttövinkkejä</string>
     <string name="speaker_gemini">Malli</string>

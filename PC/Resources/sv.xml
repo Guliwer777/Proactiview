@@ -166,7 +166,7 @@
     <string name="whats_new">Vad är nytt</string>
     <string name="whats_new_version">Vad är nytt i {0}</string>
     <string name="help_voice_examples">”Avsluta samtalet.”&#10;”Ta ett foto nu.”&#10;”Ta ett foto när hela mitt ansikte är med i bilden.”&#10;”Ta en skärmdump.”&#10;”Säg till när skärmen tänds.”&#10;”Sök på nätet efter var jag kan köpa något liknande.”</string>
-    <string name="release_notes">Välj modellernas ordning på välkomstskärmen.</string>
+    <string name="release_notes">Ny internationell Proactiview-grupp på Telegram.</string>
     <string name="call_message">Meddelande till modellen</string>
     <string name="call_message_send">Skicka</string>
     <string name="call_message_error">Meddelandet kunde inte skickas.</string>
@@ -188,6 +188,8 @@
     <string name="move_up">Flytta upp</string>
     <string name="move_down">Flytta ner</string>
     <string name="home_tab">Hem</string>
+    <string name="help_github">Kodarkiv Proactiview · GitHub</string>
+    <string name="help_telegram">Internationell gemenskap Proactiview · Telegram</string>
     <string name="help_contact">Hjälp och kontakt</string>
     <string name="tips">Användningstips</string>
     <string name="duplex_shared">Använd inställningarna för Gemini 4 Live</string>

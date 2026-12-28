@@ -166,7 +166,7 @@
     <string name="whats_new">ဘာထူးသလဲ</string>
     <string name="whats_new_version">{0} တွင် ဘာအသစ်များ ရှိပါသနည်း။</string>
     <string name="help_voice_examples">“ဒီခေါ်ဆိုမှုကို အဆုံးသတ်ပါ။”&#10;"အခု ဓာတ်ပုံရိုက်။"&#10;"ကျွန်တော့်မျက်နှာတစ်ခုလုံး ဘောင်ထဲမှာရှိနေရင် ဓာတ်ပုံရိုက်ပါ။"&#10;“စခရင်ရှော့ရိုက်ပါ။”&#10;"ဖန်သားပြင်မီးလင်းလာတဲ့အခါ ငါ့ကိုပြောပါ။"&#10;“ဒီလိုမျိုး တစ်ခုခု ဝယ်လို့ရနိုင်တဲ့ ဝဘ်ဆိုက်ကို ရှာပါ။”</string>
-    <string name="release_notes">ကြိုဆိုရေးမျက်နှာပြင်တွင် မော်ဒယ်များ၏ အစီအစဉ်ကို ရွေးပါ။</string>
+    <string name="release_notes">Telegram တွင် Proactiview နိုင်ငံတကာအဖွဲ့အသစ်.</string>
     <string name="call_message">မော်ဒယ်ထံသို့ မက်ဆေ့ချ်</string>
     <string name="call_message_send">ပို့ပါ။</string>
     <string name="call_message_error">မက်ဆေ့ချ် မပို့နိုင်ခဲ့ပါ။</string>
@@ -188,6 +188,8 @@
     <string name="move_up">အပေါ်ကိုရွှေ့ပါ။</string>
     <string name="move_down">အောက်သို့ရွှေ့ပါ။</string>
     <string name="home_tab">အိမ်</string>
+    <string name="help_github">ကုဒ်သိုလှောင်ရာ Proactiview · GitHub</string>
+    <string name="help_telegram">နိုင်ငံတကာအသိုင်းအဝိုင်း Proactiview · Telegram</string>
     <string name="help_contact">အကူအညီနှင့် ဆက်သွယ်ပါ။</string>
     <string name="tips">အသုံးပြုမှုအကြံပြုချက်များ</string>
     <string name="duplex_shared">Gemini 4 Live ၏ ဆက်တင်များကို သုံးပါ</string>

@@ -184,7 +184,7 @@
 "openai_api_key" = "API કી";
 "welcome_start" = "ચાલો શરૂ કરીએ";
 "call.options" = "વધુ વાતચીત નિયંત્રણો";
-"release_notes" = "સ્વાગત સ્ક્રીન પર મોડલનો ક્રમ પસંદ કરો.";
+"release_notes" = "Telegram પર નવું આંતરરાષ્ટ્રીય Proactiview જૂથ.";
 "welcome.description" = "સહાયક સાથે લાઇવ વાત કરો અને કૅમેરા જે જુએ તેનું વર્ણન સાંભળો. મોડેલના આધારે, તમે પૂછ્યા વિના મહત્વપૂર્ણ ફેરફારો વિશે પણ સાંભળી શકો છો.";
 "call.toggle_microphone" = "માઇક્રોફોન મ્યૂટ કરો / માઇક્રોફોનને અનમ્યૂટ કરો";
 "call.toggle_camera" = "કેમેરા ચાલુ કરો / કેમેરા બંધ કરો";
@@ -223,6 +223,8 @@
 "move_up" = "ઉપર ખસેડો";
 "move_down" = "નીચે ખસેડો";
 "home_tab" = "ઘર";
+"help_github" = "કોડ ભંડાર Proactiview · GitHub";
+"help_telegram" = "આંતરરાષ્ટ્રીય સમુદાય Proactiview · Telegram";
 "help_contact" = "મદદ અને સંપર્ક કરો";
 "tips" = "ઉપયોગ ટિપ્સ";
 "duplex_shared" = "Gemini 4 Liveની સેટિંગ્સ વાપરો";

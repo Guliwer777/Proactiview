@@ -185,6 +185,8 @@
     <string name="move_up">Przenieś w górę</string>
     <string name="move_down">Przenieś w dół</string>
     <string name="home_tab">Strona główna</string>
+    <string name="help_github">Repozytorium Proactiview na GitHubie</string>
+    <string name="help_telegram">Międzynarodowa społeczność Proactiview na Telegramie</string>
     <string name="help_contact">Pomoc i kontakt</string>
     <string name="tips">Porady na temat użytkowania</string>
     <string name="speaker_gemini">Odpowiedź modelu</string>

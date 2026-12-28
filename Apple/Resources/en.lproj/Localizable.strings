@@ -205,7 +205,7 @@
 "openai_api_key" = "API key";
 "welcome_start" = "Get started";
 "call.options" = "More conversation controls";
-"release_notes" = "Choose the order of models during setup. Screen readers now announce the model that takes over a conversation. On Windows, we restored the home screen layout and fixed a crash when opening Settings.";
+"release_notes" = "Join the new international Proactiview group on Telegram from Help and contact. Help and contact also links to the GitHub repository. The welcome screen now identifies Gemini Live Duplex 1 in the shared settings option. On Windows, screen readers read the model order instructions once and keyboard focus follows the model you move.";
 "welcome.description" = "Talk live with an assistant and hear descriptions of what the camera sees. The assistant can describe important changes in the image even before you ask.";
 "call.toggle_microphone" = "Toggle microphone";
 "call.toggle_camera" = "Toggle camera";
@@ -244,6 +244,8 @@
 "move_up" = "Move up";
 "move_down" = "Move down";
 "home_tab" = "Home";
+"help_github" = "Proactiview repository on GitHub";
+"help_telegram" = "International Proactiview community on Telegram";
 "help_contact" = "Help and contact";
 "tips" = "Usage tips";
 "duplex_shared" = "Use Gemini 4 Live settings";

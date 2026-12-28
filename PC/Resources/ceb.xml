@@ -166,7 +166,7 @@
     <string name="whats_new">Unsa ang bag-o</string>
     <string name="whats_new_version">Unsa ang bag-o sa {0}</string>
     <string name="help_voice_examples">"Tapusa kini nga tawag."&#10;“Pagkuha ug litrato karon.”&#10;"Pagkuha og litrato kung ang akong tibuuk nga nawong naa sa frame."&#10;“Pagkuha ug screenshot.”&#10;“Sultihi ko kon mosiga na ang screen.”&#10;“Pangitaa sa web kon asa ko makapalit ug sama niini.”</string>
-    <string name="release_notes">Pilia ang han-ay sa mga modelo sa welcome screen.</string>
+    <string name="release_notes">Bag-ong internasyonal nga grupo sa Proactiview sa Telegram.</string>
     <string name="call_message">Mensahe sa modelo</string>
     <string name="call_message_send">Ipadala</string>
     <string name="call_message_error">Ang mensahe dili mapadala.</string>
@@ -188,6 +188,8 @@
     <string name="move_up">Pagtaas</string>
     <string name="move_down">Lihok paubos</string>
     <string name="home_tab">Balay</string>
+    <string name="help_github">Tipiganan sa code Proactiview · GitHub</string>
+    <string name="help_telegram">Internasyonal nga komunidad Proactiview · Telegram</string>
     <string name="help_contact">Tabang ug kontak</string>
     <string name="tips">Mga tip sa paggamit</string>
     <string name="duplex_shared">Gamita ang mga setting sa Gemini 4 Live</string>

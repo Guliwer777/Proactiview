@@ -166,7 +166,7 @@
     <string name="whats_new">Τι νέο υπάρχει</string>
     <string name="whats_new_version">Τι νέο υπάρχει στο {0}</string>
     <string name="help_voice_examples">«Τερμάτισε την κλήση.»&#10;«Βγάλε μια φωτογραφία τώρα.»&#10;«Βγάλε μια φωτογραφία όταν φαίνεται ολόκληρο το πρόσωπό μου στο κάδρο.»&#10;«Τράβηξε ένα στιγμιότυπο οθόνης.»&#10;«Ειδοποίησέ με όταν ανάψει η οθόνη.»&#10;«Ψάξε στο διαδίκτυο πού μπορώ να αγοράσω κάτι παρόμοιο.»</string>
-    <string name="release_notes">Επιλέξτε τη σειρά των μοντέλων στην οθόνη υποδοχής.</string>
+    <string name="release_notes">Νέα διεθνής ομάδα Proactiview στο Telegram.</string>
     <string name="call_message">Μήνυμα στο μοντέλο</string>
     <string name="call_message_send">Στέλνω</string>
     <string name="call_message_error">Δεν ήταν δυνατή η αποστολή του μηνύματος.</string>
@@ -188,6 +188,8 @@
     <string name="move_up">Μετακινηθείτε προς τα πάνω</string>
     <string name="move_down">Μετακίνηση προς τα κάτω</string>
     <string name="home_tab">Σπίτι</string>
+    <string name="help_github">Αποθετήριο Proactiview · GitHub</string>
+    <string name="help_telegram">Διεθνής κοινότητα Proactiview · Telegram</string>
     <string name="help_contact">Βοήθεια και επικοινωνία</string>
     <string name="tips">Συμβουλές χρήσης</string>
     <string name="duplex_shared">Χρήση των ρυθμίσεων του Gemini 4 Live</string>

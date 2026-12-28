@@ -11,7 +11,7 @@
     <string name="help_voice">कॉल के दौरान बोलकर दिए जाने वाले निर्देश</string>
     <string name="help_voice_examples">“यह कॉल खत्म करो।”\n“अभी फ़ोटो लो।”\n“जब मेरा पूरा चेहरा फ़्रेम में हो, तब फ़ोटो लो।”\n“स्क्रीनशॉट लो।”\n“स्क्रीन रोशन हो जाए तो मुझे बताओ।”\n“इंटरनेट पर खोजो कि ऐसी चीज़ कहाँ खरीद सकते हैं।”</string>
     <string name="help_voice_light">“टॉर्च चालू करो।”\n“टॉर्च बंद करो।”</string>
-    <string name="release_notes">स्वागत स्क्रीन पर मॉडलों का क्रम चुनें।</string>
+    <string name="release_notes">Telegram पर नया अंतरराष्ट्रीय Proactiview समूह.</string>
     <string name="call_message_open">संदेश लिखें</string>
     <string name="call_message">मॉडल को संदेश</string>
     <string name="call_message_send">भेजें</string>

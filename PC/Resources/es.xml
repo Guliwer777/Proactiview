@@ -164,7 +164,7 @@
     <string name="whats_new">Novedades</string>
     <string name="whats_new_version">Novedades de la versión {0}</string>
     <string name="help_voice_examples">«Termina esta llamada».&#10;«Haz una foto ahora».&#10;«Haz una foto cuando aparezca toda mi cara».&#10;«Haz una captura de pantalla».&#10;«Avísame cuando se ilumine la pantalla».&#10;«Busca en Internet dónde puedo comprar algo así».</string>
-    <string name="release_notes">Elige el orden de los modelos en la pantalla de bienvenida. Al cambiar de modelo, el lector de pantalla anuncia su nombre. Se ha corregido un fallo que cerraba la aplicación al abrir los ajustes en Windows.</string>
+    <string name="release_notes">Nuevo grupo internacional de Proactiview en Telegram.</string>
     <string name="call_message">Mensaje a la modelo.</string>
     <string name="call_message_send">Enviar</string>
     <string name="call_message_error">No se pudo enviar el mensaje.</string>
@@ -189,6 +189,8 @@
     <string name="move_up">Subir</string>
     <string name="move_down">Bajar</string>
     <string name="home_tab">Hogar</string>
+    <string name="help_github">Repositorio Proactiview · GitHub</string>
+    <string name="help_telegram">Comunidad internacional Proactiview · Telegram</string>
     <string name="help_contact">Ayuda y contacto</string>
     <string name="tips">Consejos de uso</string>
     <string name="duplex_shared">Usar la configuración de Gemini 4 Live</string>

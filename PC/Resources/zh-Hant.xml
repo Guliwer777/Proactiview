@@ -166,7 +166,7 @@
     <string name="whats_new">什麼是新的</string>
     <string name="whats_new_version">{0} 的新功能</string>
     <string name="help_voice_examples">「結束通話。」&#10;「現在拍一張照片。」&#10;「等我的整張臉都入鏡時再拍照。」&#10;「擷取螢幕畫面。」&#10;「螢幕亮起時告訴我。」&#10;「上網查一下哪裡能買到類似的東西。」</string>
-    <string name="release_notes">現在可以在歡迎畫面設定模型順序。切換模型後，螢幕閱讀器會讀出目前模型的名稱。修正了 Windows 版開啟設定時當機的問題。</string>
+    <string name="release_notes">Proactiview 在 Telegram 上成立了新的國際交流群。</string>
     <string name="call_message">給模特兒留言</string>
     <string name="call_message_send">傳送</string>
     <string name="call_message_error">訊息無法發送。</string>
@@ -188,6 +188,8 @@
     <string name="move_up">向上移動</string>
     <string name="move_down">下移</string>
     <string name="home_tab">家</string>
+    <string name="help_github">Proactiview · 程式碼儲存庫 · GitHub</string>
+    <string name="help_telegram">Proactiview · 國際社群 · Telegram</string>
     <string name="help_contact">幫助和聯繫方式</string>
     <string name="tips">使用技巧</string>
     <string name="duplex_shared">使用 Gemini 4 Live 的設定</string>

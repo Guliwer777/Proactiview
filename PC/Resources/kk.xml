@@ -166,7 +166,7 @@
     <string name="whats_new">Не жаңалық</string>
     <string name="whats_new_version">{0}-де қандай жаңалықтар бар</string>
     <string name="help_voice_examples">«Бұл қоңырауды аяқтаңыз.»&#10;«Қазір суретке түсіріңіз.»&#10;«Бүкіл бетім кадрда болған кезде суретке түсіріңіз».&#10;«Скриншот түсіріңіз».&#10;«Экран жанған кезде айтыңыз.»&#10;«Осындай нәрсені қайдан сатып алуға болатынын интернеттен іздеңіз».</string>
-    <string name="release_notes">Сәлемдесу экранында модельдердің ретін таңдаңыз.</string>
+    <string name="release_notes">Telegram-дағы жаңа халықаралық Proactiview тобы.</string>
     <string name="call_message">Үлгіге хабарлама</string>
     <string name="call_message_send">Жіберу</string>
     <string name="call_message_error">Хабарды жіберу мүмкін болмады.</string>
@@ -188,6 +188,8 @@
     <string name="move_up">Жоғары жылжытыңыз</string>
     <string name="move_down">Төмен жылжытыңыз</string>
     <string name="home_tab">Үй</string>
+    <string name="help_github">Код қоймасы Proactiview · GitHub</string>
+    <string name="help_telegram">Халықаралық қауымдастық Proactiview · Telegram</string>
     <string name="help_contact">Көмек және байланыс</string>
     <string name="tips">Қолдану бойынша кеңестер</string>
     <string name="duplex_shared">Gemini 4 Live параметрлерін пайдалану</string>

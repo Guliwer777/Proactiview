@@ -187,6 +187,8 @@
     <string name="move_up">Μετακινηθείτε προς τα πάνω</string>
     <string name="move_down">Μετακίνηση προς τα κάτω</string>
     <string name="home_tab">Σπίτι</string>
+    <string name="help_github">Αποθετήριο Proactiview · GitHub</string>
+    <string name="help_telegram">Διεθνής κοινότητα Proactiview · Telegram</string>
     <string name="help_contact">Βοήθεια και επικοινωνία</string>
     <string name="tips">Συμβουλές χρήσης</string>
     <string name="speaker_gemini">Μοντέλο</string>

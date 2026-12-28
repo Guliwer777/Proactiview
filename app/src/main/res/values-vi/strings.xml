@@ -187,6 +187,8 @@
     <string name="move_up">Di chuyển lên</string>
     <string name="move_down">Di chuyển xuống</string>
     <string name="home_tab">Trang chủ</string>
+    <string name="help_github">Kho mã nguồn Proactiview · GitHub</string>
+    <string name="help_telegram">Cộng đồng quốc tế Proactiview · Telegram</string>
     <string name="help_contact">Trợ giúp và liên hệ</string>
     <string name="tips">Mẹo sử dụng</string>
     <string name="speaker_gemini">Người mẫu</string>

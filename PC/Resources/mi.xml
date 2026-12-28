@@ -166,7 +166,7 @@
     <string name="whats_new">He aha te mea hou</string>
     <string name="whats_new_version">He aha nga mea hou i roto i te {0}</string>
     <string name="help_voice_examples">"Whakamutua tenei waea."&#10;"Tangohia he whakaahua inaianei."&#10;"Tangohia he whakaahua ina ko toku mata katoa kei roto i te anga."&#10;“Hopukina he whakaahua o te mata.”&#10;"Korero mai ki ahau ina whiti te mata."&#10;"Rapuhia te paetukutuku mo te waahi ka taea e au te hoko i tetahi mea penei."</string>
-    <string name="release_notes">Kōwhiria te raupapa o ngā tauira i te mata pōwhiri.</string>
+    <string name="release_notes">He rōpū ā-ao hou mō Proactiview ki Telegram.</string>
     <string name="call_message">Karere ki te tauira</string>
     <string name="call_message_send">Tukua</string>
     <string name="call_message_error">Kāore i taea te tuku te karere.</string>
@@ -188,6 +188,8 @@
     <string name="move_up">Neke ki runga</string>
     <string name="move_down">Nuku ki raro</string>
     <string name="home_tab">Kainga</string>
+    <string name="help_github">Pātaka waehere Proactiview · GitHub</string>
+    <string name="help_telegram">Hapori ā-ao Proactiview · Telegram</string>
     <string name="help_contact">Awhina me te whakapā</string>
     <string name="tips">Nga tohutohu whakamahi</string>
     <string name="duplex_shared">Whakamahia ngā tautuhinga o Gemini 4 Live</string>

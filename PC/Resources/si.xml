@@ -166,7 +166,7 @@
     <string name="whats_new">මොනවද අළුත්</string>
     <string name="whats_new_version">{0} හි අලුත් දේ</string>
     <string name="help_voice_examples">"මෙම ඇමතුම අවසන් කරන්න."&#10;"දැන් ඡායාරූපයක් ගන්න."&#10;"මගේ මුළු මුහුණම රාමුවේ ඇති විට ඡායාරූපයක් ගන්න."&#10;"තිර රුවක් ගන්න."&#10;"තිරය දැල්වෙන විට මට කියන්න."&#10;"මට මෙවැනි දෙයක් මිලදී ගත හැක්කේ කොහිදැයි වෙබයේ සොයන්න."</string>
-    <string name="release_notes">පිළිගැනීමේ තිරයේ ආකෘතිවල අනුපිළිවෙළ තෝරන්න.</string>
+    <string name="release_notes">Telegram හි නව ජාත්‍යන්තර Proactiview කණ්ඩායම.</string>
     <string name="call_message">ආකෘතියට පණිවිඩයක්</string>
     <string name="call_message_send">යවන්න</string>
     <string name="call_message_error">පණිවිඩය යැවීමට නොහැකි විය.</string>
@@ -188,6 +188,8 @@
     <string name="move_up">ඉහළට ගමන් කරන්න</string>
     <string name="move_down">පහළට ගමන් කරන්න</string>
     <string name="home_tab">නිවස</string>
+    <string name="help_github">කේත ගබඩාව Proactiview · GitHub</string>
+    <string name="help_telegram">ජාත්‍යන්තර ප්‍රජාව Proactiview · Telegram</string>
     <string name="help_contact">උදව් සහ සම්බන්ධ වන්න</string>
     <string name="tips">භාවිත ඉඟි</string>
     <string name="duplex_shared">Gemini 4 Live සැකසුම් භාවිත කරන්න</string>

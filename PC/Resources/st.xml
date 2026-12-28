@@ -166,7 +166,7 @@
     <string name="whats_new">Tse ncha ke life</string>
     <string name="whats_new_version">Ke eng e ncha ho {0}</string>
     <string name="help_voice_examples">"Khaola mohala ona."&#10;"Nka senepe hona joale."&#10;"Nka senepe ha sefahleho sa ka kaofela se le foreiming."&#10;"Nka skrini."&#10;"Mpolelle ha skrine e khantša."&#10;“Batla tepong moo nka rekang ntho e kang ena.”</string>
-    <string name="release_notes">Khetha tatellano ea mehlala skrineng sa kamohelo.</string>
+    <string name="release_notes">Sehlopha se secha sa machaba sa Proactiview ho Telegram.</string>
     <string name="call_message">Molaetsa ho mohlala</string>
     <string name="call_message_send">Romela</string>
     <string name="call_message_error">Molaetsa ha oa khona ho romelloa.</string>
@@ -188,6 +188,8 @@
     <string name="move_up">Suthela holimo</string>
     <string name="move_down">Suthela fatshe</string>
     <string name="home_tab">Lehae</string>
+    <string name="help_github">Polokelo ea khoutu Proactiview · GitHub</string>
+    <string name="help_telegram">Sechaba sa machaba Proactiview · Telegram</string>
     <string name="help_contact">Thuso le ho ikopanya</string>
     <string name="tips">Litlhahiso tsa tšebeliso</string>
     <string name="duplex_shared">Sebelisa litlhophiso tsa Gemini 4 Live</string>

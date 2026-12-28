@@ -187,6 +187,8 @@
     <string name="move_up">Posuňte se nahoru</string>
     <string name="move_down">Posuňte se dolů</string>
     <string name="home_tab">Domov</string>
+    <string name="help_github">Repozitář Proactiview · GitHub</string>
+    <string name="help_telegram">Mezinárodní komunita Proactiview · Telegram</string>
     <string name="help_contact">Pomoc a kontakt</string>
     <string name="tips">Tipy k použití</string>
     <string name="speaker_gemini">Model</string>

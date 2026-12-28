@@ -184,7 +184,7 @@
 "openai_api_key" = "Furaha API";
 "welcome_start" = "Aan bilowno";
 "call.options" = "Koontaroolada wada hadalka oo badan";
-"release_notes" = "Ka dooro kala horraynta moodooyinka shaashadda soo dhawaynta.";
+"release_notes" = "Kooxda cusub ee caalamiga ah ee Proactiview ee Telegram.";
 "welcome.description" = "Si toos ah ula hadal kaaliye oo dhegayso sharraxaadda waxa kamaraddu aragto. Iyadoo ku xiran qaabka, waxaad sidoo kale maqli kartaa isbeddellada muhiimka ah adigoon weydiin.";
 "call.toggle_microphone" = "Aamus makarafoonka / Daar makarafoonka mar kale";
 "call.toggle_camera" = "Daar kamarada / Dami kamarada";
@@ -223,6 +223,8 @@
 "move_up" = "Kor u dhaqaaq";
 "move_down" = "Hoos u dhaqaaq";
 "home_tab" = "Guriga";
+"help_github" = "Kaydka koodhka Proactiview · GitHub";
+"help_telegram" = "Bulshada caalamiga ah Proactiview · Telegram";
 "help_contact" = "Caawin iyo xiriir";
 "tips" = "Tilmaamaha isticmaalka";
 "duplex_shared" = "Adeegso dejimaha Gemini 4 Live";

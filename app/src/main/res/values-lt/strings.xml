@@ -187,6 +187,8 @@
     <string name="move_up">Judėti aukštyn</string>
     <string name="move_down">Judėti žemyn</string>
     <string name="home_tab">Pradžia</string>
+    <string name="help_github">Kodo saugykla Proactiview · GitHub</string>
+    <string name="help_telegram">Tarptautinė bendruomenė Proactiview · Telegram</string>
     <string name="help_contact">Pagalba ir susisiekite</string>
     <string name="tips">Naudojimo patarimai</string>
     <string name="speaker_gemini">Modelis</string>

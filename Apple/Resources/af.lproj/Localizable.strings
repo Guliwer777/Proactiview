@@ -184,7 +184,7 @@
 "openai_api_key" = "API sleutel";
 "welcome_start" = "Kom ons begin";
 "call.options" = "Meer gesprekkontroles";
-"release_notes" = "Kies die volgorde van die modelle op die verwelkomingskerm.";
+"release_notes" = "Nuwe internasionale Proactiview-groep op Telegram.";
 "welcome.description" = "Gesels regstreeks met 'n assistent en hoor beskrywings van wat die kamera sien. Afhangende van die model, kan jy ook hoor van belangrike veranderinge sonder om te vra.";
 "call.toggle_microphone" = "Demp mikrofoon / Ontdemp mikrofoon";
 "call.toggle_camera" = "Skakel kamera aan / Skakel kamera af";
@@ -223,6 +223,8 @@
 "move_up" = "Beweeg op";
 "move_down" = "Beweeg af";
 "home_tab" = "Tuis";
+"help_github" = "Bewaarplek Proactiview · GitHub";
+"help_telegram" = "Internasionale gemeenskap Proactiview · Telegram";
 "help_contact" = "Help en kontak";
 "tips" = "Gebruik wenke";
 "duplex_shared" = "Gebruik Gemini 4 Live se instellings";

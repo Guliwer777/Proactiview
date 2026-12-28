@@ -187,6 +187,8 @@
     <string name="move_up">حرکت به بالا</string>
     <string name="move_down">به پایین حرکت کنید</string>
     <string name="home_tab">صفحه اصلی</string>
+    <string name="help_github">مخزن کد Proactiview · GitHub</string>
+    <string name="help_telegram">جامعهٔ بین‌المللی Proactiview · Telegram</string>
     <string name="help_contact">کمک و تماس بگیرید</string>
     <string name="tips">نکات استفاده</string>
     <string name="speaker_gemini">مدل</string>

@@ -166,7 +166,7 @@
     <string name="whats_new">چه چیزی جدید است</string>
     <string name="whats_new_version">آنچه در {0} جدید است</string>
     <string name="help_voice_examples">«این تماس را تمام کن.»&#10;«الان عکس بگیر.»&#10;«وقتی تمام صورتم در کادر بود، عکس بگیر.»&#10;«از صفحه عکس بگیر.»&#10;«وقتی صفحه روشن شد، به من خبر بده.»&#10;«در اینترنت بگرد و ببین از کجا می‌توانم چیزی شبیه این بخرم.»</string>
-    <string name="release_notes">ترتیب مدل‌ها را در صفحهٔ خوشامدگویی انتخاب کنید.</string>
+    <string name="release_notes">گروه بین‌المللی جدید Proactiview در تلگرام.</string>
     <string name="call_message">پیام به مدل</string>
     <string name="call_message_send">ارسال کنید</string>
     <string name="call_message_error">پیام ارسال نشد.</string>
@@ -188,6 +188,8 @@
     <string name="move_up">حرکت به بالا</string>
     <string name="move_down">به پایین حرکت کنید</string>
     <string name="home_tab">صفحه اصلی</string>
+    <string name="help_github">مخزن کد Proactiview · GitHub</string>
+    <string name="help_telegram">جامعهٔ بین‌المللی Proactiview · Telegram</string>
     <string name="help_contact">کمک و تماس بگیرید</string>
     <string name="tips">نکات استفاده</string>
     <string name="duplex_shared">استفاده از تنظیمات Gemini 4 Live</string>

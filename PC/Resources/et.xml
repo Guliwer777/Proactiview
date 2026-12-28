@@ -166,7 +166,7 @@
     <string name="whats_new">Mis on uut</string>
     <string name="whats_new_version">Mis on {0} uut?</string>
     <string name="help_voice_examples">„Lõpeta kõne.“&#10;„Tee kohe foto.“&#10;„Tee foto, kui kogu mu nägu on kaadris.“&#10;„Tee ekraanipilt.“&#10;„Anna teada, kui ekraan süttib.“&#10;„Otsi veebist, kust ma saaksin midagi sarnast osta.“</string>
-    <string name="release_notes">Valige tervituskuval mudelite järjekord.</string>
+    <string name="release_notes">Uus rahvusvaheline Proactiviewi grupp Telegramis.</string>
     <string name="call_message">Sõnum modellile</string>
     <string name="call_message_send">Saada</string>
     <string name="call_message_error">Sõnumit ei saanud saata.</string>
@@ -188,6 +188,8 @@
     <string name="move_up">Liigu üles</string>
     <string name="move_down">Liigu alla</string>
     <string name="home_tab">Kodu</string>
+    <string name="help_github">Koodihoidla Proactiview · GitHub</string>
+    <string name="help_telegram">Rahvusvaheline kogukond Proactiview · Telegram</string>
     <string name="help_contact">Abi ja kontakt</string>
     <string name="tips">Kasutusnõuanded</string>
     <string name="duplex_shared">Kasuta Gemini 4 Live’i seadeid</string>

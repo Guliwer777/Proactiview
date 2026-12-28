@@ -184,7 +184,7 @@
 "openai_api_key" = "API key";
 "welcome_start" = "Mu fara";
 "call.options" = "Ƙarin sarrafa tattaunawa";
-"release_notes" = "Zaɓi jerin samfura a allon maraba.";
+"release_notes" = "Sabuwar ƙungiyar Proactiview ta duniya a Telegram.";
 "welcome.description" = "Yi hira kai tsaye da mataimaki, ka saurari bayanin abin da kyamara take gani. Dangane da samfurin, zaka iya kuma ji game da muhimman canje-canje ba tare da tambaya ba.";
 "call.toggle_microphone" = "A kashe makirufo / Kunna makirufo ɗin";
 "call.toggle_camera" = "Kunna kamara / Kashe kamara";
@@ -223,6 +223,8 @@
 "move_up" = "Matsa sama";
 "move_down" = "Matsa ƙasa";
 "home_tab" = "Gida";
+"help_github" = "Ma’ajiyar lamba Proactiview · GitHub";
+"help_telegram" = "Ƙungiyar duniya Proactiview · Telegram";
 "help_contact" = "Taimako da tuntuɓar juna";
 "tips" = "Tukwici na amfani";
 "duplex_shared" = "Yi amfani da saitunan Gemini 4 Live";

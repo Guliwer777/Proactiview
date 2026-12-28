@@ -166,7 +166,7 @@
     <string name="whats_new">Újdonságok</string>
     <string name="whats_new_version">A {0} újdonságai</string>
     <string name="help_voice_examples">„Fejezd be a hívást.”&#10;„Most készíts egy fotót.”&#10;„Készíts fotót, amikor az egész arcom látszik a képen.”&#10;„Készíts képernyőképet.”&#10;„Szólj, amikor felvillan a képernyő.”&#10;„Keresd meg az interneten, hol vehetek ilyesmit.”</string>
-    <string name="release_notes">Az üdvözlőképernyőn kiválaszthatja a modellek sorrendjét.</string>
+    <string name="release_notes">Új nemzetközi Proactiview-csoport a Telegramon.</string>
     <string name="call_message">Üzenet a modellnek</string>
     <string name="call_message_send">Elküld</string>
     <string name="call_message_error">Az üzenetet nem sikerült elküldeni.</string>
@@ -188,6 +188,8 @@
     <string name="move_up">Lépj felfelé</string>
     <string name="move_down">Mozgás lefelé</string>
     <string name="home_tab">Otthon</string>
+    <string name="help_github">Kódtár Proactiview · GitHub</string>
+    <string name="help_telegram">Nemzetközi közösség Proactiview · Telegram</string>
     <string name="help_contact">Segítség és kapcsolatfelvétel</string>
     <string name="tips">Használati tippek</string>
     <string name="duplex_shared">A Gemini 4 Live beállításainak használata</string>

@@ -184,7 +184,7 @@
 "openai_api_key" = "API金鑰";
 "welcome_start" = "開始使用";
 "call.options" = "更多對話控制";
-"release_notes" = "現在可以在歡迎畫面設定模型順序。切換模型後，螢幕閱讀器會讀出目前模型的名稱。修正了 Windows 版開啟設定時當機的問題。";
+"release_notes" = "Proactiview 在 Telegram 上成立了新的國際交流群。";
 "welcome.description" = "與助理即時對話，並聆聽對相機所見內容的描述。助理也能主動描述畫面中的重要變化，無需你提問。";
 "call.toggle_microphone" = "麥克風靜音 / 取消麥克風靜音";
 "call.toggle_camera" = "開啟相機 / 關閉相機";
@@ -223,6 +223,8 @@
 "move_up" = "向上移動";
 "move_down" = "下移";
 "home_tab" = "家";
+"help_github" = "Proactiview · 程式碼儲存庫 · GitHub";
+"help_telegram" = "Proactiview · 國際社群 · Telegram";
 "help_contact" = "幫助和聯繫方式";
 "tips" = "使用技巧";
 "duplex_shared" = "使用 Gemini 4 Live 的設定";

@@ -167,7 +167,7 @@
     <string name="whats_new">What’s new</string>
     <string name="whats_new_version">What’s new in {0}</string>
     <string name="help_voice_examples">“End this call.”&#10;“Take a photo now.”&#10;“Take a photo when my whole face is in the frame.”&#10;“Take a screenshot.”&#10;“Tell me when the screen lights up.”&#10;“Search the web for where I can buy something like this.”</string>
-    <string name="release_notes">Choose the order of models during setup. Screen readers now announce the model that takes over a conversation. On Windows, we restored the home screen layout and fixed a crash when opening Settings.</string>
+    <string name="release_notes">Join the new international Proactiview group on Telegram from Help and contact. Help and contact also links to the GitHub repository. The welcome screen now identifies Gemini Live Duplex 1 in the shared settings option. On Windows, screen readers read the model order instructions once and keyboard focus follows the model you move.</string>
     <string name="call_message">Message to the model</string>
     <string name="call_message_send">Send</string>
     <string name="call_message_error">The message could not be sent.</string>
@@ -189,6 +189,8 @@
     <string name="move_up">Move up</string>
     <string name="move_down">Move down</string>
     <string name="home_tab">Home</string>
+    <string name="help_github">Proactiview repository on GitHub</string>
+    <string name="help_telegram">International Proactiview community on Telegram</string>
     <string name="help_contact">Help and contact</string>
     <string name="tips">Usage tips</string>
     <string name="duplex_shared">Use Gemini 4 Live settings</string>

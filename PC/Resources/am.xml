@@ -166,7 +166,7 @@
     <string name="whats_new">ምን አዲስ ነገር አለ</string>
     <string name="whats_new_version">በ{0} ውስጥ ምን አዲስ ነገር አለ?</string>
     <string name="help_voice_examples">"ይህን ጥሪ ጨርስ።"&#10;"አሁን ፎቶ አንሳ"&#10;"ፊቴ በሙሉ ፍሬም ውስጥ ሲሆን ፎቶ አንሳ።"&#10;"ቅጽበታዊ ገጽ እይታ ያንሱ።"&#10;"ስክሪኑ ሲበራ ንገረኝ"&#10;"እንዲህ ያለ ነገር የት እንደምገዛ ድሩን ፈልግ።"</string>
-    <string name="release_notes">በእንኳን ደህና መጡ ገጽ ላይ የሞዴሎቹን ቅደም ተከተል ይምረጡ።</string>
+    <string name="release_notes">አዲስ ዓለም አቀፍ የProactiview ቡድን በTelegram ላይ.</string>
     <string name="call_message">ለአምሳያው መልእክት</string>
     <string name="call_message_send">ላክ</string>
     <string name="call_message_error">መልእክቱ መላክ አልተቻለም።</string>
@@ -188,6 +188,8 @@
     <string name="move_up">ወደ ላይ ተንቀሳቀስ</string>
     <string name="move_down">ወደ ታች ውሰድ</string>
     <string name="home_tab">ቤት</string>
+    <string name="help_github">የኮድ ማከማቻ Proactiview · GitHub</string>
+    <string name="help_telegram">ዓለም አቀፍ ማህበረሰብ Proactiview · Telegram</string>
     <string name="help_contact">እርዳታ እና ግንኙነት</string>
     <string name="tips">የአጠቃቀም ምክሮች</string>
     <string name="duplex_shared">የGemini 4 Live ቅንብሮችን ተጠቀም</string>

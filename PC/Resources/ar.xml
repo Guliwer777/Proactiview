@@ -164,7 +164,7 @@
     <string name="whats_new">ما الجديد</string>
     <string name="whats_new_version">ما الجديد في الإصدار {0}</string>
     <string name="help_voice_examples">«أنهِ هذه المكالمة».&#10;«التقط صورة الآن».&#10;«التقط صورة عندما يظهر وجهي بالكامل».&#10;«التقط لقطة شاشة».&#10;«أخبرني عندما تضيء الشاشة».&#10;«ابحث في الإنترنت عن مكان شراء شيء كهذا».</string>
-    <string name="release_notes">يمكنك الآن اختيار ترتيب النماذج على شاشة الترحيب.</string>
+    <string name="release_notes">مجموعة Proactiview الدولية الجديدة على Telegram.</string>
     <string name="call_message">رسالة إلى النموذج</string>
     <string name="call_message_send">إرسال</string>
     <string name="call_message_error">تعذر إرسال الرسالة.</string>
@@ -189,6 +189,8 @@
     <string name="move_up">تحرك للأعلى</string>
     <string name="move_down">تحرك للأسفل</string>
     <string name="home_tab">بيت</string>
+    <string name="help_github">مستودع المشروع Proactiview · GitHub</string>
+    <string name="help_telegram">المجتمع الدولي Proactiview · Telegram</string>
     <string name="help_contact">المساعدة والاتصال</string>
     <string name="tips">نصائح الاستخدام</string>
     <string name="duplex_shared">استخدام إعدادات Gemini 4 Live</string>

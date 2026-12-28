@@ -164,7 +164,7 @@
     <string name="whats_new">Co nowego</string>
     <string name="whats_new_version">Co nowego w wersji {0}</string>
     <string name="help_voice_examples">„Zakończ rozmowę”.&#10;„Zrób zdjęcie teraz”.&#10;„Zrób zdjęcie, gdy cała moja twarz będzie w kadrze”.&#10;„Zrób zrzut ekranu”.&#10;„Daj znać, kiedy ekran się rozjaśni”.&#10;„Zobacz w internecie, gdzie mogę kupić coś takiego”.</string>
-    <string name="release_notes">Na ekranie powitalnym możesz ustawić kolejność modeli. Po przełączeniu rozmowy czytnik ekranu podaje nazwę aktywnego modelu. W Windows przywróciliśmy poprzedni układ strony głównej i naprawiliśmy błąd, przez który aplikacja zamykała się przy otwieraniu ustawień.</string>
+    <string name="release_notes">Powstała międzynarodowa grupa Proactiview na Telegramie. Dołącz do niej w sekcji Pomoc i kontakt. Dodaliśmy też przycisk otwierający repozytorium na GitHubie. Na ekranie powitalnym wiadomo teraz, że wspólne ustawienia dotyczą Gemini Live Duplex 1. W Windows czytnik ekranu odczytuje instrukcję zmiany kolejności modeli tylko raz, a fokus pozostaje na przesuwanym modelu.</string>
     <string name="call_message">Wiadomość do modelu</string>
     <string name="call_message_send">Wyślij</string>
     <string name="call_message_error">Nie udało się wysłać wiadomości.</string>
@@ -189,6 +189,8 @@
     <string name="move_up">Przenieś w górę</string>
     <string name="move_down">Przenieś w dół</string>
     <string name="home_tab">Strona główna</string>
+    <string name="help_github">Repozytorium Proactiview na GitHubie</string>
+    <string name="help_telegram">Międzynarodowa społeczność Proactiview na Telegramie</string>
     <string name="help_contact">Pomoc i kontakt</string>
     <string name="tips">Porady na temat użytkowania</string>
     <string name="duplex_shared">Użyj ustawień Gemini 4 Live</string>

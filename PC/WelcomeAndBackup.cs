@@ -19,13 +19,14 @@ internal sealed partial class MainWindow
         heading.Inlines.Add(new Run(description) { FontSize = 16, FontWeight = FontWeights.Normal });
         AutomationProperties.SetName(heading, $"{title}. {description}");
         content.Children.Add(heading);
-        var order = settings.Order.ToList();
-        content.Children.Add(Heading(strings["model_order"], false));
-        AddModelOrder(content, order);
+        AddModelOrder(content, out var order);
         var originalOpenAiKey = settings.KeyFor(true);
         var gemini = AddProviderKey(content, false, settings.ApiKey);
         var openAi = AddProviderKey(content, true, originalOpenAiKey);
         var shared = SettingsCheckBox(content, "duplex_shared", settings.DuplexUseGemini);
+        var sharedLabel = DuplexLive.Name + ". " + strings["duplex_shared"];
+        shared.Content = new TextBlock { Text = sharedLabel, TextWrapping = TextWrapping.Wrap };
+        AutomationProperties.SetName(shared, sharedLabel);
         var custom = Column();
         content.Children.Add(custom);
         var duplex = AddDuplexKey(custom);
@@ -47,7 +48,7 @@ internal sealed partial class MainWindow
             if (geminiKey.Length == 0 && openAiKey.Length == 0 && (shared.IsChecked == true || duplexKey.Length == 0))
             {
                 Announce("key_missing");
-                var firstEditor = order[0] switch
+                var firstEditor = order[0].Value switch
                 {
                     "openai" => openAi,
                     "duplex" when shared.IsChecked != true => duplex,
@@ -59,8 +60,8 @@ internal sealed partial class MainWindow
             var draft = settings with
             {
                 ApiKey = geminiKey,
-                WindowsLiveProvider = order[0],
-                ModelOrder = order.ToArray(),
+                WindowsLiveProvider = order[0].Value,
+                ModelOrder = order.Select(item => item.Value).ToArray(),
                 DuplexUseGemini = shared.IsChecked == true,
                 WelcomeCompleted = true
             };

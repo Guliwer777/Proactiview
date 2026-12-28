@@ -184,7 +184,7 @@
 "openai_api_key" = "Clav API";
 "welcome_start" = "Cumenzain";
 "call.options" = "Elements supplementars per diriger il discurs";
-"release_notes" = "Tscherna la successiun dals models sin il visur da bainvegni.";
+"release_notes" = "Nova gruppa internaziunala da Proactiview sin Telegram.";
 "welcome.description" = "Discurra directamain cun in assistent e ta lascha descriver quai che la camera vesa. Tut tenor il model audas ti era da midadas impurtantas senza dumandar.";
 "call.toggle_microphone" = "Deactivar il microfon / Activar il microfon";
 "call.toggle_camera" = "Envidar la camera. / Envidai la camera.";
@@ -223,6 +223,8 @@
 "move_up" = "Spustar ensi";
 "move_down" = "Spustar engiu";
 "home_tab" = "Pagina principala";
+"help_github" = "Depositar da code Proactiview · GitHub";
+"help_telegram" = "Cuminanza internaziunala Proactiview · Telegram";
 "help_contact" = "Agid e contact";
 "tips" = "Cussegls d'utilisaziun";
 "duplex_shared" = "Duvrar las configuraziuns da Gemini 4 Live";

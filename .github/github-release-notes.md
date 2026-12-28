@@ -1,7 +1,6 @@
-## Proactiview 5.3.2
+## Proactiview 5.3.3
 
-- Choose the order of models on the welcome screen. Proactiview skips models without an API key.
-- Screen readers announce the name of the active model after a manual or automatic switch.
-- Restored the Windows home screen layout with direct access to Settings and Help.
-- Fixed a crash when opening Settings on Windows.
-- Updated the introduction to describe live camera assistance without naming specific models.
+- Join the [new international Proactiview group on Telegram](https://t.me/proactiview) to share tips and experiences with other users.
+- Help and contact now has buttons for the Telegram group and the [Proactiview repository on GitHub](https://github.com/paoscripts/Proactiview).
+- The welcome screen now explains that Gemini Live Duplex 1 can use the Gemini 4 Live settings.
+- On Windows, screen readers read the model order and keyboard instructions once. Shift+Up and Shift+Down keep focus on the model you move.

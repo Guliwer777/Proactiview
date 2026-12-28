@@ -166,7 +166,7 @@
     <string name="whats_new">X'hemm ġdid</string>
     <string name="whats_new_version">X'hemm ġdid f'{0}</string>
     <string name="help_voice_examples">"Itemm din is-sejħa."&#10;"Ħu ritratt issa."&#10;"Ħu ritratt meta wiċċi kollu jkun fil-qafas."&#10;"Ħu screenshot."&#10;"Għidli meta l-iskrin jixgħel."&#10;"Fittex fuq il-web fejn nista' nixtri xi ħaġa bħal din."</string>
-    <string name="release_notes">Agħżel l-ordni tal-mudelli fuq l-iskrin ta’ merħba.</string>
+    <string name="release_notes">Grupp internazzjonali ġdid ta’ Proactiview fuq Telegram.</string>
     <string name="call_message">Messaġġ lill-mudell</string>
     <string name="call_message_send">Ibgħat</string>
     <string name="call_message_error">Il-messaġġ ma setax jintbagħat.</string>
@@ -188,6 +188,8 @@
     <string name="move_up">Nimxu 'l fuq</string>
     <string name="move_down">Nimxu 'l isfel</string>
     <string name="home_tab">Dar</string>
+    <string name="help_github">Repożitorju Proactiview · GitHub</string>
+    <string name="help_telegram">Komunità internazzjonali Proactiview · Telegram</string>
     <string name="help_contact">Għajnuna u kuntatt</string>
     <string name="tips">Suġġerimenti dwar l-użu</string>
     <string name="duplex_shared">Uża s-settings ta’ Gemini 4 Live</string>

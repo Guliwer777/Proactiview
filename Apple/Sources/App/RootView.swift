@@ -206,7 +206,7 @@ private struct WelcomeView: View {
                 NavigationLink(L("model_order")) { ModelOrderView(draft: $draft) }
                 ProviderKeyField(title: L("settings.api_key") + " (Gemini)", key: $gemini, openAi: false)
                 ProviderKeyField(title: L("openai_api_key") + " (OpenAI)", key: $openAi, openAi: true)
-                Toggle(L("duplex_shared"), isOn: $draft.duplexUseGemini)
+                Toggle(DuplexProtocol.name + ". " + L("duplex_shared"), isOn: $draft.duplexUseGemini)
                 if !draft.duplexUseGemini {
                     ProviderKeyField(title: L("settings.api_key") + " (" + DuplexProtocol.name + ")",
                                      key: $duplex, openAi: false, duplex: true)
@@ -331,10 +331,14 @@ private func validKey(_ key: String) -> Bool {
 }
 
 private struct HelpView: View {
+    @Environment(\.openURL) private var openURL
+
     var body: some View {
         List {
             NavigationLink(L("tips")) { TipsView() }
             NavigationLink(L("home.whats_new")) { WhatsNewView() }
+            Button(L("help_github")) { openURL(URL(string: "https://github.com/paoscripts/Proactiview")!) }
+            Button(L("help_telegram")) { openURL(URL(string: "https://t.me/proactiview")!) }
             Link("paulinagajoch@gmail.com", destination: URL(string: "mailto:paulinagajoch@gmail.com")!)
             Link("kazek5p@gmail.com", destination: URL(string: "mailto:kazek5p@gmail.com")!)
         }
@@ -379,7 +383,7 @@ private struct WhatsNewView: View {
 }
 
 private var installedAppVersion: String {
-    Bundle.main.object(forInfoDictionaryKey: "CFBundleShortVersionString") as? String ?? "5.3.2"
+    Bundle.main.object(forInfoDictionaryKey: "CFBundleShortVersionString") as? String ?? "5.3.3"
 }
 
 private struct HomeNavigationLabel: View {

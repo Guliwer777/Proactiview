@@ -187,6 +187,8 @@
     <string name="move_up">Շարժվեք վերև</string>
     <string name="move_down">Տեղափոխեք ներքև</string>
     <string name="home_tab">Տուն</string>
+    <string name="help_github">Կոդի պահոց Proactiview · GitHub</string>
+    <string name="help_telegram">Միջազգային համայնք Proactiview · Telegram</string>
     <string name="help_contact">Օգնություն և կապ</string>
     <string name="tips">Օգտագործման խորհուրդներ</string>
     <string name="speaker_gemini">Մոդել</string>

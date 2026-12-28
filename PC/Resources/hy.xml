@@ -166,7 +166,7 @@
     <string name="whats_new">Ինչ նորություն կա</string>
     <string name="whats_new_version">Ինչ նորություն կա {0}-ում</string>
     <string name="help_voice_examples">«Վերջացրեք այս զանգը»:&#10;«Հիմա լուսանկարիր»:&#10;«Լուսանկարիր, երբ ամբողջ դեմքս կադրում է»:&#10;«Վերցրեք սքրինշոթ»:&#10;«Ասա ինձ, երբ էկրանը լուսավորվի»:&#10;«Որոնեք համացանցում, որտեղ կարող եմ նման բան գնել»:</string>
-    <string name="release_notes">Բարի գալուստի էկրանին ընտրեք մոդելների հերթականությունը։</string>
+    <string name="release_notes">Proactiview-ի նոր միջազգային խումբը Telegram-ում.</string>
     <string name="call_message">Հաղորդագրություն մոդելին</string>
     <string name="call_message_send">Ուղարկել</string>
     <string name="call_message_error">Հաղորդագրությունը չհաջողվեց ուղարկել:</string>
@@ -188,6 +188,8 @@
     <string name="move_up">Շարժվեք վերև</string>
     <string name="move_down">Տեղափոխեք ներքև</string>
     <string name="home_tab">Տուն</string>
+    <string name="help_github">Կոդի պահոց Proactiview · GitHub</string>
+    <string name="help_telegram">Միջազգային համայնք Proactiview · Telegram</string>
     <string name="help_contact">Օգնություն և կապ</string>
     <string name="tips">Օգտագործման խորհուրդներ</string>
     <string name="duplex_shared">Օգտագործել Gemini 4 Live-ի կարգավորումները</string>

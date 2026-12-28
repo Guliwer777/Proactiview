@@ -203,7 +203,7 @@
 "openai_api_key" = "APIキー";
 "welcome_start" = "始めましょう";
 "call.options" = "その他の会話操作";
-"release_notes" = "ようこそ画面でモデルの順序を設定できます。モデルの切り替え後にスクリーンリーダーがモデル名を読み上げます。Windowsで設定を開くとアプリが終了する問題を修正しました。";
+"release_notes" = "TelegramにProactiviewの国際グループができました。";
 "welcome.description" = "アシスタントとリアルタイムで会話し、カメラに映っているものの説明を音声で聞けます。質問しなくても、アシスタントが映像の重要な変化を説明することがあります。";
 "call.toggle_microphone" = "マイクをミュート / マイクのミュートを解除";
 "call.toggle_camera" = "カメラをオンにする / カメラをオフにする";
@@ -242,6 +242,8 @@
 "move_up" = "上に移動";
 "move_down" = "下に移動";
 "home_tab" = "家";
+"help_github" = "Proactiview · リポジトリ · GitHub";
+"help_telegram" = "Proactiview · 国際コミュニティ · Telegram";
 "help_contact" = "ヘルプと連絡先";
 "tips" = "使い方のヒント";
 "duplex_shared" = "Gemini 4 Live の設定を使用する";

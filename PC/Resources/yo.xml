@@ -166,7 +166,7 @@
     <string name="whats_new">Kini tuntun</string>
     <string name="whats_new_version">Kini tuntun ni {0}</string>
     <string name="help_voice_examples">"Pari ipe yii."&#10;"Ya fọto ni bayi."&#10;“Ya fọ́tò nígbà tí gbogbo ojú mi bá hàn nínú àwòrán.”&#10;"Ya sikirinifoto."&#10;"Sọ fun mi nigbati iboju ba tan."&#10;"Ṣawari aaye ayelujara fun ibiti mo ti le ra nkan bii eyi."</string>
-    <string name="release_notes">Yan bí àwọn àwòṣe ṣe máa tẹ̀ lé ara wọn lórí ojú ìtẹ́wọ́gbà.</string>
+    <string name="release_notes">Ẹgbẹ́ Proactiview àgbáyé tuntun lórí Telegram.</string>
     <string name="call_message">Ifiranṣẹ si awoṣe</string>
     <string name="call_message_send">Firanṣẹ</string>
     <string name="call_message_error">A ko le fi ifiranṣẹ ranṣẹ.</string>
@@ -188,6 +188,8 @@
     <string name="move_up">Gbe soke</string>
     <string name="move_down">Yi lọ si isalẹ</string>
     <string name="home_tab">Ile</string>
+    <string name="help_github">Ibi ìpamọ́ kóòdù Proactiview · GitHub</string>
+    <string name="help_telegram">Àwùjọ àgbáyé Proactiview · Telegram</string>
     <string name="help_contact">Iranlọwọ ati olubasọrọ</string>
     <string name="tips">Awọn imọran lilo</string>
     <string name="duplex_shared">Lo àwọn ètò Gemini 4 Live</string>

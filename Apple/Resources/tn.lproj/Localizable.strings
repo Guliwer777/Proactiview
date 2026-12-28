@@ -184,7 +184,7 @@
 "openai_api_key" = "Senotlolo sa API";
 "welcome_start" = "A re simololeng";
 "call.options" = "Ditaolo tse dingwe tsa motlotlo";
-"release_notes" = "Tlhopha tatelano ya dimotlolo mo sekirining sa kamogelo.";
+"release_notes" = "Setlhopha se secha sa boditšhabatšhaba sa Proactiview mo Telegram.";
 "welcome.description" = "Bua ka tlhamalalo le mothusi mme o reetse tlhaloso ya se khamera e se bonang. Go ikaegile ka sekao, o ka utlwa gape ka diphetogo tsa botlhokwa ntle le go botsa.";
 "call.toggle_microphone" = "Didimatsa maekerofouno / Busetsa modumo wa maekerofouno";
 "call.toggle_camera" = "Tobetsa khamera / Tima khamera";
@@ -223,6 +223,8 @@
 "move_up" = "Sutela kwa godimo";
 "move_down" = "Sutela kwa tlase";
 "home_tab" = "Gae";
+"help_github" = "Polokelo ya khoutu Proactiview · GitHub";
+"help_telegram" = "Setšhaba sa boditšhabatšhaba Proactiview · Telegram";
 "help_contact" = "Thuso le go ikgolaganya le";
 "tips" = "Dikeletso tsa tiriso";
 "duplex_shared" = "Dirisa dipeakanyo tsa Gemini 4 Live";

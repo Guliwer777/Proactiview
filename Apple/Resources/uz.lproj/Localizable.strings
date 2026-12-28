@@ -184,7 +184,7 @@
 "openai_api_key" = "API kaliti";
 "welcome_start" = "Boshlaymiz";
 "call.options" = "Koʻproq suhbat boshqaruvlari";
-"release_notes" = "Kutib olish ekranida modellar tartibini tanlang.";
+"release_notes" = "Telegramda yangi xalqaro Proactiview guruhi.";
 "welcome.description" = "Yordamchi bilan jonli suhbatlashing va kamera koʻrayotgan narsalar tavsifini tinglang. Modelga qarab, muhim o'zgarishlar haqida so'ramasdan ham eshitishingiz mumkin.";
 "call.toggle_microphone" = "Mikrofon ovozini o'chirish / Mikrofon ovozini yoqish";
 "call.toggle_camera" = "Kamerani yoqing / Kamerani o'chiring";
@@ -223,6 +223,8 @@
 "move_up" = "Yuqoriga siljiting";
 "move_down" = "Pastga siljiting";
 "home_tab" = "Uy";
+"help_github" = "Kod ombori Proactiview · GitHub";
+"help_telegram" = "Xalqaro hamjamiyat Proactiview · Telegram";
 "help_contact" = "Yordam va aloqa";
 "tips" = "Foydalanish bo'yicha maslahatlar";
 "duplex_shared" = "Gemini 4 Live sozlamalaridan foydalanish";

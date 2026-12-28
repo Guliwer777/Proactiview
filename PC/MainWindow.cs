@@ -271,6 +271,8 @@ internal sealed partial class MainWindow : Window
         var tips = Button("tips", () => ShowInformation(strings["tips"], strings["help_voice_examples"], ShowHelp));
         content.Children.Add(tips);
         content.Children.Add(Button("whats_new", () => ShowWhatsNew(false)));
+        content.Children.Add(Button("help_github", () => OpenUrl("https://github.com/paoscripts/Proactiview")));
+        content.Children.Add(Button("help_telegram", () => OpenUrl("https://t.me/proactiview")));
         var email = Button("help_contact", () => OpenUrl("mailto:paulinagajoch@gmail.com"));
         SetButtonText(email, "paulinagajoch@gmail.com");
         content.Children.Add(email);

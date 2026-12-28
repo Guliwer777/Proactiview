@@ -184,7 +184,7 @@
 "openai_api_key" = "API llave";
 "welcome_start" = "Qallarisun";
 "call.options" = "Aswan rimanakuy kamachiy";
-"release_notes" = "Chaskikuy pantallapi modelokunapa ñiqinta akllay.";
+"release_notes" = "Telegram nisqapi musuq Proactiview huñu tukuy pachamanta.";
 "welcome.description" = "yanapakuqwan kikin pachapi rimay, hinaspa imatachus cámara rikun chaypa willakuyninta uyariy. Modeloman hinataqmi uyariwaq importante cambiokunamanta mana tapuspalla.";
 "call.toggle_microphone" = "Micrófono upallachiy / Micrófonota mana upallachiy";
 "call.toggle_camera" = "Camarata llank’achiy / Camarata wañuchiy";
@@ -223,6 +223,8 @@
 "move_up" = "Wichayman kuyuy";
 "move_down" = "Urayman kuyuy";
 "home_tab" = "Wasi";
+"help_github" = "Kudigu waqaychana Proactiview · GitHub";
+"help_telegram" = "Tukuy pachapi ayllu Proactiview · Telegram";
 "help_contact" = "Yanapakuy hinaspa rimanakuy";
 "tips" = "Uso nisqamanta yuyaychaykuna";
 "duplex_shared" = "Gemini 4 Live nisqapa churanankunata llamk’achiy";

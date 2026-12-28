@@ -184,7 +184,7 @@
 "openai_api_key" = "Allwedd API";
 "welcome_start" = "Dechreuwn";
 "call.options" = "Mwy o reolaethau sgwrs";
-"release_notes" = "Dewiswch drefn y modelau ar y sgrin groeso.";
+"release_notes" = "Grŵp rhyngwladol newydd Proactiview ar Telegram.";
 "welcome.description" = "Sgwrsiwch yn fyw â chynorthwyydd a gwrandewch ar ddisgrifiadau o'r hyn y mae'r camera'n ei weld. Yn dibynnu ar y model, gallwch hefyd glywed am newidiadau pwysig heb ofyn.";
 "call.toggle_microphone" = "Tewi meicroffon / Dad-dewi meicroffon";
 "call.toggle_camera" = "Trowch y camera ymlaen / Trowch y camera i ffwrdd";
@@ -223,6 +223,8 @@
 "move_up" = "Symud i fyny";
 "move_down" = "Symud i lawr";
 "home_tab" = "Cartref";
+"help_github" = "Ystorfa Proactiview · GitHub";
+"help_telegram" = "Cymuned ryngwladol Proactiview · Telegram";
 "help_contact" = "Help a chyswllt";
 "tips" = "Awgrymiadau defnydd";
 "duplex_shared" = "Defnyddio gosodiadau Gemini 4 Live";

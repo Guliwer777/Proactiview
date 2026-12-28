@@ -187,6 +187,8 @@
     <string name="move_up">Ga omhoog</string>
     <string name="move_down">Ga naar beneden</string>
     <string name="home_tab">Thuis</string>
+    <string name="help_github">Codeopslag Proactiview · GitHub</string>
+    <string name="help_telegram">Internationale gemeenschap Proactiview · Telegram</string>
     <string name="help_contact">Hulp en contact</string>
     <string name="tips">Gebruikstips</string>
     <string name="speaker_gemini">Model</string>

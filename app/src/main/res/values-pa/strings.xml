@@ -187,6 +187,8 @@
     <string name="move_up">ਉੱਪਰ ਜਾਓ</string>
     <string name="move_down">ਹੇਠਾਂ ਚਲੇ ਜਾਓ</string>
     <string name="home_tab">ਘਰ</string>
+    <string name="help_github">ਕੋਡ ਭੰਡਾਰ Proactiview · GitHub</string>
+    <string name="help_telegram">ਅੰਤਰਰਾਸ਼ਟਰੀ ਭਾਈਚਾਰਾ Proactiview · Telegram</string>
     <string name="help_contact">ਮਦਦ ਅਤੇ ਸੰਪਰਕ ਕਰੋ</string>
     <string name="tips">ਵਰਤੋਂ ਦੇ ਸੁਝਾਅ</string>
     <string name="speaker_gemini">ਮਾਡਲ</string>

@@ -187,6 +187,8 @@
     <string name="move_up">Yuxarı hərəkət edin</string>
     <string name="move_down">Aşağı hərəkət edin</string>
     <string name="home_tab">Ev</string>
+    <string name="help_github">Kod deposu Proactiview · GitHub</string>
+    <string name="help_telegram">Beynəlxalq icma Proactiview · Telegram</string>
     <string name="help_contact">Kömək edin və əlaqə saxlayın</string>
     <string name="tips">İstifadə məsləhətləri</string>
     <string name="speaker_gemini">Model</string>

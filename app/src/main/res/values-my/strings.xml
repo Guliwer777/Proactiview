@@ -187,6 +187,8 @@
     <string name="move_up">အပေါ်ကိုရွှေ့ပါ။</string>
     <string name="move_down">အောက်သို့ရွှေ့ပါ။</string>
     <string name="home_tab">အိမ်</string>
+    <string name="help_github">ကုဒ်သိုလှောင်ရာ Proactiview · GitHub</string>
+    <string name="help_telegram">နိုင်ငံတကာအသိုင်းအဝိုင်း Proactiview · Telegram</string>
     <string name="help_contact">အကူအညီနှင့် ဆက်သွယ်ပါ။</string>
     <string name="tips">အသုံးပြုမှုအကြံပြုချက်များ</string>
     <string name="speaker_gemini">မော်ဒယ်</string>

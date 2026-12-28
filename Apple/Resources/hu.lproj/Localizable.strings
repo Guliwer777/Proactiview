@@ -184,7 +184,7 @@
 "openai_api_key" = "API kulcs";
 "welcome_start" = "Kezdjük";
 "call.options" = "További beszélgetésvezérlők";
-"release_notes" = "Az üdvözlőképernyőn kiválaszthatja a modellek sorrendjét.";
+"release_notes" = "Új nemzetközi Proactiview-csoport a Telegramon.";
 "welcome.description" = "Beszélgess élőben egy asszisztenssel, és hallgasd meg, mit lát a kamera. Modelltől függően kérés nélkül is hallhat fontos változásokról.";
 "call.toggle_microphone" = "Mikrofon némítása / Mikrofon némításának feloldása";
 "call.toggle_camera" = "Kapcsolja be a kamerát / Kapcsolja ki a kamerát";
@@ -223,6 +223,8 @@
 "move_up" = "Lépj felfelé";
 "move_down" = "Mozgás lefelé";
 "home_tab" = "Otthon";
+"help_github" = "Kódtár Proactiview · GitHub";
+"help_telegram" = "Nemzetközi közösség Proactiview · Telegram";
 "help_contact" = "Segítség és kapcsolatfelvétel";
 "tips" = "Használati tippek";
 "duplex_shared" = "A Gemini 4 Live beállításainak használata";

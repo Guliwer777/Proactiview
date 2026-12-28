@@ -166,7 +166,7 @@
     <string name="whats_new">Täzelik</string>
     <string name="whats_new_version">{0}-de täzelik</string>
     <string name="help_voice_examples">"Bu jaňy bes ediň."&#10;"Indi surata düşüň"&#10;"Faceüzüm çarçuwada bolanda surata düşüň."&#10;"Skrinshot alyň."&#10;"Ekranyň ýakylanda aýdyň."&#10;"Şuňa meňzeş zady satyn alyp boljak ýerimi internetden gözläň."</string>
-    <string name="release_notes">Garşylaýyş ekranynda modelleriň tertibini saýlaň.</string>
+    <string name="release_notes">Telegram-da täze halkara Proactiview topary.</string>
     <string name="call_message">Modeliň habary</string>
     <string name="call_message_send">Iber</string>
     <string name="call_message_error">Habar iberilip bilinmedi</string>
@@ -188,6 +188,8 @@
     <string name="move_up">Göçüriň</string>
     <string name="move_down">Aşak süýşüriň</string>
     <string name="home_tab">Öý</string>
+    <string name="help_github">Kod ammary Proactiview · GitHub</string>
+    <string name="help_telegram">Halkara jemgyýetçiligi Proactiview · Telegram</string>
     <string name="help_contact">Kömek we habarlaşyň</string>
     <string name="tips">Ulanyş maslahatlary</string>
     <string name="duplex_shared">Gemini 4 Live sazlamalaryny ulan</string>

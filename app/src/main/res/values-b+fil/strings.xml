@@ -187,6 +187,8 @@
     <string name="move_up">Umakyat</string>
     <string name="move_down">Ilipat pababa</string>
     <string name="home_tab">Bahay</string>
+    <string name="help_github">Imbakan ng code Proactiview · GitHub</string>
+    <string name="help_telegram">Pandaigdigang komunidad Proactiview · Telegram</string>
     <string name="help_contact">Tulong at makipag-ugnayan</string>
     <string name="tips">Mga tip sa paggamit</string>
     <string name="speaker_gemini">Modelo</string>

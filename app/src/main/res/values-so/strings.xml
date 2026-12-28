@@ -187,6 +187,8 @@
     <string name="move_up">Kor u dhaqaaq</string>
     <string name="move_down">Hoos u dhaqaaq</string>
     <string name="home_tab">Guriga</string>
+    <string name="help_github">Kaydka koodhka Proactiview · GitHub</string>
+    <string name="help_telegram">Bulshada caalamiga ah Proactiview · Telegram</string>
     <string name="help_contact">Caawin iyo xiriir</string>
     <string name="tips">Tilmaamaha isticmaalka</string>
     <string name="speaker_gemini">Qaabka</string>

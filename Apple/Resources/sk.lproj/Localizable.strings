@@ -184,7 +184,7 @@
 "openai_api_key" = "API kľúč";
 "welcome_start" = "Začíname";
 "call.options" = "Viac ovládacích prvkov konverzácie";
-"release_notes" = "Na uvítacej obrazovke si vyberte poradie modelov.";
+"release_notes" = "Nová medzinárodná skupina Proactiview na Telegrame.";
 "welcome.description" = "Rozprávajte sa naživo s asistentom a vypočujte si opis toho, čo vidí kamera. V závislosti od modelu môžete bez opýtania počuť aj dôležité zmeny.";
 "call.toggle_microphone" = "Stlmiť mikrofón / Zapnúť mikrofón";
 "call.toggle_camera" = "Zapnite fotoaparát / Vypnite fotoaparát";
@@ -223,6 +223,8 @@
 "move_up" = "Posunúť sa hore";
 "move_down" = "Presuňte sa nadol";
 "home_tab" = "Domov";
+"help_github" = "Repozitár Proactiview · GitHub";
+"help_telegram" = "Medzinárodná komunita Proactiview · Telegram";
 "help_contact" = "Pomoc a kontakt";
 "tips" = "Tipy na použitie";
 "duplex_shared" = "Použiť nastavenia modelu Gemini 4 Live";

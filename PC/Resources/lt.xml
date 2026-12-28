@@ -166,7 +166,7 @@
     <string name="whats_new">Kas naujo</string>
     <string name="whats_new_version">Kas naujo {0}</string>
     <string name="help_voice_examples">„Baik skambutį.“&#10;„Nufotografuok dabar.“&#10;„Nufotografuok, kai kadre bus visas mano veidas.“&#10;„Padaryk ekrano nuotrauką.“&#10;„Pranešk, kai ekranas įsijungs.“&#10;„Paieškok internete, kur galėčiau nusipirkti ką nors panašaus.“</string>
-    <string name="release_notes">Pasirinkite modelių eilės tvarką pasisveikinimo ekrane.</string>
+    <string name="release_notes">Nauja tarptautinė „Proactiview“ grupė „Telegram“.</string>
     <string name="call_message">Žinutė modeliui</string>
     <string name="call_message_send">Siųsti</string>
     <string name="call_message_error">Pranešimo išsiųsti nepavyko.</string>
@@ -188,6 +188,8 @@
     <string name="move_up">Judėti aukštyn</string>
     <string name="move_down">Judėti žemyn</string>
     <string name="home_tab">Pradžia</string>
+    <string name="help_github">Kodo saugykla Proactiview · GitHub</string>
+    <string name="help_telegram">Tarptautinė bendruomenė Proactiview · Telegram</string>
     <string name="help_contact">Pagalba ir susisiekite</string>
     <string name="tips">Naudojimo patarimai</string>
     <string name="duplex_shared">Naudoti „Gemini 4 Live“ nustatymus</string>

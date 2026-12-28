@@ -184,7 +184,7 @@
 "openai_api_key" = "Ċavetta API";
 "welcome_start" = "Nibdew";
 "call.options" = "Aktar kontrolli tal-konversazzjoni";
-"release_notes" = "Agħżel l-ordni tal-mudelli fuq l-iskrin ta’ merħba.";
+"release_notes" = "Grupp internazzjonali ġdid ta’ Proactiview fuq Telegram.";
 "welcome.description" = "Tkellem direttament ma’ assistent u isma’ deskrizzjonijiet ta’ dak li tara l-kamera. Skont il-mudell, tista 'wkoll tisma' dwar bidliet importanti mingħajr ma tistaqsi.";
 "call.toggle_microphone" = "Mikrofonu mute / Attiva l-mikrofonu";
 "call.toggle_camera" = "Ixgħel il-kamera / Itfi l-kamera";
@@ -223,6 +223,8 @@
 "move_up" = "Nimxu 'l fuq";
 "move_down" = "Nimxu 'l isfel";
 "home_tab" = "Dar";
+"help_github" = "Repożitorju Proactiview · GitHub";
+"help_telegram" = "Komunità internazzjonali Proactiview · Telegram";
 "help_contact" = "Għajnuna u kuntatt";
 "tips" = "Suġġerimenti dwar l-użu";
 "duplex_shared" = "Uża s-settings ta’ Gemini 4 Live";

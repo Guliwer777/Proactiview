@@ -187,6 +187,8 @@
     <string name="move_up">ઉપર ખસેડો</string>
     <string name="move_down">નીચે ખસેડો</string>
     <string name="home_tab">ઘર</string>
+    <string name="help_github">કોડ ભંડાર Proactiview · GitHub</string>
+    <string name="help_telegram">આંતરરાષ્ટ્રીય સમુદાય Proactiview · Telegram</string>
     <string name="help_contact">મદદ અને સંપર્ક કરો</string>
     <string name="tips">ઉપયોગ ટિપ્સ</string>
     <string name="speaker_gemini">મોડલ</string>

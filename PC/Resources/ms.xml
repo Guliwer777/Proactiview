@@ -166,7 +166,7 @@
     <string name="whats_new">Apa yang baharu</string>
     <string name="whats_new_version">Apa yang baharu dalam {0}</string>
     <string name="help_voice_examples">“Tamatkan panggilan ini.”&#10;“Ambil gambar sekarang.”&#10;"Ambil gambar apabila seluruh wajah saya berada dalam bingkai."&#10;“Ambil tangkapan skrin.”&#10;"Beritahu saya apabila skrin menyala."&#10;"Cari di web untuk mengetahui tempat saya boleh membeli sesuatu seperti ini."</string>
-    <string name="release_notes">Pilih susunan model pada skrin alu-aluan.</string>
+    <string name="release_notes">Kumpulan antarabangsa Proactiview baharu di Telegram.</string>
     <string name="call_message">Mesej kepada model</string>
     <string name="call_message_send">Hantar</string>
     <string name="call_message_error">Mesej tidak dapat dihantar.</string>
@@ -188,6 +188,8 @@
     <string name="move_up">Bergerak ke atas</string>
     <string name="move_down">Bergerak ke bawah</string>
     <string name="home_tab">Rumah</string>
+    <string name="help_github">Repositori Proactiview · GitHub</string>
+    <string name="help_telegram">Komuniti antarabangsa Proactiview · Telegram</string>
     <string name="help_contact">Bantuan dan hubungi</string>
     <string name="tips">Petua penggunaan</string>
     <string name="duplex_shared">Gunakan tetapan Gemini 4 Live</string>

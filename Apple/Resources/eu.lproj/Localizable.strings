@@ -184,7 +184,7 @@
 "openai_api_key" = "API gakoa";
 "welcome_start" = "Has gaitezen";
 "call.options" = "Elkarrizketa-kontrol gehiago";
-"release_notes" = "Aukeratu ereduen ordena ongietorri pantailan.";
+"release_notes" = "Proactiview-ren nazioarteko talde berria Telegramen.";
 "welcome.description" = "Hitz egin zuzenean laguntzaile batekin eta entzun kamerak ikusten duenaren deskribapena. Ereduaren arabera, aldaketa garrantzitsuen berri ere entzun dezakezu galdetu gabe.";
 "call.toggle_microphone" = "Isilarazi mikrofonoa / Aktibatu mikrofonoa berriro";
 "call.toggle_camera" = "Piztu kamera / Itzali kamera";
@@ -223,6 +223,8 @@
 "move_up" = "Gora";
 "move_down" = "Mugitu behera";
 "home_tab" = "Hasiera";
+"help_github" = "Biltegia Proactiview · GitHub";
+"help_telegram" = "Nazioarteko komunitatea Proactiview · Telegram";
 "help_contact" = "Laguntza eta kontaktua";
 "tips" = "Erabilerarako aholkuak";
 "duplex_shared" = "Erabili Gemini 4 Live-ren ezarpenak";

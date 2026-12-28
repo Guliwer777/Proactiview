@@ -166,7 +166,7 @@
     <string name="whats_new">Cosa c'è di nuovo</string>
     <string name="whats_new_version">Novità in {0}</string>
     <string name="help_voice_examples">«Termina la chiamata.»&#10;«Scatta una foto adesso.»&#10;«Scatta una foto quando il mio viso è interamente nell’inquadratura.»&#10;«Fai uno screenshot.»&#10;«Avvisami quando si accende lo schermo.»&#10;«Cerca su Internet dove posso comprare qualcosa del genere.»</string>
-    <string name="release_notes">Scegli l’ordine dei modelli nella schermata di benvenuto. Il lettore di schermo annuncia il nome del modello dopo ogni passaggio. Risolto un arresto anomalo all’apertura delle impostazioni su Windows.</string>
+    <string name="release_notes">Nuovo gruppo internazionale di Proactiview su Telegram.</string>
     <string name="call_message">Messaggio al modello</string>
     <string name="call_message_send">Inviare</string>
     <string name="call_message_error">Impossibile inviare il messaggio.</string>
@@ -188,6 +188,8 @@
     <string name="move_up">Vai su</string>
     <string name="move_down">Spostati giù</string>
     <string name="home_tab">Casa</string>
+    <string name="help_github">Repository Proactiview · GitHub</string>
+    <string name="help_telegram">Comunità internazionale Proactiview · Telegram</string>
     <string name="help_contact">Aiuto e contatto</string>
     <string name="tips">Consigli per l'uso</string>
     <string name="duplex_shared">Usa le impostazioni di Gemini 4 Live</string>

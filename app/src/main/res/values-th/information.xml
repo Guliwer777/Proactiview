@@ -11,7 +11,7 @@
     <string name="help_voice">คำสั่งเสียงระหว่างการโทร</string>
     <string name="help_voice_examples">“วางสายนี้”\n“ถ่ายรูปตอนนี้เลย”\n“ถ่ายภาพโดยที่ใบหน้าของฉันอยู่ในกรอบทั้งหมด”\n“จับภาพหน้าจอ”\n“บอกฉันเมื่อหน้าจอสว่างขึ้น”\n“ค้นหาเว็บว่าฉันสามารถซื้อของแบบนี้ได้ที่ไหน”</string>
     <string name="help_voice_light">“เปิดไฟฉาย”\n“ปิดไฟฉาย”</string>
-    <string name="release_notes">เลือกลำดับโมเดลได้ที่หน้าจอต้อนรับ</string>
+    <string name="release_notes">กลุ่มนานาชาติใหม่ของ Proactiview บน Telegram.</string>
     <string name="call_message_open">เขียนข้อความ</string>
     <string name="call_message">ข้อความถึงนางแบบ</string>
     <string name="call_message_send">ส่ง</string>

@@ -166,7 +166,7 @@
     <string name="whats_new">Nima yangiliklar</string>
     <string name="whats_new_version">{0}-da nima yangiliklar</string>
     <string name="help_voice_examples">"Ushbu qo'ng'iroqni tugating."&#10;"Hozir suratga oling."&#10;"Mening butun yuzim ramkada bo'lganda suratga oling."&#10;"Skrinshot oling."&#10;"Ekran qachon yonadi, menga ayting."&#10;"Shunday narsalarni qaerdan sotib olishim mumkinligini Internetda qidiring."</string>
-    <string name="release_notes">Kutib olish ekranida modellar tartibini tanlang.</string>
+    <string name="release_notes">Telegramda yangi xalqaro Proactiview guruhi.</string>
     <string name="call_message">Modelga xabar</string>
     <string name="call_message_send">Yuborish</string>
     <string name="call_message_error">Xabarni jo‘natib bo‘lmadi.</string>
@@ -188,6 +188,8 @@
     <string name="move_up">Yuqoriga siljiting</string>
     <string name="move_down">Pastga siljiting</string>
     <string name="home_tab">Uy</string>
+    <string name="help_github">Kod ombori Proactiview · GitHub</string>
+    <string name="help_telegram">Xalqaro hamjamiyat Proactiview · Telegram</string>
     <string name="help_contact">Yordam va aloqa</string>
     <string name="tips">Foydalanish bo'yicha maslahatlar</string>
     <string name="duplex_shared">Gemini 4 Live sozlamalaridan foydalanish</string>

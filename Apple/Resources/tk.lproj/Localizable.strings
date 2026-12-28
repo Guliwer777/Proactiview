@@ -184,7 +184,7 @@
 "openai_api_key" = "API açary";
 "welcome_start" = "Başlalyň";
 "call.options" = "Has köp gepleşik dolandyryşlary";
-"release_notes" = "Garşylaýyş ekranynda modelleriň tertibini saýlaň.";
+"release_notes" = "Telegram-da täze halkara Proactiview topary.";
 "welcome.description" = "Kömekçi bilen göni gürleşiň we kameranyň görýän zatlarynyň düşündirişini diňläň. Modeliň görnüşine baglylykda, möhüm üýtgeşmeler hakda soraman hem eşidip bilersiňiz.";
 "call.toggle_microphone" = "Mikrofony öçüriň / Mikrofony täzeden açyň";
 "call.toggle_camera" = "Kamerany açyň / Kamerany öçüriň";
@@ -223,6 +223,8 @@
 "move_up" = "Göçüriň";
 "move_down" = "Aşak süýşüriň";
 "home_tab" = "Öý";
+"help_github" = "Kod ammary Proactiview · GitHub";
+"help_telegram" = "Halkara jemgyýetçiligi Proactiview · Telegram";
 "help_contact" = "Kömek we habarlaşyň";
 "tips" = "Ulanyş maslahatlary";
 "duplex_shared" = "Gemini 4 Live sazlamalaryny ulan";

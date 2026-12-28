@@ -166,7 +166,7 @@
     <string name="whats_new">Lu bees</string>
     <string name="whats_new_version">Lu bees ci {0}</string>
     <string name="help_voice_examples">"Jeexal woote bii."&#10;"Defal benn nataal leegi."&#10;"Defal foto bi sama kanam yépp nekk ci kaadar bi."&#10;"Jëlal ab nataalu ekraŋ."&#10;"Wax ma kañ la ekraŋ bi leer."&#10;"Seetal ci net bi fan laa mëna jëndee lu mel nii."</string>
-    <string name="release_notes">Tànnal ni model yi toppante ci seetu dalal jàmm.</string>
+    <string name="release_notes">Gurub Proactiview bu bees ci Telegram ngir ñépp ci àdduna.</string>
     <string name="call_message">mesaas ci model bi</string>
     <string name="call_message_send">Yónnee</string>
     <string name="call_message_error">Mënu ñu yónnee mesaas bi.</string>
@@ -188,6 +188,8 @@
     <string name="move_up">Toxu ci kaw</string>
     <string name="move_down">Wàcci</string>
     <string name="home_tab">Ker</string>
+    <string name="help_github">Dencukaayu kod Proactiview · GitHub</string>
+    <string name="help_telegram">Mbooloo mi ci àdduna Proactiview · Telegram</string>
     <string name="help_contact">Ndimbal ak jokkoo</string>
     <string name="tips">Tegtal ci jëfandikoo gi</string>
     <string name="duplex_shared">Jëfandikoo tëralinu Gemini 4 Live</string>

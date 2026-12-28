@@ -187,6 +187,8 @@
     <string name="move_up">เลื่อนขึ้น</string>
     <string name="move_down">เลื่อนลง</string>
     <string name="home_tab">บ้าน</string>
+    <string name="help_github">คลังโค้ด Proactiview · GitHub</string>
+    <string name="help_telegram">ชุมชนนานาชาติ Proactiview · Telegram</string>
     <string name="help_contact">ช่วยเหลือและติดต่อ</string>
     <string name="tips">เคล็ดลับการใช้งาน</string>
     <string name="speaker_gemini">แบบอย่าง</string>

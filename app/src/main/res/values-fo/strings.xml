@@ -187,6 +187,8 @@
     <string name="move_up">Flyt upp</string>
     <string name="move_down">Flyt niður</string>
     <string name="home_tab">Heima</string>
+    <string name="help_github">Kóðugoymsla Proactiview · GitHub</string>
+    <string name="help_telegram">Altjóða felagsskapur Proactiview · Telegram</string>
     <string name="help_contact">Hjálp og set teg í samband við</string>
     <string name="tips">Nýtsluráð</string>
     <string name="speaker_gemini">Modell</string>

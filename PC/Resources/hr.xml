@@ -166,7 +166,7 @@
     <string name="whats_new">Što je novo</string>
     <string name="whats_new_version">Što je novo u {0}</string>
     <string name="help_voice_examples">„Završi poziv.”&#10;„Fotografiraj sada.”&#10;„Fotografiraj kad mi cijelo lice bude u kadru.”&#10;„Napravi snimku zaslona.”&#10;„Javi mi kad se zaslon upali.”&#10;„Potraži na internetu gdje mogu kupiti nešto slično.”</string>
-    <string name="release_notes">Odaberite redoslijed modela na zaslonu dobrodošlice.</string>
+    <string name="release_notes">Nova međunarodna grupa Proactiview na Telegramu.</string>
     <string name="call_message">Poruka modelu</string>
     <string name="call_message_send">Poslati</string>
     <string name="call_message_error">Poruka nije mogla biti poslana.</string>
@@ -188,6 +188,8 @@
     <string name="move_up">Pomakni se gore</string>
     <string name="move_down">Pomakni se dolje</string>
     <string name="home_tab">Dom</string>
+    <string name="help_github">Repozitorij Proactiview · GitHub</string>
+    <string name="help_telegram">Međunarodna zajednica Proactiview · Telegram</string>
     <string name="help_contact">Pomoć i kontakt</string>
     <string name="tips">Savjeti za korištenje</string>
     <string name="duplex_shared">Koristi postavke modela Gemini 4 Live</string>

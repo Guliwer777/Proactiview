@@ -184,7 +184,7 @@
 "openai_api_key" = "API lykill";
 "welcome_start" = "Byrjum";
 "call.options" = "Fleiri samtalsstýringar";
-"release_notes" = "Veldu röð líkananna á upphafsskjánum.";
+"release_notes" = "Nýr alþjóðlegur Proactiview-hópur á Telegram.";
 "welcome.description" = "Talaðu í beinni við aðstoðarmann og fáðu lýsingar á því sem myndavélin sér. Það fer eftir líkaninu, þú getur líka heyrt um mikilvægar breytingar án þess að spyrja.";
 "call.toggle_microphone" = "Slökkva á hljóðnema / Kveikja á hljóðnema";
 "call.toggle_camera" = "Kveiktu á myndavélinni / Slökktu á myndavélinni";
@@ -223,6 +223,8 @@
 "move_up" = "Færðu þig upp";
 "move_down" = "Færðu þig niður";
 "home_tab" = "Heim";
+"help_github" = "Kóðasafn Proactiview · GitHub";
+"help_telegram" = "Alþjóðlegt samfélag Proactiview · Telegram";
 "help_contact" = "Hjálp og samband";
 "tips" = "Notkunarráð";
 "duplex_shared" = "Nota stillingar Gemini 4 Live";

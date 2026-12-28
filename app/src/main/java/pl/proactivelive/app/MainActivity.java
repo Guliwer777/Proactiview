@@ -645,6 +645,7 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
         addKeyActions(key, false);
         EditText openAiKey = addOpenAiEditor();
         Switch shared = settingsSwitch(R.string.duplex_shared, preferences.getBoolean(SHARED, true), 12);
+        shared.setText(DuplexLive.NAME + ". " + getString(R.string.duplex_shared));
         LinearLayout outer = content;
         LinearLayout custom = column();
         add(outer, custom, 0);
@@ -706,6 +707,10 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
         screen(Screen.HELP, R.string.help_contact, false);
         add(content, button(R.string.tips, ButtonStyle.SECONDARY, this::showTips), 8);
         add(content, button(R.string.whats_new, ButtonStyle.SECONDARY, () -> showWhatsNew(false)), 8);
+        add(content, button(R.string.help_github, ButtonStyle.SECONDARY,
+                () -> openInBrowser("https://github.com/paoscripts/Proactiview")), 8);
+        add(content, button(R.string.help_telegram, ButtonStyle.SECONDARY,
+                () -> openInBrowser("https://t.me/proactiview")), 8);
         add(content, authorContact(), 20);
     }
 

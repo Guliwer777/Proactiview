@@ -166,7 +166,7 @@
     <string name="whats_new">Maxaa cusub</string>
     <string name="whats_new_version">Maxaa ka cusub {0}</string>
     <string name="help_voice_examples">"Dhamee wicitaankan."&#10;"Hadda sawir qaad."&#10;"Sawir ka qaad marka wejigayga oo dhan uu ku dhex jiro qaabka."&#10;“Ka qaad sawir shaashadda.”&#10;"Ii sheeg marka ay shaashadu iftiimiso."&#10;"Ka raadi shabakada meesha aan ka iibsan karo wax sidan oo kale ah."</string>
-    <string name="release_notes">Ka dooro kala horraynta moodooyinka shaashadda soo dhawaynta.</string>
+    <string name="release_notes">Kooxda cusub ee caalamiga ah ee Proactiview ee Telegram.</string>
     <string name="call_message">Fariinta ku socota qaabka</string>
     <string name="call_message_send">Dir</string>
     <string name="call_message_error">Fariinta waa la diri waayay</string>
@@ -188,6 +188,8 @@
     <string name="move_up">Kor u dhaqaaq</string>
     <string name="move_down">Hoos u dhaqaaq</string>
     <string name="home_tab">Guriga</string>
+    <string name="help_github">Kaydka koodhka Proactiview · GitHub</string>
+    <string name="help_telegram">Bulshada caalamiga ah Proactiview · Telegram</string>
     <string name="help_contact">Caawin iyo xiriir</string>
     <string name="tips">Tilmaamaha isticmaalka</string>
     <string name="duplex_shared">Adeegso dejimaha Gemini 4 Live</string>

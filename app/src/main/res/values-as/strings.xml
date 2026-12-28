@@ -187,6 +187,8 @@
     <string name="move_up">ওপৰলৈ উঠি যাওক</string>
     <string name="move_down">তললৈ যোৱা</string>
     <string name="home_tab">গৃহ</string>
+    <string name="help_github">ক’ড ভঁৰাল Proactiview · GitHub</string>
+    <string name="help_telegram">আন্তঃৰাষ্ট্ৰীয় সম্প্ৰদায় Proactiview · Telegram</string>
     <string name="help_contact">সহায় আৰু যোগাযোগ কৰক</string>
     <string name="tips">ব্যৱহাৰৰ টিপছ</string>
     <string name="speaker_gemini">মডেল</string>

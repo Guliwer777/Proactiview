@@ -187,6 +187,8 @@
     <string name="move_up">Ба боло ҳаракат кунед</string>
     <string name="move_down">Ба поён ҳаракат кунед</string>
     <string name="home_tab">Хона</string>
+    <string name="help_github">Анбори код Proactiview · GitHub</string>
+    <string name="help_telegram">Ҷомеаи байналмилалӣ Proactiview · Telegram</string>
     <string name="help_contact">Кӯмак ва тамос</string>
     <string name="tips">Маслиҳатҳои истифода</string>
     <string name="speaker_gemini">Модели</string>

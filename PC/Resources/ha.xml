@@ -166,7 +166,7 @@
     <string name="whats_new">Me ke faruwa</string>
     <string name="whats_new_version">Menene sabo a cikin {0}</string>
     <string name="help_voice_examples">"Karshen wannan kiran."&#10;"Dauki hoto yanzu."&#10;"Ɗauki hoto lokacin da gaba ɗaya fuskata ke cikin firam."&#10;"Dauki screenshot."&#10;"Fada min lokacin da allon ya haskaka."&#10;"Bincika gidan yanar gizon inda zan iya siyan wani abu kamar wannan."</string>
-    <string name="release_notes">Zaɓi jerin samfura a allon maraba.</string>
+    <string name="release_notes">Sabuwar ƙungiyar Proactiview ta duniya a Telegram.</string>
     <string name="call_message">Saƙo ga samfurin</string>
     <string name="call_message_send">Aika</string>
     <string name="call_message_error">Ba a iya aika saƙon ba.</string>
@@ -188,6 +188,8 @@
     <string name="move_up">Matsa sama</string>
     <string name="move_down">Matsa ƙasa</string>
     <string name="home_tab">Gida</string>
+    <string name="help_github">Ma’ajiyar lamba Proactiview · GitHub</string>
+    <string name="help_telegram">Ƙungiyar duniya Proactiview · Telegram</string>
     <string name="help_contact">Taimako da tuntuɓar juna</string>
     <string name="tips">Tukwici na amfani</string>
     <string name="duplex_shared">Yi amfani da saitunan Gemini 4 Live</string>

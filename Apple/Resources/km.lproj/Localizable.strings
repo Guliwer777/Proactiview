@@ -184,7 +184,7 @@
 "openai_api_key" = "សោ API";
 "welcome_start" = "តោះចាប់ផ្ដើម";
 "call.options" = "ការគ្រប់គ្រងការសន្ទនាច្រើនទៀត";
-"release_notes" = "ជ្រើសរើសលំដាប់ម៉ូដែលនៅលើអេក្រង់ស្វាគមន៍។";
+"release_notes" = "ក្រុមអន្តរជាតិថ្មីរបស់ Proactiview នៅលើ Telegram.";
 "welcome.description" = "ជជែកផ្ទាល់ជាមួយជំនួយការហើយស្ដាប់ការពិពណ៌នាអំពីអ្វីដែលកាមេរ៉ាមើលឃើញ។ ជំនួយការអាចរៀបរាប់ពីការផ្លាស់ប្ដូរសំខាន់ៗក្នុងរូបភាពដោយមិនចាំបាច់សួរ។";
 "call.toggle_microphone" = "បិទមីក្រូហ្វូន / បើកមីក្រូហ្វូន";
 "call.toggle_camera" = "បើកកាមេរ៉ា / បិទកាមេរ៉ា";
@@ -223,6 +223,8 @@
 "move_up" = "ផ្លាស់ទីឡើងលើ";
 "move_down" = "ផ្លាស់ទីចុះក្រោម";
 "home_tab" = "ផ្ទះ";
+"help_github" = "ឃ្លាំងកូដ Proactiview · GitHub";
+"help_telegram" = "សហគមន៍អន្តរជាតិ Proactiview · Telegram";
 "help_contact" = "ជួយនិងទំនាក់ទំនង";
 "tips" = "ការណែនាំអំពីការប្រើប្រាស់";
 "duplex_shared" = "ប្រើការកំណត់របស់ Gemini 4 Live";

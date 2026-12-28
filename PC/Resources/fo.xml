@@ -166,7 +166,7 @@
     <string name="whats_new">Hvat er nýtt</string>
     <string name="whats_new_version">Hvat er nýtt í {0}</string>
     <string name="help_voice_examples">„Enda hetta samrøðuna.“&#10;„Tak eina mynd nú.“&#10;“Tak eina mynd, tá alt andlitið hjá mær er í rammuni.”&#10;„Tak eina skermmynd.“&#10;„Sig mær, tá skermurin tendrar.“&#10;“Leita á netinum eftir, hvar eg kann keypa okkurt sovorðið.”</string>
-    <string name="release_notes">Vel raðfylgjuna á modellunum á vælkomuskíggjanum.</string>
+    <string name="release_notes">Nýggjur altjóða Proactiview-bólkur á Telegram.</string>
     <string name="call_message">Boð til fyrimyndina</string>
     <string name="call_message_send">Senda</string>
     <string name="call_message_error">Boðini kundu ikki sendast.</string>
@@ -188,6 +188,8 @@
     <string name="move_up">Flyt upp</string>
     <string name="move_down">Flyt niður</string>
     <string name="home_tab">Heima</string>
+    <string name="help_github">Kóðugoymsla Proactiview · GitHub</string>
+    <string name="help_telegram">Altjóða felagsskapur Proactiview · Telegram</string>
     <string name="help_contact">Hjálp og set teg í samband við</string>
     <string name="tips">Nýtsluráð</string>
     <string name="duplex_shared">Brúka stillingarnar hjá Gemini 4 Live</string>

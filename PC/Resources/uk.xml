@@ -166,7 +166,7 @@
     <string name="whats_new">Що нового</string>
     <string name="whats_new_version">Що нового в {0}</string>
     <string name="help_voice_examples">«Заверши дзвінок.»&#10;«Зроби фото зараз.»&#10;«Зроби фото, коли все моє обличчя буде в кадрі.»&#10;«Зроби знімок екрана.»&#10;«Дай знати, коли екран засвітиться.»&#10;«Знайди в інтернеті, де можна купити щось подібне.»</string>
-    <string name="release_notes">Виберіть порядок моделей на екрані привітання. Після перемикання програма зчитування з екрана озвучує назву активної моделі. Виправлено аварійне завершення роботи програми під час відкриття налаштувань у Windows.</string>
+    <string name="release_notes">Нова міжнародна група Proactiview у Telegram.</string>
     <string name="call_message">Повідомлення моделі</string>
     <string name="call_message_send">Надіслати</string>
     <string name="call_message_error">Не вдалося надіслати повідомлення.</string>
@@ -188,6 +188,8 @@
     <string name="move_up">Рухатися вгору</string>
     <string name="move_down">Рухатися вниз</string>
     <string name="home_tab">додому</string>
+    <string name="help_github">Репозиторій Proactiview · GitHub</string>
+    <string name="help_telegram">Міжнародна спільнота Proactiview · Telegram</string>
     <string name="help_contact">Довідка та контакт</string>
     <string name="tips">Поради щодо використання</string>
     <string name="duplex_shared">Використовувати налаштування Gemini 4 Live</string>

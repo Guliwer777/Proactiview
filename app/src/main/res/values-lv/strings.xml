@@ -187,6 +187,8 @@
     <string name="move_up">Pārvietojieties uz augšu</string>
     <string name="move_down">Pārvietojieties uz leju</string>
     <string name="home_tab">Sākums</string>
+    <string name="help_github">Koda krātuve Proactiview · GitHub</string>
+    <string name="help_telegram">Starptautiskā kopiena Proactiview · Telegram</string>
     <string name="help_contact">Palīdzība un sazināšanās</string>
     <string name="tips">Lietošanas padomi</string>
     <string name="speaker_gemini">Modelis</string>

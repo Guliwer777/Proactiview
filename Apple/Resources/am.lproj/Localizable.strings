@@ -184,7 +184,7 @@
 "openai_api_key" = "የኤፒአይ ቁልፍ";
 "welcome_start" = "እንጀምር";
 "call.options" = "ተጨማሪ የውይይት መቆጣጠሪያዎች";
-"release_notes" = "በእንኳን ደህና መጡ ገጽ ላይ የሞዴሎቹን ቅደም ተከተል ይምረጡ።";
+"release_notes" = "አዲስ ዓለም አቀፍ የProactiview ቡድን በTelegram ላይ.";
 "welcome.description" = "ከረዳት ጋር በቀጥታ ይነጋገሩ፣ ካሜራው የሚያየውንም መግለጫ ያዳምጡ። በአምሳያው ላይ በመመስረት, ሳይጠይቁ ስለ አስፈላጊ ለውጦችም መስማት ይችላሉ.";
 "call.toggle_microphone" = "ማይክሮፎን ድምጸ-ከል አድርግ / የማይክሮፎን ድምጸ-ከል አንሳ";
 "call.toggle_camera" = "ካሜራውን ያብሩ / ካሜራውን ያጥፉ";
@@ -223,6 +223,8 @@
 "move_up" = "ወደ ላይ ተንቀሳቀስ";
 "move_down" = "ወደ ታች ውሰድ";
 "home_tab" = "ቤት";
+"help_github" = "የኮድ ማከማቻ Proactiview · GitHub";
+"help_telegram" = "ዓለም አቀፍ ማህበረሰብ Proactiview · Telegram";
 "help_contact" = "እርዳታ እና ግንኙነት";
 "tips" = "የአጠቃቀም ምክሮች";
 "duplex_shared" = "የGemini 4 Live ቅንብሮችን ተጠቀም";

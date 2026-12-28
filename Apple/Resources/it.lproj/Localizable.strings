@@ -184,7 +184,7 @@
 "openai_api_key" = "Chiave API";
 "welcome_start" = "Iniziamo";
 "call.options" = "Più controlli di conversazione";
-"release_notes" = "Scegli l’ordine dei modelli nella schermata di benvenuto. Il lettore di schermo annuncia il nome del modello dopo ogni passaggio. Risolto un arresto anomalo all’apertura delle impostazioni su Windows.";
+"release_notes" = "Nuovo gruppo internazionale di Proactiview su Telegram.";
 "welcome.description" = "Parla in diretta con un assistente e ascolta le descrizioni di ciò che vede la fotocamera. L’assistente può descrivere i cambiamenti importanti nell’immagine anche senza una domanda.";
 "call.toggle_microphone" = "Microfono muto / Attiva il microfono";
 "call.toggle_camera" = "Accendi la fotocamera / Spegni la fotocamera";
@@ -223,6 +223,8 @@
 "move_up" = "Vai su";
 "move_down" = "Spostati giù";
 "home_tab" = "Casa";
+"help_github" = "Repository Proactiview · GitHub";
+"help_telegram" = "Comunità internazionale Proactiview · Telegram";
 "help_contact" = "Aiuto e contatto";
 "tips" = "Consigli per l'uso";
 "duplex_shared" = "Usa le impostazioni di Gemini 4 Live";

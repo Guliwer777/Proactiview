@@ -166,7 +166,7 @@
     <string name="whats_new">Què hi ha de nou</string>
     <string name="whats_new_version">Novetats a {0}</string>
     <string name="help_voice_examples">«Acaba la trucada.»&#10;«Fes una foto ara.»&#10;«Fes una foto quan se’m vegi tota la cara a la imatge.»&#10;«Fes una captura de pantalla.»&#10;«Avisa’m quan s’encengui la pantalla.»&#10;«Busca a Internet on puc comprar una cosa semblant.»</string>
-    <string name="release_notes">Tria l’ordre dels models a la pantalla de benvinguda.</string>
+    <string name="release_notes">Nou grup internacional de Proactiview a Telegram.</string>
     <string name="call_message">Missatge al model</string>
     <string name="call_message_send">Enviar</string>
     <string name="call_message_error">No s'ha pogut enviar el missatge.</string>
@@ -188,6 +188,8 @@
     <string name="move_up">Mou cap amunt</string>
     <string name="move_down">Mou cap avall</string>
     <string name="home_tab">Casa</string>
+    <string name="help_github">Repositori Proactiview · GitHub</string>
+    <string name="help_telegram">Comunitat internacional Proactiview · Telegram</string>
     <string name="help_contact">Ajuda i contacte</string>
     <string name="tips">Consells d'ús</string>
     <string name="duplex_shared">Utilitza la configuració de Gemini 4 Live</string>

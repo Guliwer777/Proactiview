@@ -187,6 +187,8 @@
     <string name="move_up">Sogeza juu</string>
     <string name="move_down">Sogeza chini</string>
     <string name="home_tab">Nyumbani</string>
+    <string name="help_github">Hifadhi ya msimbo Proactiview · GitHub</string>
+    <string name="help_telegram">Jumuiya ya kimataifa Proactiview · Telegram</string>
     <string name="help_contact">Msaada na mawasiliano</string>
     <string name="tips">Vidokezo vya matumizi</string>
     <string name="speaker_gemini">Mfano</string>

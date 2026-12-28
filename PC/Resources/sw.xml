@@ -166,7 +166,7 @@
     <string name="whats_new">Nini kipya</string>
     <string name="whats_new_version">Nini kipya katika {0}</string>
     <string name="help_voice_examples">“Katisha simu hii.”&#10;"Piga picha sasa."&#10;"Piga picha uso wangu wote ukiwa kwenye fremu."&#10;"Piga picha ya skrini."&#10;"Niambie wakati skrini inawaka."&#10;"Tafuta kwenye wavuti mahali naweza kununua kitu kama hiki."</string>
-    <string name="release_notes">Chagua mpangilio wa modeli kwenye skrini ya kukaribisha.</string>
+    <string name="release_notes">Kikundi kipya cha kimataifa cha Proactiview kwenye Telegram.</string>
     <string name="call_message">Ujumbe kwa mfano</string>
     <string name="call_message_send">Tuma</string>
     <string name="call_message_error">Ujumbe haukuweza kutumwa.</string>
@@ -188,6 +188,8 @@
     <string name="move_up">Sogeza juu</string>
     <string name="move_down">Sogeza chini</string>
     <string name="home_tab">Nyumbani</string>
+    <string name="help_github">Hifadhi ya msimbo Proactiview · GitHub</string>
+    <string name="help_telegram">Jumuiya ya kimataifa Proactiview · Telegram</string>
     <string name="help_contact">Msaada na mawasiliano</string>
     <string name="tips">Vidokezo vya matumizi</string>
     <string name="duplex_shared">Tumia mipangilio ya Gemini 4 Live</string>

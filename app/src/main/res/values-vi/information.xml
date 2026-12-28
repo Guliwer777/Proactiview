@@ -11,7 +11,7 @@
     <string name="help_voice">Lệnh thoại trong khi gọi</string>
     <string name="help_voice_examples">“Kết thúc cuộc gọi này.”\n“Chụp ảnh ngay bây giờ.”\n“Chụp ảnh khi cả khuôn mặt tôi nằm trong khung hình.”\n“Chụp ảnh màn hình.”\n“Báo cho tôi khi màn hình sáng lên.”\n“Tìm trên mạng xem tôi có thể mua đồ tương tự ở đâu.”</string>
     <string name="help_voice_light">“Bật đèn pin lên.”\n“Tắt đèn pin đi.”</string>
-    <string name="release_notes">Chọn thứ tự các mô hình trên màn hình chào mừng.</string>
+    <string name="release_notes">Nhóm Proactiview quốc tế mới trên Telegram.</string>
     <string name="call_message_open">Viết tin nhắn</string>
     <string name="call_message">Tin nhắn cho người mẫu</string>
     <string name="call_message_send">Gửi</string>

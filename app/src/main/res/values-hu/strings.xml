@@ -187,6 +187,8 @@
     <string name="move_up">Lépj felfelé</string>
     <string name="move_down">Mozgás lefelé</string>
     <string name="home_tab">Otthon</string>
+    <string name="help_github">Kódtár Proactiview · GitHub</string>
+    <string name="help_telegram">Nemzetközi közösség Proactiview · Telegram</string>
     <string name="help_contact">Segítség és kapcsolatfelvétel</string>
     <string name="tips">Használati tippek</string>
     <string name="speaker_gemini">Modell</string>

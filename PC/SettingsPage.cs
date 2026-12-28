@@ -1,4 +1,5 @@
 using Microsoft.Win32;
+using System.Collections.ObjectModel;
 using System.Globalization;
 using System.IO;
 using System.Net.Http;
@@ -101,29 +102,40 @@ internal sealed partial class MainWindow
         }
     }
 
-    private TextBlock AddModelOrder(StackPanel panel, List<string> order)
+    private TextBlock AddModelOrder(StackPanel panel, out ObservableCollection<Choice> order)
     {
-        var info = new TextBlock { Text = strings["order_info"], TextWrapping = TextWrapping.Wrap, Focusable = true };
+        var info = new TextBlock
+        {
+            Text = strings["order_info"] + Environment.NewLine + strings["order_keys"],
+            TextWrapping = TextWrapping.Wrap,
+            Focusable = true
+        };
         KeyboardNavigation.SetIsTabStop(info, true);
-        AutomationProperties.SetName(info, info.Text);
         panel.Children.Add(info);
-        var orderList = new ListBox { Margin = new Thickness(0, 6, 0, 8) };
-        AutomationProperties.SetName(orderList, strings["model_order"] + ". " + strings["order_keys"]);
-        AutomationProperties.SetHelpText(orderList, strings["order_keys"]);
-        foreach (var id in order) orderList.Items.Add(ModelName(id));
-        orderList.SelectedIndex = 0;
+        var models = new ObservableCollection<Choice>(settings.Order.Select(id => new Choice(id, ModelName(id))));
+        order = models;
+        var orderList = new ListBox
+        {
+            Margin = new Thickness(0, 6, 0, 8),
+            ItemsSource = models,
+            SelectedIndex = 0
+        };
+        AutomationProperties.SetName(orderList, strings["model_order"]);
         orderList.PreviewKeyDown += (_, args) =>
         {
             if (Keyboard.Modifiers != ModifierKeys.Shift || args.Key is not (Key.Up or Key.Down)) return;
             args.Handled = true;
-            var index = orderList.SelectedIndex;
+            if (orderList.SelectedItem is not Choice selected) return;
+            var index = models.IndexOf(selected);
             var next = index + (args.Key == Key.Up ? -1 : 1);
-            if (index < 0 || next < 0 || next >= order.Count) return;
-            (order[index], order[next]) = (order[next], order[index]);
-            orderList.Items.RemoveAt(index);
-            orderList.Items.Insert(next, ModelName(order[next]));
-            orderList.SelectedIndex = next;
-            ((ListBoxItem)orderList.ItemContainerGenerator.ContainerFromIndex(next))?.Focus();
+            if (index < 0 || next < 0 || next >= models.Count) return;
+            models.Move(index, next);
+            orderList.SelectedItem = selected;
+            orderList.ScrollIntoView(selected);
+            // WPF can recreate the item container when its position changes.
+            orderList.UpdateLayout();
+            if (orderList.ItemContainerGenerator.ContainerFromItem(selected) is ListBoxItem item)
+                item.Focus();
         };
         panel.Children.Add(orderList);
         return info;
@@ -136,8 +148,7 @@ internal sealed partial class MainWindow
         var goBack = Button("back");
         content.Children.Add(goBack);
         var modelContent = Column();
-        var order = settings.Order.ToList();
-        var info = AddModelOrder(modelContent, order);
+        var info = AddModelOrder(modelContent, out var order);
         var openAi = settings.UsesOpenAi;
         var duplex = settings.UsesDuplex;
         var originalOpenAiKey = OpenAiCredential.Read(settings.ProtectedOpenAiKey);
@@ -421,7 +432,7 @@ internal sealed partial class MainWindow
             return settings with
             {
                 ApiKey = geminiKey, Voice = geminiVoice,
-                WindowsLiveProvider = order[0], ModelOrder = order.ToArray(),
+                WindowsLiveProvider = order[0].Value, ModelOrder = order.Select(item => item.Value).ToArray(),
                 DuplexVoice = duplexVoice, DuplexUseGemini = shared.IsChecked == true, AllowDuplexSearch = duplexSearch.IsChecked == true,
                 DuplexSystemInstruction = duplexPrompt.Trim() == promptStrings["assistant_instruction"].Trim() ? null : duplexPrompt.Trim(),
                 OpenAiVoice = openAiVoice.Length == 0 ? null : openAiVoice,

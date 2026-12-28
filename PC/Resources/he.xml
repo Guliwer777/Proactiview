@@ -166,7 +166,7 @@
     <string name="whats_new">מה חדש</string>
     <string name="whats_new_version">מה חדש ב-{0}</string>
     <string name="help_voice_examples">“סיים את השיחה.”&#10;“צלם עכשיו.”&#10;“צלם כשכל הפנים שלי בתמונה.”&#10;“צלם את המסך.”&#10;“תגיד לי כשהמסך נדלק.”&#10;“חפש באינטרנט איפה אפשר לקנות משהו כזה.”</string>
-    <string name="release_notes">אפשר לבחור את סדר המודלים במסך הפתיחה.</string>
+    <string name="release_notes">קבוצת Proactiview הבינלאומית החדשה בטלגרם.</string>
     <string name="call_message">הודעה לדוגמנית</string>
     <string name="call_message_send">לִשְׁלוֹחַ</string>
     <string name="call_message_error">לא ניתן היה לשלוח את ההודעה.</string>
@@ -188,6 +188,8 @@
     <string name="move_up">לזוז למעלה</string>
     <string name="move_down">לזוז למטה</string>
     <string name="home_tab">בַּיִת</string>
+    <string name="help_github">מאגר הקוד Proactiview · GitHub</string>
+    <string name="help_telegram">הקהילה הבינלאומית Proactiview · Telegram</string>
     <string name="help_contact">עזרה ויצירת קשר</string>
     <string name="tips">טיפים לשימוש</string>
     <string name="duplex_shared">שימוש בהגדרות של Gemini 4 Live</string>

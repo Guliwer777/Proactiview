@@ -184,7 +184,7 @@
 "openai_api_key" = "API atslēga";
 "welcome_start" = "Sāksim";
 "call.options" = "Vairāk sarunu vadīklu";
-"release_notes" = "Izvēlieties modeļu secību sveiciena ekrānā.";
+"release_notes" = "Jauna starptautiska Proactiview grupa lietotnē Telegram.";
 "welcome.description" = "Runā tiešraidē ar asistentu un klausies aprakstus par to, ko redz kamera. Atkarībā no modeļa par svarīgām izmaiņām varat dzirdēt arī bez prasīšanas.";
 "call.toggle_microphone" = "Izslēgt mikrofonu / Ieslēgt mikrofona skaņu";
 "call.toggle_camera" = "Ieslēdziet kameru / Izslēdziet kameru";
@@ -223,6 +223,8 @@
 "move_up" = "Pārvietojieties uz augšu";
 "move_down" = "Pārvietojieties uz leju";
 "home_tab" = "Sākums";
+"help_github" = "Koda krātuve Proactiview · GitHub";
+"help_telegram" = "Starptautiskā kopiena Proactiview · Telegram";
 "help_contact" = "Palīdzība un sazināšanās";
 "tips" = "Lietošanas padomi";
 "duplex_shared" = "Izmantot Gemini 4 Live iestatījumus";

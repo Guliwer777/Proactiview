@@ -166,7 +166,7 @@
     <string name="whats_new">Çfarë ka të re</string>
     <string name="whats_new_version">Çfarë ka të re në {0}</string>
     <string name="help_voice_examples">"Përfundoni këtë telefonatë."&#10;"Bëni një foto tani."&#10;"Bëni një foto kur e gjithë fytyra ime është në kornizë."&#10;"Bëni një pamje nga ekrani."&#10;"Më thuaj kur të ndizet ekrani."&#10;"Kërko në ueb se ku mund të blej diçka të tillë."</string>
-    <string name="release_notes">Zgjidh rendin e modeleve në ekranin e mirëseardhjes.</string>
+    <string name="release_notes">Grupi i ri ndërkombëtar i Proactiview në Telegram.</string>
     <string name="call_message">Mesazh modeles</string>
     <string name="call_message_send">Dërgo</string>
     <string name="call_message_error">Mesazhi nuk mund të dërgohej.</string>
@@ -188,6 +188,8 @@
     <string name="move_up">Lëvizni lart</string>
     <string name="move_down">Lëvizni poshtë</string>
     <string name="home_tab">Shtëpi</string>
+    <string name="help_github">Depoja e kodit Proactiview · GitHub</string>
+    <string name="help_telegram">Komuniteti ndërkombëtar Proactiview · Telegram</string>
     <string name="help_contact">Ndihmë dhe kontakt</string>
     <string name="tips">Këshilla për përdorimin</string>
     <string name="duplex_shared">Përdor cilësimet e Gemini 4 Live</string>

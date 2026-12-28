@@ -11,7 +11,7 @@
     <string name="help_voice">Comandos de voz durante una llamada</string>
     <string name="help_voice_examples">«Termina esta llamada».\n«Haz una foto ahora».\n«Haz una foto cuando aparezca toda mi cara».\n«Haz una captura de pantalla».\n«Avísame cuando se ilumine la pantalla».\n«Busca en Internet dónde puedo comprar algo así».</string>
     <string name="help_voice_light">«Enciende la linterna».\n«Apaga la linterna».</string>
-    <string name="release_notes">Elige el orden de los modelos en la pantalla de bienvenida. Al cambiar de modelo, el lector de pantalla anuncia su nombre. Se ha corregido un fallo que cerraba la aplicación al abrir los ajustes en Windows.</string>
+    <string name="release_notes">Nuevo grupo internacional de Proactiview en Telegram.</string>
     <string name="call_message_open">Escribir un mensaje</string>
     <string name="call_message">Mensaje a la modelo.</string>
     <string name="call_message_send">Enviar</string>

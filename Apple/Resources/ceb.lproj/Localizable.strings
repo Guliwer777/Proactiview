@@ -184,7 +184,7 @@
 "openai_api_key" = "yawe sa API";
 "welcome_start" = "Magsugod ta";
 "call.options" = "Dugang nga kontrol sa panag-istoryahanay";
-"release_notes" = "Pilia ang han-ay sa mga modelo sa welcome screen.";
+"release_notes" = "Bag-ong internasyonal nga grupo sa Proactiview sa Telegram.";
 "welcome.description" = "Pakigsulti sa usa ka katabang sa aktuwal nga oras ug paminawa ang paghulagway sa makita sa kamera. Depende sa modelo, makadungog ka usab bahin sa hinungdanon nga mga pagbag-o nga wala’y pangutana.";
 "call.toggle_microphone" = "Ihilum ang mikropono / I-unmute ang mikropono";
 "call.toggle_camera" = "I-on ang camera / I-off ang camera";
@@ -223,6 +223,8 @@
 "move_up" = "Pagtaas";
 "move_down" = "Lihok paubos";
 "home_tab" = "Balay";
+"help_github" = "Tipiganan sa code Proactiview · GitHub";
+"help_telegram" = "Internasyonal nga komunidad Proactiview · Telegram";
 "help_contact" = "Tabang ug kontak";
 "tips" = "Mga tip sa paggamit";
 "duplex_shared" = "Gamita ang mga setting sa Gemini 4 Live";

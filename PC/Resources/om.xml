@@ -166,7 +166,7 @@
     <string name="whats_new">Maaltu haaraa</string>
     <string name="whats_new_version">{0} keessatti maaltu haaraa ta’e</string>
     <string name="help_voice_examples">“Waamicha kana xumuraa.”&#10;“Amma suuraa kaasi.”&#10;“Fuulli koo guutuun suuraa keessatti yoo mul’ate, suuraa kaasi.”&#10;“Suuraa iskiriinii fudhadhu.”&#10;“Yommuu iskiriiniin ibsu natti himi.”&#10;“Eessaa akkan waan akkanaa bitachuu danda’u weebsaayitii irratti barbaadaa.”</string>
-    <string name="release_notes">Fuula simannaa irratti tartiiba moodeelotaa filadhu.</string>
+    <string name="release_notes">Garee idil-addunyaa haaraa Proactiview Telegram irratti.</string>
     <string name="call_message">Ergaa moodeelaaf</string>
     <string name="call_message_send">Erguu</string>
     <string name="call_message_error">Ergaan ergamuu hin dandeenye.</string>
@@ -188,6 +188,8 @@
     <string name="move_up">Ol socho'aa</string>
     <string name="move_down">Gad bu'aa</string>
     <string name="home_tab">Mana</string>
+    <string name="help_github">Kuusaa koodii Proactiview · GitHub</string>
+    <string name="help_telegram">Hawaasa idil-addunyaa Proactiview · Telegram</string>
     <string name="help_contact">Gargaarsa fi quunnamtii</string>
     <string name="tips">Gorsa itti fayyadama</string>
     <string name="duplex_shared">Qindaa’ina Gemini 4 Live fayyadami</string>

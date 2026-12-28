@@ -187,6 +187,8 @@
     <string name="move_up">Sutela kwa godimo</string>
     <string name="move_down">Sutela kwa tlase</string>
     <string name="home_tab">Gae</string>
+    <string name="help_github">Polokelo ya khoutu Proactiview · GitHub</string>
+    <string name="help_telegram">Setšhaba sa boditšhabatšhaba Proactiview · Telegram</string>
     <string name="help_contact">Thuso le go ikgolaganya le</string>
     <string name="tips">Dikeletso tsa tiriso</string>
     <string name="speaker_gemini">Mmotlolo</string>

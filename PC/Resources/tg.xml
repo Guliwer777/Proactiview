@@ -166,7 +166,7 @@
     <string name="whats_new">Чӣ чизи нав</string>
     <string name="whats_new_version">Дар {0} чӣ нав аст</string>
     <string name="help_voice_examples">"Ин зангро хотима диҳед."&#10;"Ҳозир акс гиред."&#10;"Вақте ки тамоми чеҳраи ман дар чаҳорчӯба аст, акс гиред."&#10;"Скриншот гиред."&#10;"Ба ман бигӯед, ки экран кай фурӯзон мешавад."&#10;"Дар веб ҷустуҷӯ кунед, ки аз куҷо ман метавонам чунин чизе бихарам."</string>
-    <string name="release_notes">Тартиби моделҳоро дар экрани истиқбол интихоб кунед.</string>
+    <string name="release_notes">Гурӯҳи нави байналмилалии Proactiview дар Telegram.</string>
     <string name="call_message">Паём ба модел</string>
     <string name="call_message_send">Ирсол</string>
     <string name="call_message_error">Паём фиристода нашуд.</string>
@@ -188,6 +188,8 @@
     <string name="move_up">Ба боло ҳаракат кунед</string>
     <string name="move_down">Ба поён ҳаракат кунед</string>
     <string name="home_tab">Хона</string>
+    <string name="help_github">Анбори код Proactiview · GitHub</string>
+    <string name="help_telegram">Ҷомеаи байналмилалӣ Proactiview · Telegram</string>
     <string name="help_contact">Кӯмак ва тамос</string>
     <string name="tips">Маслиҳатҳои истифода</string>
     <string name="duplex_shared">Танзимоти Gemini 4 Live-ро истифода баред</string>

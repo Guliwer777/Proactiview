@@ -166,7 +166,7 @@
     <string name="whats_new">Có gì mới</string>
     <string name="whats_new_version">Có gì mới trong {0}</string>
     <string name="help_voice_examples">“Kết thúc cuộc gọi này.”&#10;“Chụp ảnh ngay bây giờ.”&#10;“Chụp ảnh khi cả khuôn mặt tôi nằm trong khung hình.”&#10;“Chụp ảnh màn hình.”&#10;“Báo cho tôi khi màn hình sáng lên.”&#10;“Tìm trên mạng xem tôi có thể mua đồ tương tự ở đâu.”</string>
-    <string name="release_notes">Chọn thứ tự các mô hình trên màn hình chào mừng.</string>
+    <string name="release_notes">Nhóm Proactiview quốc tế mới trên Telegram.</string>
     <string name="call_message">Tin nhắn cho người mẫu</string>
     <string name="call_message_send">Gửi</string>
     <string name="call_message_error">Tin nhắn không thể được gửi đi.</string>
@@ -188,6 +188,8 @@
     <string name="move_up">Di chuyển lên</string>
     <string name="move_down">Di chuyển xuống</string>
     <string name="home_tab">Trang chủ</string>
+    <string name="help_github">Kho mã nguồn Proactiview · GitHub</string>
+    <string name="help_telegram">Cộng đồng quốc tế Proactiview · Telegram</string>
     <string name="help_contact">Trợ giúp và liên hệ</string>
     <string name="tips">Mẹo sử dụng</string>
     <string name="duplex_shared">Dùng cài đặt của Gemini 4 Live</string>

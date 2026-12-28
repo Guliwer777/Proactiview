@@ -187,6 +187,8 @@
     <string name="move_up">Symud i fyny</string>
     <string name="move_down">Symud i lawr</string>
     <string name="home_tab">Cartref</string>
+    <string name="help_github">Ystorfa Proactiview · GitHub</string>
+    <string name="help_telegram">Cymuned ryngwladol Proactiview · Telegram</string>
     <string name="help_contact">Help a chyswllt</string>
     <string name="tips">Awgrymiadau defnydd</string>
     <string name="speaker_gemini">Model</string>

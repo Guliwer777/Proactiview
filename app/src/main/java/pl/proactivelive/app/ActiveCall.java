@@ -39,6 +39,9 @@ final class ActiveCall implements GeminiLive.Listener {
     interface Listener {
         void onStateChanged();
         void onMediaNotice(int message);
+        default void onModelFallback(String model, int cause, String code) {
+            onMediaNotice(R.string.model_switched);
+        }
         void onTranscriptChanged();
         void onCallEnded(int status);
         default void onScreenSharingStopped() { }
@@ -147,19 +150,23 @@ final class ActiveCall implements GeminiLive.Listener {
         sounds.play(echoProtection ? CallSounds.Cue.ENABLE : CallSounds.Cue.DISABLE);
     }
 
-    void switchModel() {
+    void switchModel() { switchModel(0); }
+
+    private void switchModel(int cause) {
         if (closed || !canSwitchModel()) return;
         onReconnecting();
         restoreFlashlight |= flashlightOn();
         stopMicrophone();
         stopCamera();
+        String duplexError = gemini instanceof DuplexLive duplex && cause != 0 ? duplex.errorCode() : null;
         gemini.close();
         modelIndex = (modelIndex + 1) % models.size();
         model = models.get(modelIndex);
         gemini = transport();
         connectionCuePlayed = false;
         if (screenFeed != null) screenToken = gemini.replaceCamera();
-        listener.onMediaNotice(R.string.model_switched);
+        if (duplexError != null) listener.onModelFallback(DuplexLive.NAME, cause, duplexError);
+        else listener.onMediaNotice(R.string.model_switched);
         start();
     }
 
@@ -741,7 +748,7 @@ final class ActiveCall implements GeminiLive.Listener {
                 || status == R.string.call_quota_error;
         if (failed && (!sessionReady || status == R.string.call_quota_error) && attempts < models.size()) {
             attempts++;
-            switchModel();
+            switchModel(status);
             return;
         }
         listener.onCallEnded(status);

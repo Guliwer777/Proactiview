@@ -1,5 +1,5 @@
-## Proactiview 5.3
+## Proactiview 5.3.1
 
-- Try Gemini Live Duplex 1, an experimental model that can listen and watch while speaking. It replaces Alibaba Qwen Omni.
-- Duplex uses your Gemini 4 Live settings by default. Clear “Use Gemini 4 Live settings” to set a separate API key, voice, system instruction and Google Search preference.
-- Duplex requires a paid Gemini API key. Use voice during a Duplex call. Google optimizes the model for English.
+- Fixed Gemini Live Duplex 1 connections on Android, iPhone, iPad and Mac. On Android, the app could immediately switch to another model before contacting Google.
+- On Android, the Gemini voice list now opens at Default voice. If Duplex fails to connect, the app explains why it switched models when an error is available.
+- Gemini Live Duplex 1 supports free and paid Gemini API keys.

@@ -25,7 +25,7 @@ A version tag triggers the TestFlight workflow for the shared iPhone and iPad bu
 
 On the welcome screen, choose a model and enter its API key. Under **Settings > Models and API key configuration > Model order**, select a model to move it up or down. If a connection fails or the provider reports a quota limit, Proactiview tries the next configured model. Use **Switch model** under **More conversation controls** to switch manually. The new session receives recent messages as context. [Gemini API keys](https://aistudio.google.com/apikey) [OpenAI Platform API keys](https://platform.openai.com/api-keys)
 
-Gemini Live Duplex 1 requires a paid Gemini API key. It uses Gemini 4 Live settings by default. Clear “Use Gemini 4 Live settings” to configure it separately.
+Gemini Live Duplex 1 supports free and paid Gemini API keys. It uses Gemini 4 Live settings by default. Clear “Use Gemini 4 Live settings” to configure it separately.
 
 On iPhone and iPad, open **Proactiview** in the Shortcuts app and run **Start conversation** to open the app and start a call with the configured model. During a call, **More conversation controls** opens a menu with a **Back** button.
 

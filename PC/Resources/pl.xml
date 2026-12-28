@@ -163,7 +163,7 @@
     <string name="whats_new">Co nowego</string>
     <string name="whats_new_version">Co nowego w wersji {0}</string>
     <string name="help_voice_examples">„Zakończ rozmowę”.&#10;„Zrób zdjęcie teraz”.&#10;„Zrób zdjęcie, gdy cała moja twarz będzie w kadrze”.&#10;„Zrób zrzut ekranu”.&#10;„Daj znać, kiedy ekran się rozjaśni”.&#10;„Zobacz w internecie, gdzie mogę kupić coś takiego”.</string>
-    <string name="release_notes">Testowo dodaliśmy Gemini Live Duplex 1 w miejsce modelu Alibaba Qwen Omni. Duplex słucha i obserwuje obraz także podczas mówienia. Domyślnie korzysta z ustawień Gemini 4 Live. Odznacz „Użyj ustawień Gemini 4 Live”, aby osobno ustawić klucz API, instrukcję, głos i wyszukiwanie w Google. Duplex wymaga klucza Gemini z płatnego planu. W trakcie rozmowy korzystaj z głosu.</string>
+    <string name="release_notes">Naprawiliśmy połączenia z Gemini Live Duplex 1. Na Androidzie aplikacja mogła od razu przełączyć się na kolejny model. Lista głosów Gemini otwiera się teraz od pozycji „Domyślny głos”. Duplex działa z bezpłatnymi i płatnymi kluczami Gemini.</string>
     <string name="call_message">Wiadomość do modelu</string>
     <string name="call_message_send">Wyślij</string>
     <string name="call_message_error">Nie udało się wysłać wiadomości.</string>

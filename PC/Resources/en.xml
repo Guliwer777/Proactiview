@@ -166,7 +166,7 @@
     <string name="whats_new">What’s new</string>
     <string name="whats_new_version">What’s new in {0}</string>
     <string name="help_voice_examples">“End this call.”&#10;“Take a photo now.”&#10;“Take a photo when my whole face is in the frame.”&#10;“Take a screenshot.”&#10;“Tell me when the screen lights up.”&#10;“Search the web for where I can buy something like this.”</string>
-    <string name="release_notes">Try Gemini Live Duplex 1, an experimental model that listens and watches while speaking. It replaces Alibaba Qwen Omni. By default it shares Gemini 4 Live settings. Clear “Use Gemini 4 Live settings” to configure the API key, voice, instruction and Google Search separately. Duplex requires a paid Gemini API key and supports voice input during calls.</string>
+    <string name="release_notes">Fixed connections to Gemini Live Duplex 1. On Android, the app could immediately switch to another model. The Gemini voice list now opens at Default voice on Android. Duplex supports free and paid Gemini API keys.</string>
     <string name="call_message">Message to the model</string>
     <string name="call_message_send">Send</string>
     <string name="call_message_error">The message could not be sent.</string>

@@ -177,6 +177,11 @@ public final class CallService extends Service implements ActiveCall.Listener {
     }
 
     @Override
+    public void onModelFallback(String model, int cause, String code) {
+        if (observer != null) observer.onModelFallback(model, cause, code);
+    }
+
+    @Override
     public void onMediaNotice(int message) {
         if (observer != null) observer.onMediaNotice(message);
     }

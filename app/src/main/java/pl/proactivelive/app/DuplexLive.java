@@ -8,6 +8,7 @@ import android.util.Base64;
 import java.util.List;
 import java.util.concurrent.TimeUnit;
 
+import okio.ByteString;
 import okhttp3.OkHttpClient;
 import okhttp3.Request;
 import okhttp3.Response;
@@ -28,6 +29,9 @@ final class DuplexLive extends LiveSession {
     private final Runnable timeout = () -> fail(R.string.call_timeout);
     private WebSocket socket;
     private String apiKey;
+    private String errorCode = "";
+
+    String errorCode() { return errorCode; }
     private String interactionId;
     private record Caption(boolean model, StringBuilder text) {}
     private final java.util.Map<String, Caption> transcripts = new java.util.HashMap<>();
@@ -67,6 +71,10 @@ final class DuplexLive extends LiveSession {
                 });
             }
 
+            @Override public void onMessage(WebSocket ws, ByteString message) {
+                onMessage(ws, message.utf8());
+            }
+
             @Override public void onMessage(WebSocket ws, String text) {
                 main.post(() -> {
                     if (socket != ws) return;
@@ -78,13 +86,19 @@ final class DuplexLive extends LiveSession {
             @Override public void onFailure(WebSocket ws, Throwable error, Response response) {
                 int code = response == null ? 0 : response.code();
                 main.post(() -> {
-                    if (socket == ws) fail(code == 429 || code == 402 ? R.string.call_quota_error
+                    if (socket != ws) return;
+                    if (code != 0) errorCode = "HTTP " + code;
+                    fail(code == 429 || code == 402 ? R.string.call_quota_error
                             : code >= 400 && code < 500 ? R.string.call_api_error : R.string.call_network_error);
                 });
             }
 
             @Override public void onClosing(WebSocket ws, int code, String reason) {
-                main.post(() -> { if (socket == ws) fail(R.string.call_closed); });
+                main.post(() -> {
+                    if (socket != ws) return;
+                    errorCode = "WebSocket " + code;
+                    fail(GeminiLive.serviceStatus(code, reason));
+                });
             }
         });
     }
@@ -94,7 +108,7 @@ final class DuplexLive extends LiveSession {
         if (!model.voice().isEmpty()) {
             config.put("speech_config", new JSONArray().put(new JSONObject().put("voice", model.voice())));
         }
-        JSONObject live = GeminiLive.setup(instructions, "", null, false, false);
+        JSONObject live = GeminiLive.setup(instructions, "", null, false, false).getJSONObject("setup");
         JSONArray tools = live.getJSONArray("tools").getJSONObject(0).getJSONArray("functionDeclarations");
         for (int i = 0; i < tools.length(); i++) {
             JSONObject tool = tools.getJSONObject(i);
@@ -164,7 +178,16 @@ final class DuplexLive extends LiveSession {
             }
             case "error" -> {
                 String code = event.getJSONObject("error").optString("code").toLowerCase(java.util.Locale.ROOT);
-                fail(code.contains("quota") || code.contains("rate_limit") || code.contains("balance") ? R.string.call_quota_error : R.string.call_api_error);
+                // Only expose known status codes, never the raw server message or request.
+                errorCode = switch (code) {
+                    case "invalid_argument", "permission_denied", "unauthenticated", "not_found",
+                         "rate_limit_exceeded", "quota_exceeded", "resource_exhausted", "too_many_requests",
+                         "unavailable", "internal", "failed_precondition" -> code;
+                    default -> "";
+                };
+                fail(code.contains("quota") || code.contains("rate_limit") || code.contains("balance")
+                        || code.equals("resource_exhausted") || code.equals("too_many_requests")
+                        ? R.string.call_quota_error : R.string.call_api_error);
             }
         }
     }

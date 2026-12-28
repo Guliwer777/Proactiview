@@ -278,8 +278,13 @@ actor GeminiLiveTransport {
             while !Task.isCancelled, task == socket {
                 let message = try await task.receive()
                 guard task == socket, !Task.isCancelled else { return }
-                guard case .string(let text) = message,
-                      let event = try JSONSerialization.jsonObject(with: Data(text.utf8)) as? [String: Any]
+                let data: Data
+                switch message {
+                case let .data(value): data = value
+                case let .string(value): data = Data(value.utf8)
+                @unknown default: throw GeminiLiveError.invalidResponse
+                }
+                guard let event = try JSONSerialization.jsonObject(with: data) as? [String: Any]
                 else { throw GeminiLiveError.invalidResponse }
                 switch event["event_type"] as? String {
                 case "interaction.created", "interaction.connected":

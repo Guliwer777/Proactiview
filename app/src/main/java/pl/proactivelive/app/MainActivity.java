@@ -1542,7 +1542,8 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
         list.setAdapter(new ArrayAdapter<>(this, android.R.layout.simple_list_item_single_choice, choices));
         list.setChoiceMode(ListView.CHOICE_MODE_SINGLE);
         if (selected >= 0) list.setItemChecked(selected, true);
-        list.setSelection(Math.max(0, selected));
+        // Keep the default voice reachable before locale-specific entries, including with TalkBack.
+        list.setSelection(openAi ? Math.max(0, selected) : 0);
         layout.addView(list, new LinearLayout.LayoutParams(-1, 0, 1));
 
         Button stop = button(R.string.voice_preview_stop, ButtonStyle.SECONDARY, voicePreview::stop);
@@ -2207,6 +2208,14 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
         textIfChanged(cameraButton, call.wantsCamera() ? R.string.camera_disable : R.string.camera_enable);
         if (call.microphoneState == ActiveCall.MediaState.ERROR) setNotice(R.string.mic_error);
         else if (call.cameraState == ActiveCall.MediaState.ERROR) setNotice(R.string.camera_error);
+    }
+
+    @Override
+    public void onModelFallback(String model, int cause, String code) {
+        if (call == null) return;
+        String detail = code.isEmpty() ? "" : " (" + code + ")";
+        notice.setVisibility(View.VISIBLE);
+        notice.setText(model + ". " + getString(cause) + detail + " " + getString(R.string.model_switched));
     }
 
     @Override

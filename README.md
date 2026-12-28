@@ -30,7 +30,7 @@ Open the voice picker in **Settings** to choose a GPT-Live voice and play a prev
 
 ## Use Gemini Live Duplex 1
 
-Gemini Live Duplex 1 is experimental. It listens and watches while speaking. It uses the Gemini 4 Live API key, system instruction, voice and Google Search preference by default. In model configuration, clear “Use Gemini 4 Live settings” to configure them separately. Duplex requires a paid Gemini API key. Google optimizes this model for English. During a call, use voice input. The WebSocket streams digital silence while the microphone is muted, which counts toward session time. [Live Interactions API](https://aistudio.google.com/docs/live-api/live-interactions)
+Gemini Live Duplex 1 is experimental. It listens and watches while speaking. It uses the Gemini 4 Live API key, system instruction, voice and Google Search preference by default. In model configuration, clear “Use Gemini 4 Live settings” to configure them separately. Duplex supports free and paid Gemini API keys. Google optimizes this model for English. During a call, use voice input. The WebSocket streams digital silence while the microphone is muted, which counts toward session time. [Live Interactions API](https://aistudio.google.com/docs/live-api/live-interactions)
 
 ## Conversation controls
 

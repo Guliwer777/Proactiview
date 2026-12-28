@@ -727,7 +727,11 @@ internal sealed partial class MainWindow
             }
             catch (Exception ex) when (ex is HttpRequestException or IOException or JsonException or OperationCanceledException)
             {
-                if (!cancellation.IsCancellationRequested) Report("voice_catalog_error");
+                if (!cancellation.IsCancellationRequested)
+                {
+                    store.Diagnostics.Record(DiagnosticEvent.VoiceError);
+                    Report("voice_catalog_error");
+                }
             }
             if (cancellation.IsCancellationRequested) return;
             standard = catalog.Length == 0;
@@ -780,13 +784,21 @@ internal sealed partial class MainWindow
                 var played = openAi
                     ? await preview.PlayOpenAiAsync(choice.Value, validKey ? key : "", sample)
                     : await preview.PlayAsync(choice.Value, validKey ? key : "", sample, useDemo);
-                if (!played && !cancellation.IsCancellationRequested && sampleNumber == number) Report("key_missing");
+                if (!cancellation.IsCancellationRequested && sampleNumber == number)
+                {
+                    store.Diagnostics.Record(played ? DiagnosticEvent.VoicePlayback : DiagnosticEvent.MissingKey);
+                    if (!played) Report("key_missing");
+                }
             }
             catch (Exception ex) when (ex is HttpRequestException or IOException or InvalidDataException or JsonException or
                 OperationCanceledException or NAudio.MmException or InvalidOperationException or FormatException
                 or System.Net.WebSockets.WebSocketException)
             {
-                if (!cancellation.IsCancellationRequested && sampleNumber == number) Report("voice_preview_error");
+                if (!cancellation.IsCancellationRequested && sampleNumber == number)
+                {
+                    store.Diagnostics.Record(DiagnosticEvent.VoiceError);
+                    Report("voice_preview_error");
+                }
             }
             finally
             {

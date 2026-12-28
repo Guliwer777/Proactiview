@@ -190,6 +190,17 @@
     <string name="help_github">കോഡ് ശേഖരം Proactiview · GitHub</string>
     <string name="help_telegram">അന്താരാഷ്ട്ര കൂട്ടായ്മ Proactiview · Telegram</string>
     <string name="help_contact">സഹായിക്കുകയും ബന്ധപ്പെടുകയും ചെയ്യുക</string>
+    <string name="help_report_problem">പ്രശ്നം റിപ്പോർട്ട് ചെയ്യുക</string>
+    <string name="help_report_hint">ആപ്പിന്റെ സാങ്കേതിക ലോഗുകൾ അറ്റാച്ച് ചെയ്ത ഇമെയിൽ തുറക്കുന്നു.</string>
+    <string name="help_report_body">എന്താണ് സംഭവിച്ചതെന്നും എപ്പോഴാണെന്നും വിവരിക്കുക.</string>
+    <string name="help_report_description">പ്രശ്നത്തിന്റെ വിവരണം</string>
+    <string name="help_report_mail">ഇമെയിലിലേക്ക് പോകുക</string>
+    <string name="help_report_include_logs">സാങ്കേതിക ലോഗുകൾ അറ്റാച്ച് ചെയ്യുക</string>
+    <string name="help_report_error">ഇമെയിൽ തയ്യാറാക്കാനായില്ല. ഇമെയിൽ ക്രമീകരണങ്ങൾ പരിശോധിക്കുക.</string>
+    <string name="start_without_history">സംരക്ഷിക്കാതെ സംഭാഷണം ആരംഭിക്കുക</string>
+    <string name="talking_to">നിങ്ങൾ %1$s മോഡലിനോടാണ് സംസാരിക്കുന്നത്.</string>
+    <string name="switch_to_front">മുൻ ക്യാമറയിലേക്ക് മാറുക</string>
+    <string name="switch_to_back">പിൻ ക്യാമറയിലേക്ക് മാറുക</string>
     <string name="tips">ഉപയോഗ നുറുങ്ങുകൾ</string>
     <string name="speaker_gemini">മോഡൽ</string>
     <string name="duplex_shared">Gemini 4 Live-ന്റെ ക്രമീകരണങ്ങൾ ഉപയോഗിക്കുക</string>

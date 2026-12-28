@@ -226,5 +226,16 @@
 "help_github" = "Кодын сан Proactiview · GitHub";
 "help_telegram" = "Олон улсын нийгэмлэг Proactiview · Telegram";
 "help_contact" = "Тусламж, холбоо барина уу";
+"help_report_problem" = "Асуудал мэдээлэх";
+"help_report_hint" = "Аппын техникийн бүртгэлийг хавсаргасан имэйл нээнэ.";
+"help_report_body" = "Юу, хэзээ болсныг тайлбарлана уу.";
+"help_report_description" = "Асуудлын тайлбар";
+"help_report_mail" = "Имэйл рүү очих";
+"help_report_include_logs" = "Техникийн бүртгэл хавсаргах";
+"help_report_error" = "Имэйл бэлдэж чадсангүй. Имэйлийн тохиргоогоо шалгана уу.";
+"start_without_history" = "Хадгалахгүйгээр яриа эхлүүлэх";
+"talking_to" = "Та %@ загвартай ярьж байна.";
+"switch_to_front" = "Урд камер руу шилжих";
+"switch_to_back" = "Арын камер руу шилжих";
 "tips" = "Хэрэглэх зөвлөмжүүд";
 "duplex_shared" = "Gemini 4 Live-ийн тохиргоог ашиглах";

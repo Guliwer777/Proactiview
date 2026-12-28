@@ -66,8 +66,10 @@ internal sealed partial class MainWindow
                 WelcomeCompleted = true
             };
             if (!SaveCredentials(draft, openAiKey, originalOpenAiKey, duplexKey)) return;
+            var conversation = pendingConversation;
+            var favorites = pendingFavorites;
             ShowHome();
-            if (startAfterSave) StartConversation();
+            if (startAfterSave) StartConversation(conversation, favorites);
         });
         var actions = new WrapPanel();
         actions.Children.Add(save);

@@ -13,6 +13,16 @@
 9. Kamera, mikrofon, latarka i udostępnianie ekranu mają niezależne, jednoznaczne stany oraz natychmiastowe potwierdzenie zmiany.
 10. Destrukcyjne czynności mają nazwany cel i potwierdzenie, na przykład „Usuń rozmowę Próba”.
 
+## Rozmowa i pomoc w wersji 5.3.4
+
+- Na ekranie głównym ustaw fokus VoiceOver na „Rozpocznij rozmowę”. Wybierz czynność „Rozpocznij rozmowę bez zapisywania”. Bez VoiceOver tę samą opcję znajdziesz po przytrzymaniu przycisku lub w menu kontekstowym na Macu. Zwykła aktywacja nadal uruchamia rozmowę z historią.
+- Po zestawieniu połączenia pierwsza informacja brzmi „Rozmawiasz z X.”. Przy zmianie modelu sprawdź nazwę po ponownym połączeniu. Tryb bez zapisu obowiązuje do końca rozmowy. Jej treść ma zniknąć po rozłączeniu, również po zmianie modelu. Następna zwykła rozmowa ma pojawić się w historii.
+- Na iPhonie i iPadzie włącz kamerę. Jeden przełącznik wskazuje następny aparat. Po użyciu etykieta „Przełącz na aparat przedni” powinna zmienić się na „Przełącz na aparat tylny”. Rola ma wynikać z systemowego przełącznika.
+- W zakładce „Pomoc i kontakt” znajdź jeden przycisk „Zgłoś problem”. Na iPhonie i iPadzie fokus powinien trafić do pustego pola „Opis problemu”. Przy pustym opisie i po wpisaniu samych spacji przejście do poczty powinno być niedostępne. Wpisz dwa wiersze. Wskazówka „Opisz, co się stało i kiedy” nie powinna stać się częścią wiadomości.
+- Po polu opisu sprawdź kolejno „Dołącz logi techniczne”, „Przejdź do poczty” i „Anuluj”. Przełącznik ma wystąpić raz, z rolą i stanem nadanymi przez system. W nowym formularzu jest włączony. Wyłącz go. Sprawdź, czy wskazówka przy przejściu do poczty nie zapowiada dołączenia logów, a w treści jest sam opis i nie ma załącznika, także przy długim opisie.
+- Z włączoną opcją „Dołącz logi techniczne” wybierz „Przejdź do poczty”. Sprawdź adresata, temat i opis nad wpisami technicznymi w domyślnej aplikacji pocztowej. Przy obszernym raporcie wybierz pocztę w arkuszu udostępniania i sprawdź załącznik TXT. Gdy klient nie uzupełni odbiorcy, adres jest dostępny w zakładce „Pomoc i kontakt” przy danych opiekuna wersji Apple. Na Macu przycisk od razu otwiera okno wiadomości z załącznikiem TXT.
+- Jeżeli system nie otworzy programu pocztowego, zamknij komunikat błędu i sprawdź, czy wybór logów i opis zostały zachowane. Dopisz tekst w tym samym polu. „Anuluj” zamyka formularz i usuwa jego treść. Po powrocie fokus powinien trafić na „Zgłoś problem”. O wysłaniu wiadomości decydujesz w programie pocztowym.
+
 ## Wzorce zaczerpnięte z projektów użytkownika
 
 - ListenSDR: jawne etykiety pól, cele 44 pkt, wartości kontrolek i ręczny przebieg VoiceOver po zmianie struktury.

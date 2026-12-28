@@ -52,6 +52,7 @@ final class AccessibilityAuditTests: XCTestCase {
             "pl_PL"
         ]
         app.launch()
+#if targetEnvironment(simulator)
         let welcome = app.textFields["Klucz API (Gemini)"]
         if welcome.waitForExistence(timeout: 3) {
             XCTAssertTrue(app.textFields["Klucz API (OpenAI)"].exists)
@@ -59,6 +60,7 @@ final class AccessibilityAuditTests: XCTestCase {
             welcome.typeText("UITestPlaceholder")
             app.buttons["Zaczynamy"].tap()
         }
+#endif
     }
 
     func testGlowneEkranyMajaDostepneKontrolki() throws {
@@ -144,6 +146,92 @@ final class AccessibilityAuditTests: XCTestCase {
         )
     }
 
+    func testJedenPrzyciskZgloszeniaIPowrotNaStart() throws {
+        let start = app.buttons["Rozpocznij rozmowę"]
+        XCTAssertTrue(start.waitForExistence(timeout: 5))
+        app.buttons["Pomoc i kontakt"].tap()
+        let report = app.buttons["Zgłoś problem"]
+        XCTAssertTrue(report.waitForExistence(timeout: 5))
+        XCTAssertEqual(app.buttons.matching(identifier: "Zgłoś problem").count, 1)
+        XCTAssertTrue(report.isEnabled && report.isHittable)
+        app.buttons["Strona główna"].tap()
+        XCTAssertTrue(start.waitForExistence(timeout: 5))
+    }
+
+#if targetEnvironment(simulator)
+    func testMenuStartuZawieraJednaRozmoweBezZapisu() throws {
+        let start = app.buttons["Rozpocznij rozmowę"]
+        XCTAssertTrue(start.waitForExistence(timeout: 5))
+        start.press(forDuration: 1.0)
+        let items = app.descendants(matching: .any).matching(
+            NSPredicate(format: "label == %@", "Rozpocznij rozmowę bez zapisywania")
+        )
+        XCTAssertTrue(items.firstMatch.waitForExistence(timeout: 5))
+        XCTAssertEqual(items.count, 1)
+        app.terminate()
+    }
+#endif
+
+    func testOpisZgloszeniaPrzyjmujeTekstOdRazuIAnulowanieGoCzysci() throws {
+        app.buttons["Pomoc i kontakt"].tap()
+        let report = app.buttons["Zgłoś problem"]
+        XCTAssertTrue(report.waitForExistence(timeout: 5))
+        report.tap()
+        let editor = app.textViews["Opis problemu"]
+        XCTAssertTrue(editor.waitForExistence(timeout: 5))
+        XCTAssertEqual(app.textViews.count, 1)
+        let next = app.buttons["Przejdź do poczty"]
+        XCTAssertFalse(next.isEnabled)
+        // Bez dodatkowego stuknięcia. Sprawdzamy rzeczywisty fokus edycji.
+        editor.typeText("  \n")
+        XCTAssertFalse(next.isEnabled)
+        editor.typeText("Test formularza.\nDrugi wiersz.")
+        XCTAssertTrue(next.isEnabled && next.isHittable)
+        let logs = app.switches["Dołącz logi techniczne"]
+        XCTAssertTrue(logs.waitForExistence(timeout: 3))
+        XCTAssertEqual(app.switches.matching(identifier: "Dołącz logi techniczne").count, 1)
+        XCTAssertTrue(logs.isEnabled && logs.isHittable)
+        XCTAssertTrue(editor.frame.maxY <= logs.frame.minY && logs.frame.maxY <= next.frame.minY)
+        XCTAssertTrue(logs.value as? String == "1")
+        logs.tap()
+        XCTAssertTrue(logs.value as? String == "0")
+        XCTAssertTrue(next.isEnabled)
+        app.buttons["Anuluj"].tap()
+        XCTAssertTrue(report.waitForExistence(timeout: 5))
+        report.tap()
+        XCTAssertTrue(editor.waitForExistence(timeout: 5))
+        XCTAssertFalse(next.isEnabled)
+        XCTAssertTrue(logs.value as? String == "1")
+        app.buttons["Anuluj"].tap()
+    }
+
+    func testNieWysylaRaportuBezSkonfigurowanejPoczty() throws {
+#if targetEnvironment(simulator)
+        app.buttons["Pomoc i kontakt"].tap()
+        let report = app.buttons["Zgłoś problem"]
+        XCTAssertTrue(report.waitForExistence(timeout: 3))
+        report.tap()
+        let editor = app.textViews["Opis problemu"]
+        XCTAssertTrue(editor.waitForExistence(timeout: 5))
+        editor.typeText("Test.")
+        let logs = app.switches["Dołącz logi techniczne"]
+        logs.tap()
+        let next = app.buttons["Przejdź do poczty"]
+        next.tap()
+        XCTAssertTrue(app.alerts.staticTexts["Nie udało się przygotować wiadomości. Sprawdź konfigurację poczty."].waitForExistence(timeout: 5))
+        app.alerts.buttons["OK"].tap()
+        XCTAssertTrue(editor.waitForExistence(timeout: 3))
+        XCTAssertTrue(next.isEnabled)
+        XCTAssertTrue(logs.value as? String == "0")
+        editor.typeText(" Dalszy opis.")
+        app.buttons["Anuluj"].tap()
+        XCTAssertTrue(report.waitForExistence(timeout: 3))
+        XCTAssertTrue(report.isEnabled)
+#else
+        throw XCTSkip("Ta próba wymaga symulatora bez kont pocztowych.")
+#endif
+    }
+
     func testPrawdziwePolaczenieIPrzelaczanieModeli() throws {
         guard ProcessInfo.processInfo.environment["PROACTIVIEW_LIVE_TEST"] == "1" else {
             throw XCTSkip("Test wymaga fizycznego urządzenia i świadomie włączonego dostępu do API.")
@@ -153,7 +241,7 @@ final class AccessibilityAuditTests: XCTestCase {
         XCTAssertTrue(start.waitForExistence(timeout: 5))
         start.tap()
 
-        let connected = app.staticTexts["Połączono z modelem."]
+        let connected = app.staticTexts.matching(NSPredicate(format: "label BEGINSWITH %@", "Rozmawiasz z ")).firstMatch
         XCTAssertTrue(connected.waitForExistence(timeout: 35), "Pierwszy model nie połączył się w wymaganym czasie.")
         defer {
             let end = app.buttons["Zakończ rozmowę"]
@@ -167,15 +255,17 @@ final class AccessibilityAuditTests: XCTestCase {
         XCTAssertTrue(switchModel.waitForExistence(timeout: 5))
 
         for _ in 0..<2 {
+            let previous = connected.label
             switchModel.tap()
             XCTAssertTrue(
-                connected.waitForNonExistence(timeout: 10),
-                "Stan połączenia nie zmienił się po wybraniu kolejnego modelu."
+                app.staticTexts[previous].waitForNonExistence(timeout: 10),
+                "Po zmianie nadal widać poprzedni model."
             )
             XCTAssertTrue(
                 connected.waitForExistence(timeout: 35),
                 "Kolejny model nie połączył się w wymaganym czasie."
             )
+            XCTAssertNotEqual(connected.label, previous)
         }
     }
 }

@@ -194,6 +194,14 @@
     <string name="help_github">Proactiview · リポジトリ · GitHub</string>
     <string name="help_telegram">Proactiview · 国際コミュニティ · Telegram</string>
     <string name="help_contact">ヘルプと連絡先</string>
+    <string name="help_report_problem">問題を報告</string>
+    <string name="help_report_hint">アプリの技術ログを添付したメールを開きます。</string>
+    <string name="help_report_body">いつ、何が起きたかを説明してください。</string>
+    <string name="help_report_error">ログを添付したメールを作成できませんでした。メールの設定を確認してください。</string>
+    <string name="start_without_history">保存せずに会話を始める</string>
+    <string name="talking_to">{0} と話しています。</string>
+    <string name="switch_to_front">前面カメラに切り替える</string>
+    <string name="switch_to_back">背面カメラに切り替える</string>
     <string name="tips">使い方のヒント</string>
     <string name="duplex_shared">Gemini 4 Live の設定を使用する</string>
 </resources>

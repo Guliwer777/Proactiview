@@ -190,6 +190,17 @@
     <string name="help_github">Код қоймасы Proactiview · GitHub</string>
     <string name="help_telegram">Халықаралық қауымдастық Proactiview · Telegram</string>
     <string name="help_contact">Көмек және байланыс</string>
+    <string name="help_report_problem">Мәселе туралы хабарлау</string>
+    <string name="help_report_hint">Қолданбаның техникалық журналдары тіркелген электрондық хатты ашады.</string>
+    <string name="help_report_body">Не болғанын және қашан болғанын сипаттаңыз.</string>
+    <string name="help_report_description">Мәселенің сипаттамасы</string>
+    <string name="help_report_mail">Электрондық поштаға өту</string>
+    <string name="help_report_include_logs">Техникалық журналдарды тіркеу</string>
+    <string name="help_report_error">Хатты дайындау мүмкін болмады. Пошта параметрлерін тексеріңіз.</string>
+    <string name="start_without_history">Сақтамай әңгіме бастау</string>
+    <string name="talking_to">Сіз %1$s моделімен сөйлесіп жатырсыз.</string>
+    <string name="switch_to_front">Алдыңғы камераға ауысу</string>
+    <string name="switch_to_back">Артқы камераға ауысу</string>
     <string name="tips">Қолдану бойынша кеңестер</string>
     <string name="speaker_gemini">Үлгі</string>
     <string name="duplex_shared">Gemini 4 Live параметрлерін пайдалану</string>

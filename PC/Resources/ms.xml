@@ -193,6 +193,14 @@
     <string name="help_github">Repositori Proactiview · GitHub</string>
     <string name="help_telegram">Komuniti antarabangsa Proactiview · Telegram</string>
     <string name="help_contact">Bantuan dan hubungi</string>
+    <string name="help_report_problem">Laporkan masalah</string>
+    <string name="help_report_hint">Membuka e-mel dengan lampiran log teknikal aplikasi.</string>
+    <string name="help_report_body">Terangkan perkara yang berlaku dan bila ia berlaku.</string>
+    <string name="help_report_error">E-mel dengan lampiran log tidak dapat disediakan. Semak tetapan e-mel anda.</string>
+    <string name="start_without_history">Mulakan perbualan tanpa menyimpannya</string>
+    <string name="talking_to">Anda sedang bercakap dengan {0}.</string>
+    <string name="switch_to_front">Tukar kepada kamera hadapan</string>
+    <string name="switch_to_back">Tukar kepada kamera belakang</string>
     <string name="tips">Petua penggunaan</string>
     <string name="duplex_shared">Gunakan tetapan Gemini 4 Live</string>
 </resources>

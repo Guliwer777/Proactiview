@@ -226,5 +226,16 @@
 "help_github" = "Kod deposu Proactiview · GitHub";
 "help_telegram" = "Beynəlxalq icma Proactiview · Telegram";
 "help_contact" = "Kömək edin və əlaqə saxlayın";
+"help_report_problem" = "Problem bildir";
+"help_report_hint" = "Tətbiqin texniki jurnallarının əlavə olunduğu e-poçt məktubunu açır.";
+"help_report_body" = "Nə baş verdiyini və nə vaxt baş verdiyini təsvir edin.";
+"help_report_description" = "Problemin təsviri";
+"help_report_mail" = "E-poçta keç";
+"help_report_include_logs" = "Texniki jurnalları əlavə et";
+"help_report_error" = "E-poçt məktubunu hazırlamaq mümkün olmadı. E-poçt ayarlarını yoxlayın.";
+"start_without_history" = "Saxlamadan söhbətə başla";
+"talking_to" = "%@ ilə danışırsınız.";
+"switch_to_front" = "Ön kameraya keç";
+"switch_to_back" = "Arxa kameraya keç";
 "tips" = "İstifadə məsləhətləri";
 "duplex_shared" = "Gemini 4 Live ayarlarından istifadə et";

@@ -226,5 +226,16 @@
 "help_github" = "Proactiview · 저장소 · GitHub";
 "help_telegram" = "Proactiview · 국제 커뮤니티 · Telegram";
 "help_contact" = "도움말 및 연락처";
+"help_report_problem" = "문제 신고";
+"help_report_hint" = "앱의 기술 로그가 첨부된 이메일을 엽니다.";
+"help_report_body" = "언제 어떤 일이 있었는지 설명해 주세요.";
+"help_report_description" = "문제 설명";
+"help_report_mail" = "이메일 작성으로 이동";
+"help_report_include_logs" = "기술 로그 첨부";
+"help_report_error" = "이메일을 작성할 수 없습니다. 이메일 설정을 확인하세요.";
+"start_without_history" = "저장하지 않고 대화 시작";
+"talking_to" = "현재 대화 중인 모델은 %@입니다.";
+"switch_to_front" = "전면 카메라로 전환";
+"switch_to_back" = "후면 카메라로 전환";
 "tips" = "사용 팁";
 "duplex_shared" = "Gemini 4 Live 설정 사용";

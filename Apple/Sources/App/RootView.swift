@@ -9,11 +9,10 @@ import AppKit
 
 struct RootView: View {
     @EnvironmentObject private var model: AppModel
+    @Environment(\.accessibilityVoiceOverEnabled) private var voiceOver
     @State private var navigationPath = NavigationPath()
     @State private var selectedTab = "home_tab"
-#if os(iOS)
-    private enum ShortcutDestination: Hashable { case conversation }
-#endif
+    private enum ShortcutDestination: Hashable { case conversation, withoutHistory }
 
     var body: some View {
         Group {
@@ -29,11 +28,10 @@ struct RootView: View {
                         case "help_contact": HelpView()
                         default:
                             homeList
-#if os(iOS)
-                                .navigationDestination(for: ShortcutDestination.self) { _ in
-                                    CallView(startsAutomatically: !model.isCallActive)
+                                .navigationDestination(for: ShortcutDestination.self) { destination in
+                                    CallView(startsAutomatically: !model.isCallActive,
+                                             saveHistory: destination != .withoutHistory)
                                 }
-#endif
                         }
                     }
                     Divider()
@@ -138,6 +136,16 @@ struct RootView: View {
                     .accessibilityHint(isCallActive
                         ? model.callStatusDescription
                         : L("call.start_hint"))
+                    .accessibilityActions {
+                        if !isCallActive {
+                            Button(L("start_without_history"), action: startWithoutHistory)
+                        }
+                    }
+                    .contextMenu {
+                        if !isCallActive && !voiceOver {
+                            Button(L("start_without_history"), action: startWithoutHistory)
+                        }
+                    }
 
                     NavigationLink {
                         HistoryView(favoritesOnly: true)
@@ -176,6 +184,11 @@ struct RootView: View {
 
     private var isCallActive: Bool {
         model.isCallActive
+    }
+
+    private func startWithoutHistory() {
+        guard !isCallActive else { return }
+        navigationPath.append(ShortcutDestination.withoutHistory)
     }
 
 #if os(iOS)
@@ -332,6 +345,10 @@ private func validKey(_ key: String) -> Bool {
     return key.unicodeScalars.allSatisfy(allowed.contains)
 }
 
+enum AppleSupport {
+    static let email = "kazek5p@gmail.com"
+}
+
 private struct HelpView: View {
     @Environment(\.openURL) private var openURL
 
@@ -339,12 +356,13 @@ private struct HelpView: View {
         List {
             NavigationLink(L("tips")) { TipsView() }
             NavigationLink(L("home.whats_new")) { WhatsNewView() }
+            ProblemReportButton(version: installedAppVersion)
             Button(L("help_github")) { openURL(URL(string: "https://github.com/paoscripts/Proactiview")!) }
             Button(L("help_telegram")) { openURL(URL(string: "https://t.me/proactiview")!) }
             Section(L("settings.about_section")) {
                 Text(String(format: L("settings.version"), installedAppVersion))
                 contact(L("settings.original_author"), name: "Paulina Gajoch", email: "paulinagajoch@gmail.com")
-                contact(L("settings.apple_version"), name: "Kazimierz Parzych", email: "kazek5p@gmail.com")
+                contact(L("settings.apple_version"), name: "Kazimierz Parzych", email: AppleSupport.email)
             }
         }
         .navigationTitle(L("help_contact"))
@@ -438,6 +456,7 @@ private struct CallView: View {
     @Environment(\.dismiss) private var dismiss
     let startsAutomatically: Bool
     let conversationToContinue: Conversation?
+    let saveHistory: Bool
     @State private var didAttemptAutomaticStart = false
     @State private var showsMessageComposer = false
     @State private var areMoreControlsExpanded = false
@@ -447,9 +466,10 @@ private struct CallView: View {
     @State private var shortcutMonitor = MacCallShortcutMonitor()
 #endif
 
-    init(startsAutomatically: Bool, continuing conversation: Conversation? = nil) {
+    init(startsAutomatically: Bool, continuing conversation: Conversation? = nil, saveHistory: Bool = true) {
         self.startsAutomatically = startsAutomatically
         self.conversationToContinue = conversation
+        self.saveHistory = saveHistory
     }
 
     var body: some View {
@@ -457,10 +477,11 @@ private struct CallView: View {
             Text(model.callStatusDescription)
                 .font(.headline)
                 .accessibilityAddTraits(.isHeader)
+                .accessibilitySortPriority(1)
 
             if model.callState == .idle || model.callState == .ended || isFailure {
                 Button(L("call.start")) {
-                    Task { await model.startConversation() }
+                    Task { await model.startConversation(saveHistory: saveHistory) }
                 }
                 .buttonStyle(.borderedProminent)
                 .frame(minHeight: 44)
@@ -496,12 +517,12 @@ private struct CallView: View {
             }
         }
         .padding()
-        .navigationTitle(L("call.title"))
+        .navigationTitle(isActive ? "" : L("call.title"))
         .navigationBarBackButtonHidden(isActive)
         .task {
             guard startsAutomatically, !didAttemptAutomaticStart else { return }
             didAttemptAutomaticStart = true
-            await model.startConversation(continuing: conversationToContinue)
+            await model.startConversation(continuing: conversationToContinue, saveHistory: saveHistory)
         }
         .onChange(of: model.callState) { _, state in
             switch state {
@@ -694,6 +715,21 @@ private struct CallView: View {
                 ? L("call.camera_disable_hint")
                 : L("call.camera_enable_hint"))
 
+#if os(iOS)
+            Toggle(isOn: Binding(
+                get: { model.isUsingFrontCamera },
+                set: { front in
+                    guard front != model.isUsingFrontCamera else { return }
+                    Task { await model.switchCamera() }
+                }
+            )) {
+                Text(L(model.isUsingFrontCamera ? "switch_to_back" : "switch_to_front"))
+                    .fixedSize(horizontal: false, vertical: true)
+            }
+            .toggleStyle(.switch)
+            .disabled(!model.isCameraEnabled)
+            .frame(minHeight: 44)
+#else
             Button {
                 Task { await model.switchCamera() }
             } label: {
@@ -704,6 +740,7 @@ private struct CallView: View {
             .accessibilityValue(model.isUsingFrontCamera
                 ? L("call.camera_front")
                 : L("call.camera_back"))
+#endif
 
             Button {
                 model.isTranscriptVisible.toggle()

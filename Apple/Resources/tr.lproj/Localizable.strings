@@ -226,5 +226,16 @@
 "help_github" = "Kod deposu Proactiview · GitHub";
 "help_telegram" = "Uluslararası topluluk Proactiview · Telegram";
 "help_contact" = "Yardım ve iletişim";
+"help_report_problem" = "Sorun bildir";
+"help_report_hint" = "Uygulamanın teknik günlüklerinin eklendiği bir e-posta açar.";
+"help_report_body" = "Ne olduğunu ve ne zaman gerçekleştiğini açıklayın.";
+"help_report_description" = "Sorun açıklaması";
+"help_report_mail" = "E-postaya geç";
+"help_report_include_logs" = "Teknik günlükleri ekle";
+"help_report_error" = "E-posta hazırlanamadı. E-posta ayarlarınızı kontrol edin.";
+"start_without_history" = "Kaydetmeden sohbet başlat";
+"talking_to" = "Şu anda konuştuğunuz model: %@.";
+"switch_to_front" = "Ön kameraya geç";
+"switch_to_back" = "Arka kameraya geç";
 "tips" = "Kullanım ipuçları";
 "duplex_shared" = "Gemini 4 Live ayarlarını kullan";

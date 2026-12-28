@@ -226,5 +226,16 @@
 "help_github" = "د کوډ زېرمتون Proactiview · GitHub";
 "help_telegram" = "نړیواله ټولنه Proactiview · Telegram";
 "help_contact" = "مرسته او اړیکه";
+"help_report_problem" = "ستونزه راپور کړئ";
+"help_report_hint" = "یو برېښنالیک پرانیزي چې د اپ تخنیکي ثبتونه ورسره نښلول شوي دي.";
+"help_report_body" = "تشریح کړئ چې څه پېښ شول او کله.";
+"help_report_description" = "د ستونزې تشریح";
+"help_report_mail" = "برېښنالیک ته لاړ شئ";
+"help_report_include_logs" = "تخنیکي ثبتونه ورسره ونښلوئ";
+"help_report_error" = "برېښنالیک چمتو نه شو. د برېښنالیک امستنې وګورئ.";
+"start_without_history" = "له خوندي کولو پرته خبرې پیل کړئ";
+"talking_to" = "تاسو له %@ سره خبرې کوئ.";
+"switch_to_front" = "مخکینۍ کمرې ته واوړئ";
+"switch_to_back" = "شاتنۍ کمرې ته واوړئ";
 "tips" = "د کارولو لارښوونې";
 "duplex_shared" = "د Gemini 4 Live امستنې وکاروئ";

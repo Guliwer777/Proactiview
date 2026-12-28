@@ -193,6 +193,14 @@
     <string name="help_github">Hifadhi ya msimbo Proactiview · GitHub</string>
     <string name="help_telegram">Jumuiya ya kimataifa Proactiview · Telegram</string>
     <string name="help_contact">Msaada na mawasiliano</string>
+    <string name="help_report_problem">Ripoti tatizo</string>
+    <string name="help_report_hint">Hufungua barua pepe iliyoambatishwa kumbukumbu za kiufundi za programu.</string>
+    <string name="help_report_body">Eleza kilichotokea na wakati kilipotokea.</string>
+    <string name="help_report_error">Imeshindikana kuandaa barua pepe yenye kumbukumbu. Angalia mipangilio ya barua pepe.</string>
+    <string name="start_without_history">Anza mazungumzo bila kuyahifadhi</string>
+    <string name="talking_to">Unazungumza na {0}.</string>
+    <string name="switch_to_front">Badilisha utumie kamera ya mbele</string>
+    <string name="switch_to_back">Badilisha utumie kamera ya nyuma</string>
     <string name="tips">Vidokezo vya matumizi</string>
     <string name="duplex_shared">Tumia mipangilio ya Gemini 4 Live</string>
 </resources>

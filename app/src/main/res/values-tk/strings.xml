@@ -190,6 +190,17 @@
     <string name="help_github">Kod ammary Proactiview · GitHub</string>
     <string name="help_telegram">Halkara jemgyýetçiligi Proactiview · Telegram</string>
     <string name="help_contact">Kömek we habarlaşyň</string>
+    <string name="help_report_problem">Mesele barada habar ber</string>
+    <string name="help_report_hint">Programmanyň tehniki ýazgylary goşulan e-poçta hatyny açýar.</string>
+    <string name="help_report_body">Näme bolandygyny we haçan bolandygyny düşündiriň.</string>
+    <string name="help_report_description">Meseläniň beýany</string>
+    <string name="help_report_mail">E-poçta geç</string>
+    <string name="help_report_include_logs">Tehniki ýazgylary goş</string>
+    <string name="help_report_error">Haty taýýarlap bolmady. E-poçta sazlamalaryňyzy barlaň.</string>
+    <string name="start_without_history">Ýatda saklamazdan söhbetdeşlige başla</string>
+    <string name="talking_to">Siz %1$s bilen gürleşýärsiňiz.</string>
+    <string name="switch_to_front">Öňki kamera geç</string>
+    <string name="switch_to_back">Yzky kamera geç</string>
     <string name="tips">Ulanyş maslahatlary</string>
     <string name="speaker_gemini">Model</string>
     <string name="duplex_shared">Gemini 4 Live sazlamalaryny ulan</string>

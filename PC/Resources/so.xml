@@ -193,6 +193,14 @@
     <string name="help_github">Kaydka koodhka Proactiview · GitHub</string>
     <string name="help_telegram">Bulshada caalamiga ah Proactiview · Telegram</string>
     <string name="help_contact">Caawin iyo xiriir</string>
+    <string name="help_report_problem">Soo sheeg dhibaato</string>
+    <string name="help_report_hint">Waxay furaysaa iimayl ay ku lifaaqan yihiin diiwaannada farsamo ee abka.</string>
+    <string name="help_report_body">Sharax wixii dhacay iyo goorta ay dhaceen.</string>
+    <string name="help_report_error">Lama diyaarin karin iimaylka diiwaannada wata. Hubi dejimaha iimaylkaaga.</string>
+    <string name="start_without_history">Bilow wada sheekaysi adigoon kaydin</string>
+    <string name="talking_to">Waxaad la hadlaysaa {0}.</string>
+    <string name="switch_to_front">U beddel kamaradda hore</string>
+    <string name="switch_to_back">U beddel kamaradda dambe</string>
     <string name="tips">Tilmaamaha isticmaalka</string>
     <string name="duplex_shared">Adeegso dejimaha Gemini 4 Live</string>
 </resources>

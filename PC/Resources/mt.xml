@@ -193,6 +193,14 @@
     <string name="help_github">Repożitorju Proactiview · GitHub</string>
     <string name="help_telegram">Komunità internazzjonali Proactiview · Telegram</string>
     <string name="help_contact">Għajnuna u kuntatt</string>
+    <string name="help_report_problem">Irrapporta problema</string>
+    <string name="help_report_hint">Jiftaħ email bir-reġistri tekniċi tal-app mehmuża.</string>
+    <string name="help_report_body">Iddeskrivi x’ġara u meta.</string>
+    <string name="help_report_error">Ma setgħetx titħejja l-email bir-reġistri. Iċċekkja s-settings tal-email.</string>
+    <string name="start_without_history">Ibda konverżazzjoni mingħajr ma tissejvjaha</string>
+    <string name="talking_to">Qed titkellem ma’ {0}.</string>
+    <string name="switch_to_front">Aqleb għall-kamera ta’ quddiem</string>
+    <string name="switch_to_back">Aqleb għall-kamera ta’ wara</string>
     <string name="tips">Suġġerimenti dwar l-użu</string>
     <string name="duplex_shared">Uża s-settings ta’ Gemini 4 Live</string>
 </resources>

@@ -190,6 +190,17 @@
     <string name="help_github">የኮድ ማከማቻ Proactiview · GitHub</string>
     <string name="help_telegram">ዓለም አቀፍ ማህበረሰብ Proactiview · Telegram</string>
     <string name="help_contact">እርዳታ እና ግንኙነት</string>
+    <string name="help_report_problem">ችግር ሪፖርት ያድርጉ</string>
+    <string name="help_report_hint">የመተግበሪያው ቴክኒካዊ መዝገቦች የተያያዙበት ኢሜይል ይከፍታል።</string>
+    <string name="help_report_body">ምን እንደተፈጠረና መቼ እንደሆነ ይግለጹ።</string>
+    <string name="help_report_description">የችግሩ መግለጫ</string>
+    <string name="help_report_mail">ወደ ኢሜይል ይሂዱ</string>
+    <string name="help_report_include_logs">የቴክኒክ መዝገቦችን አያይዝ</string>
+    <string name="help_report_error">ኢሜይል ማዘጋጀት አልተቻለም። የኢሜይል ቅንብሮችዎን ያረጋግጡ።</string>
+    <string name="start_without_history">ሳያስቀምጡ ውይይት ይጀምሩ</string>
+    <string name="talking_to">ከ %1$s ጋር እየተነጋገሩ ነው።</string>
+    <string name="switch_to_front">ወደ ፊት ካሜራ ይቀይሩ</string>
+    <string name="switch_to_back">ወደ ኋላ ካሜራ ይቀይሩ</string>
     <string name="tips">የአጠቃቀም ምክሮች</string>
     <string name="speaker_gemini">ሞዴል</string>
     <string name="duplex_shared">የGemini 4 Live ቅንብሮችን ተጠቀም</string>

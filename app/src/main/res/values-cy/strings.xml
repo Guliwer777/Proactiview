@@ -190,6 +190,17 @@
     <string name="help_github">Ystorfa Proactiview · GitHub</string>
     <string name="help_telegram">Cymuned ryngwladol Proactiview · Telegram</string>
     <string name="help_contact">Help a chyswllt</string>
+    <string name="help_report_problem">Rhoi gwybod am broblem</string>
+    <string name="help_report_hint">Yn agor e-bost gyda logiau technegol yr ap ynghlwm.</string>
+    <string name="help_report_body">Disgrifiwch beth ddigwyddodd a phryd.</string>
+    <string name="help_report_description">Disgrifiad o’r broblem</string>
+    <string name="help_report_mail">Mynd i’r e-bost</string>
+    <string name="help_report_include_logs">Cynnwys logiau technegol</string>
+    <string name="help_report_error">Doedd dim modd paratoi’r e-bost. Gwiriwch eich gosodiadau e-bost.</string>
+    <string name="start_without_history">Dechrau sgwrs heb ei chadw</string>
+    <string name="talking_to">Rydych chi’n siarad â %1$s.</string>
+    <string name="switch_to_front">Newid i’r camera blaen</string>
+    <string name="switch_to_back">Newid i’r camera cefn</string>
     <string name="tips">Awgrymiadau defnydd</string>
     <string name="speaker_gemini">Model</string>
     <string name="duplex_shared">Defnyddio gosodiadau Gemini 4 Live</string>

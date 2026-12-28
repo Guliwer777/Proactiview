@@ -226,5 +226,16 @@
 "help_github" = "Depositar da code Proactiview · GitHub";
 "help_telegram" = "Cuminanza internaziunala Proactiview · Telegram";
 "help_contact" = "Agid e contact";
+"help_report_problem" = "Annunziar in problem";
+"help_report_hint" = "Avra in e-mail cun ils protocols tecnics da l’app agiuntads.";
+"help_report_body" = "Descriva tge ch’igl è capità e cura.";
+"help_report_description" = "Descripziun dal problem";
+"help_report_mail" = "Ir a l’e-mail";
+"help_report_include_logs" = "Agiuntar ils protocols tecnics";
+"help_report_error" = "I n’è betg stà pussaivel da preparar l’e-mail. Controllescha ils parameters da l’e-mail.";
+"start_without_history" = "Cumenzar in discurs senza al memorisar";
+"talking_to" = "Ti discurras cun %@.";
+"switch_to_front" = "Midar a la camera davant";
+"switch_to_back" = "Midar a la camera davos";
 "tips" = "Cussegls d'utilisaziun";
 "duplex_shared" = "Duvrar las configuraziuns da Gemini 4 Live";

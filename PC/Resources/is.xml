@@ -193,6 +193,14 @@
     <string name="help_github">Kóðasafn Proactiview · GitHub</string>
     <string name="help_telegram">Alþjóðlegt samfélag Proactiview · Telegram</string>
     <string name="help_contact">Hjálp og samband</string>
+    <string name="help_report_problem">Tilkynna vandamál</string>
+    <string name="help_report_hint">Opnar tölvupóst með tæknilegum annálum forritsins í viðhengi.</string>
+    <string name="help_report_body">Lýstu því sem gerðist og hvenær.</string>
+    <string name="help_report_error">Ekki tókst að útbúa tölvupóst með annálunum. Athugaðu póststillingarnar.</string>
+    <string name="start_without_history">Hefja samtal án þess að vista það</string>
+    <string name="talking_to">Þú ert að tala við {0}.</string>
+    <string name="switch_to_front">Skipta yfir í myndavél að framan</string>
+    <string name="switch_to_back">Skipta yfir í myndavél að aftan</string>
     <string name="tips">Notkunarráð</string>
     <string name="duplex_shared">Nota stillingar Gemini 4 Live</string>
 </resources>

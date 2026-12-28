@@ -68,10 +68,16 @@ public final class QuickStartTest {
     public void polishButtonNamesDoNotRepeatTheRoleAnnouncedByTalkBack() throws Exception {
         Map<String, String> labels = strings(new File(RES, "values-pl/strings.xml"));
         labels.putAll(strings(new File(RES, "values-pl/quick_start.xml")));
-        for (String key : new String[]{"start_call", "shortcut_pin", "widget_pin", "quick_tap", "settings"}) {
+        for (String key : new String[]{"start_call", "shortcut_pin", "widget_pin", "quick_tap", "settings",
+                "start_without_history", "help_report_problem", "help_report_description", "help_report_mail",
+                "help_report_include_logs", "cancel", "switch_to_front", "switch_to_back"}) {
             assertNotNull(key, labels.get(key));
             assertFalse(key, labels.get(key).toLowerCase(Locale.ROOT).contains("przycisk"));
+            assertFalse(key, labels.get(key).toLowerCase(Locale.ROOT).contains("przełącznik"));
         }
+        assertEquals("Przełącz na aparat przedni", labels.get("switch_to_front"));
+        assertEquals("Przełącz na aparat tylny", labels.get("switch_to_back"));
+        assertEquals("Rozmawiasz z TEST.", String.format(Locale.ROOT, labels.get("talking_to"), "TEST"));
     }
 
     @Test
@@ -96,14 +102,19 @@ public final class QuickStartTest {
         assertNotNull(folders);
         assertTrue(folders.length > 1);
         for (File folder : folders) {
+            String template = strings(new File(folder, "strings.xml")).get("talking_to");
+            assertNotNull(folder.toString(), template);
+            String model = String.format(Locale.ROOT, template, "TEST_MODEL");
+            assertTrue(folder.toString(), model.contains("TEST_MODEL"));
+            assertEquals(model.indexOf("TEST_MODEL"), model.lastIndexOf("TEST_MODEL"));
             Map<String, String> values = strings(new File(folder, "quick_start.xml"));
             for (String key : new String[]{"quick_start", "widget_pin", "quick_tap"}) {
                 assertNotNull(folder + ": " + key, values.get(key));
             }
             for (String key : new String[]{"widget_manual", "quick_tap_help"}) {
-                String template = values.get(key);
-                assertNotNull(folder + ": " + key, template);
-                String result = String.format(Locale.ROOT, template, "TEST_CONVERSATION", "TEST_APP");
+                String instruction = values.get(key);
+                assertNotNull(folder + ": " + key, instruction);
+                String result = String.format(Locale.ROOT, instruction, "TEST_CONVERSATION", "TEST_APP");
                 assertTrue(folder + ": " + key, result.contains("TEST_APP"));
                 assertTrue(folder + ": " + key, result.contains("TEST_CONVERSATION"));
                 assertEquals(result.indexOf("TEST_CONVERSATION"), result.lastIndexOf("TEST_CONVERSATION"));

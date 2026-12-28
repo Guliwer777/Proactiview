@@ -226,5 +226,16 @@
 "help_github" = "ক’ড ভঁৰাল Proactiview · GitHub";
 "help_telegram" = "আন্তঃৰাষ্ট্ৰীয় সম্প্ৰদায় Proactiview · Telegram";
 "help_contact" = "সহায় আৰু যোগাযোগ কৰক";
+"help_report_problem" = "সমস্যাৰ বিষয়ে জনাওক";
+"help_report_hint" = "এপটোৰ কাৰিকৰী লগসমূহ সংলগ্ন কৰি এটা ইমেইল খোলে।";
+"help_report_body" = "কি হৈছিল আৰু কেতিয়া হৈছিল বৰ্ণনা কৰক।";
+"help_report_description" = "সমস্যাৰ বিৱৰণ";
+"help_report_mail" = "ইমেইললৈ যাওক";
+"help_report_include_logs" = "কাৰিকৰী লগসমূহ সংলগ্ন কৰক";
+"help_report_error" = "ইমেইল প্ৰস্তুত কৰিব পৰা নগ’ল। ইমেইলৰ ছেটিংছ পৰীক্ষা কৰক।";
+"start_without_history" = "ছেভ নকৰাকৈ কথোপকথন আৰম্ভ কৰক";
+"talking_to" = "আপুনি %@ৰ সৈতে কথা পাতি আছে।";
+"switch_to_front" = "সন্মুখৰ কেমেৰালৈ সলনি কৰক";
+"switch_to_back" = "পিছফালৰ কেমেৰালৈ সলনি কৰক";
 "tips" = "ব্যৱহাৰৰ টিপছ";
 "duplex_shared" = "Gemini 4 Live ৰ ছেটিংছ ব্যৱহাৰ কৰক";

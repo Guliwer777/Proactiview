@@ -193,6 +193,14 @@
     <string name="help_github">מאגר הקוד Proactiview · GitHub</string>
     <string name="help_telegram">הקהילה הבינלאומית Proactiview · Telegram</string>
     <string name="help_contact">עזרה ויצירת קשר</string>
+    <string name="help_report_problem">דיווח על בעיה</string>
+    <string name="help_report_hint">פתיחת הודעת דוא״ל עם קובצי היומן הטכניים של האפליקציה כקבצים מצורפים.</string>
+    <string name="help_report_body">נא לתאר מה קרה ומתי.</string>
+    <string name="help_report_error">לא ניתן היה להכין את הודעת הדוא״ל עם קובצי היומן. יש לבדוק את הגדרות הדואר.</string>
+    <string name="start_without_history">התחלת שיחה בלי לשמור אותה</string>
+    <string name="talking_to">השיחה מתנהלת עם {0}.</string>
+    <string name="switch_to_front">מעבר למצלמה הקדמית</string>
+    <string name="switch_to_back">מעבר למצלמה האחורית</string>
     <string name="tips">טיפים לשימוש</string>
     <string name="duplex_shared">שימוש בהגדרות של Gemini 4 Live</string>
 </resources>

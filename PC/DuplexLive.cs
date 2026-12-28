@@ -148,6 +148,7 @@ internal sealed class DuplexLive(string key, string instruction, TranscriptLine[
 
     private async Task SendAsync(ClientWebSocket socket, CancellationToken token)
     {
+        int firstAudio = 0, firstVideo = 0;
         await foreach (var packet in outgoing.Reader.ReadAllAsync(token))
         {
             if (packet.Audio != 0 && packet.Audio != microphone || packet.Video != 0 && packet.Video != camera) continue;
@@ -156,9 +157,17 @@ internal sealed class DuplexLive(string key, string instruction, TranscriptLine[
             {
                 audioDevice = packet.Audio;
                 Interlocked.Exchange(ref lastAudio, Environment.TickCount64);
-                FirstAudioSent?.Invoke(packet.Audio);
+                if (firstAudio != packet.Audio)
+                {
+                    firstAudio = packet.Audio;
+                    FirstAudioSent?.Invoke(packet.Audio);
+                }
             }
-            if (packet.Video != 0) FirstVideoSent?.Invoke(packet.Video);
+            if (packet.Video != 0 && firstVideo != packet.Video)
+            {
+                firstVideo = packet.Video;
+                FirstVideoSent?.Invoke(packet.Video);
+            }
         }
     }
 

@@ -58,6 +58,10 @@ jobs:
           if ($env:WINDOWS_VERSION) { $arguments += "/p:Version=$env:WINDOWS_VERSION" }
           dotnet @arguments
 
+      - name: Sprawdź dziennik, rozmowę i dostępność
+        shell: pwsh
+        run: dotnet test PC/Tests/Proactiview.Tests.csproj --configuration Release
+
       - name: Validate Windows installer
         shell: pwsh
         run: |

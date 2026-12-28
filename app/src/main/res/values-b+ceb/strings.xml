@@ -190,6 +190,17 @@
     <string name="help_github">Tipiganan sa code Proactiview · GitHub</string>
     <string name="help_telegram">Internasyonal nga komunidad Proactiview · Telegram</string>
     <string name="help_contact">Tabang ug kontak</string>
+    <string name="help_report_problem">Itaho ang problema</string>
+    <string name="help_report_hint">Moabli og email nga gilakipan sa mga teknikal nga talaan sa app.</string>
+    <string name="help_report_body">Ihulagway ang nahitabo ug kanus-a kini nahitabo.</string>
+    <string name="help_report_description">Deskripsyon sa problema</string>
+    <string name="help_report_mail">Adto sa email</string>
+    <string name="help_report_include_logs">Iapil ang mga teknikal nga talaan</string>
+    <string name="help_report_error">Dili maandam ang email. Susiha ang mga setting sa email.</string>
+    <string name="start_without_history">Pagsugod og panag-istorya nga dili tipigan</string>
+    <string name="talking_to">Nakig-istorya ka kang %1$s.</string>
+    <string name="switch_to_front">Balhin sa kamera sa atubangan</string>
+    <string name="switch_to_back">Balhin sa kamera sa likod</string>
     <string name="tips">Mga tip sa paggamit</string>
     <string name="speaker_gemini">Modelo</string>
     <string name="duplex_shared">Gamita ang mga setting sa Gemini 4 Live</string>

@@ -190,6 +190,17 @@
     <string name="help_github">Kuusaa koodii Proactiview · GitHub</string>
     <string name="help_telegram">Hawaasa idil-addunyaa Proactiview · Telegram</string>
     <string name="help_contact">Gargaarsa fi quunnamtii</string>
+    <string name="help_report_problem">Rakkoo gabaasi</string>
+    <string name="help_report_hint">Galmeewwan teeknikaa aplikeeshinichaa kan itti maxxanfaman imeelii bana.</string>
+    <string name="help_report_body">Waan uumamee fi yoom akka uumame ibsi.</string>
+    <string name="help_report_description">Ibsa rakkoo</string>
+    <string name="help_report_mail">Gara imeelii deemi</string>
+    <string name="help_report_include_logs">Galmeewwan teeknikaa itti dabali</string>
+    <string name="help_report_error">Imeelii qopheessuun hin danda’amne. Qindaa’inoota imeelii keetii ilaali.</string>
+    <string name="start_without_history">Osoo hin kuusin haasawa jalqabi</string>
+    <string name="talking_to">Ati %1$s waliin haasa’aa jirta.</string>
+    <string name="switch_to_front">Gara kaameraa fuulduraatti jijjiiri</string>
+    <string name="switch_to_back">Gara kaameraa duubaatti jijjiiri</string>
     <string name="tips">Gorsa itti fayyadama</string>
     <string name="speaker_gemini">Adda duree</string>
     <string name="duplex_shared">Qindaa’ina Gemini 4 Live fayyadami</string>

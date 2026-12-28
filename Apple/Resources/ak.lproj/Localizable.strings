@@ -226,5 +226,16 @@
 "help_github" = "Nwoma akorae Proactiview · GitHub";
 "help_telegram" = "Amanaman ntam kuw Proactiview · Telegram";
 "help_contact" = "Mmoa ne nkitahodi";
+"help_report_problem" = "Bɔ ɔhaw bi ho amanneɛ";
+"help_report_hint" = "Ɛbue email a wɔde app no ho mfiridwuma nhyehyɛe kyerɛwtohɔ abata ho.";
+"help_report_body" = "Ka nea esii ne bere a esii no ho asɛm.";
+"help_report_description" = "Ɔhaw no ho nkyerɛkyerɛmu";
+"help_report_mail" = "Kɔ email no so";
+"help_report_include_logs" = "Fa mfiridwuma ho kyerɛwtohɔ ka ho";
+"help_report_error" = "Wɔantumi ansiesie email. Hwɛ wo email nhyehyɛe.";
+"start_without_history" = "Hyɛ nkɔmmɔbɔ ase a worenkora so";
+"talking_to" = "Wo ne %@ na ɛrekasa.";
+"switch_to_front" = "Dan kɔ anim kamera no so";
+"switch_to_back" = "Dan kɔ akyi kamera no so";
 "tips" = "Afotu a ɛfa sɛnea wɔde bedi dwuma ho";
 "duplex_shared" = "Fa Gemini 4 Live nhyehyɛe no di dwuma";

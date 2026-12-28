@@ -190,6 +190,17 @@
     <string name="help_github">Dencukaayu kod Proactiview · GitHub</string>
     <string name="help_telegram">Mbooloo mi ci àdduna Proactiview · Telegram</string>
     <string name="help_contact">Ndimbal ak jokkoo</string>
+    <string name="help_report_problem">Yégle jafe-jafe</string>
+    <string name="help_report_hint">Day ubbi ab imeel bu ñu ci boole dencukaayi xibaar yu xarala yépp yu aplikasioŋ bi.</string>
+    <string name="help_report_body">Waxal li xew ak kañ la xew.</string>
+    <string name="help_report_description">Nettalib jafe-jafe bi</string>
+    <string name="help_report_mail">Dem ci bataaxalu elektronig</string>
+    <string name="help_report_include_logs">Yokk dencukaayi xarala yi</string>
+    <string name="help_report_error">Mënuñu waajal imeel. Seetal sa paarameetari imeel.</string>
+    <string name="start_without_history">Tambali waxtaan te bañ koo denc</string>
+    <string name="talking_to">Yaa ngi wax ak %1$s.</string>
+    <string name="switch_to_front">Tukki ci kamera bu kanam</string>
+    <string name="switch_to_back">Tukki ci kamera bu ginnaaw</string>
     <string name="tips">Tegtal ci jëfandikoo gi</string>
     <string name="speaker_gemini">Royuwaay</string>
     <string name="duplex_shared">Jëfandikoo tëralinu Gemini 4 Live</string>

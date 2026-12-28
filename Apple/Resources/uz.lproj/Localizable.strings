@@ -226,5 +226,16 @@
 "help_github" = "Kod ombori Proactiview · GitHub";
 "help_telegram" = "Xalqaro hamjamiyat Proactiview · Telegram";
 "help_contact" = "Yordam va aloqa";
+"help_report_problem" = "Muammo haqida xabar berish";
+"help_report_hint" = "Ilovaning texnik jurnallari biriktirilgan elektron xatni ochadi.";
+"help_report_body" = "Nima va qachon sodir bo‘lganini yozing.";
+"help_report_description" = "Muammo tavsifi";
+"help_report_mail" = "Elektron pochtaga oʻtish";
+"help_report_include_logs" = "Texnik jurnallarni biriktirish";
+"help_report_error" = "Xatni tayyorlab bo‘lmadi. Elektron pochta sozlamalarini tekshiring.";
+"start_without_history" = "Saqlamasdan suhbatni boshlash";
+"talking_to" = "Siz %@ bilan gaplashyapsiz.";
+"switch_to_front" = "Old kameraga o‘tish";
+"switch_to_back" = "Orqa kameraga o‘tish";
 "tips" = "Foydalanish bo'yicha maslahatlar";
 "duplex_shared" = "Gemini 4 Live sozlamalaridan foydalanish";

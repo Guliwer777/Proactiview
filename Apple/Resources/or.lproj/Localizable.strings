@@ -226,5 +226,16 @@
 "help_github" = "କୋଡ୍ ଭଣ୍ଡାର Proactiview · GitHub";
 "help_telegram" = "ଆନ୍ତର୍ଜାତୀୟ ସମୁଦାୟ Proactiview · Telegram";
 "help_contact" = "ସାହାଯ୍ୟ ଏବଂ ଯୋଗାଯୋଗ କରନ୍ତୁ |";
+"help_report_problem" = "ସମସ୍ୟା ବିଷୟରେ ଜଣାନ୍ତୁ";
+"help_report_hint" = "ଆପ୍‌ର ବୈଷୟିକ ଲଗ୍‌ଗୁଡ଼ିକ ସଂଲଗ୍ନ ଥିବା ଏକ ଇମେଲ୍ ଖୋଲେ।";
+"help_report_body" = "କ’ଣ ଓ କେତେବେଳେ ଘଟିଲା ବର୍ଣ୍ଣନା କରନ୍ତୁ।";
+"help_report_description" = "ସମସ୍ୟାର ବିବରଣୀ";
+"help_report_mail" = "ଇମେଲକୁ ଯାଆନ୍ତୁ";
+"help_report_include_logs" = "ବୈଷୟିକ ଲଗ୍ ସଂଲଗ୍ନ କରନ୍ତୁ";
+"help_report_error" = "ଇମେଲ୍ ପ୍ରସ୍ତୁତ କରିହେଲା ନାହିଁ। ଇମେଲ୍ ସେଟିଂସ୍ ଯାଞ୍ଚ କରନ୍ତୁ।";
+"start_without_history" = "ସେଭ୍ ନ କରି କଥାବାର୍ତ୍ତା ଆରମ୍ଭ କରନ୍ତୁ";
+"talking_to" = "ଆପଣ %@ ସହିତ କଥା ହେଉଛନ୍ତି।";
+"switch_to_front" = "ଆଗ କ୍ୟାମେରାକୁ ବଦଳାନ୍ତୁ";
+"switch_to_back" = "ପଛ କ୍ୟାମେରାକୁ ବଦଳାନ୍ତୁ";
 "tips" = "ବ୍ୟବହାର ଟିପ୍ସ |";
 "duplex_shared" = "Gemini 4 Liveର ସେଟିଂ ବ୍ୟବହାର କରନ୍ତୁ";

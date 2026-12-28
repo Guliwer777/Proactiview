@@ -226,5 +226,16 @@
 "help_github" = "Складиште на код Proactiview · GitHub";
 "help_telegram" = "Меѓународна заедница Proactiview · Telegram";
 "help_contact" = "Помош и контакт";
+"help_report_problem" = "Пријави проблем";
+"help_report_hint" = "Отвора е-порака со приложени технички дневници од апликацијата.";
+"help_report_body" = "Опишете што се случило и кога.";
+"help_report_description" = "Опис на проблемот";
+"help_report_mail" = "Отвори е-пошта";
+"help_report_include_logs" = "Прикачи технички дневници";
+"help_report_error" = "Не може да се подготви е-пораката. Проверете ги поставките за е-пошта.";
+"start_without_history" = "Започни разговор без зачувување";
+"talking_to" = "Разговарате со %@.";
+"switch_to_front" = "Префрли на предната камера";
+"switch_to_back" = "Префрли на задната камера";
 "tips" = "Совети за употреба";
 "duplex_shared" = "Користи ги поставките на Gemini 4 Live";

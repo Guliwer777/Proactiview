@@ -190,6 +190,17 @@
     <string name="help_github">Кодын сан Proactiview · GitHub</string>
     <string name="help_telegram">Олон улсын нийгэмлэг Proactiview · Telegram</string>
     <string name="help_contact">Тусламж, холбоо барина уу</string>
+    <string name="help_report_problem">Асуудал мэдээлэх</string>
+    <string name="help_report_hint">Аппын техникийн бүртгэлийг хавсаргасан имэйл нээнэ.</string>
+    <string name="help_report_body">Юу, хэзээ болсныг тайлбарлана уу.</string>
+    <string name="help_report_description">Асуудлын тайлбар</string>
+    <string name="help_report_mail">Имэйл рүү очих</string>
+    <string name="help_report_include_logs">Техникийн бүртгэл хавсаргах</string>
+    <string name="help_report_error">Имэйл бэлдэж чадсангүй. Имэйлийн тохиргоогоо шалгана уу.</string>
+    <string name="start_without_history">Хадгалахгүйгээр яриа эхлүүлэх</string>
+    <string name="talking_to">Та %1$s загвартай ярьж байна.</string>
+    <string name="switch_to_front">Урд камер руу шилжих</string>
+    <string name="switch_to_back">Арын камер руу шилжих</string>
     <string name="tips">Хэрэглэх зөвлөмжүүд</string>
     <string name="speaker_gemini">Загвар</string>
     <string name="duplex_shared">Gemini 4 Live-ийн тохиргоог ашиглах</string>

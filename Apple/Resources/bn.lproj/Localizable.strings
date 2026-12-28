@@ -245,5 +245,16 @@
 "help_github" = "কোড সংগ্রহশালা Proactiview · GitHub";
 "help_telegram" = "আন্তর্জাতিক সম্প্রদায় Proactiview · Telegram";
 "help_contact" = "সাহায্য এবং যোগাযোগ করুন";
+"help_report_problem" = "সমস্যার কথা জানান";
+"help_report_hint" = "অ্যাপের প্রযুক্তিগত লগ সংযুক্ত করে একটি ইমেল খোলে।";
+"help_report_body" = "কী ঘটেছিল এবং কখন তা লিখুন।";
+"help_report_description" = "সমস্যার বিবরণ";
+"help_report_mail" = "ইমেলে যান";
+"help_report_include_logs" = "প্রযুক্তিগত লগ সংযুক্ত করুন";
+"help_report_error" = "ইমেল তৈরি করা যায়নি। ইমেল সেটিংস পরীক্ষা করুন।";
+"start_without_history" = "সেভ না করে কথোপকথন শুরু করুন";
+"talking_to" = "আপনি %@-এর সঙ্গে কথা বলছেন।";
+"switch_to_front" = "সামনের ক্যামেরায় যান";
+"switch_to_back" = "পিছনের ক্যামেরায় যান";
 "tips" = "ব্যবহারের টিপস";
 "duplex_shared" = "Gemini 4 Live-এর সেটিংস ব্যবহার করুন";

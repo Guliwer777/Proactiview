@@ -190,6 +190,17 @@
     <string name="help_github">Kudigu waqaychana Proactiview · GitHub</string>
     <string name="help_telegram">Tukuy pachapi ayllu Proactiview · Telegram</string>
     <string name="help_contact">Yanapakuy hinaspa rimanakuy</string>
+    <string name="help_report_problem">Sasachakuyta willay</string>
+    <string name="help_report_hint">Kay ruwanap técnico qillqasqankunawan kuska correo electrónicota kichan.</string>
+    <string name="help_report_body">Imataq pasarqan, hayk’aqtaq pasarqan chayta willay.</string>
+    <string name="help_report_description">Sasachakuypa willakuynin</string>
+    <string name="help_report_mail">Chaskiman riy</string>
+    <string name="help_report_include_logs">Técnico qillqasqakunata yapay</string>
+    <string name="help_report_error">Correo electrónicota mana wakichiyta atikurqanchu. Correo electronicoykipa churayninkunata qhaway.</string>
+    <string name="start_without_history">Mana waqaychaspa rimanakuyta qallariy</string>
+    <string name="talking_to">%1$s nisqawan rimachkanki.</string>
+    <string name="switch_to_front">Ñawpaq camaraman tikray</string>
+    <string name="switch_to_back">Qhipa camaraman tikray</string>
     <string name="tips">Uso nisqamanta yuyaychaykuna</string>
     <string name="speaker_gemini">Qatina</string>
     <string name="duplex_shared">Gemini 4 Live nisqapa churanankunata llamk’achiy</string>

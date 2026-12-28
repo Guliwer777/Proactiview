@@ -193,6 +193,14 @@
     <string name="help_github">Depoya kodê Proactiview · GitHub</string>
     <string name="help_telegram">Civaka navneteweyî Proactiview · Telegram</string>
     <string name="help_contact">Alîkarî û têkilî</string>
+    <string name="help_report_problem">Pirsgirêkekê ragihîne</string>
+    <string name="help_report_hint">E-nameyekê bi tomarên teknîkî yên sepanê yên pêvekirî vedike.</string>
+    <string name="help_report_body">Diyar bike ka çi qewimî û kengî.</string>
+    <string name="help_report_error">E-nameya bi tomaran nehat amadekirin. Mîhengên e-nameya xwe kontrol bike.</string>
+    <string name="start_without_history">Bêyî tomarkirinê dest bi axaftinê bike</string>
+    <string name="talking_to">Tu bi {0} re diaxivî.</string>
+    <string name="switch_to_front">Derbasî kameraya pêşîn bibe</string>
+    <string name="switch_to_back">Derbasî kameraya paşîn bibe</string>
     <string name="tips">Serişteyên Bikaranîna</string>
     <string name="duplex_shared">Mîhengên Gemini 4 Live bi kar bîne</string>
 </resources>

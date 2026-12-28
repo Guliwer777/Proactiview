@@ -194,6 +194,14 @@
     <string name="help_github">Repozytorium Proactiview na GitHubie</string>
     <string name="help_telegram">Międzynarodowa społeczność Proactiview na Telegramie</string>
     <string name="help_contact">Pomoc i kontakt</string>
+    <string name="help_report_problem">Zgłoś problem</string>
+    <string name="help_report_hint">Otwiera wiadomość e-mail z dołączonymi logami technicznymi aplikacji.</string>
+    <string name="help_report_body">Opisz, co się stało i kiedy.</string>
+    <string name="help_report_error">Nie udało się przygotować wiadomości z logami. Sprawdź konfigurację poczty.</string>
+    <string name="start_without_history">Rozpocznij rozmowę bez zapisywania</string>
+    <string name="talking_to">Rozmawiasz z {0}.</string>
+    <string name="switch_to_front">Przełącz na aparat przedni</string>
+    <string name="switch_to_back">Przełącz na aparat tylny</string>
     <string name="tips">Porady na temat użytkowania</string>
     <string name="duplex_shared">Użyj ustawień Gemini 4 Live</string>
 </resources>

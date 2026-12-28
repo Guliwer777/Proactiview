@@ -193,6 +193,14 @@
     <string name="help_github">კოდის საცავი Proactiview · GitHub</string>
     <string name="help_telegram">საერთაშორისო საზოგადოება Proactiview · Telegram</string>
     <string name="help_contact">დახმარება და დაკავშირება</string>
+    <string name="help_report_problem">პრობლემის შეტყობინება</string>
+    <string name="help_report_hint">ხსნის ელწერილს, რომელსაც თან ერთვის აპის ტექნიკური ჟურნალები.</string>
+    <string name="help_report_body">აღწერეთ რა მოხდა და როდის.</string>
+    <string name="help_report_error">ჟურნალების შემცველი ელწერილის მომზადება ვერ მოხერხდა. შეამოწმეთ ელფოსტის პარამეტრები.</string>
+    <string name="start_without_history">საუბრის დაწყება შენახვის გარეშე</string>
+    <string name="talking_to">თქვენ ესაუბრებით მოდელს {0}.</string>
+    <string name="switch_to_front">წინა კამერაზე გადართვა</string>
+    <string name="switch_to_back">უკანა კამერაზე გადართვა</string>
     <string name="tips">გამოყენების რჩევები</string>
     <string name="duplex_shared">Gemini 4 Live-ის პარამეტრების გამოყენება</string>
 </resources>

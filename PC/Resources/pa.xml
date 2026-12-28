@@ -193,6 +193,14 @@
     <string name="help_github">ਕੋਡ ਭੰਡਾਰ Proactiview · GitHub</string>
     <string name="help_telegram">ਅੰਤਰਰਾਸ਼ਟਰੀ ਭਾਈਚਾਰਾ Proactiview · Telegram</string>
     <string name="help_contact">ਮਦਦ ਅਤੇ ਸੰਪਰਕ ਕਰੋ</string>
+    <string name="help_report_problem">ਸਮੱਸਿਆ ਦੀ ਰਿਪੋਰਟ ਕਰੋ</string>
+    <string name="help_report_hint">ਐਪ ਦੇ ਤਕਨੀਕੀ ਲੌਗ ਨੱਥੀ ਕਰਕੇ ਈਮੇਲ ਖੋਲ੍ਹਦਾ ਹੈ।</string>
+    <string name="help_report_body">ਦੱਸੋ ਕਿ ਕੀ ਹੋਇਆ ਅਤੇ ਕਦੋਂ ਹੋਇਆ।</string>
+    <string name="help_report_error">ਲੌਗ ਸਮੇਤ ਈਮੇਲ ਤਿਆਰ ਨਹੀਂ ਹੋ ਸਕੀ। ਈਮੇਲ ਸੈਟਿੰਗਾਂ ਦੀ ਜਾਂਚ ਕਰੋ।</string>
+    <string name="start_without_history">ਰੱਖਿਅਤ ਕੀਤੇ ਬਿਨਾਂ ਗੱਲਬਾਤ ਸ਼ੁਰੂ ਕਰੋ</string>
+    <string name="talking_to">ਤੁਸੀਂ {0} ਨਾਲ ਗੱਲ ਕਰ ਰਹੇ ਹੋ।</string>
+    <string name="switch_to_front">ਅਗਲੇ ਕੈਮਰੇ ’ਤੇ ਜਾਓ</string>
+    <string name="switch_to_back">ਪਿਛਲੇ ਕੈਮਰੇ ’ਤੇ ਜਾਓ</string>
     <string name="tips">ਵਰਤੋਂ ਦੇ ਸੁਝਾਅ</string>
     <string name="duplex_shared">Gemini 4 Live ਦੀਆਂ ਸੈਟਿੰਗਾਂ ਵਰਤੋ</string>
 </resources>

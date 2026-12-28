@@ -244,6 +244,7 @@ actor GeminiLiveTransport {
         streamID = nil
         apiKey = nil
         configuration = nil
+        duplexTranscripts.removeAll()
         resumptionHandle = nil
         if let previousOpenAi { await previousOpenAi.close() }
     }

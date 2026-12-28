@@ -226,5 +226,16 @@
 "help_github" = "Kódtár Proactiview · GitHub";
 "help_telegram" = "Nemzetközi közösség Proactiview · Telegram";
 "help_contact" = "Segítség és kapcsolatfelvétel";
+"help_report_problem" = "Hiba bejelentése";
+"help_report_hint" = "Megnyit egy e-mailt az alkalmazás csatolt műszaki naplóival.";
+"help_report_body" = "Írja le, mi történt és mikor.";
+"help_report_description" = "A probléma leírása";
+"help_report_mail" = "Tovább az e-mailhez";
+"help_report_include_logs" = "Technikai naplók csatolása";
+"help_report_error" = "Nem sikerült előkészíteni az e-mailt. Ellenőrizze a levelezési beállításokat.";
+"start_without_history" = "Beszélgetés indítása mentés nélkül";
+"talking_to" = "Most a következő modellel beszél: %@.";
+"switch_to_front" = "Váltás az előlapi kamerára";
+"switch_to_back" = "Váltás a hátlapi kamerára";
 "tips" = "Használati tippek";
 "duplex_shared" = "A Gemini 4 Live beállításainak használata";

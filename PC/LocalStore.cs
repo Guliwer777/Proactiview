@@ -78,7 +78,10 @@ internal sealed record TranscriptLine(bool Gemini, string Text)
 internal sealed record Conversation(Guid Id, DateTimeOffset Updated, string Name, bool Favorite,
     List<TranscriptLine> Transcript)
 {
-    public static Conversation New() => new(Guid.NewGuid(), DateTimeOffset.Now, "", false, []);
+    // Kopia rozmowy przy zmianie modelu dziedziczy tę samą decyzję o zapisie.
+    [JsonIgnore] public bool KeepHistory { get; private init; } = true;
+    public static Conversation New(bool keepHistory = true) =>
+        new(Guid.NewGuid(), DateTimeOffset.Now, "", false, []) { KeepHistory = keepHistory };
 
     public string Title(Strings strings)
     {
@@ -105,6 +108,7 @@ internal sealed class LocalStore
     private readonly string historyDirectory;
     private readonly object gate = new();
     private SavedData? data;
+    public DiagnosticLog Diagnostics { get; }
     private static readonly JsonSerializerOptions LegacyJson = new() { RespectNullableAnnotations = true };
 
     public LocalStore() : this(AppContext.BaseDirectory, Path.Combine(
@@ -117,6 +121,7 @@ internal sealed class LocalStore
         settingsPath = Path.GetFullPath(Path.Combine(applicationDirectory, "settings.json"));
         previousSettingsPath = Path.GetFullPath(Path.Combine(profileDirectory, "settings.json"));
         historyDirectory = Path.Combine(profileDirectory, "History");
+        Diagnostics = new DiagnosticLog(Path.Combine(profileDirectory, "Diagnostics"));
     }
 
     public Settings ReadSettings()
@@ -140,11 +145,13 @@ internal sealed class LocalStore
 
     public void SaveConversations(IEnumerable<Conversation> conversations)
     {
+        var saved = conversations.Where(item => item.KeepHistory).ToArray();
+        if (saved.Length == 0) return;
         lock (gate)
         {
             var current = Load();
             var updated = new Dictionary<Guid, Conversation>(current.Conversations);
-            foreach (var item in conversations)
+            foreach (var item in saved)
                 updated[item.Id] = item with { Transcript = [.. item.Transcript] };
             Save(current with { Conversations = updated });
         }

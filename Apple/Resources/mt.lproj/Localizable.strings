@@ -226,5 +226,16 @@
 "help_github" = "Repożitorju Proactiview · GitHub";
 "help_telegram" = "Komunità internazzjonali Proactiview · Telegram";
 "help_contact" = "Għajnuna u kuntatt";
+"help_report_problem" = "Irrapporta problema";
+"help_report_hint" = "Jiftaħ email bir-reġistri tekniċi tal-app mehmuża.";
+"help_report_body" = "Iddeskrivi x’ġara u meta.";
+"help_report_description" = "Deskrizzjoni tal-problema";
+"help_report_mail" = "Mur għall-email";
+"help_report_include_logs" = "Ehmeż ir-reġistri tekniċi";
+"help_report_error" = "Ma setgħetx titħejja l-email. Iċċekkja s-settings tal-email.";
+"start_without_history" = "Ibda konverżazzjoni mingħajr ma tissejvjaha";
+"talking_to" = "Qed titkellem ma’ %@.";
+"switch_to_front" = "Aqleb għall-kamera ta’ quddiem";
+"switch_to_back" = "Aqleb għall-kamera ta’ wara";
 "tips" = "Suġġerimenti dwar l-użu";
 "duplex_shared" = "Uża s-settings ta’ Gemini 4 Live";

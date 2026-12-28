@@ -226,5 +226,16 @@
 "help_github" = "Ma’ajiyar lamba Proactiview · GitHub";
 "help_telegram" = "Ƙungiyar duniya Proactiview · Telegram";
 "help_contact" = "Taimako da tuntuɓar juna";
+"help_report_problem" = "Bayar da rahoton matsala";
+"help_report_hint" = "Yana buɗe imel da aka haɗa da bayanan fasaha na manhajar.";
+"help_report_body" = "Bayyana abin da ya faru da lokacin da ya faru.";
+"help_report_description" = "Bayanin matsalar";
+"help_report_mail" = "Je zuwa imel";
+"help_report_include_logs" = "Haɗa bayanan fasaha";
+"help_report_error" = "Ba a iya shirya imel ba. Duba saitunan imel ɗinka.";
+"start_without_history" = "Fara tattaunawa ba tare da adanawa ba";
+"talking_to" = "Kana tattaunawa da %@.";
+"switch_to_front" = "Koma kyamarar gaba";
+"switch_to_back" = "Koma kyamarar baya";
 "tips" = "Tukwici na amfani";
 "duplex_shared" = "Yi amfani da saitunan Gemini 4 Live";

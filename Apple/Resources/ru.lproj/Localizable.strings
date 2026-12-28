@@ -245,5 +245,16 @@
 "help_github" = "Репозиторий Proactiview · GitHub";
 "help_telegram" = "Международное сообщество Proactiview · Telegram";
 "help_contact" = "Помощь и контакты";
+"help_report_problem" = "Сообщить о проблеме";
+"help_report_hint" = "Открывает письмо с техническими журналами приложения во вложении.";
+"help_report_body" = "Опишите, что произошло и когда.";
+"help_report_description" = "Описание проблемы";
+"help_report_mail" = "Перейти к почте";
+"help_report_include_logs" = "Прикрепить технические журналы";
+"help_report_error" = "Не удалось подготовить письмо. Проверьте настройки почты.";
+"start_without_history" = "Начать разговор без сохранения";
+"talking_to" = "Вы разговариваете с %@.";
+"switch_to_front" = "Переключиться на фронтальную камеру";
+"switch_to_back" = "Переключиться на заднюю камеру";
 "tips" = "Советы по использованию";
 "duplex_shared" = "Использовать настройки Gemini 4 Live";

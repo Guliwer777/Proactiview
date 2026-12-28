@@ -7,12 +7,13 @@ import android.content.pm.PackageManager;
 import android.os.Build;
 import android.os.Handler;
 import android.os.Looper;
+import android.os.SystemClock;
+
+import pl.proactivelive.app.DiagnosticLog.Event;
 
 import java.util.ArrayList;
 import java.time.Instant;
-import java.util.LinkedHashMap;
 import java.util.List;
-import java.util.Map;
 import java.util.UUID;
 import java.util.concurrent.ExecutorService;
 import java.util.function.Consumer;
@@ -50,6 +51,10 @@ final class ActiveCall implements GeminiLive.Listener {
     final String sessionId = UUID.randomUUID().toString();
     final long startedAt;
     private final Context context;
+    private final ProactiviewApp app;
+    private long connectionStart;
+    private long awaitingFirstAudio = -1;
+    private long lastInputTranscript = -1;
     private final ExecutorService storage;
     private final Listener listener;
     private final Handler main = new Handler(Looper.getMainLooper());
@@ -67,7 +72,7 @@ final class ActiveCall implements GeminiLive.Listener {
     private final PhoneFlashlight flashlight;
     private volatile boolean echoProtection;
     private final List<HistoryStore.Entry> transcript;
-    private final Map<Integer, HistoryStore.Entry> changes = new LinkedHashMap<>();
+    private final CallChanges changes;
     private final StringBuilder userText = new StringBuilder();
     private final StringBuilder geminiText = new StringBuilder();
     private int userPosition = -1;
@@ -108,9 +113,10 @@ final class ActiveCall implements GeminiLive.Listener {
 
     ActiveCall(Context context, ExecutorService storage, List<Model> models,
                boolean echoProtection, boolean microphoneAllowed,
-               boolean cameraAllowed, HistoryStore.Conversation conversation,
+               boolean cameraAllowed, boolean keepHistory, HistoryStore.Conversation conversation,
                List<HistoryStore.Entry> history, Listener listener) {
         this.context = context;
+        app = (ProactiviewApp) context.getApplicationContext();
         this.storage = storage;
         this.listener = listener;
         this.echoProtection = echoProtection;
@@ -119,6 +125,7 @@ final class ActiveCall implements GeminiLive.Listener {
         id = conversation == null ? UUID.randomUUID().toString() : conversation.id();
         startedAt = conversation == null ? System.currentTimeMillis() : conversation.startedAt();
         transcript = new ArrayList<>(history);
+        changes = new CallChanges(keepHistory);
         microphoneState = microphoneAllowed ? MediaState.STARTING : MediaState.OFF;
         cameraState = cameraAllowed ? MediaState.STARTING : MediaState.OFF;
         gemini = transport();
@@ -136,11 +143,21 @@ final class ActiveCall implements GeminiLive.Listener {
 
     void start() {
         sessionReady = false;
+        connectionStart = SystemClock.elapsedRealtime();
+        app.record(switch (model.id) {
+            case "openai" -> Event.GPT_LIVE_1_2;
+            case "duplex" -> Event.GEMINI_LIVE_DUPLEX_1;
+            default -> Event.GEMINI_4_LIVE;
+        });
         apiKey = model.id.equals("openai") ? "" : model.key;
         gemini.start(model.key);
     }
 
     boolean usesDuplex() { return model.id.equals("duplex"); }
+
+    String modelId() { return model.id; }
+
+    boolean keepsHistory() { return changes.keepsHistory(); }
 
     boolean canSwitchModel() { return models.size() > 1; }
 
@@ -155,6 +172,7 @@ final class ActiveCall implements GeminiLive.Listener {
 
     private void switchModel(int cause) {
         if (closed || !canSwitchModel()) return;
+        app.record(Event.SWITCH_MODEL);
         onReconnecting();
         restoreFlashlight |= flashlightOn();
         stopMicrophone();
@@ -169,6 +187,7 @@ final class ActiveCall implements GeminiLive.Listener {
         connectionCuePlayed = false;
         if (screenFeed != null) screenToken = gemini.replaceCamera();
         start();
+        listener.onStateChanged();
     }
 
     boolean wantsMicrophone() {
@@ -240,6 +259,7 @@ final class ActiveCall implements GeminiLive.Listener {
             return;
         }
         paused = new MediaBeforePause(wantsMicrophone(), wantsCamera(), flashlightOn() || restoreFlashlight);
+        app.record(Event.MEDIA_PAUSE);
         cancelScreenshot("The call inputs were paused");
         restoreFlashlight = false;
         GeminiLive.MediaTokens tokens = gemini.pauseInputs();
@@ -261,6 +281,7 @@ final class ActiveCall implements GeminiLive.Listener {
     private void pauseForPhoneCall() {
         if (closed || phoneInterruptionPaused) return;
         phoneInterruptionPaused = true;
+        app.record(Event.PHONE_PAUSE);
         if (speaker != null) {
             speaker.pause();
             speaker.interrupt();
@@ -274,12 +295,14 @@ final class ActiveCall implements GeminiLive.Listener {
     private void resumeAfterPhoneCall() {
         if (closed || !phoneInterruptionPaused) return;
         phoneInterruptionPaused = false;
+        app.record(Event.PHONE_RESUME);
         if (speaker != null) speaker.resume();
         if (phoneInterruptionPausedMedia && isMediaPaused()) resumeInputs();
         phoneInterruptionPausedMedia = false;
     }
 
     private void resumeInputs() {
+        app.record(Event.MEDIA_RESUME);
         MediaBeforePause previous = paused;
         paused = null;
         microphoneState = previous.microphone() ? MediaState.STARTING : MediaState.OFF;
@@ -568,12 +591,14 @@ final class ActiveCall implements GeminiLive.Listener {
                 () -> main.post(() -> {
                     if (closed || session != gemini || token != microphoneToken) return;
                     microphoneStreaming = true;
+                    app.record(Event.MIC_STREAMING);
                     playConnectionCueWhenReady();
                 }),
                 () -> main.post(() -> {
                     if (closed || session != gemini || token != microphoneToken) return;
                     stopMicrophone();
                     microphoneState = MediaState.ERROR;
+                    app.record(Event.MIC_ERROR);
                     microphoneEnableCue = false;
                     listener.onStateChanged();
                 }));
@@ -602,6 +627,7 @@ final class ActiveCall implements GeminiLive.Listener {
             if (closed || session != gemini || token != cameraToken) return;
             stopCamera();
             cameraState = MediaState.ERROR;
+            app.record(Event.CAMERA_ERROR);
             cameraEnableCue = false;
             restoreLight();
             listener.onStateChanged();
@@ -624,6 +650,7 @@ final class ActiveCall implements GeminiLive.Listener {
         }, () -> {
             if (closed || session != gemini || token != cameraToken) return;
             cameraState = MediaState.ON;
+            app.record(Event.CAMERA_READY);
             if (cameraEnableCue) sounds.play(CallSounds.Cue.ENABLE);
             cameraEnableCue = false;
             restoreLight();
@@ -650,6 +677,8 @@ final class ActiveCall implements GeminiLive.Listener {
 
     @Override
     public void onConnected() {
+        awaitingFirstAudio = SystemClock.elapsedRealtime();
+        app.record(Event.CONNECTED_MS, awaitingFirstAudio - connectionStart);
         sessionReady = true;
         attempts = 1;
         connected = true;
@@ -663,7 +692,10 @@ final class ActiveCall implements GeminiLive.Listener {
                 playbackReady = true;
                 playConnectionCueWhenReady();
             }), () -> main.post(() -> {
-                if (!closed) listener.onCallEnded(R.string.call_audio_error);
+                if (!closed) {
+                    app.record(Event.AUDIO_ERROR);
+                    listener.onCallEnded(R.string.call_audio_error);
+                }
             }));
         }
         wasConnected = true;
@@ -686,6 +718,9 @@ final class ActiveCall implements GeminiLive.Listener {
 
     @Override
     public void onReconnecting() {
+        connectionStart = SystemClock.elapsedRealtime();
+        awaitingFirstAudio = -1;
+        app.record(Event.RECONNECTING);
         connected = false;
         checkingLight = false;
         cancelScreenshot("The live connection was interrupted");
@@ -697,6 +732,14 @@ final class ActiveCall implements GeminiLive.Listener {
 
     @Override
     public void onAudio(byte[] pcm) {
+        if (awaitingFirstAudio != -1 && pcm.length > 0) {
+            app.record(Event.FIRST_AUDIO_AFTER_CONNECT_MS, SystemClock.elapsedRealtime() - awaitingFirstAudio);
+            awaitingFirstAudio = -1;
+        }
+        if (lastInputTranscript != -1 && pcm.length > 0) {
+            app.record(Event.INPUT_TRANSCRIPT_TO_AUDIO_MS, SystemClock.elapsedRealtime() - lastInputTranscript);
+            lastInputTranscript = -1;
+        }
         if (speaker != null && !phoneInterruptionPaused) speaker.play(pcm);
     }
 
@@ -707,6 +750,7 @@ final class ActiveCall implements GeminiLive.Listener {
 
     @Override
     public void onInterrupted() {
+        app.record(Event.INTERRUPTED);
         if (speaker != null) speaker.interrupt();
         onTurnComplete();
     }
@@ -717,6 +761,7 @@ final class ActiveCall implements GeminiLive.Listener {
         builder.append(text);
         String body = builder.toString().trim();
         if (body.isEmpty()) return;
+        if (!fromGemini) lastInputTranscript = SystemClock.elapsedRealtime();
 
         int position = fromGemini ? geminiPosition : userPosition;
         boolean newEntry = position == -1;
@@ -734,12 +779,13 @@ final class ActiveCall implements GeminiLive.Listener {
         HistoryStore.Entry entry = new HistoryStore.Entry(persistedPosition, fromGemini, body);
         if (newEntry) transcript.add(entry);
         else transcript.set(position, entry);
-        changes.put(persistedPosition, entry);
+        changes.update(entry);
         listener.onTranscriptChanged();
     }
 
     @Override
     public void onTurnComplete() {
+        lastInputTranscript = -1;
         userText.setLength(0);
         geminiText.setLength(0);
         userPosition = -1;
@@ -748,6 +794,11 @@ final class ActiveCall implements GeminiLive.Listener {
 
     @Override
     public void onEnded(int status) {
+        if (status == R.string.call_api_error) app.record(Event.API_ERROR);
+        else if (status == R.string.call_timeout) app.record(Event.TIMEOUT);
+        else if (status == R.string.call_network_error) app.record(Event.NETWORK_ERROR);
+        else if (status == R.string.call_closed) app.record(Event.CONNECTION_LOST);
+        else if (status == R.string.call_quota_error) app.record(Event.QUOTA_ERROR);
         boolean failed = status == R.string.call_api_error || status == R.string.call_timeout
                 || status == R.string.call_network_error || status == R.string.call_closed
                 || status == R.string.call_quota_error;
@@ -764,13 +815,12 @@ final class ActiveCall implements GeminiLive.Listener {
     }
 
     List<HistoryStore.Entry> takeChanges() {
-        List<HistoryStore.Entry> result = new ArrayList<>(changes.values());
-        changes.clear();
-        return result;
+        return changes.take();
     }
 
     void close() {
         if (closed) return;
+        app.record(Event.CALL_END);
         closed = true;
         main.removeCallbacksAndMessages(null);
         gemini.close();

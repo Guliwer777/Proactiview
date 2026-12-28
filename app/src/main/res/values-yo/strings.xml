@@ -190,6 +190,17 @@
     <string name="help_github">Ibi ìpamọ́ kóòdù Proactiview · GitHub</string>
     <string name="help_telegram">Àwùjọ àgbáyé Proactiview · Telegram</string>
     <string name="help_contact">Iranlọwọ ati olubasọrọ</string>
+    <string name="help_report_problem">Fi ìṣòro kan tó wa létí</string>
+    <string name="help_report_hint">Ó ń ṣí ímeèlì tí a so àwọn àkọsílẹ̀ ìmọ̀ ẹ̀rọ ìṣàfilọ́lẹ̀ náà mọ́.</string>
+    <string name="help_report_body">Ṣàlàyé ohun tó ṣẹlẹ̀ àti ìgbà tó ṣẹlẹ̀.</string>
+    <string name="help_report_description">Àlàyé ìṣòro</string>
+    <string name="help_report_mail">Lọ sí ímeèlì</string>
+    <string name="help_report_include_logs">So àwọn àkọsílẹ̀ ìmọ̀ ẹ̀rọ mọ́ ọn</string>
+    <string name="help_report_error">Kò ṣeé ṣe láti pèsè ímeèlì. Ṣàyẹ̀wò àwọn ààtò ímeèlì rẹ.</string>
+    <string name="start_without_history">Bẹ̀rẹ̀ ìjíròrò láì fi í pamọ́</string>
+    <string name="talking_to">O ń bá %1$s sọ̀rọ̀.</string>
+    <string name="switch_to_front">Yí padà sí kámẹ́rà iwájú</string>
+    <string name="switch_to_back">Yí padà sí kámẹ́rà ẹ̀yìn</string>
     <string name="tips">Awọn imọran lilo</string>
     <string name="speaker_gemini">Awoṣe</string>
     <string name="duplex_shared">Lo àwọn ètò Gemini 4 Live</string>

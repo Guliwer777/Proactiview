@@ -193,6 +193,14 @@
     <string name="help_github">කේත ගබඩාව Proactiview · GitHub</string>
     <string name="help_telegram">ජාත්‍යන්තර ප්‍රජාව Proactiview · Telegram</string>
     <string name="help_contact">උදව් සහ සම්බන්ධ වන්න</string>
+    <string name="help_report_problem">ගැටලුවක් වාර්තා කරන්න</string>
+    <string name="help_report_hint">යෙදුමේ තාක්ෂණික ලොග් අමුණා ඇති ඊමේල් පණිවිඩයක් විවෘත කරයි.</string>
+    <string name="help_report_body">සිදු වූ දේ සහ ඒ කවදාදැයි විස්තර කරන්න.</string>
+    <string name="help_report_error">ලොග් සහිත ඊමේල් පණිවිඩය සකස් කළ නොහැකි විය. ඊමේල් සැකසීම් පරීක්ෂා කරන්න.</string>
+    <string name="start_without_history">සුරැකීමකින් තොරව සංවාදයක් අරඹන්න</string>
+    <string name="talking_to">ඔබ කතා කරන්නේ {0} සමඟයි.</string>
+    <string name="switch_to_front">ඉදිරිපස කැමරාවට මාරු වන්න</string>
+    <string name="switch_to_back">පසුපස කැමරාවට මාරු වන්න</string>
     <string name="tips">භාවිත ඉඟි</string>
     <string name="duplex_shared">Gemini 4 Live සැකසුම් භාවිත කරන්න</string>
 </resources>

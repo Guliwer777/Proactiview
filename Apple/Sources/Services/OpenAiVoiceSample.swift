@@ -4,10 +4,10 @@ import CryptoKit
 enum OpenAiVoiceSample {
     static func download(key: String, voice: String, text: String) async throws -> Data {
         if let cached = try? cachedPreview(voice: voice, text: text) {
-            VoicePreviewDiagnostics.write("openai cache hit voice=\(voice) bytes=\(cached.count)")
+            DiagnosticLog.shared.record(.voiceCacheHit)
             return cached
         }
-        VoicePreviewDiagnostics.write("openai cache miss voice=\(voice)")
+        DiagnosticLog.shared.record(.voiceCacheMiss)
         guard !key.isEmpty else { throw GeminiLiveError.missingAPIKey }
         var request = URLRequest(url: URL(string: "wss://api.openai.com/v1/live/sessions")!, timeoutInterval: 20)
         request.setValue("Bearer " + key, forHTTPHeaderField: "Authorization")

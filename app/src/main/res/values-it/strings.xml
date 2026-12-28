@@ -190,6 +190,17 @@
     <string name="help_github">Repository Proactiview · GitHub</string>
     <string name="help_telegram">Comunità internazionale Proactiview · Telegram</string>
     <string name="help_contact">Aiuto e contatto</string>
+    <string name="help_report_problem">Segnala un problema</string>
+    <string name="help_report_hint">Apre un’email con i registri tecnici dell’app in allegato.</string>
+    <string name="help_report_body">Descrivi cosa è successo e quando.</string>
+    <string name="help_report_description">Descrizione del problema</string>
+    <string name="help_report_mail">Vai all’email</string>
+    <string name="help_report_include_logs">Allega i registri tecnici</string>
+    <string name="help_report_error">Impossibile preparare l’email. Controlla le impostazioni della posta.</string>
+    <string name="start_without_history">Avvia una conversazione senza salvarla</string>
+    <string name="talking_to">Stai parlando con %1$s.</string>
+    <string name="switch_to_front">Passa alla fotocamera anteriore</string>
+    <string name="switch_to_back">Passa alla fotocamera posteriore</string>
     <string name="tips">Consigli per l\'uso</string>
     <string name="speaker_gemini">Modello</string>
     <string name="duplex_shared">Usa le impostazioni di Gemini 4 Live</string>

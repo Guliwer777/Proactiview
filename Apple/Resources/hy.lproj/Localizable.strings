@@ -226,5 +226,16 @@
 "help_github" = "Կոդի պահոց Proactiview · GitHub";
 "help_telegram" = "Միջազգային համայնք Proactiview · Telegram";
 "help_contact" = "Օգնություն և կապ";
+"help_report_problem" = "Հայտնել խնդրի մասին";
+"help_report_hint" = "Բացում է էլեկտրոնային նամակ՝ կցված հավելվածի տեխնիկական մատյաններով։";
+"help_report_body" = "Նկարագրեք՝ ինչ է պատահել և երբ։";
+"help_report_description" = "Խնդրի նկարագրություն";
+"help_report_mail" = "Անցնել էլ․ փոստին";
+"help_report_include_logs" = "Կցել տեխնիկական մատյանները";
+"help_report_error" = "Չհաջողվեց պատրաստել նամակը։ Ստուգեք էլեկտրոնային փոստի կարգավորումները։";
+"start_without_history" = "Սկսել զրույցն առանց պահպանելու";
+"talking_to" = "Դուք խոսում եք %@ մոդելի հետ։";
+"switch_to_front" = "Անցնել առջևի տեսախցիկին";
+"switch_to_back" = "Անցնել հետևի տեսախցիկին";
 "tips" = "Օգտագործման խորհուրդներ";
 "duplex_shared" = "Օգտագործել Gemini 4 Live-ի կարգավորումները";

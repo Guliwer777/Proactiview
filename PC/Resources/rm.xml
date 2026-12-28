@@ -193,6 +193,14 @@
     <string name="help_github">Depositar da code Proactiview · GitHub</string>
     <string name="help_telegram">Cuminanza internaziunala Proactiview · Telegram</string>
     <string name="help_contact">Agid e contact</string>
+    <string name="help_report_problem">Annunziar in problem</string>
+    <string name="help_report_hint">Avra in e-mail cun ils protocols tecnics da l’app agiuntads.</string>
+    <string name="help_report_body">Descriva tge ch’igl è capità e cura.</string>
+    <string name="help_report_error">I n’è betg stà pussaivel da preparar l’e-mail cun ils protocols. Controllescha ils parameters da l’e-mail.</string>
+    <string name="start_without_history">Cumenzar in discurs senza al memorisar</string>
+    <string name="talking_to">Ti discurras cun {0}.</string>
+    <string name="switch_to_front">Midar a la camera davant</string>
+    <string name="switch_to_back">Midar a la camera davos</string>
     <string name="tips">Cussegls d'utilisaziun</string>
     <string name="duplex_shared">Duvrar las configuraziuns da Gemini 4 Live</string>
 </resources>

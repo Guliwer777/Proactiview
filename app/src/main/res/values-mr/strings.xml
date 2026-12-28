@@ -190,6 +190,17 @@
     <string name="help_github">कोड संग्रह Proactiview · GitHub</string>
     <string name="help_telegram">आंतरराष्ट्रीय समुदाय Proactiview · Telegram</string>
     <string name="help_contact">मदत आणि संपर्क</string>
+    <string name="help_report_problem">समस्या कळवा</string>
+    <string name="help_report_hint">ॲपचे तांत्रिक लॉग जोडलेला ईमेल उघडतो.</string>
+    <string name="help_report_body">काय आणि कधी घडले ते सांगा.</string>
+    <string name="help_report_description">समस्येचे वर्णन</string>
+    <string name="help_report_mail">ईमेलवर जा</string>
+    <string name="help_report_include_logs">तांत्रिक लॉग जोडा</string>
+    <string name="help_report_error">ईमेल तयार करता आला नाही. ईमेल सेटिंग्ज तपासा.</string>
+    <string name="start_without_history">सेव्ह न करता संभाषण सुरू करा</string>
+    <string name="talking_to">तुम्ही %1$s शी बोलत आहात.</string>
+    <string name="switch_to_front">समोरच्या कॅमेऱ्यावर स्विच करा</string>
+    <string name="switch_to_back">मागच्या कॅमेऱ्यावर स्विच करा</string>
     <string name="tips">वापर टिपा</string>
     <string name="speaker_gemini">मॉडेल</string>
     <string name="duplex_shared">Gemini 4 Live ची सेटिंग्ज वापरा</string>

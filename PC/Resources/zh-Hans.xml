@@ -194,6 +194,14 @@
     <string name="help_github">Proactiview · 代码仓库 · GitHub</string>
     <string name="help_telegram">Proactiview · 国际社区 · Telegram</string>
     <string name="help_contact">帮助和联系方式</string>
+    <string name="help_report_problem">报告问题</string>
+    <string name="help_report_hint">打开一封附有应用技术日志的电子邮件。</string>
+    <string name="help_report_body">请描述发生了什么以及发生的时间。</string>
+    <string name="help_report_error">无法创建带有日志的电子邮件。请检查邮件设置。</string>
+    <string name="start_without_history">开始对话但不保存</string>
+    <string name="talking_to">你正在与 {0} 对话。</string>
+    <string name="switch_to_front">切换到前置摄像头</string>
+    <string name="switch_to_back">切换到后置摄像头</string>
     <string name="tips">使用技巧</string>
     <string name="duplex_shared">使用 Gemini 4 Live 的设置</string>
 </resources>

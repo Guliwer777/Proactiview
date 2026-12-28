@@ -226,5 +226,16 @@
 "help_github" = "Koodivarasto Proactiview · GitHub";
 "help_telegram" = "Kansainvälinen yhteisö Proactiview · Telegram";
 "help_contact" = "Apua ja yhteydenotto";
+"help_report_problem" = "Ilmoita ongelmasta";
+"help_report_hint" = "Avaa sähköpostiviestin, jonka liitteenä ovat sovelluksen tekniset lokit.";
+"help_report_body" = "Kuvaile, mitä tapahtui ja milloin.";
+"help_report_description" = "Ongelman kuvaus";
+"help_report_mail" = "Siirry sähköpostiin";
+"help_report_include_logs" = "Liitä tekniset lokit";
+"help_report_error" = "Sähköpostiviestin luominen epäonnistui. Tarkista sähköpostiasetukset.";
+"start_without_history" = "Aloita keskustelu tallentamatta sitä";
+"talking_to" = "Keskustelet mallin %@ kanssa.";
+"switch_to_front" = "Vaihda etukameraan";
+"switch_to_back" = "Vaihda takakameraan";
 "tips" = "Käyttövinkkejä";
 "duplex_shared" = "Käytä Gemini 4 Liven asetuksia";

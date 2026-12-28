@@ -190,6 +190,17 @@
     <string name="help_github">ឃ្លាំងកូដ Proactiview · GitHub</string>
     <string name="help_telegram">សហគមន៍អន្តរជាតិ Proactiview · Telegram</string>
     <string name="help_contact">ជួយនិងទំនាក់ទំនង</string>
+    <string name="help_report_problem">រាយការណ៍បញ្ហា</string>
+    <string name="help_report_hint">បើកអ៊ីមែលដែលមានភ្ជាប់កំណត់ហេតុបច្ចេកទេសរបស់កម្មវិធី។</string>
+    <string name="help_report_body">សូមពណ៌នាអំពីអ្វីដែលបានកើតឡើង និងពេលវេលាដែលវាបានកើតឡើង។</string>
+    <string name="help_report_description">ការពិពណ៌នាបញ្ហា</string>
+    <string name="help_report_mail">ទៅកាន់អ៊ីមែល</string>
+    <string name="help_report_include_logs">ភ្ជាប់កំណត់ហេតុបច្ចេកទេស</string>
+    <string name="help_report_error">មិនអាចរៀបចំអ៊ីមែលបានទេ។ សូមពិនិត្យការកំណត់អ៊ីមែល។</string>
+    <string name="start_without_history">ចាប់ផ្ដើមការសន្ទនាដោយមិនរក្សាទុក</string>
+    <string name="talking_to">អ្នកកំពុងនិយាយជាមួយ %1$s។</string>
+    <string name="switch_to_front">ប្ដូរទៅកាមេរ៉ាមុខ</string>
+    <string name="switch_to_back">ប្ដូរទៅកាមេរ៉ាក្រោយ</string>
     <string name="tips">ការណែនាំអំពីការប្រើប្រាស់</string>
     <string name="speaker_gemini">គំរូ</string>
     <string name="duplex_shared">ប្រើការកំណត់របស់ Gemini 4 Live</string>

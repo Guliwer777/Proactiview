@@ -193,6 +193,14 @@
     <string name="help_github">Kodarkiv Proactiview · GitHub</string>
     <string name="help_telegram">Internationell gemenskap Proactiview · Telegram</string>
     <string name="help_contact">Hjälp och kontakt</string>
+    <string name="help_report_problem">Rapportera ett problem</string>
+    <string name="help_report_hint">Öppnar ett mejl med appens tekniska loggar bifogade.</string>
+    <string name="help_report_body">Beskriv vad som hände och när.</string>
+    <string name="help_report_error">Det gick inte att förbereda mejlet med loggarna. Kontrollera dina e-postinställningar.</string>
+    <string name="start_without_history">Starta en konversation utan att spara den</string>
+    <string name="talking_to">Du pratar med {0}.</string>
+    <string name="switch_to_front">Växla till den främre kameran</string>
+    <string name="switch_to_back">Växla till den bakre kameran</string>
     <string name="tips">Användningstips</string>
     <string name="duplex_shared">Använd inställningarna för Gemini 4 Live</string>
 </resources>

@@ -193,6 +193,14 @@
     <string name="help_github">Stór cód Proactiview · GitHub</string>
     <string name="help_telegram">Pobal idirnáisiúnta Proactiview · Telegram</string>
     <string name="help_contact">Cabhair agus teagmháil</string>
+    <string name="help_report_problem">Tuairiscigh fadhb</string>
+    <string name="help_report_hint">Osclaíonn sé ríomhphost agus logaí teicniúla na haipe ceangailte leis.</string>
+    <string name="help_report_body">Déan cur síos ar ar tharla agus cathain a tharla sé.</string>
+    <string name="help_report_error">Níorbh fhéidir an ríomhphost leis na logaí a ullmhú. Seiceáil socruithe do ríomhphoist.</string>
+    <string name="start_without_history">Tosaigh comhrá gan é a shábháil</string>
+    <string name="talking_to">Tá tú ag caint le {0}.</string>
+    <string name="switch_to_front">Athraigh go dtí an ceamara tosaigh</string>
+    <string name="switch_to_back">Athraigh go dtí an ceamara cúil</string>
     <string name="tips">Leideanna úsáide</string>
     <string name="duplex_shared">Úsáid socruithe Gemini 4 Live</string>
 </resources>

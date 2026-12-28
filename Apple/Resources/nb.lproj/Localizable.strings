@@ -226,5 +226,16 @@
 "help_github" = "Kodelager Proactiview · GitHub";
 "help_telegram" = "Internasjonalt fellesskap Proactiview · Telegram";
 "help_contact" = "Hjelp og kontakt";
+"help_report_problem" = "Rapporter et problem";
+"help_report_hint" = "Åpner en e-post med appens tekniske logger vedlagt.";
+"help_report_body" = "Beskriv hva som skjedde og når.";
+"help_report_description" = "Beskrivelse av problemet";
+"help_report_mail" = "Gå til e-post";
+"help_report_include_logs" = "Legg ved tekniske logger";
+"help_report_error" = "Kunne ikke klargjøre e-posten. Kontroller e-postinnstillingene.";
+"start_without_history" = "Start en samtale uten å lagre den";
+"talking_to" = "Du snakker med %@.";
+"switch_to_front" = "Bytt til frontkameraet";
+"switch_to_back" = "Bytt til kameraet på baksiden";
 "tips" = "Brukstips";
 "duplex_shared" = "Bruk innstillingene for Gemini 4 Live";

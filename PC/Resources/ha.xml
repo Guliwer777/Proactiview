@@ -193,6 +193,14 @@
     <string name="help_github">Ma’ajiyar lamba Proactiview · GitHub</string>
     <string name="help_telegram">Ƙungiyar duniya Proactiview · Telegram</string>
     <string name="help_contact">Taimako da tuntuɓar juna</string>
+    <string name="help_report_problem">Bayar da rahoton matsala</string>
+    <string name="help_report_hint">Yana buɗe imel da aka haɗa da bayanan fasaha na manhajar.</string>
+    <string name="help_report_body">Bayyana abin da ya faru da lokacin da ya faru.</string>
+    <string name="help_report_error">Ba a iya shirya imel ɗin da ke ɗauke da bayanan ba. Duba saitunan imel ɗinka.</string>
+    <string name="start_without_history">Fara tattaunawa ba tare da adanawa ba</string>
+    <string name="talking_to">Kana tattaunawa da {0}.</string>
+    <string name="switch_to_front">Koma kyamarar gaba</string>
+    <string name="switch_to_back">Koma kyamarar baya</string>
     <string name="tips">Tukwici na amfani</string>
     <string name="duplex_shared">Yi amfani da saitunan Gemini 4 Live</string>
 </resources>

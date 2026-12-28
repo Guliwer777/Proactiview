@@ -226,5 +226,16 @@
 "help_github" = "Анбори код Proactiview · GitHub";
 "help_telegram" = "Ҷомеаи байналмилалӣ Proactiview · Telegram";
 "help_contact" = "Кӯмак ва тамос";
+"help_report_problem" = "Хабар додан дар бораи мушкилӣ";
+"help_report_hint" = "Номаи электрониро бо сабтҳои техникии замимашудаи барнома мекушояд.";
+"help_report_body" = "Шарҳ диҳед, ки чӣ ҳодиса рух дод ва кай.";
+"help_report_description" = "Тавсифи мушкилот";
+"help_report_mail" = "Гузариш ба почтаи электронӣ";
+"help_report_include_logs" = "Замима кардани сабтҳои техникӣ";
+"help_report_error" = "Омода кардани нома муяссар нашуд. Танзимоти почтаи электрониро санҷед.";
+"start_without_history" = "Оғози суҳбат бе нигоҳдорӣ";
+"talking_to" = "Шумо бо %@ суҳбат мекунед.";
+"switch_to_front" = "Гузариш ба камераи пеш";
+"switch_to_back" = "Гузариш ба камераи қафо";
 "tips" = "Маслиҳатҳои истифода";
 "duplex_shared" = "Танзимоти Gemini 4 Live-ро истифода баред";

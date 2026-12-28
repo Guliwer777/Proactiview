@@ -193,6 +193,14 @@
     <string name="help_github">Bewaarplek Proactiview · GitHub</string>
     <string name="help_telegram">Internasionale gemeenskap Proactiview · Telegram</string>
     <string name="help_contact">Help en kontak</string>
+    <string name="help_report_problem">Meld ’n probleem aan</string>
+    <string name="help_report_hint">Maak ’n e-pos oop met die toepassing se tegniese loglêers aangeheg.</string>
+    <string name="help_report_body">Beskryf wat gebeur het en wanneer.</string>
+    <string name="help_report_error">Die e-pos met die loglêers kon nie voorberei word nie. Gaan jou e-posinstellings na.</string>
+    <string name="start_without_history">Begin ’n gesprek sonder om dit te stoor</string>
+    <string name="talking_to">Jy praat met {0}.</string>
+    <string name="switch_to_front">Skakel oor na die voorste kamera</string>
+    <string name="switch_to_back">Skakel oor na die agterste kamera</string>
     <string name="tips">Gebruik wenke</string>
     <string name="duplex_shared">Gebruik Gemini 4 Live se instellings</string>
 </resources>

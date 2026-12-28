@@ -190,6 +190,17 @@
     <string name="help_github">ڪوڊ جو ذخيرو Proactiview · GitHub</string>
     <string name="help_telegram">عالمي برادري Proactiview · Telegram</string>
     <string name="help_contact">مدد ۽ رابطو ڪريو</string>
+    <string name="help_report_problem">مسئلي جي رپورٽ ڪريو</string>
+    <string name="help_report_hint">ايپ جا ٽيڪنيڪل لاگ ڳنڍي اي ميل کولي ٿو.</string>
+    <string name="help_report_body">ٻڌايو ته ڇا ٿيو ۽ ڪڏهن ٿيو.</string>
+    <string name="help_report_description">مسئلي جي وضاحت</string>
+    <string name="help_report_mail">اي ميل ڏانهن وڃو</string>
+    <string name="help_report_include_logs">ٽيڪنيڪل لاگ ڳنڍيو</string>
+    <string name="help_report_error">اي ميل تيار نه ٿي سگهي. اي ميل جون سيٽنگون چيڪ ڪريو.</string>
+    <string name="start_without_history">محفوظ ڪرڻ کان سواءِ ڳالهه ٻولهه شروع ڪريو</string>
+    <string name="talking_to">توهان %1$s سان ڳالهائي رهيا آهيو.</string>
+    <string name="switch_to_front">اڳئين ڪئميرا تي وڃو</string>
+    <string name="switch_to_back">پوئين ڪئميرا تي وڃو</string>
     <string name="tips">استعمال جون صلاحون</string>
     <string name="speaker_gemini">ماڊل</string>
     <string name="duplex_shared">Gemini 4 Live جون سيٽنگون استعمال ڪريو</string>

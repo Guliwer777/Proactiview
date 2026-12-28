@@ -226,5 +226,16 @@
 "help_github" = "Hifadhi ya msimbo Proactiview · GitHub";
 "help_telegram" = "Jumuiya ya kimataifa Proactiview · Telegram";
 "help_contact" = "Msaada na mawasiliano";
+"help_report_problem" = "Ripoti tatizo";
+"help_report_hint" = "Hufungua barua pepe iliyoambatishwa kumbukumbu za kiufundi za programu.";
+"help_report_body" = "Eleza kilichotokea na wakati kilipotokea.";
+"help_report_description" = "Maelezo ya tatizo";
+"help_report_mail" = "Nenda kwenye barua pepe";
+"help_report_include_logs" = "Ambatisha kumbukumbu za kiufundi";
+"help_report_error" = "Imeshindikana kuandaa barua pepe. Angalia mipangilio ya barua pepe.";
+"start_without_history" = "Anza mazungumzo bila kuyahifadhi";
+"talking_to" = "Unazungumza na %@.";
+"switch_to_front" = "Badilisha utumie kamera ya mbele";
+"switch_to_back" = "Badilisha utumie kamera ya nyuma";
 "tips" = "Vidokezo vya matumizi";
 "duplex_shared" = "Tumia mipangilio ya Gemini 4 Live";

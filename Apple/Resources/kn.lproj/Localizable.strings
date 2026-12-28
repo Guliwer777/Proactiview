@@ -226,5 +226,16 @@
 "help_github" = "ಕೋಡ್ ಸಂಗ್ರಹ Proactiview · GitHub";
 "help_telegram" = "ಅಂತರರಾಷ್ಟ್ರೀಯ ಸಮುದಾಯ Proactiview · Telegram";
 "help_contact" = "ಸಹಾಯ ಮತ್ತು ಸಂಪರ್ಕ";
+"help_report_problem" = "ಸಮಸ್ಯೆಯನ್ನು ವರದಿ ಮಾಡಿ";
+"help_report_hint" = "ಆ್ಯಪ್‌ನ ತಾಂತ್ರಿಕ ಲಾಗ್‌ಗಳನ್ನು ಲಗತ್ತಿಸಿದ ಇಮೇಲ್ ತೆರೆಯುತ್ತದೆ.";
+"help_report_body" = "ಏನಾಯಿತು ಮತ್ತು ಯಾವಾಗ ಆಯಿತು ಎಂಬುದನ್ನು ವಿವರಿಸಿ.";
+"help_report_description" = "ಸಮಸ್ಯೆಯ ವಿವರಣೆ";
+"help_report_mail" = "ಇಮೇಲ್‌ಗೆ ಹೋಗಿ";
+"help_report_include_logs" = "ತಾಂತ್ರಿಕ ಲಾಗ್‌ಗಳನ್ನು ಲಗತ್ತಿಸಿ";
+"help_report_error" = "ಇಮೇಲ್ ಸಿದ್ಧಪಡಿಸಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ. ಇಮೇಲ್ ಸೆಟ್ಟಿಂಗ್‌ಗಳನ್ನು ಪರಿಶೀಲಿಸಿ.";
+"start_without_history" = "ಉಳಿಸದೆ ಸಂಭಾಷಣೆ ಆರಂಭಿಸಿ";
+"talking_to" = "ನೀವು %@ ಜೊತೆಗೆ ಮಾತನಾಡುತ್ತಿದ್ದೀರಿ.";
+"switch_to_front" = "ಮುಂಭಾಗದ ಕ್ಯಾಮರಾಗೆ ಬದಲಿಸಿ";
+"switch_to_back" = "ಹಿಂಭಾಗದ ಕ್ಯಾಮರಾಗೆ ಬದಲಿಸಿ";
 "tips" = "ಬಳಕೆಯ ಸಲಹೆಗಳು";
 "duplex_shared" = "Gemini 4 Live ಸೆಟ್ಟಿಂಗ್‌ಗಳನ್ನು ಬಳಸಿ";

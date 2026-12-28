@@ -226,5 +226,16 @@
 "help_github" = "Kóðugoymsla Proactiview · GitHub";
 "help_telegram" = "Altjóða felagsskapur Proactiview · Telegram";
 "help_contact" = "Hjálp og set teg í samband við";
+"help_report_problem" = "Boða frá einum trupulleika";
+"help_report_hint" = "Letur upp ein teldupost við tøkniligu loggskránum hjá forritinum viðheftum.";
+"help_report_body" = "Greið frá, hvat hendi og nær.";
+"help_report_description" = "Lýsing av trupulleikanum";
+"help_report_mail" = "Far til teldupost";
+"help_report_include_logs" = "Legg tekniskar loggskrár við";
+"help_report_error" = "Tað bar ikki til at gera teldupostin kláran. Kanna teldupoststillingarnar.";
+"start_without_history" = "Byrja samrøðu uttan at goyma hana";
+"talking_to" = "Tú tosar við %@.";
+"switch_to_front" = "Skift til myndatólið framman";
+"switch_to_back" = "Skift til myndatólið aftan";
 "tips" = "Nýtsluráð";
 "duplex_shared" = "Brúka stillingarnar hjá Gemini 4 Live";

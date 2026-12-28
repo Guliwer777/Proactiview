@@ -41,6 +41,7 @@ internal sealed partial class MainWindow : Window
     private bool shutdown;
     private bool closingRequested;
     private bool pendingCall;
+    private bool preparingReport;
     private bool transferringBackup;
     private Window? dialog;
     private Action? back;
@@ -54,12 +55,17 @@ internal sealed partial class MainWindow : Window
     public MainWindow(bool startCall, LocalStore? store = null)
     {
         this.store = store ?? new LocalStore();
+        this.store.Diagnostics.Record(DiagnosticEvent.AppStarted);
         var readFailed = false;
         try
         {
             settings = this.store.ReadSettings();
         }
-        catch (Exception ex) when (LocalStore.IsStorageError(ex)) { readFailed = true; }
+        catch (Exception ex) when (LocalStore.IsStorageError(ex))
+        {
+            readFailed = true;
+            this.store.Diagnostics.Record(DiagnosticEvent.StorageError);
+        }
         strings = new Strings(settings.Language);
         Title = "Proactiview";
         Width = 780;
@@ -134,6 +140,7 @@ internal sealed partial class MainWindow : Window
             preview.Dispose();
             outputIdle.Stop();
             output?.Dispose();
+            this.store.Diagnostics.FlushAsync().GetAwaiter().GetResult();
         };
         ShowInitialPage();
         Loaded += (_, _) =>
@@ -251,6 +258,10 @@ internal sealed partial class MainWindow : Window
         AutomationProperties.SetName(heading, $"Proactiview. {description}");
         content.Children.Add(heading);
         var start = Button("start_call", () => StartConversation());
+        start.ContextMenu = new ContextMenu { FlowDirection = page.FlowDirection };
+        start.ContextMenu.Items.Add(MenuItem("start_without_history",
+            () => StartConversation(Conversation.New(keepHistory: false))));
+        AutomationProperties.SetHelpText(start, "Shift+F10 · " + strings["start_without_history"]);
         var hasKey = settings.HasAnyKey;
         if (hasKey) content.Children.Add(start);
         content.Children.Add(Button("history", () => ShowHistory(false)));
@@ -271,6 +282,11 @@ internal sealed partial class MainWindow : Window
         var tips = Button("tips", () => ShowInformation(strings["tips"], strings["help_voice_examples"], ShowHelp));
         content.Children.Add(tips);
         content.Children.Add(Button("whats_new", () => ShowWhatsNew(false)));
+        const string support = "paulinagajoch@gmail.com";
+        var report = Button("help_report_problem");
+        AutomationProperties.SetHelpText(report, strings["help_report_hint"]);
+        report.Click += async (_, _) => await PrepareReportAsync(report, support);
+        content.Children.Add(report);
         content.Children.Add(Button("help_github", () => OpenUrl("https://github.com/paoscripts/Proactiview")));
         content.Children.Add(Button("help_telegram", () => OpenUrl("https://t.me/proactiview")));
         content.Children.Add(Heading(strings["about_app"], false));
@@ -281,7 +297,7 @@ internal sealed partial class MainWindow : Window
         };
         KeyboardNavigation.SetIsTabStop(version, true);
         content.Children.Add(version);
-        AddContact(strings.Format("settings_author", "Paulina Gajoch"), "paulinagajoch@gmail.com");
+        AddContact(strings.Format("settings_author", "Paulina Gajoch"), support);
         AddContact(strings["apple_credit"] + " · Kazimierz Parzych", "kazek5p@gmail.com");
         content.Children.Add(Button("back", ShowHome));
         Display(Scroll(content), tips, ShowHome);
@@ -291,6 +307,32 @@ internal sealed partial class MainWindow : Window
             var email = Button("help_contact", () => OpenUrl("mailto:" + address, "settings_email_error"));
             SetButtonText(email, credit + Environment.NewLine + address);
             content.Children.Add(email);
+        }
+    }
+
+    private async Task PrepareReportAsync(Button source, string recipient)
+    {
+        if (preparingReport) return;
+        preparingReport = true;
+        SetStatus("");
+        try
+        {
+            var path = await store.Diagnostics.PrepareReportAsync();
+            if (!source.IsLoaded || closingRequested) return;
+            var subject = $"Proactiview · Windows · {ReleaseUpdater.DisplayVersion(ReleaseUpdater.CurrentVersion)}";
+            if (!ReportMail.Compose(new WindowInteropHelper(this).Handle, recipient, subject,
+                    strings["help_report_body"] + "\r\n\r\n", path))
+                Announce("help_report_error");
+        }
+        catch (Exception ex) when (LocalStore.IsStorageError(ex) || ex is DllNotFoundException
+            or EntryPointNotFoundException or BadImageFormatException or ExternalException)
+        {
+            if (source.IsLoaded) Announce("help_report_error");
+        }
+        finally
+        {
+            store.Diagnostics.DeleteAttachment();
+            preparingReport = false;
         }
     }
 
@@ -359,6 +401,7 @@ internal sealed partial class MainWindow : Window
         var key = callSettings.CallKey;
         if (key.Length == 0)
         {
+            store.Diagnostics.Record(DiagnosticEvent.MissingKey);
             pendingConversation = previous;
             pendingFavorites = favorites;
             if (NeedsWelcome) ShowWelcome(startAfterSave: true);
@@ -370,6 +413,7 @@ internal sealed partial class MainWindow : Window
         try { output ??= new CallOutput(); }
         catch (Exception ex) when (ex is IOException or InvalidOperationException or ArgumentException)
         {
+            store.Diagnostics.Record(DiagnosticEvent.AudioError);
             Announce("call_audio_error");
             return;
         }
@@ -382,7 +426,7 @@ internal sealed partial class MainWindow : Window
         var call = new LiveCall(Dispatcher, store, callSettings, output, key, instruction, previous,
             new WindowInteropHelper(this).Handle, media);
         activeCall = call;
-        ShowCall(call, continuing ?? previous is not null, favorites, attempts, provider != null);
+        ShowCall(call, continuing ?? previous is { KeepHistory: true }, favorites, attempts, provider != null);
         _ = call.RunAsync();
     }
 
@@ -402,6 +446,13 @@ internal sealed partial class MainWindow : Window
         layout.RowDefinitions.Add(new RowDefinition { Height = GridLength.Auto });
         var controls = Column();
         layout.Children.Add(controls);
+        var model = new TextBlock
+        {
+            Text = strings.Format("talking_to", ModelName(call.Provider)),
+            TextWrapping = TextWrapping.Wrap, Focusable = true, Margin = new Thickness(0, 0, 0, 6)
+        };
+        KeyboardNavigation.SetIsTabStop(model, true);
+        controls.Children.Add(model);
         var actions = new WrapPanel();
         var end = Button("call_end", () => call.End());
         var microphone = Button("mic_mute", call.ToggleMicrophone);
@@ -518,6 +569,7 @@ internal sealed partial class MainWindow : Window
             var tried = call.HadConnection ? 1 : attempts;
             if (available.Length > 1 && (switchRequested || (failure && tried < available.Length)))
             {
+                store.Diagnostics.Record(switchRequested ? DiagnosticEvent.SwitchModel : DiagnosticEvent.AutomaticSwitch);
                 var next = available[(Array.IndexOf(available, call.Provider) + 1) % available.Length];
                 StartConversation(call.Conversation, favorites, next, call.Media, switchRequested ? 1 : tried + 1,
                     continuing: continuing, echoProtection: call.EchoProtection);
@@ -530,7 +582,7 @@ internal sealed partial class MainWindow : Window
                 saveFailed ? strings["history_error"] : "" }.Where(text => text.Length != 0)));
         };
 
-        Display(layout, microphone, null, () =>
+        Display(layout, model, null, () =>
         {
             returnHome = true;
             call.End();
@@ -712,6 +764,7 @@ internal sealed partial class MainWindow : Window
         }
         catch (Exception ex) when (LocalStore.IsStorageError(ex))
         {
+            store.Diagnostics.Record(DiagnosticEvent.StorageError);
             Announce("storage_error");
             return false;
         }

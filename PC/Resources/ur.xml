@@ -194,6 +194,14 @@
     <string name="help_github">کوڈ کا ذخیرہ Proactiview · GitHub</string>
     <string name="help_telegram">بین الاقوامی برادری Proactiview · Telegram</string>
     <string name="help_contact">مدد اور رابطہ کریں۔</string>
+    <string name="help_report_problem">مسئلے کی اطلاع دیں</string>
+    <string name="help_report_hint">ایپ کے تکنیکی لاگز منسلک کر کے ای میل کھولتا ہے۔</string>
+    <string name="help_report_body">بتائیں کیا ہوا اور کب ہوا۔</string>
+    <string name="help_report_error">لاگز کے ساتھ ای میل تیار نہیں ہو سکی۔ ای میل کی ترتیبات دیکھیں۔</string>
+    <string name="start_without_history">محفوظ کیے بغیر گفتگو شروع کریں</string>
+    <string name="talking_to">آپ {0} سے بات کر رہے ہیں۔</string>
+    <string name="switch_to_front">سامنے والے کیمرے پر جائیں</string>
+    <string name="switch_to_back">پچھلے کیمرے پر جائیں</string>
     <string name="tips">استعمال کی تجاویز</string>
     <string name="duplex_shared">Gemini 4 Live کی ترتیبات استعمال کریں</string>
 </resources>

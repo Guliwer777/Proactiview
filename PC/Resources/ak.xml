@@ -193,6 +193,14 @@
     <string name="help_github">Nwoma akorae Proactiview · GitHub</string>
     <string name="help_telegram">Amanaman ntam kuw Proactiview · Telegram</string>
     <string name="help_contact">Mmoa ne nkitahodi</string>
+    <string name="help_report_problem">Bɔ ɔhaw bi ho amanneɛ</string>
+    <string name="help_report_hint">Ɛbue email a wɔde app no ho mfiridwuma nhyehyɛe kyerɛwtohɔ abata ho.</string>
+    <string name="help_report_body">Ka nea esii ne bere a esii no ho asɛm.</string>
+    <string name="help_report_error">Wɔantumi ansiesie email a kyerɛwtohɔ no bata ho no. Hwɛ wo email nhyehyɛe.</string>
+    <string name="start_without_history">Hyɛ nkɔmmɔbɔ ase a worenkora so</string>
+    <string name="talking_to">Wo ne {0} na ɛrekasa.</string>
+    <string name="switch_to_front">Dan kɔ anim kamera no so</string>
+    <string name="switch_to_back">Dan kɔ akyi kamera no so</string>
     <string name="tips">Afotu a ɛfa sɛnea wɔde bedi dwuma ho</string>
     <string name="duplex_shared">Fa Gemini 4 Live nhyehyɛe no di dwuma</string>
 </resources>

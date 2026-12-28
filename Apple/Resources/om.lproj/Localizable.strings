@@ -226,5 +226,16 @@
 "help_github" = "Kuusaa koodii Proactiview · GitHub";
 "help_telegram" = "Hawaasa idil-addunyaa Proactiview · Telegram";
 "help_contact" = "Gargaarsa fi quunnamtii";
+"help_report_problem" = "Rakkoo gabaasi";
+"help_report_hint" = "Galmeewwan teeknikaa aplikeeshinichaa kan itti maxxanfaman imeelii bana.";
+"help_report_body" = "Waan uumamee fi yoom akka uumame ibsi.";
+"help_report_description" = "Ibsa rakkoo";
+"help_report_mail" = "Gara imeelii deemi";
+"help_report_include_logs" = "Galmeewwan teeknikaa itti dabali";
+"help_report_error" = "Imeelii qopheessuun hin danda’amne. Qindaa’inoota imeelii keetii ilaali.";
+"start_without_history" = "Osoo hin kuusin haasawa jalqabi";
+"talking_to" = "Ati %@ waliin haasa’aa jirta.";
+"switch_to_front" = "Gara kaameraa fuulduraatti jijjiiri";
+"switch_to_back" = "Gara kaameraa duubaatti jijjiiri";
 "tips" = "Gorsa itti fayyadama";
 "duplex_shared" = "Qindaa’ina Gemini 4 Live fayyadami";

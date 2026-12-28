@@ -226,5 +226,16 @@
 "help_github" = "Imbakan ng code Proactiview · GitHub";
 "help_telegram" = "Pandaigdigang komunidad Proactiview · Telegram";
 "help_contact" = "Tulong at makipag-ugnayan";
+"help_report_problem" = "Mag-ulat ng problema";
+"help_report_hint" = "Nagbubukas ng email na may kalakip na mga teknikal na log ng app.";
+"help_report_body" = "Ilarawan kung ano ang nangyari at kung kailan.";
+"help_report_description" = "Paglalarawan ng problema";
+"help_report_mail" = "Pumunta sa email";
+"help_report_include_logs" = "Isama ang mga teknikal na log";
+"help_report_error" = "Hindi maihanda ang email. Suriin ang mga setting ng email.";
+"start_without_history" = "Magsimula ng pag-uusap nang hindi ito sine-save";
+"talking_to" = "Kausap mo si %@.";
+"switch_to_front" = "Lumipat sa camera sa harap";
+"switch_to_back" = "Lumipat sa camera sa likod";
 "tips" = "Mga tip sa paggamit";
 "duplex_shared" = "Gamitin ang mga setting ng Gemini 4 Live";

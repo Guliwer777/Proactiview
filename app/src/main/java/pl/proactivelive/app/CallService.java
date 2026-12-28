@@ -70,7 +70,7 @@ public final class CallService extends Service implements ActiveCall.Listener {
         if (observer == listener) observer = null;
     }
 
-    ActiveCall begin(java.util.List<ActiveCall.Model> models, boolean echoProtection,
+    ActiveCall begin(java.util.List<ActiveCall.Model> models, boolean echoProtection, boolean keepHistory,
                      HistoryStore.Conversation conversation, List<HistoryStore.Entry> entries) {
         if (call != null) return call;
         boolean microphone = hasPermission(Manifest.permission.RECORD_AUDIO);
@@ -84,7 +84,7 @@ public final class CallService extends Service implements ActiveCall.Listener {
             return null;
         }
         call = new ActiveCall(this, ((ProactiviewApp) getApplication()).captures, models,
-                echoProtection, microphone, camera, conversation, entries, this);
+                echoProtection, microphone, camera, keepHistory, conversation, entries, this);
         call.start();
         return call;
     }
@@ -188,7 +188,7 @@ public final class CallService extends Service implements ActiveCall.Listener {
 
     @Override
     public void onTranscriptChanged() {
-        if (!saveScheduled) {
+        if (call != null && call.keepsHistory() && !saveScheduled) {
             saveScheduled = true;
             main.postDelayed(saveTranscript, 650);
         }
@@ -196,7 +196,7 @@ public final class CallService extends Service implements ActiveCall.Listener {
     }
 
     private void persist(ActiveCall source) {
-        if (source == null) return;
+        if (source == null || !source.keepsHistory()) return;
         List<HistoryStore.Entry> changes = source.takeChanges();
         if (changes.isEmpty()) return;
         ProactiviewApp app = (ProactiviewApp) getApplication();
@@ -204,6 +204,7 @@ public final class CallService extends Service implements ActiveCall.Listener {
             try {
                 app.history.save(source.id, source.startedAt, changes);
             } catch (RuntimeException error) {
+                app.record(DiagnosticLog.Event.HISTORY_ERROR);
                 main.post(() -> {
                     if (observer != null && (call == null || call == source)) {
                         observer.onMediaNotice(R.string.history_error);

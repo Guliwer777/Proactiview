@@ -193,6 +193,14 @@
     <string name="help_github">Ububiko bwa kode Proactiview · GitHub</string>
     <string name="help_telegram">Umuryango mpuzamahanga Proactiview · Telegram</string>
     <string name="help_contact">Gufasha no kuvugana</string>
+    <string name="help_report_problem">Menyesha ikibazo</string>
+    <string name="help_report_hint">Ifungura imeyili iriho imigereka y’inyandiko za tekiniki za porogaramu.</string>
+    <string name="help_report_body">Sobanura ibyabaye n’igihe byabereye.</string>
+    <string name="help_report_error">Ntibyashobotse gutegura imeyili iriho inyandiko. Reba igenamiterere rya imeyili yawe.</string>
+    <string name="start_without_history">Tangira ikiganiro utabika</string>
+    <string name="talking_to">Urimo kuganira na {0}.</string>
+    <string name="switch_to_front">Hindurira kuri kamera y’imbere</string>
+    <string name="switch_to_back">Hindurira kuri kamera y’inyuma</string>
     <string name="tips">Inama zikoreshwa</string>
     <string name="duplex_shared">Koresha igenamiterere rya Gemini 4 Live</string>
 </resources>

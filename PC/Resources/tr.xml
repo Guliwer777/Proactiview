@@ -193,6 +193,14 @@
     <string name="help_github">Kod deposu Proactiview · GitHub</string>
     <string name="help_telegram">Uluslararası topluluk Proactiview · Telegram</string>
     <string name="help_contact">Yardım ve iletişim</string>
+    <string name="help_report_problem">Sorun bildir</string>
+    <string name="help_report_hint">Uygulamanın teknik günlüklerinin eklendiği bir e-posta açar.</string>
+    <string name="help_report_body">Ne olduğunu ve ne zaman gerçekleştiğini açıklayın.</string>
+    <string name="help_report_error">Günlüklerin eklendiği e-posta hazırlanamadı. E-posta ayarlarınızı kontrol edin.</string>
+    <string name="start_without_history">Kaydetmeden sohbet başlat</string>
+    <string name="talking_to">Şu anda konuştuğunuz model: {0}.</string>
+    <string name="switch_to_front">Ön kameraya geç</string>
+    <string name="switch_to_back">Arka kameraya geç</string>
     <string name="tips">Kullanım ipuçları</string>
     <string name="duplex_shared">Gemini 4 Live ayarlarını kullan</string>
 </resources>

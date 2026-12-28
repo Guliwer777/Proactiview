@@ -193,6 +193,14 @@
     <string name="help_github">Kóðugoymsla Proactiview · GitHub</string>
     <string name="help_telegram">Altjóða felagsskapur Proactiview · Telegram</string>
     <string name="help_contact">Hjálp og set teg í samband við</string>
+    <string name="help_report_problem">Boða frá einum trupulleika</string>
+    <string name="help_report_hint">Letur upp ein teldupost við tøkniligu loggskránum hjá forritinum viðheftum.</string>
+    <string name="help_report_body">Greið frá, hvat hendi og nær.</string>
+    <string name="help_report_error">Tað bar ikki til at gera teldupostin við loggskránum kláran. Kanna teldupoststillingarnar.</string>
+    <string name="start_without_history">Byrja samrøðu uttan at goyma hana</string>
+    <string name="talking_to">Tú tosar við {0}.</string>
+    <string name="switch_to_front">Skift til myndatólið framman</string>
+    <string name="switch_to_back">Skift til myndatólið aftan</string>
     <string name="tips">Nýtsluráð</string>
     <string name="duplex_shared">Brúka stillingarnar hjá Gemini 4 Live</string>
 </resources>

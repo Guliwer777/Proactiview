@@ -190,6 +190,17 @@
     <string name="help_github">Biltegia Proactiview · GitHub</string>
     <string name="help_telegram">Nazioarteko komunitatea Proactiview · Telegram</string>
     <string name="help_contact">Laguntza eta kontaktua</string>
+    <string name="help_report_problem">Eman arazo baten berri</string>
+    <string name="help_report_hint">Mezu elektroniko bat irekitzen du aplikazioaren erregistro teknikoak erantsita.</string>
+    <string name="help_report_body">Azaldu zer gertatu den eta noiz.</string>
+    <string name="help_report_description">Arazoaren deskribapena</string>
+    <string name="help_report_mail">Joan posta elektronikora</string>
+    <string name="help_report_include_logs">Erantsi erregistro teknikoak</string>
+    <string name="help_report_error">Ezin izan da prestatu mezua. Egiaztatu posta elektronikoaren ezarpenak.</string>
+    <string name="start_without_history">Hasi elkarrizketa gorde gabe</string>
+    <string name="talking_to">%1$s ereduarekin hizketan ari zara.</string>
+    <string name="switch_to_front">Aldatu aurreko kamerara</string>
+    <string name="switch_to_back">Aldatu atzeko kamerara</string>
     <string name="tips">Erabilerarako aholkuak</string>
     <string name="speaker_gemini">Eredua</string>
     <string name="duplex_shared">Erabili Gemini 4 Live-ren ezarpenak</string>

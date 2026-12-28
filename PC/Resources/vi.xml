@@ -193,6 +193,14 @@
     <string name="help_github">Kho mã nguồn Proactiview · GitHub</string>
     <string name="help_telegram">Cộng đồng quốc tế Proactiview · Telegram</string>
     <string name="help_contact">Trợ giúp và liên hệ</string>
+    <string name="help_report_problem">Báo cáo sự cố</string>
+    <string name="help_report_hint">Mở email có đính kèm nhật ký kỹ thuật của ứng dụng.</string>
+    <string name="help_report_body">Mô tả sự việc và thời điểm xảy ra.</string>
+    <string name="help_report_error">Không thể soạn email đính kèm nhật ký. Hãy kiểm tra cài đặt email.</string>
+    <string name="start_without_history">Bắt đầu trò chuyện mà không lưu</string>
+    <string name="talking_to">Bạn đang trò chuyện với {0}.</string>
+    <string name="switch_to_front">Chuyển sang camera trước</string>
+    <string name="switch_to_back">Chuyển sang camera sau</string>
     <string name="tips">Mẹo sử dụng</string>
     <string name="duplex_shared">Dùng cài đặt của Gemini 4 Live</string>
 </resources>

@@ -193,6 +193,14 @@
     <string name="help_github">ကုဒ်သိုလှောင်ရာ Proactiview · GitHub</string>
     <string name="help_telegram">နိုင်ငံတကာအသိုင်းအဝိုင်း Proactiview · Telegram</string>
     <string name="help_contact">အကူအညီနှင့် ဆက်သွယ်ပါ။</string>
+    <string name="help_report_problem">ပြဿနာကို အကြောင်းကြားရန်</string>
+    <string name="help_report_hint">အက်ပ်၏ နည်းပညာမှတ်တမ်းများ ပူးတွဲထားသော အီးမေးလ်ကို ဖွင့်ပေးသည်။</string>
+    <string name="help_report_body">မည်သည့်အချိန်တွင် ဘာဖြစ်ခဲ့သည်ကို ဖော်ပြပါ။</string>
+    <string name="help_report_error">မှတ်တမ်းများပါသော အီးမေးလ်ကို မပြင်ဆင်နိုင်ပါ။ အီးမေးလ်ဆက်တင်များကို စစ်ဆေးပါ။</string>
+    <string name="start_without_history">မသိမ်းဆည်းဘဲ စကားစပြောရန်</string>
+    <string name="talking_to">သင်သည် {0} နှင့် စကားပြောနေသည်။</string>
+    <string name="switch_to_front">ရှေ့ကင်မရာသို့ ပြောင်းရန်</string>
+    <string name="switch_to_back">နောက်ကင်မရာသို့ ပြောင်းရန်</string>
     <string name="tips">အသုံးပြုမှုအကြံပြုချက်များ</string>
     <string name="duplex_shared">Gemini 4 Live ၏ ဆက်တင်များကို သုံးပါ</string>
 </resources>

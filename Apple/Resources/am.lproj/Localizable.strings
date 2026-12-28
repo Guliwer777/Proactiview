@@ -226,5 +226,16 @@
 "help_github" = "የኮድ ማከማቻ Proactiview · GitHub";
 "help_telegram" = "ዓለም አቀፍ ማህበረሰብ Proactiview · Telegram";
 "help_contact" = "እርዳታ እና ግንኙነት";
+"help_report_problem" = "ችግር ሪፖርት ያድርጉ";
+"help_report_hint" = "የመተግበሪያው ቴክኒካዊ መዝገቦች የተያያዙበት ኢሜይል ይከፍታል።";
+"help_report_body" = "ምን እንደተፈጠረና መቼ እንደሆነ ይግለጹ።";
+"help_report_description" = "የችግሩ መግለጫ";
+"help_report_mail" = "ወደ ኢሜይል ይሂዱ";
+"help_report_include_logs" = "የቴክኒክ መዝገቦችን አያይዝ";
+"help_report_error" = "ኢሜይል ማዘጋጀት አልተቻለም። የኢሜይል ቅንብሮችዎን ያረጋግጡ።";
+"start_without_history" = "ሳያስቀምጡ ውይይት ይጀምሩ";
+"talking_to" = "ከ %@ ጋር እየተነጋገሩ ነው።";
+"switch_to_front" = "ወደ ፊት ካሜራ ይቀይሩ";
+"switch_to_back" = "ወደ ኋላ ካሜራ ይቀይሩ";
 "tips" = "የአጠቃቀም ምክሮች";
 "duplex_shared" = "የGemini 4 Live ቅንብሮችን ተጠቀም";

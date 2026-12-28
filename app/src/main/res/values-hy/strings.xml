@@ -190,6 +190,17 @@
     <string name="help_github">Կոդի պահոց Proactiview · GitHub</string>
     <string name="help_telegram">Միջազգային համայնք Proactiview · Telegram</string>
     <string name="help_contact">Օգնություն և կապ</string>
+    <string name="help_report_problem">Հայտնել խնդրի մասին</string>
+    <string name="help_report_hint">Բացում է էլեկտրոնային նամակ՝ կցված հավելվածի տեխնիկական մատյաններով։</string>
+    <string name="help_report_body">Նկարագրեք՝ ինչ է պատահել և երբ։</string>
+    <string name="help_report_description">Խնդրի նկարագրություն</string>
+    <string name="help_report_mail">Անցնել էլ․ փոստին</string>
+    <string name="help_report_include_logs">Կցել տեխնիկական մատյանները</string>
+    <string name="help_report_error">Չհաջողվեց պատրաստել նամակը։ Ստուգեք էլեկտրոնային փոստի կարգավորումները։</string>
+    <string name="start_without_history">Սկսել զրույցն առանց պահպանելու</string>
+    <string name="talking_to">Դուք խոսում եք %1$s մոդելի հետ։</string>
+    <string name="switch_to_front">Անցնել առջևի տեսախցիկին</string>
+    <string name="switch_to_back">Անցնել հետևի տեսախցիկին</string>
     <string name="tips">Օգտագործման խորհուրդներ</string>
     <string name="speaker_gemini">Մոդել</string>
     <string name="duplex_shared">Օգտագործել Gemini 4 Live-ի կարգավորումները</string>

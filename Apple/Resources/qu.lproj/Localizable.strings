@@ -226,5 +226,16 @@
 "help_github" = "Kudigu waqaychana Proactiview · GitHub";
 "help_telegram" = "Tukuy pachapi ayllu Proactiview · Telegram";
 "help_contact" = "Yanapakuy hinaspa rimanakuy";
+"help_report_problem" = "Sasachakuyta willay";
+"help_report_hint" = "Kay ruwanap técnico qillqasqankunawan kuska correo electrónicota kichan.";
+"help_report_body" = "Imataq pasarqan, hayk’aqtaq pasarqan chayta willay.";
+"help_report_description" = "Sasachakuypa willakuynin";
+"help_report_mail" = "Chaskiman riy";
+"help_report_include_logs" = "Técnico qillqasqakunata yapay";
+"help_report_error" = "Correo electrónicota mana wakichiyta atikurqanchu. Correo electronicoykipa churayninkunata qhaway.";
+"start_without_history" = "Mana waqaychaspa rimanakuyta qallariy";
+"talking_to" = "%@ nisqawan rimachkanki.";
+"switch_to_front" = "Ñawpaq camaraman tikray";
+"switch_to_back" = "Qhipa camaraman tikray";
 "tips" = "Uso nisqamanta yuyaychaykuna";
 "duplex_shared" = "Gemini 4 Live nisqapa churanankunata llamk’achiy";

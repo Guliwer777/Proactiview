@@ -87,6 +87,7 @@ import java.util.regex.Pattern;
 
 public final class MainActivity extends Activity implements ActiveCall.Listener {
     private static final String SHORTCUT_EXTRA = "pl.proactivelive.app.shortcut";
+    private static final String SUPPORT_EMAIL = "paulinagajoch@gmail.com";
     private static final String SHORTCUT_TOKEN = UUID.randomUUID().toString();
     private static final String VOICE_PREFERENCE = "voice";
     private static final String OPEN_AI_VOICE = "openAiVoice";
@@ -203,6 +204,7 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
     private boolean automaticReleaseNotes;
     private AlertDialog callControlsMenu;
     private AlertDialog messageComposer;
+    private AlertDialog reportEditor;
     private EditText messageField;
     private String restoreMessageDraft;
     private String restoreMessageSession;
@@ -233,6 +235,7 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
         }
     };
     private HistoryStore.Conversation pendingConversation;
+    private boolean pendingWithoutHistory;
     private List<HistoryStore.Conversation> historyItems = Collections.emptyList();
     private boolean favoritesOnly;
     private boolean selectingHistory;
@@ -257,8 +260,8 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
     private Button microphoneButton;
     private Button cameraButton;
     private Button callOptions;
-    private RadioButton rearLens;
-    private RadioButton frontLens;
+    private TextView talkingToModel;
+    private Switch cameraLens;
     private Button transcriptButton;
     private LinearLayout transcriptPanel;
     private KeyEvent volumePress;
@@ -286,6 +289,7 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
         history = app.history;
         storage = app.storage;
         restoreCallTranscript = state != null && state.getBoolean("callTranscriptExpanded");
+        pendingWithoutHistory = state != null && state.getBoolean("pendingWithoutHistory");
         restoreMessageDraft = state == null ? null : state.getString("callMessageDraft");
         restoreMessageSession = state == null ? null : state.getString("callMessageSession");
         screenShareRequest = state == null ? null : state.getString("screenShareRequest");
@@ -372,6 +376,7 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
     @Override
     protected void onStart() {
         super.onStart();
+        ((ProactiviewApp) getApplication()).record(DiagnosticLog.Event.FOREGROUND);
         visible = true;
         if (call != null) renderLiveTranscript();
     }
@@ -412,13 +417,14 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
         super.onSaveInstanceState(state);
         state.putString("screen", screen.name());
         state.putBoolean("startAfterKey", startAfterKey);
+        state.putBoolean("pendingWithoutHistory", pendingWithoutHistory);
         state.putBoolean("favoritesOnly", favoritesOnly);
         state.putBoolean("automaticReleaseNotes", automaticReleaseNotes);
         state.putString("screenShareRequest", screenShareRequest);
         state.putBoolean("screenshotRequest", screenshotRequest);
         if (screen == Screen.CALL) {
             state.putBoolean("callTranscriptExpanded", transcriptPanel.getVisibility() == View.VISIBLE);
-            if (messageField != null && call != null) {
+            if (messageField != null && call != null && call.keepsHistory()) {
                 state.putString("callMessageDraft", messageField.getText().toString());
                 state.putString("callMessageSession", call.sessionId);
             }
@@ -431,6 +437,7 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
 
     @Override
     protected void onStop() {
+        ((ProactiviewApp) getApplication()).record(DiagnosticLog.Event.BACKGROUND);
         visible = false;
         cancelVolumeHold();
         volumePress = null;
@@ -542,6 +549,7 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
         if (voicePicker != null) voicePicker.dismiss();
         if (callControlsMenu != null) callControlsMenu.dismiss();
         if (messageComposer != null) messageComposer.dismiss();
+        if (reportEditor != null) reportEditor.dismiss();
         if (callService != null) callService.detach(this);
         if (boundCallService) unbindService(callServiceConnection);
         main.removeCallbacksAndMessages(null);
@@ -585,12 +593,13 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
             getSystemService(InputMethodManager.class).hideSoftInputFromWindow(focused.getWindowToken(), 0);
         }
         HistoryStore.Conversation selected = startAfterKey ? pendingConversation : null;
+        boolean withoutHistory = startAfterKey && pendingWithoutHistory;
         // Read after any queued credential write so Home and the shortcut see the saved key.
         load(this::hasKeys, hasKey -> {
             boolean failed = settingsKeySaveFailed;
             int message = failed ? R.string.settings_save_error : beginCall && !hasKey ? R.string.key_missing : 0;
             showHome(message);
-            if (beginCall && hasKey && !failed) requestCall(selected);
+            if (beginCall && hasKey && !failed) requestCall(selected, withoutHistory);
             processShortcut();
         }, () -> showHome(R.string.key_error));
     }
@@ -690,7 +699,7 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
             }, ignored -> {
                 getSystemService(InputMethodManager.class).hideSoftInputFromWindow(key.getWindowToken(), 0);
                 showHome(R.string.settings_saved);
-                if (continueToCall) requestCall();
+                if (continueToCall) requestCall(null, pendingWithoutHistory);
             }, () -> {
                 setNotice(R.string.settings_save_error);
                 useKey.setEnabled(true);
@@ -707,6 +716,7 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
         screen(Screen.HELP, R.string.help_contact, false);
         add(content, button(R.string.tips, ButtonStyle.SECONDARY, this::showTips), 8);
         add(content, button(R.string.whats_new, ButtonStyle.SECONDARY, () -> showWhatsNew(false)), 8);
+        add(content, button(R.string.help_report_problem, ButtonStyle.SECONDARY, this::showReportEditor), 8);
         add(content, button(R.string.help_github, ButtonStyle.SECONDARY,
                 () -> openInBrowser("https://github.com/paoscripts/Proactiview")), 8);
         add(content, button(R.string.help_telegram, ButtonStyle.SECONDARY,
@@ -716,9 +726,121 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
         version.setText(getString(R.string.settings_version, installedVersion));
         add(content, version, 4);
         add(content, authorContact(getString(R.string.settings_author, "Paulina Gajoch"),
-                "paulinagajoch@gmail.com"), 12);
+                SUPPORT_EMAIL), 12);
         add(content, authorContact(getString(R.string.apple_credit) + " · Kazimierz Parzych",
                 "kazek5p@gmail.com"), 12);
+    }
+
+    private void showReportEditor() {
+        if (destroyed || reportEditor != null) return;
+        LinearLayout form = column();
+        form.setPadding(dp(20), dp(12), dp(20), dp(16));
+        TextView description = label(R.string.help_report_description, 17);
+        EditText field = new EditText(this);
+        field.setId(View.generateViewId());
+        description.setLabelFor(field.getId());
+        field.setSaveEnabled(false);
+        field.setImportantForAutofill(View.IMPORTANT_FOR_AUTOFILL_NO);
+        field.setHint(R.string.help_report_body);
+        field.setInputType(InputType.TYPE_CLASS_TEXT | InputType.TYPE_TEXT_FLAG_CAP_SENTENCES
+                | InputType.TYPE_TEXT_FLAG_MULTI_LINE);
+        field.setImeOptions(EditorInfo.IME_FLAG_NO_PERSONALIZED_LEARNING);
+        field.setGravity(Gravity.TOP | Gravity.START);
+        field.setMinLines(3);
+        field.setMaxLines(5);
+        add(form, description, 0);
+        add(form, field, 4);
+        Switch includeLogs = makeSwitch(R.string.help_report_include_logs, true);
+        add(form, includeLogs, 8);
+        TextView error = label(0, 16);
+        error.setAccessibilityLiveRegion(View.ACCESSIBILITY_LIVE_REGION_POLITE);
+        error.setVisibility(View.GONE);
+        add(form, error, 6);
+        Button next = button(R.string.help_report_mail, ButtonStyle.PRIMARY, null);
+        next.setEnabled(false);
+        next.setAccessibilityDelegate(new View.AccessibilityDelegate() {
+            @Override
+            public void onInitializeAccessibilityNodeInfo(View host, AccessibilityNodeInfo info) {
+                super.onInitializeAccessibilityNodeInfo(host, info);
+                if (includeLogs.isChecked()) info.setHintText(getText(R.string.help_report_hint));
+            }
+        });
+        add(form, next, 8);
+        ScrollView scroller = new ScrollView(this);
+        scroller.addView(form);
+        AlertDialog editor = new AlertDialog.Builder(this).setTitle(R.string.help_report_problem)
+                .setView(scroller).create();
+        reportEditor = editor;
+        add(form, button(R.string.cancel, ButtonStyle.SECONDARY, editor::cancel), 8);
+        editor.setOnDismissListener(ignored -> {
+            if (reportEditor == editor) reportEditor = null;
+        });
+        watchText(field, () -> next.setEnabled(field.isEnabled() && ReportDraft.hasDescription(field.getText())));
+        Runnable retry = () -> {
+            if (!editor.isShowing()) return;
+            field.setEnabled(true);
+            includeLogs.setEnabled(true);
+            next.setEnabled(ReportDraft.hasDescription(field.getText()));
+            error.setVisibility(View.VISIBLE);
+            error.setText(R.string.help_report_error);
+        };
+        next.setOnClickListener(view -> {
+            if (!next.isEnabled()) return;
+            String text = field.getText().toString();
+            boolean attach = includeLogs.isChecked();
+            error.setVisibility(View.GONE);
+            next.setEnabled(false);
+            includeLogs.setEnabled(false);
+            field.setEnabled(false);
+            ProactiviewApp app = (ProactiviewApp) getApplication();
+            load(() -> ReportDraft.prepare(text, attach, app::diagnosticReport), draft -> {
+                if (!editor.isShowing()) return;
+                if (visible && composeReport(draft)) editor.dismiss();
+                else retry.run();
+            }, retry);
+        });
+        showEditorWithKeyboard(editor, field);
+    }
+
+    private boolean composeReport(ReportDraft draft) {
+        Uri attachment = draft.attachment() == null ? null : ReportProvider.prepare(draft.attachment());
+        try {
+            // SENDTO rozpoznaje klientów poczty, a SEND przekazuje im także załącznik.
+            Intent mailto = new Intent(Intent.ACTION_SENDTO, Uri.parse("mailto:" + SUPPORT_EMAIL));
+            PackageManager packages = getPackageManager();
+            Set<String> clients = new LinkedHashSet<>();
+            for (var item : packages.queryIntentActivities(mailto, PackageManager.MATCH_DEFAULT_ONLY)) {
+                clients.add(item.activityInfo.packageName);
+            }
+            Intent mail = new Intent(Intent.ACTION_SEND).setType("text/plain")
+                    .putExtra(Intent.EXTRA_EMAIL, new String[]{SUPPORT_EMAIL})
+                    .putExtra(Intent.EXTRA_SUBJECT, "Proactiview Android " + installedVersion)
+                    .putExtra(Intent.EXTRA_TEXT, draft.description());
+            if (attachment != null) {
+                mail.putExtra(Intent.EXTRA_STREAM, attachment).addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION);
+                mail.setClipData(ClipData.newUri(getContentResolver(), "Proactiview", attachment));
+            }
+            ComponentName preferred = mailto.resolveActivity(packages);
+            List<Intent> available = new ArrayList<>();
+            for (String client : clients) {
+                Intent targeted = new Intent(mail).setPackage(client);
+                if (targeted.resolveActivity(packages) == null) continue;
+                if (preferred != null && client.equals(preferred.getPackageName())) {
+                    startActivity(targeted);
+                    return true;
+                }
+                available.add(targeted);
+            }
+            if (available.isEmpty()) throw new ActivityNotFoundException();
+            Intent target = available.remove(0);
+            startActivity(available.isEmpty() ? target
+                    : Intent.createChooser(target, getText(R.string.help_report_problem))
+                            .putExtra(Intent.EXTRA_INITIAL_INTENTS, available.toArray(new Intent[0])));
+            return true;
+        } catch (ActivityNotFoundException | SecurityException unavailable) {
+            if (attachment != null) ReportProvider.discard(attachment);
+            return false;
+        }
     }
 
     private void showTips() {
@@ -755,10 +877,40 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
         homeNotice = message;
         screen(Screen.HOME, R.string.app_name, false);
         if (message != 0) setNotice(message);
-        if (hasKeys()) add(content, button(R.string.start_call, ButtonStyle.PRIMARY, this::requestCall), 22);
+        if (hasKeys()) add(content, startButton(), 22);
         add(content, button(R.string.favorites, ButtonStyle.SECONDARY, () -> showHistory(true, 0)), 10);
         add(content, button(R.string.capture_open, ButtonStyle.SECONDARY, this::openCaptures), 10);
         if (!pendingShortcut && releaseNotesPending) showWhatsNew(true);
+    }
+
+    private Button startButton() {
+        Button start = button(R.string.start_call, ButtonStyle.PRIMARY, this::requestCall);
+        start.setOnLongClickListener(view -> {
+            requestCall(null, true);
+            return true;
+        });
+        start.setAccessibilityDelegate(new View.AccessibilityDelegate() {
+            @Override
+            public void onInitializeAccessibilityNodeInfo(View host, AccessibilityNodeInfo info) {
+                super.onInitializeAccessibilityNodeInfo(host, info);
+                // Jedno nazwane działanie w TalkBack, bez drugiego „przytrzymaj”.
+                info.removeAction(AccessibilityNodeInfo.AccessibilityAction.ACTION_LONG_CLICK);
+                info.setLongClickable(false);
+                info.addAction(new AccessibilityNodeInfo.AccessibilityAction(
+                        R.id.start_without_history, getText(R.string.start_without_history)));
+            }
+
+            @Override
+            public boolean performAccessibilityAction(View host, int action, Bundle arguments) {
+                if (action == R.id.start_without_history) {
+                    if (screen != Screen.HOME || !host.isAttachedToWindow()) return false;
+                    requestCall(null, true);
+                    return true;
+                }
+                return super.performAccessibilityAction(host, action, arguments);
+            }
+        });
+        return start;
     }
 
     private void showSettings(boolean continueToCall, int message) {
@@ -1247,6 +1399,12 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
     }
 
     private Switch settingsSwitch(int title, boolean checked, int top) {
+        Switch option = makeSwitch(title, checked);
+        add(content, option, top);
+        return option;
+    }
+
+    private Switch makeSwitch(int title, boolean checked) {
         Switch option = new Switch(this);
         option.setText(title);
         option.setTextColor(INK);
@@ -1254,7 +1412,6 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
         option.setMinHeight(dp(48));
         option.setSwitchPadding(dp(12));
         option.setChecked(checked);
-        add(content, option, top);
         return option;
     }
 
@@ -1613,12 +1770,17 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
     }
 
     private void requestCall(HistoryStore.Conversation conversation) {
+        requestCall(conversation, false);
+    }
+
+    private void requestCall(HistoryStore.Conversation conversation, boolean withoutHistory) {
         if (!visible || call != null || starting || historyBusy || backupBusy) return;
         if (callService == null) {
             setNotice(R.string.call_background_error);
             return;
         }
         pendingConversation = conversation;
+        pendingWithoutHistory = withoutHistory;
         if (!hasKeys()) {
             if (needsWelcome()) showWelcome(true, R.string.key_missing);
             else showSettings(true, R.string.key_missing);
@@ -1710,7 +1872,8 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
         pendingConversation = null;
         boolean echoProtection = preferences.getBoolean(ECHO_PROTECTION_PREFERENCE, false);
         call = callService == null ? null
-                : callService.begin(models, echoProtection, conversation, entries);
+                : callService.begin(models, echoProtection, !pendingWithoutHistory, conversation, entries);
+        pendingWithoutHistory = false;
         if (call == null) {
             starting = false;
             setNotice(R.string.call_background_error);
@@ -1777,15 +1940,11 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
             else requestPermissions(new String[]{Manifest.permission.CAMERA}, CAMERA_PERMISSION);
         });
         add(content, cameraButton, 10);
-        RadioGroup lenses = new RadioGroup(this);
-        lenses.setOrientation(RadioGroup.VERTICAL);
-        rearLens = lens(R.string.lens_back);
-        frontLens = lens(R.string.lens_front);
-        lenses.addView(rearLens, new RadioGroup.LayoutParams(-1, -2));
-        lenses.addView(frontLens, new RadioGroup.LayoutParams(-1, -2));
-        lenses.check(call.frontCamera ? frontLens.getId() : rearLens.getId());
-        lenses.setOnCheckedChangeListener((group, id) -> call.setFrontCamera(id == frontLens.getId()));
-        add(content, lenses, 0);
+        cameraLens = settingsSwitch(call.frontCamera ? R.string.switch_to_back : R.string.switch_to_front,
+                call.frontCamera, 0);
+        cameraLens.setOnCheckedChangeListener((view, front) -> {
+            if (call != null && call.frontCamera != front) call.setFrontCamera(front);
+        });
         callOptions = button(R.string.call_options, ButtonStyle.SECONDARY, null);
         callOptions.setOnClickListener(view -> showCallOptions());
         callOptions.setAccessibilityDelegate(new View.AccessibilityDelegate() {
@@ -2114,15 +2273,7 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
             if (!destroyed && call == source && callOptions != null) callOptions.requestFocus();
         });
         source.setComposingMessage(true);
-        editor.show();
-        Window window = editor.getWindow();
-        if (window != null) window.setSoftInputMode(android.view.WindowManager.LayoutParams.SOFT_INPUT_STATE_ALWAYS_VISIBLE
-                | android.view.WindowManager.LayoutParams.SOFT_INPUT_ADJUST_RESIZE);
-        field.requestFocus();
-        field.post(() -> {
-            if (editor.isShowing()) getSystemService(InputMethodManager.class)
-                    .showSoftInput(field, InputMethodManager.SHOW_IMPLICIT);
-        });
+        showEditorWithKeyboard(editor, field);
         Button send = editor.getButton(AlertDialog.BUTTON_POSITIVE);
         send.setOnClickListener(view -> {
             String message = field.getText().toString().trim();
@@ -2132,6 +2283,18 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
         });
         field.setOnEditorActionListener((view, action, event) ->
                 action == EditorInfo.IME_ACTION_SEND && send.performClick());
+    }
+
+    private void showEditorWithKeyboard(AlertDialog editor, EditText field) {
+        editor.show();
+        Window window = editor.getWindow();
+        if (window != null) window.setSoftInputMode(android.view.WindowManager.LayoutParams.SOFT_INPUT_STATE_ALWAYS_VISIBLE
+                | android.view.WindowManager.LayoutParams.SOFT_INPUT_ADJUST_RESIZE);
+        field.requestFocus();
+        field.post(() -> {
+            if (editor.isShowing()) getSystemService(InputMethodManager.class)
+                    .showSoftInput(field, InputMethodManager.SHOW_IMPLICIT);
+        });
     }
 
     @SuppressWarnings("deprecation")
@@ -2216,8 +2379,14 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
                 else textIfChanged(item, option.menuLabel());
             }
         }
-        rearLens.setEnabled(controlsEnabled && !call.isSharingScreen());
-        frontLens.setEnabled(controlsEnabled && !call.isSharingScreen());
+        String currentModel = getString(R.string.talking_to, providerName(call.modelId()));
+        if (!currentModel.contentEquals(talkingToModel.getText())) talkingToModel.setText(currentModel);
+        cameraLens.setEnabled(controlsEnabled && !call.isSharingScreen());
+        cameraLens.setChecked(call.frontCamera);
+        textIfChanged(cameraLens, call.frontCamera ? R.string.switch_to_back : R.string.switch_to_front);
+        if (Build.VERSION.SDK_INT >= 30) {
+            cameraLens.setStateDescription(getText(call.frontCamera ? R.string.lens_front : R.string.lens_back));
+        }
         textIfChanged(microphoneButton, call.wantsMicrophone() ? R.string.mic_mute : R.string.mic_unmute);
         textIfChanged(cameraButton, call.wantsCamera() ? R.string.camera_disable : R.string.camera_enable);
         if (call.microphoneState == ActiveCall.MediaState.ERROR) setNotice(R.string.mic_error);
@@ -2693,6 +2862,7 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
     }
 
     private void screen(Screen destination, int title, boolean back) {
+        if (reportEditor != null) reportEditor.dismiss();
         if (voicePicker != null) voicePicker.dismiss();
         delayedKeySaves.values().forEach(main::removeCallbacks);
         delayedKeySaves.clear();
@@ -2732,6 +2902,9 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
             titleLayout.topMargin = dp(4);
             titleLayout.bottomMargin = dp(12);
             content.addView(heading, titleLayout);
+        } else {
+            talkingToModel = label(0, 18);
+            add(content, talkingToModel, 0);
         }
         notice = label(0, 16);
         notice.setVisibility(View.GONE);
@@ -2842,6 +3015,11 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
     }
 
     private void setNotice(int message) {
+        if (message == R.string.call_background_error) {
+            ((ProactiviewApp) getApplication()).record(DiagnosticLog.Event.BACKGROUND_ERROR);
+        } else if (message == R.string.key_error || message == R.string.key_missing) {
+            ((ProactiviewApp) getApplication()).record(DiagnosticLog.Event.KEY_ERROR);
+        }
         if (message == 0) {
             notice.setVisibility(View.GONE);
         } else {

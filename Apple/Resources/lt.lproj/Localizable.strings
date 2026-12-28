@@ -226,5 +226,16 @@
 "help_github" = "Kodo saugykla Proactiview · GitHub";
 "help_telegram" = "Tarptautinė bendruomenė Proactiview · Telegram";
 "help_contact" = "Pagalba ir susisiekite";
+"help_report_problem" = "Pranešti apie problemą";
+"help_report_hint" = "Atveria el. laišką su pridėtais programėlės techniniais žurnalais.";
+"help_report_body" = "Aprašykite, kas ir kada nutiko.";
+"help_report_description" = "Problemos aprašymas";
+"help_report_mail" = "Pereiti prie el. laiško";
+"help_report_include_logs" = "Pridėti techninius žurnalus";
+"help_report_error" = "Nepavyko paruošti el. laiško. Patikrinkite el. pašto nustatymus.";
+"start_without_history" = "Pradėti pokalbį jo neišsaugant";
+"talking_to" = "Kalbatės su %@.";
+"switch_to_front" = "Perjungti į priekinę kamerą";
+"switch_to_back" = "Perjungti į galinę kamerą";
 "tips" = "Naudojimo patarimai";
 "duplex_shared" = "Naudoti „Gemini 4 Live“ nustatymus";

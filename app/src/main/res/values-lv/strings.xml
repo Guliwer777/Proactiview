@@ -190,6 +190,17 @@
     <string name="help_github">Koda krātuve Proactiview · GitHub</string>
     <string name="help_telegram">Starptautiskā kopiena Proactiview · Telegram</string>
     <string name="help_contact">Palīdzība un sazināšanās</string>
+    <string name="help_report_problem">Ziņot par problēmu</string>
+    <string name="help_report_hint">Atver e-pasta ziņojumu ar pievienotiem lietotnes tehniskajiem žurnāliem.</string>
+    <string name="help_report_body">Aprakstiet, kas un kad notika.</string>
+    <string name="help_report_description">Problēmas apraksts</string>
+    <string name="help_report_mail">Pāriet uz e-pastu</string>
+    <string name="help_report_include_logs">Pievienot tehniskos žurnālus</string>
+    <string name="help_report_error">Neizdevās sagatavot e-pasta ziņojumu. Pārbaudiet e-pasta iestatījumus.</string>
+    <string name="start_without_history">Sākt sarunu bez saglabāšanas</string>
+    <string name="talking_to">Jūs sarunājaties ar %1$s.</string>
+    <string name="switch_to_front">Pārslēgties uz priekšējo kameru</string>
+    <string name="switch_to_back">Pārslēgties uz aizmugurējo kameru</string>
     <string name="tips">Lietošanas padomi</string>
     <string name="speaker_gemini">Modelis</string>
     <string name="duplex_shared">Izmantot Gemini 4 Live iestatījumus</string>

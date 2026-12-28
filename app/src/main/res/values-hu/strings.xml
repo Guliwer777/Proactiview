@@ -190,6 +190,17 @@
     <string name="help_github">Kódtár Proactiview · GitHub</string>
     <string name="help_telegram">Nemzetközi közösség Proactiview · Telegram</string>
     <string name="help_contact">Segítség és kapcsolatfelvétel</string>
+    <string name="help_report_problem">Hiba bejelentése</string>
+    <string name="help_report_hint">Megnyit egy e-mailt az alkalmazás csatolt műszaki naplóival.</string>
+    <string name="help_report_body">Írja le, mi történt és mikor.</string>
+    <string name="help_report_description">A probléma leírása</string>
+    <string name="help_report_mail">Tovább az e-mailhez</string>
+    <string name="help_report_include_logs">Technikai naplók csatolása</string>
+    <string name="help_report_error">Nem sikerült előkészíteni az e-mailt. Ellenőrizze a levelezési beállításokat.</string>
+    <string name="start_without_history">Beszélgetés indítása mentés nélkül</string>
+    <string name="talking_to">Most a következő modellel beszél: %1$s.</string>
+    <string name="switch_to_front">Váltás az előlapi kamerára</string>
+    <string name="switch_to_back">Váltás a hátlapi kamerára</string>
     <string name="tips">Használati tippek</string>
     <string name="speaker_gemini">Modell</string>
     <string name="duplex_shared">A Gemini 4 Live beállításainak használata</string>

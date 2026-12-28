@@ -190,6 +190,17 @@
     <string name="help_github">Kod ombori Proactiview · GitHub</string>
     <string name="help_telegram">Xalqaro hamjamiyat Proactiview · Telegram</string>
     <string name="help_contact">Yordam va aloqa</string>
+    <string name="help_report_problem">Muammo haqida xabar berish</string>
+    <string name="help_report_hint">Ilovaning texnik jurnallari biriktirilgan elektron xatni ochadi.</string>
+    <string name="help_report_body">Nima va qachon sodir bo‘lganini yozing.</string>
+    <string name="help_report_description">Muammo tavsifi</string>
+    <string name="help_report_mail">Elektron pochtaga oʻtish</string>
+    <string name="help_report_include_logs">Texnik jurnallarni biriktirish</string>
+    <string name="help_report_error">Xatni tayyorlab bo‘lmadi. Elektron pochta sozlamalarini tekshiring.</string>
+    <string name="start_without_history">Saqlamasdan suhbatni boshlash</string>
+    <string name="talking_to">Siz %1$s bilan gaplashyapsiz.</string>
+    <string name="switch_to_front">Old kameraga o‘tish</string>
+    <string name="switch_to_back">Orqa kameraga o‘tish</string>
     <string name="tips">Foydalanish bo\'yicha maslahatlar</string>
     <string name="speaker_gemini">Model</string>
     <string name="duplex_shared">Gemini 4 Live sozlamalaridan foydalanish</string>

@@ -226,5 +226,16 @@
 "help_github" = "Kho mã nguồn Proactiview · GitHub";
 "help_telegram" = "Cộng đồng quốc tế Proactiview · Telegram";
 "help_contact" = "Trợ giúp và liên hệ";
+"help_report_problem" = "Báo cáo sự cố";
+"help_report_hint" = "Mở email có đính kèm nhật ký kỹ thuật của ứng dụng.";
+"help_report_body" = "Mô tả sự việc và thời điểm xảy ra.";
+"help_report_description" = "Mô tả sự cố";
+"help_report_mail" = "Chuyển đến email";
+"help_report_include_logs" = "Đính kèm nhật ký kỹ thuật";
+"help_report_error" = "Không thể soạn email. Hãy kiểm tra cài đặt email.";
+"start_without_history" = "Bắt đầu trò chuyện mà không lưu";
+"talking_to" = "Bạn đang trò chuyện với %@.";
+"switch_to_front" = "Chuyển sang camera trước";
+"switch_to_back" = "Chuyển sang camera sau";
 "tips" = "Mẹo sử dụng";
 "duplex_shared" = "Dùng cài đặt của Gemini 4 Live";

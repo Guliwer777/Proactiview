@@ -245,5 +245,16 @@
 "help_github" = "Proactiview · リポジトリ · GitHub";
 "help_telegram" = "Proactiview · 国際コミュニティ · Telegram";
 "help_contact" = "ヘルプと連絡先";
+"help_report_problem" = "問題を報告";
+"help_report_hint" = "アプリの技術ログを添付したメールを開きます。";
+"help_report_body" = "いつ、何が起きたかを説明してください。";
+"help_report_description" = "問題の説明";
+"help_report_mail" = "メール作成に進む";
+"help_report_include_logs" = "技術ログを添付";
+"help_report_error" = "メールを作成できませんでした。メールの設定を確認してください。";
+"start_without_history" = "保存せずに会話を始める";
+"talking_to" = "%@ と話しています。";
+"switch_to_front" = "前面カメラに切り替える";
+"switch_to_back" = "背面カメラに切り替える";
 "tips" = "使い方のヒント";
 "duplex_shared" = "Gemini 4 Live の設定を使用する";

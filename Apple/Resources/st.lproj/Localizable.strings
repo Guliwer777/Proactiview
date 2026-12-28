@@ -226,5 +226,16 @@
 "help_github" = "Polokelo ea khoutu Proactiview · GitHub";
 "help_telegram" = "Sechaba sa machaba Proactiview · Telegram";
 "help_contact" = "Thuso le ho ikopanya";
+"help_report_problem" = "Tlaleha bothata";
+"help_report_hint" = "E bula imeile e nang le lirekoto tsa tekheniki tsa app tse hoketsoeng.";
+"help_report_body" = "Hlalosa se etsahetseng le hore na se etsahetse neng.";
+"help_report_description" = "Tlhaloso ea bothata";
+"help_report_mail" = "E-ea ho imeile";
+"help_report_include_logs" = "Hokela lirekoto tsa tekheniki";
+"help_report_error" = "Imeile ha ea ka ea lokisoa. Hlahloba litlhophiso tsa imeile ea hao.";
+"start_without_history" = "Qala puisano ntle le ho e boloka";
+"talking_to" = "U ntse u bua le %@.";
+"switch_to_front" = "Fetohela khamereng e ka pele";
+"switch_to_back" = "Fetohela khamereng e ka morao";
 "tips" = "Litlhahiso tsa tšebeliso";
 "duplex_shared" = "Sebelisa litlhophiso tsa Gemini 4 Live";

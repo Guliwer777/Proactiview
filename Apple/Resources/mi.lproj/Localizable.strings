@@ -226,5 +226,16 @@
 "help_github" = "Pātaka waehere Proactiview · GitHub";
 "help_telegram" = "Hapori ā-ao Proactiview · Telegram";
 "help_contact" = "Awhina me te whakapā";
+"help_report_problem" = "Pūrongo raruraru";
+"help_report_hint" = "Ka huaki i tētahi īmēra me ngā rangitaki hangarau o te taupānga kua āpitihia.";
+"help_report_body" = "Whakamāramatia te mea i tūpono me te wā i tūpono ai.";
+"help_report_description" = "Whakaahuatanga o te raruraru";
+"help_report_mail" = "Haere ki te īmēra";
+"help_report_include_logs" = "Āpitihia ngā rangitaki hangarau";
+"help_report_error" = "Kāore i taea te whakarite i te īmēra. Tirohia ō tautuhinga īmēra.";
+"start_without_history" = "Tīmatahia he kōrerorero me te kore e tiaki";
+"talking_to" = "Kei te kōrero koe ki a %@.";
+"switch_to_front" = "Huri ki te kāmera o mua";
+"switch_to_back" = "Huri ki te kāmera o muri";
 "tips" = "Nga tohutohu whakamahi";
 "duplex_shared" = "Whakamahia ngā tautuhinga o Gemini 4 Live";

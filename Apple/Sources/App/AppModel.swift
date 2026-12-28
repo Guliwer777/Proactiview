@@ -50,7 +50,14 @@ final class AppModel: ObservableObject {
     private var eventTask: Task<Void, Never>?
     private var callID = UUID()
     private var usesOpenAi = false
-    private var activeProvider = "gemini"
+    @Published private var activeProvider = "gemini"
+    private var savesHistory = true
+    private var changingCamera = false
+    private let log = DiagnosticLog.shared
+    private var connectionStart = ProcessInfo.processInfo.systemUptime
+    private var firstResponseStart: TimeInterval?
+    private var sentAudio = false
+    private var droppedMedia = Set<String>()
     var usesDuplex: Bool { activeProvider == "duplex" }
     private var attempts = 1
     private var sessionReady = false
@@ -85,6 +92,7 @@ final class AppModel: ObservableObject {
         self.store = store
         self.keyStore = keyStore
         self.settingsStore = settingsStore
+        log.record(.appStart)
         #if os(iOS)
         phoneInterruptionObserver = NotificationCenter.default.addObserver(
             forName: AVAudioSession.interruptionNotification,
@@ -126,6 +134,7 @@ final class AppModel: ObservableObject {
 
     private func beginSystemInterruption(source: String) async {
         guard isCallActive, phoneInterruptionRestoreState == nil else { return }
+        log.record(.phonePause)
         phoneInterruptionRestoreState = (isMicrophoneEnabled, isCameraEnabled, isLightEnabled)
         audio.setPlaybackSuspended(true)
         audio.interruptPlayback()
@@ -148,6 +157,7 @@ final class AppModel: ObservableObject {
         audio.setPlaybackSuspended(false)
         diagnostic("pauza systemowa: zakończona źródło=\(source), wznawianie")
         guard isCallActive else { return }
+        log.record(.phoneResume)
         try? await Task.sleep(for: .milliseconds(500))
         if restore.microphone && isMicrophoneEnabled {
             if usesOpenAi { await transport.resumeAfterSystemInterruption() }
@@ -333,7 +343,7 @@ final class AppModel: ObservableObject {
                 !standard.contains(where: { $0.id.caseInsensitiveCompare(candidate.id) == .orderedSame })
             }
         } catch {
-            VoicePreviewDiagnostics.write("catalog error=\(error.localizedDescription)")
+            log.record(.voiceError)
             assistantVoices = AppSettings.availableVoices.map {
                 GeminiVoiceOption(id: $0, name: $0, usesDemo: true)
             }
@@ -376,17 +386,13 @@ final class AppModel: ObservableObject {
             voicePreviewPlayer = player
             player.prepareToPlay()
             let started = player.play()
-            VoicePreviewDiagnostics.write(
-                "player voice=\(voice.id.isEmpty ? "default" : voice.id) started=\(started) duration=\(player.duration)"
-            )
+            log.record(started ? .voicePlayback : .voiceError)
             while player.isPlaying && !Task.isCancelled && voicePreviewGeneration == generation {
                 try await Task.sleep(for: .milliseconds(100))
             }
         } catch {
             guard voicePreviewGeneration == generation else { return }
-            VoicePreviewDiagnostics.write(
-                "error voice=\(voice.id.isEmpty ? "default" : voice.id) type=\(String(describing: type(of: error))) message=\(error.localizedDescription)"
-            )
+            log.record(.voiceError)
             presentedError = L("settings.voice_preview_error")
         }
     }
@@ -438,11 +444,13 @@ final class AppModel: ObservableObject {
     }
 
     @discardableResult
-    func startConversation(continuing conversation: Conversation? = nil, switchTo: String? = nil) async -> Bool {
+    func startConversation(continuing conversation: Conversation? = nil, switchTo: String? = nil,
+                           saveHistory: Bool = true) async -> Bool {
         guard !isCallActive || switchTo != nil else { return false }
         let id = UUID()
         callID = id
         let previousCamera = isCameraRequestedEnabled
+        prepareConversation(continuing: conversation, switching: switchTo != nil, saveHistory: saveHistory)
         if switchTo == nil {
             attempts = 1
             switchingModel = false
@@ -453,7 +461,10 @@ final class AppModel: ObservableObject {
             isTranscriptVisible = false
         }
         homeNotice = nil
-        if switchTo == nil { resetDiagnostics() }
+        connectionStart = ProcessInfo.processInfo.systemUptime
+        firstResponseStart = nil
+        sentAudio = false
+        droppedMedia.removeAll()
         connectionCuePlayed = false
         preConnectionResponseAudio.removeAll(keepingCapacity: true)
         callSounds.cancelPendingConnectionCue()
@@ -462,26 +473,30 @@ final class AppModel: ObservableObject {
         do {
             refreshKeys()
             activeProvider = switchTo ?? availableProviders.first ?? "gemini"
+            log.record(usesDuplex ? .geminiLiveDuplex1 : activeProvider == "openai" ? .gptLive12 : .gemini4Live)
             usesOpenAi = activeProvider == "openai"
             sessionReady = false
             let storedKey = try credentials(for: activeProvider).read() ?? ""
             guard !storedKey.isEmpty else {
+                log.record(.keyError)
                 presentedError = L("home.no_key")
                 return false
             }
             key = storedKey
         } catch {
+            log.record(.keyError)
             presentedError = error.localizedDescription
             return false
         }
 
-        liveTranscript = conversation?.transcript ?? []
-        continuedConversationID = conversation?.id
-
         callState = .connecting
         geminiTechnicalState = "Łączenie i uwierzytelnianie"
         microphoneTechnicalState = "Oczekiwanie na połączenie z modelem"
-        guard await LiveAudioEngine.requestRecordPermission() else {
+        let microphoneAuthorized = await LiveAudioEngine.requestRecordPermission()
+        guard callID == id else { return false }
+        guard microphoneAuthorized else {
+            log.record(.microphoneError)
+            clearCallContext()
             callState = .failed(L("call.microphone_permission_error"))
             presentedError = L("call.microphone_permission_error")
             return false
@@ -529,8 +544,8 @@ final class AppModel: ObservableObject {
             return true
         } catch {
             guard callID == id else { return false }
-            diagnostic("błąd zestawiania modelu: \(error.localizedDescription)")
             if switchTo != nil {
+                log.record(.failure(error))
                 presentedError = error.localizedDescription
             } else {
                 await finishWithError(error)
@@ -544,15 +559,16 @@ final class AppModel: ObservableObject {
     }
 
     var callStatusDescription: String {
-        applyingCallProvider(to: callState.accessibilityDescription)
+        callState == .connected ? activeModelDescription : callState.accessibilityDescription
     }
 
-    private func applyingCallProvider(to message: String) -> String {
-        message
+    var activeModelDescription: String {
+        String(format: L("talking_to"), AppSettings.modelName(activeProvider))
     }
 
     func switchModel(automatic: Bool = false) async {
         guard canSwitchModel, !switchingModel, let index = availableProviders.firstIndex(of: activeProvider) else { return }
+        log.record(automatic ? .automaticSwitch : .switchModel)
         switchingModel = true
         attempts = automatic ? attempts + 1 : 1
         let id = UUID()
@@ -609,10 +625,12 @@ final class AppModel: ObservableObject {
             switchRollbackProvider = nil
             switchConversation = nil
             callState = .failed(presentedError ?? L("call.disconnected"))
+            await saveLiveConversationIfNeeded()
         }
     }
 
     func endConversation() async {
+        log.record(.callEnd)
         callID = UUID()
         restoreScreenOnConnect = false
         let wasConnected = callState == .connected || callState == .reconnecting
@@ -641,6 +659,7 @@ final class AppModel: ObservableObject {
 
     func toggleMicrophone(playSound: Bool = true) {
         isMicrophoneEnabled.toggle()
+        log.record(isMicrophoneEnabled ? .microphoneOn : .microphoneOff)
         updateAudioCapture()
         if !isMicrophoneEnabled { Task { try? await transport.finishAudioStream() } }
         if playSound { callSounds.play(isMicrophoneEnabled ? .enable : .disable) }
@@ -802,6 +821,7 @@ final class AppModel: ObservableObject {
     #if os(macOS) || os(iOS)
     func toggleScreenSharing(playSound: Bool = true) async {
         if isScreenSharing {
+            log.record(.screenOff)
             await screenCapture.stop()
             isScreenSharing = false
             await transport.stopVideo()
@@ -818,8 +838,10 @@ final class AppModel: ObservableObject {
                 Task { await transport.sendVideo(jpeg) }
             }
             isScreenSharing = true
+            log.record(.screenOn)
             if playSound { callSounds.play(.enable) }
         } catch {
+            log.record(.screenError)
             presentedError = error.localizedDescription
         }
     }
@@ -827,6 +849,7 @@ final class AppModel: ObservableObject {
 
     private func applyCameraState(enabled: Bool, playSound: Bool = true) async {
         if !enabled {
+            log.record(.cameraOff)
             camera.stop()
             await transport.stopVideo()
             #if os(macOS) || os(iOS)
@@ -840,6 +863,7 @@ final class AppModel: ObservableObject {
             return
         }
         guard await LiveCameraController.requestPermission() else {
+            log.record(.cameraError)
             isCameraRequestedEnabled = false
             presentedError = L("call.camera_permission")
             return
@@ -847,10 +871,12 @@ final class AppModel: ObservableObject {
         do {
             let position: LiveCameraController.CameraPosition = isUsingFrontCamera ? .front : .back
             try await startCameraVideo(position: position)
+            log.record(.cameraReady)
             isCameraEnabled = true
             isCameraRequestedEnabled = true
             if playSound { callSounds.play(.enable) }
         } catch {
+            log.record(.cameraError)
             isCameraRequestedEnabled = isCameraEnabled
             presentedError = error.localizedDescription
         }
@@ -873,13 +899,19 @@ final class AppModel: ObservableObject {
     }
 
     func switchCamera() async {
-        guard isCameraEnabled else { return }
+        guard isCameraEnabled, !changingCamera else { return }
+        changingCamera = true
+        defer { changingCamera = false }
+        let id = callID
         let nextFront = !isUsingFrontCamera
         do {
             try await camera.switchCamera(to: nextFront ? .front : .back)
+            guard id == callID, isCameraEnabled else { return }
             isUsingFrontCamera = nextFront
+            log.record(nextFront ? .cameraFront : .cameraBack)
             isLightEnabled = false
         } catch {
+            log.record(.cameraError)
             presentedError = error.localizedDescription
         }
     }
@@ -942,6 +974,9 @@ final class AppModel: ObservableObject {
             }
             sessionReady = true
             attempts = 1
+            let now = ProcessInfo.processInfo.systemUptime
+            firstResponseStart = now
+            log.record(.connectedMs, elapsed: now - connectionStart)
             diagnostic("połączono")
             if switchingModel {
                 let restored = restoringModelAfterFailedSwitch
@@ -978,7 +1013,7 @@ final class AppModel: ObservableObject {
                     callSounds.play(.connect)
                     #else
                     do { try audio.enqueueBundledSound(named: "connect") }
-                    catch { diagnostic("dźwięk połączenia: \(error.localizedDescription)") }
+                    catch { log.record(.audioError) }
                     #endif
                     let pending = preConnectionResponseAudio
                     preConnectionResponseAudio.removeAll(keepingCapacity: true)
@@ -1002,6 +1037,8 @@ final class AppModel: ObservableObject {
             }
 #endif
         case .reconnecting:
+            log.record(.reconnecting)
+            connectionStart = ProcessInfo.processInfo.systemUptime
             diagnostic("ponowne łączenie")
             callState = .reconnecting
         case let .inputTranscript(text):
@@ -1012,6 +1049,10 @@ final class AppModel: ObservableObject {
             diagnostic("transkrypcja wyjścia znaki=\(text.count)")
             appendTranscript(gemini: true, text: text)
         case let .audio(data):
+            if let start = firstResponseStart, !data.isEmpty {
+                log.record(.firstAudioAfterConnectMs, elapsed: ProcessInfo.processInfo.systemUptime - start)
+                firstResponseStart = nil
+            }
             diagnosticAudioPacketCount += 1
             diagnostic("audio pakiet=\(diagnosticAudioPacketCount) bajty=\(data.count)")
             #if os(iOS)
@@ -1023,6 +1064,7 @@ final class AppModel: ObservableObject {
             }
             await playResponseAudio(data)
         case .interrupted:
+            log.record(.interrupted)
             diagnostic("PRZERWANIE OD MODELU")
             audio.interruptPlayback()
             preConnectionResponseAudio.removeAll(keepingCapacity: true)
@@ -1031,10 +1073,17 @@ final class AppModel: ObservableObject {
             diagnostic("koniec tury")
             activeTranscriptSpeaker = nil
         case let .mediaDropped(kind, count):
+            if droppedMedia.insert(kind).inserted {
+                log.record(kind == "audio" ? .audioDropped : .videoDropped)
+            }
             diagnostic("odrzucono media typ=\(kind) liczba=\(count)")
         case let .mediaSent(kind, count):
             diagnostic("wysłano media typ=\(kind) liczba=\(count)")
             if kind == "audio" {
+                if !sentAudio {
+                    sentAudio = true
+                    log.record(.microphoneStreaming)
+                }
                 microphoneTechnicalState = "Działa; audio jest wysyłane do modelu"
                 if callState == .connecting || callState == .reconnecting {
                     callState = .connected
@@ -1042,7 +1091,7 @@ final class AppModel: ObservableObject {
                 if !connectionCuePlayed {
                     connectionCuePlayed = true
                     do { try audio.enqueueBundledSound(named: "connect") }
-                    catch { diagnostic("dźwięk połączenia: \(error.localizedDescription)") }
+                    catch { log.record(.audioError) }
                     let pending = preConnectionResponseAudio
                     preConnectionResponseAudio.removeAll(keepingCapacity: true)
                     for chunk in pending { await playResponseAudio(chunk) }
@@ -1171,47 +1220,49 @@ final class AppModel: ObservableObject {
                 return
             }
             diagnostic("sesja zakończona")
+            log.record(.disconnected)
             audio.stop()
             camera.stop()
             #if os(macOS) || os(iOS)
             await screenCapture.stop()
             #endif
+            await transport.close()
             callState = .ended
             homeNotice = L("call.connection_lost_notice")
-        shakeRestoreState = nil
+            shakeRestoreState = nil
             isCameraEnabled = false
             isCameraRequestedEnabled = false
             isLightEnabled = false
             isScreenSharing = false
+            await saveLiveConversationIfNeeded()
         }
     }
 
-    private func diagnostic(_ message: String) {
+    private func diagnostic(_ message: @autoclosure () -> String) {
         #if DEBUG
         let timestamp = String(format: "%.3f", Date().timeIntervalSince1970)
-        let line = Data("PROACTIVIEW_DIAG \(timestamp) \(message)\n".utf8)
+        let line = Data("PROACTIVIEW_DIAG \(timestamp) \(message())\n".utf8)
         FileHandle.standardOutput.write(line)
-        let url = diagnosticURL
-        if FileManager.default.fileExists(atPath: url.path),
-           let file = try? FileHandle(forWritingTo: url) {
-            _ = try? file.seekToEnd()
-            try? file.write(contentsOf: line)
-            try? file.close()
-        } else {
-            try? line.write(to: url, options: .atomic)
+        #endif
+    }
+
+    // Cofnięcie nieudanej zmiany modelu także należy do tej samej rozmowy.
+    func prepareConversation(continuing conversation: Conversation?, switching: Bool, saveHistory: Bool) {
+        if !switching {
+            savesHistory = saveHistory
+            clearCallContext()
         }
-        #endif
+        liveTranscript = conversation?.transcript ?? []
+        continuedConversationID = conversation?.id
     }
 
-    private func resetDiagnostics() {
-        #if DEBUG
-        try? FileManager.default.removeItem(at: diagnosticURL)
-        #endif
-    }
-
-    private var diagnosticURL: URL {
-        FileManager.default.urls(for: .cachesDirectory, in: .userDomainMask)[0]
-            .appendingPathComponent("proactiview-audio-diagnostic.log")
+    private func clearCallContext() {
+        liveTranscript = []
+        continuedConversationID = nil
+        activeTranscriptSpeaker = nil
+        switchConversation = nil
+        switchRollbackProvider = nil
+        webSearch.reset()
     }
 
     private func appendTranscript(gemini: Bool, text: String) {
@@ -1225,7 +1276,7 @@ final class AppModel: ObservableObject {
     }
 
     private func finishWithError(_ error: Error) async {
-        diagnostic("błąd połączenia: \(error.localizedDescription)")
+        log.record(.failure(error))
         if switchingModel && !restoringModelAfterFailedSwitch && switchRollbackProvider != nil {
             await restoreModelAfterFailedSwitch()
             return
@@ -1264,32 +1315,31 @@ final class AppModel: ObservableObject {
         await saveLiveConversationIfNeeded()
     }
 
-    private func saveLiveConversationIfNeeded() async {
-        guard !liveTranscript.isEmpty else { return }
+    func saveLiveConversationIfNeeded() async {
+        let transcript = liveTranscript
+        let continuedConversationID = self.continuedConversationID
+        clearCallContext()
+        guard savesHistory, !transcript.isEmpty else { return }
         if let continuedConversationID,
            let index = conversations.firstIndex(where: { $0.id == continuedConversationID }) {
-            conversations[index].transcript = liveTranscript
+            conversations[index].transcript = transcript
             conversations[index].updatedAt = Int64(Date().timeIntervalSince1970 * 1_000)
             let continued = conversations.remove(at: index)
             conversations.insert(continued, at: 0)
             do { try await store.save(conversations) }
-            catch { presentedError = error.localizedDescription }
-            liveTranscript = []
-            self.continuedConversationID = nil
+            catch { log.record(.historyError); presentedError = error.localizedDescription }
             return
         }
-        let candidateName = liveTranscript.first.map {
+        let candidateName = transcript.first.map {
             String($0.text.prefix(60)).trimmingCharacters(in: .whitespacesAndNewlines)
         } ?? ""
         let conversation = Conversation(
             name: candidateName.isEmpty ? L("call.default_name") : candidateName,
-            transcript: liveTranscript
+            transcript: transcript
         )
         conversations.insert(conversation, at: 0)
         do { try await store.save(conversations) }
-        catch { presentedError = error.localizedDescription }
-        liveTranscript = []
-        continuedConversationID = nil
+        catch { log.record(.historyError); presentedError = error.localizedDescription }
     }
 
     private func startAudioCapture() throws {
@@ -1315,7 +1365,7 @@ final class AppModel: ObservableObject {
 
     private func playResponseAudio(_ data: Data) async {
         do { try audio.enqueuePlayback(data) }
-        catch { await finishWithError(error) }
+        catch { log.record(.audioError); await finishWithError(error) }
     }
 
     private func startDefaultCamera() async {
@@ -1327,9 +1377,10 @@ final class AppModel: ObservableObject {
             isCameraEnabled = true
             isCameraRequestedEnabled = true
             diagnostic("kamera: uruchomiona automatycznie po połączeniu")
+            log.record(.cameraReady)
         } catch {
+            log.record(.cameraError)
             shouldStartCameraForSession = false
-            diagnostic("kamera: błąd automatycznego startu \(error.localizedDescription)")
             presentedError = error.localizedDescription
         }
     }

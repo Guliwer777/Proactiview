@@ -190,6 +190,17 @@
     <string name="help_github">Pātaka waehere Proactiview · GitHub</string>
     <string name="help_telegram">Hapori ā-ao Proactiview · Telegram</string>
     <string name="help_contact">Awhina me te whakapā</string>
+    <string name="help_report_problem">Pūrongo raruraru</string>
+    <string name="help_report_hint">Ka huaki i tētahi īmēra me ngā rangitaki hangarau o te taupānga kua āpitihia.</string>
+    <string name="help_report_body">Whakamāramatia te mea i tūpono me te wā i tūpono ai.</string>
+    <string name="help_report_description">Whakaahuatanga o te raruraru</string>
+    <string name="help_report_mail">Haere ki te īmēra</string>
+    <string name="help_report_include_logs">Āpitihia ngā rangitaki hangarau</string>
+    <string name="help_report_error">Kāore i taea te whakarite i te īmēra. Tirohia ō tautuhinga īmēra.</string>
+    <string name="start_without_history">Tīmatahia he kōrerorero me te kore e tiaki</string>
+    <string name="talking_to">Kei te kōrero koe ki a %1$s.</string>
+    <string name="switch_to_front">Huri ki te kāmera o mua</string>
+    <string name="switch_to_back">Huri ki te kāmera o muri</string>
     <string name="tips">Nga tohutohu whakamahi</string>
     <string name="speaker_gemini">Tauira</string>
     <string name="duplex_shared">Whakamahia ngā tautuhinga o Gemini 4 Live</string>

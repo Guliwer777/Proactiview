@@ -193,6 +193,14 @@
     <string name="help_github">Repozitář Proactiview · GitHub</string>
     <string name="help_telegram">Mezinárodní komunita Proactiview · Telegram</string>
     <string name="help_contact">Pomoc a kontakt</string>
+    <string name="help_report_problem">Nahlásit problém</string>
+    <string name="help_report_hint">Otevře e-mail s přiloženými technickými protokoly aplikace.</string>
+    <string name="help_report_body">Popište, co se stalo a kdy.</string>
+    <string name="help_report_error">E-mail s protokoly se nepodařilo připravit. Zkontrolujte nastavení e-mailu.</string>
+    <string name="start_without_history">Zahájit konverzaci bez uložení</string>
+    <string name="talking_to">Mluvíte s modelem {0}.</string>
+    <string name="switch_to_front">Přepnout na přední fotoaparát</string>
+    <string name="switch_to_back">Přepnout na zadní fotoaparát</string>
     <string name="tips">Tipy k použití</string>
     <string name="duplex_shared">Použít nastavení modelu Gemini 4 Live</string>
 </resources>

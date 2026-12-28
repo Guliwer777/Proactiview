@@ -226,5 +226,16 @@
 "help_github" = "Repositori Proactiview · GitHub";
 "help_telegram" = "Comunitat internacional Proactiview · Telegram";
 "help_contact" = "Ajuda i contacte";
+"help_report_problem" = "Informa d’un problema";
+"help_report_hint" = "Obre un correu electrònic amb els registres tècnics de l’aplicació adjunts.";
+"help_report_body" = "Descriu què ha passat i quan.";
+"help_report_description" = "Descripció del problema";
+"help_report_mail" = "Ves al correu";
+"help_report_include_logs" = "Adjunta els registres tècnics";
+"help_report_error" = "No s’ha pogut preparar el correu. Comprova la configuració del correu.";
+"start_without_history" = "Inicia una conversa sense desar-la";
+"talking_to" = "Estàs parlant amb %@.";
+"switch_to_front" = "Canvia a la càmera frontal";
+"switch_to_back" = "Canvia a la càmera posterior";
 "tips" = "Consells d'ús";
 "duplex_shared" = "Utilitza la configuració de Gemini 4 Live";

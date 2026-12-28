@@ -245,5 +245,16 @@
 "help_github" = "Dépôt Proactiview · GitHub";
 "help_telegram" = "Communauté internationale Proactiview · Telegram";
 "help_contact" = "Aide et contact";
+"help_report_problem" = "Signaler un problème";
+"help_report_hint" = "Ouvre un e-mail avec les journaux techniques de l’application en pièce jointe.";
+"help_report_body" = "Décrivez ce qui s’est passé et à quel moment.";
+"help_report_description" = "Description du problème";
+"help_report_mail" = "Passer à l’e-mail";
+"help_report_include_logs" = "Joindre les journaux techniques";
+"help_report_error" = "Impossible de préparer l’e-mail. Vérifiez les paramètres de votre messagerie.";
+"start_without_history" = "Démarrer une conversation sans l’enregistrer";
+"talking_to" = "Vous parlez avec %@.";
+"switch_to_front" = "Passer à la caméra avant";
+"switch_to_back" = "Passer à la caméra arrière";
 "tips" = "Conseils d'utilisation";
 "duplex_shared" = "Utiliser les paramètres de Gemini 4 Live";

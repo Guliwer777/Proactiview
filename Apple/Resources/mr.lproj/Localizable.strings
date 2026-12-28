@@ -226,5 +226,16 @@
 "help_github" = "कोड संग्रह Proactiview · GitHub";
 "help_telegram" = "आंतरराष्ट्रीय समुदाय Proactiview · Telegram";
 "help_contact" = "मदत आणि संपर्क";
+"help_report_problem" = "समस्या कळवा";
+"help_report_hint" = "ॲपचे तांत्रिक लॉग जोडलेला ईमेल उघडतो.";
+"help_report_body" = "काय आणि कधी घडले ते सांगा.";
+"help_report_description" = "समस्येचे वर्णन";
+"help_report_mail" = "ईमेलवर जा";
+"help_report_include_logs" = "तांत्रिक लॉग जोडा";
+"help_report_error" = "ईमेल तयार करता आला नाही. ईमेल सेटिंग्ज तपासा.";
+"start_without_history" = "सेव्ह न करता संभाषण सुरू करा";
+"talking_to" = "तुम्ही %@ शी बोलत आहात.";
+"switch_to_front" = "समोरच्या कॅमेऱ्यावर स्विच करा";
+"switch_to_back" = "मागच्या कॅमेऱ्यावर स्विच करा";
 "tips" = "वापर टिपा";
 "duplex_shared" = "Gemini 4 Live ची सेटिंग्ज वापरा";

@@ -190,6 +190,17 @@
     <string name="help_github">Koodihoidla Proactiview · GitHub</string>
     <string name="help_telegram">Rahvusvaheline kogukond Proactiview · Telegram</string>
     <string name="help_contact">Abi ja kontakt</string>
+    <string name="help_report_problem">Teata probleemist</string>
+    <string name="help_report_hint">Avab meili, millele on lisatud rakenduse tehnilised logid.</string>
+    <string name="help_report_body">Kirjelda, mis juhtus ja millal.</string>
+    <string name="help_report_description">Probleemi kirjeldus</string>
+    <string name="help_report_mail">Ava e-post</string>
+    <string name="help_report_include_logs">Lisa tehnilised logid</string>
+    <string name="help_report_error">Meili ei saanud koostada. Kontrolli meiliseadeid.</string>
+    <string name="start_without_history">Alusta vestlust ilma salvestamata</string>
+    <string name="talking_to">Sa vestled mudeliga %1$s.</string>
+    <string name="switch_to_front">Lülitu esikaamerale</string>
+    <string name="switch_to_back">Lülitu tagakaamerale</string>
     <string name="tips">Kasutusnõuanded</string>
     <string name="speaker_gemini">Mudel</string>
     <string name="duplex_shared">Kasuta Gemini 4 Live’i seadeid</string>

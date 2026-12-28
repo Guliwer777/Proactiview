@@ -226,5 +226,16 @@
 "help_github" = "Ibi ìpamọ́ kóòdù Proactiview · GitHub";
 "help_telegram" = "Àwùjọ àgbáyé Proactiview · Telegram";
 "help_contact" = "Iranlọwọ ati olubasọrọ";
+"help_report_problem" = "Fi ìṣòro kan tó wa létí";
+"help_report_hint" = "Ó ń ṣí ímeèlì tí a so àwọn àkọsílẹ̀ ìmọ̀ ẹ̀rọ ìṣàfilọ́lẹ̀ náà mọ́.";
+"help_report_body" = "Ṣàlàyé ohun tó ṣẹlẹ̀ àti ìgbà tó ṣẹlẹ̀.";
+"help_report_description" = "Àlàyé ìṣòro";
+"help_report_mail" = "Lọ sí ímeèlì";
+"help_report_include_logs" = "So àwọn àkọsílẹ̀ ìmọ̀ ẹ̀rọ mọ́ ọn";
+"help_report_error" = "Kò ṣeé ṣe láti pèsè ímeèlì. Ṣàyẹ̀wò àwọn ààtò ímeèlì rẹ.";
+"start_without_history" = "Bẹ̀rẹ̀ ìjíròrò láì fi í pamọ́";
+"talking_to" = "O ń bá %@ sọ̀rọ̀.";
+"switch_to_front" = "Yí padà sí kámẹ́rà iwájú";
+"switch_to_back" = "Yí padà sí kámẹ́rà ẹ̀yìn";
 "tips" = "Awọn imọran lilo";
 "duplex_shared" = "Lo àwọn ètò Gemini 4 Live";

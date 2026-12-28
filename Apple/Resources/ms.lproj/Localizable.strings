@@ -226,5 +226,16 @@
 "help_github" = "Repositori Proactiview · GitHub";
 "help_telegram" = "Komuniti antarabangsa Proactiview · Telegram";
 "help_contact" = "Bantuan dan hubungi";
+"help_report_problem" = "Laporkan masalah";
+"help_report_hint" = "Membuka e-mel dengan lampiran log teknikal aplikasi.";
+"help_report_body" = "Terangkan perkara yang berlaku dan bila ia berlaku.";
+"help_report_description" = "Penerangan masalah";
+"help_report_mail" = "Teruskan ke e-mel";
+"help_report_include_logs" = "Lampirkan log teknikal";
+"help_report_error" = "E-mel tidak dapat disediakan. Semak tetapan e-mel anda.";
+"start_without_history" = "Mulakan perbualan tanpa menyimpannya";
+"talking_to" = "Anda sedang bercakap dengan %@.";
+"switch_to_front" = "Tukar kepada kamera hadapan";
+"switch_to_back" = "Tukar kepada kamera belakang";
 "tips" = "Petua penggunaan";
 "duplex_shared" = "Gunakan tetapan Gemini 4 Live";

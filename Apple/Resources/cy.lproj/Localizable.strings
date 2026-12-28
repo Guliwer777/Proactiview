@@ -226,5 +226,16 @@
 "help_github" = "Ystorfa Proactiview · GitHub";
 "help_telegram" = "Cymuned ryngwladol Proactiview · Telegram";
 "help_contact" = "Help a chyswllt";
+"help_report_problem" = "Rhoi gwybod am broblem";
+"help_report_hint" = "Yn agor e-bost gyda logiau technegol yr ap ynghlwm.";
+"help_report_body" = "Disgrifiwch beth ddigwyddodd a phryd.";
+"help_report_description" = "Disgrifiad o’r broblem";
+"help_report_mail" = "Mynd i’r e-bost";
+"help_report_include_logs" = "Cynnwys logiau technegol";
+"help_report_error" = "Doedd dim modd paratoi’r e-bost. Gwiriwch eich gosodiadau e-bost.";
+"start_without_history" = "Dechrau sgwrs heb ei chadw";
+"talking_to" = "Rydych chi’n siarad â %@.";
+"switch_to_front" = "Newid i’r camera blaen";
+"switch_to_back" = "Newid i’r camera cefn";
 "tips" = "Awgrymiadau defnydd";
 "duplex_shared" = "Defnyddio gosodiadau Gemini 4 Live";

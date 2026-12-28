@@ -226,5 +226,16 @@
 "help_github" = "Koadebewarplak Proactiview · GitHub";
 "help_telegram" = "Ynternasjonale mienskip Proactiview · Telegram";
 "help_contact" = "Help en kontakt";
+"help_report_problem" = "In probleem melde";
+"help_report_hint" = "Iepenet in e-mail mei de technyske logboeken fan de app as bylage.";
+"help_report_body" = "Beskriuw wat der bard is en wannear.";
+"help_report_description" = "Beskriuwing fan it probleem";
+"help_report_mail" = "Gean nei e-mail";
+"help_report_include_logs" = "Technyske logboeken tafoegje";
+"help_report_error" = "De e-mail koe net opsteld wurde. Kontrolearje dyn e-mailynstellingen.";
+"start_without_history" = "In petear begjinne sûnder it op te slaan";
+"talking_to" = "Do praatst mei %@.";
+"switch_to_front" = "Oerskeakelje nei de kamera oan de foarkant";
+"switch_to_back" = "Oerskeakelje nei de kamera oan de efterkant";
 "tips" = "Tips foar gebrûk";
 "duplex_shared" = "Brûk de ynstellingen fan Gemini 4 Live";

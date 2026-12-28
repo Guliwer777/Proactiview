@@ -226,5 +226,16 @@
 "help_github" = "Koodihoidla Proactiview · GitHub";
 "help_telegram" = "Rahvusvaheline kogukond Proactiview · Telegram";
 "help_contact" = "Abi ja kontakt";
+"help_report_problem" = "Teata probleemist";
+"help_report_hint" = "Avab meili, millele on lisatud rakenduse tehnilised logid.";
+"help_report_body" = "Kirjelda, mis juhtus ja millal.";
+"help_report_description" = "Probleemi kirjeldus";
+"help_report_mail" = "Ava e-post";
+"help_report_include_logs" = "Lisa tehnilised logid";
+"help_report_error" = "Meili ei saanud koostada. Kontrolli meiliseadeid.";
+"start_without_history" = "Alusta vestlust ilma salvestamata";
+"talking_to" = "Sa vestled mudeliga %@.";
+"switch_to_front" = "Lülitu esikaamerale";
+"switch_to_back" = "Lülitu tagakaamerale";
 "tips" = "Kasutusnõuanded";
 "duplex_shared" = "Kasuta Gemini 4 Live’i seadeid";

@@ -226,5 +226,16 @@
 "help_github" = "Depoya kodê Proactiview · GitHub";
 "help_telegram" = "Civaka navneteweyî Proactiview · Telegram";
 "help_contact" = "Alîkarî û têkilî";
+"help_report_problem" = "Pirsgirêkekê ragihîne";
+"help_report_hint" = "E-nameyekê bi tomarên teknîkî yên sepanê yên pêvekirî vedike.";
+"help_report_body" = "Diyar bike ka çi qewimî û kengî.";
+"help_report_description" = "Danasîna pirsgirêkê";
+"help_report_mail" = "Here e-nameyê";
+"help_report_include_logs" = "Tomarên teknîkî pêve bike";
+"help_report_error" = "E-name nehat amadekirin. Mîhengên e-nameya xwe kontrol bike.";
+"start_without_history" = "Bêyî tomarkirinê dest bi axaftinê bike";
+"talking_to" = "Tu bi %@ re diaxivî.";
+"switch_to_front" = "Derbasî kameraya pêşîn bibe";
+"switch_to_back" = "Derbasî kameraya paşîn bibe";
 "tips" = "Serişteyên Bikaranîna";
 "duplex_shared" = "Mîhengên Gemini 4 Live bi kar bîne";

@@ -226,5 +226,16 @@
 "help_github" = "Stór cód Proactiview · GitHub";
 "help_telegram" = "Pobal idirnáisiúnta Proactiview · Telegram";
 "help_contact" = "Cabhair agus teagmháil";
+"help_report_problem" = "Tuairiscigh fadhb";
+"help_report_hint" = "Osclaíonn sé ríomhphost agus logaí teicniúla na haipe ceangailte leis.";
+"help_report_body" = "Déan cur síos ar ar tharla agus cathain a tharla sé.";
+"help_report_description" = "Cur síos ar an bhfadhb";
+"help_report_mail" = "Téigh chuig an ríomhphost";
+"help_report_include_logs" = "Cuir logaí teicniúla leis";
+"help_report_error" = "Níorbh fhéidir an ríomhphost a ullmhú. Seiceáil socruithe do ríomhphoist.";
+"start_without_history" = "Tosaigh comhrá gan é a shábháil";
+"talking_to" = "Tá tú ag caint le %@.";
+"switch_to_front" = "Athraigh go dtí an ceamara tosaigh";
+"switch_to_back" = "Athraigh go dtí an ceamara cúil";
 "tips" = "Leideanna úsáide";
 "duplex_shared" = "Úsáid socruithe Gemini 4 Live";

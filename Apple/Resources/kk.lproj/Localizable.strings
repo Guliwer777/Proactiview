@@ -226,5 +226,16 @@
 "help_github" = "Код қоймасы Proactiview · GitHub";
 "help_telegram" = "Халықаралық қауымдастық Proactiview · Telegram";
 "help_contact" = "Көмек және байланыс";
+"help_report_problem" = "Мәселе туралы хабарлау";
+"help_report_hint" = "Қолданбаның техникалық журналдары тіркелген электрондық хатты ашады.";
+"help_report_body" = "Не болғанын және қашан болғанын сипаттаңыз.";
+"help_report_description" = "Мәселенің сипаттамасы";
+"help_report_mail" = "Электрондық поштаға өту";
+"help_report_include_logs" = "Техникалық журналдарды тіркеу";
+"help_report_error" = "Хатты дайындау мүмкін болмады. Пошта параметрлерін тексеріңіз.";
+"start_without_history" = "Сақтамай әңгіме бастау";
+"talking_to" = "Сіз %@ моделімен сөйлесіп жатырсыз.";
+"switch_to_front" = "Алдыңғы камераға ауысу";
+"switch_to_back" = "Артқы камераға ауысу";
 "tips" = "Қолдану бойынша кеңестер";
 "duplex_shared" = "Gemini 4 Live параметрлерін пайдалану";

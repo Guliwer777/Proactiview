@@ -226,5 +226,16 @@
 "help_github" = "Ububiko bwa kode Proactiview · GitHub";
 "help_telegram" = "Umuryango mpuzamahanga Proactiview · Telegram";
 "help_contact" = "Gufasha no kuvugana";
+"help_report_problem" = "Menyesha ikibazo";
+"help_report_hint" = "Ifungura imeyili iriho imigereka y’inyandiko za tekiniki za porogaramu.";
+"help_report_body" = "Sobanura ibyabaye n’igihe byabereye.";
+"help_report_description" = "Ibisobanuro by’ikibazo";
+"help_report_mail" = "Jya kuri imeri";
+"help_report_include_logs" = "Ongeraho inyandiko za tekiniki";
+"help_report_error" = "Ntibyashobotse gutegura imeyili. Reba igenamiterere rya imeyili yawe.";
+"start_without_history" = "Tangira ikiganiro utabika";
+"talking_to" = "Urimo kuganira na %@.";
+"switch_to_front" = "Hindurira kuri kamera y’imbere";
+"switch_to_back" = "Hindurira kuri kamera y’inyuma";
 "tips" = "Inama zikoreshwa";
 "duplex_shared" = "Koresha igenamiterere rya Gemini 4 Live";

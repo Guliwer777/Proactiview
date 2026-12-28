@@ -226,5 +226,16 @@
 "help_github" = "Repozitár Proactiview · GitHub";
 "help_telegram" = "Medzinárodná komunita Proactiview · Telegram";
 "help_contact" = "Pomoc a kontakt";
+"help_report_problem" = "Nahlásiť problém";
+"help_report_hint" = "Otvorí e-mail s priloženými technickými záznamami aplikácie.";
+"help_report_body" = "Opíšte, čo a kedy sa stalo.";
+"help_report_description" = "Opis problému";
+"help_report_mail" = "Prejsť na e-mail";
+"help_report_include_logs" = "Priložiť technické záznamy";
+"help_report_error" = "E-mail sa nepodarilo pripraviť. Skontrolujte nastavenia pošty.";
+"start_without_history" = "Začať rozhovor bez uloženia";
+"talking_to" = "Rozprávate sa s modelom %@.";
+"switch_to_front" = "Prepnúť na predný fotoaparát";
+"switch_to_back" = "Prepnúť na zadný fotoaparát";
 "tips" = "Tipy na použitie";
 "duplex_shared" = "Použiť nastavenia modelu Gemini 4 Live";

@@ -93,7 +93,7 @@ final class WebSearchService {
         }
     }
 
-    private func reset() {
+    func reset() {
         speech = ""
         lastSpeech = .distantPast
         used = false

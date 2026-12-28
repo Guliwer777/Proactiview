@@ -226,5 +226,16 @@
 "help_github" = "Kod ammary Proactiview · GitHub";
 "help_telegram" = "Halkara jemgyýetçiligi Proactiview · Telegram";
 "help_contact" = "Kömek we habarlaşyň";
+"help_report_problem" = "Mesele barada habar ber";
+"help_report_hint" = "Programmanyň tehniki ýazgylary goşulan e-poçta hatyny açýar.";
+"help_report_body" = "Näme bolandygyny we haçan bolandygyny düşündiriň.";
+"help_report_description" = "Meseläniň beýany";
+"help_report_mail" = "E-poçta geç";
+"help_report_include_logs" = "Tehniki ýazgylary goş";
+"help_report_error" = "Haty taýýarlap bolmady. E-poçta sazlamalaryňyzy barlaň.";
+"start_without_history" = "Ýatda saklamazdan söhbetdeşlige başla";
+"talking_to" = "Siz %@ bilen gürleşýärsiňiz.";
+"switch_to_front" = "Öňki kamera geç";
+"switch_to_back" = "Yzky kamera geç";
 "tips" = "Ulanyş maslahatlary";
 "duplex_shared" = "Gemini 4 Live sazlamalaryny ulan";

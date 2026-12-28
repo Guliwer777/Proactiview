@@ -226,5 +226,16 @@
 "help_github" = "Kaydka koodhka Proactiview · GitHub";
 "help_telegram" = "Bulshada caalamiga ah Proactiview · Telegram";
 "help_contact" = "Caawin iyo xiriir";
+"help_report_problem" = "Soo sheeg dhibaato";
+"help_report_hint" = "Waxay furaysaa iimayl ay ku lifaaqan yihiin diiwaannada farsamo ee abka.";
+"help_report_body" = "Sharax wixii dhacay iyo goorta ay dhaceen.";
+"help_report_description" = "Sharaxaadda dhibaatada";
+"help_report_mail" = "Tag iimaylka";
+"help_report_include_logs" = "Ku lifaaq diiwaannada farsamada";
+"help_report_error" = "Lama diyaarin karin iimaylka. Hubi dejimaha iimaylkaaga.";
+"start_without_history" = "Bilow wada sheekaysi adigoon kaydin";
+"talking_to" = "Waxaad la hadlaysaa %@.";
+"switch_to_front" = "U beddel kamaradda hore";
+"switch_to_back" = "U beddel kamaradda dambe";
 "tips" = "Tilmaamaha isticmaalka";
 "duplex_shared" = "Adeegso dejimaha Gemini 4 Live";

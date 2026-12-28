@@ -190,6 +190,17 @@
     <string name="help_github">Polokelo ya khoutu Proactiview · GitHub</string>
     <string name="help_telegram">Setšhaba sa boditšhabatšhaba Proactiview · Telegram</string>
     <string name="help_contact">Thuso le go ikgolaganya le</string>
+    <string name="help_report_problem">Bega bothata</string>
+    <string name="help_report_hint">E bula imeile e e nang le direkoto tsa setegeniki tsa app tse di mametleletsweng.</string>
+    <string name="help_report_body">Tlhalosa se se diragetseng le gore se diragetse leng.</string>
+    <string name="help_report_description">Tlhaloso ya bothata</string>
+    <string name="help_report_mail">Ya kwa imeileng</string>
+    <string name="help_report_include_logs">Tsenya direkoto tsa setegeniki</string>
+    <string name="help_report_error">Imeile ga e a kgona go baakanngwa. Tlhola dithulaganyo tsa imeile ya gago.</string>
+    <string name="start_without_history">Simolola motlotlo o sa o boloke</string>
+    <string name="talking_to">O bua le %1$s.</string>
+    <string name="switch_to_front">Fetogela kwa khamereng ya fa pele</string>
+    <string name="switch_to_back">Fetogela kwa khamereng ya kwa morago</string>
     <string name="tips">Dikeletso tsa tiriso</string>
     <string name="speaker_gemini">Mmotlolo</string>
     <string name="duplex_shared">Dirisa dipeakanyo tsa Gemini 4 Live</string>

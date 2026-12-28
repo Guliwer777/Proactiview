@@ -77,16 +77,19 @@ struct RootView: View {
             VStack(spacing: 3) {
                 Image(systemName: icon)
                 Text(L(title))
-                    .font(.caption)
+                    .font(.system(size: 11))
+                    .lineLimit(2)
+                    .minimumScaleFactor(0.75)
+                    .allowsTightening(true)
                     .multilineTextAlignment(.center)
-                    .fixedSize(horizontal: false, vertical: true)
                     .padding(.vertical, 2)
+                    .accessibilityHidden(true)
                 Capsule()
                     .fill(selectedTab == title ? Color.primary : Color.clear)
                     .frame(width: 32, height: 3)
                     .accessibilityHidden(true)
             }
-            .frame(maxWidth: .infinity, minHeight: 48)
+            .frame(maxWidth: .infinity, minHeight: 60)
             .contentShape(Rectangle())
         }
         .buttonStyle(.plain)

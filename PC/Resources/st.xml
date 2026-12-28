@@ -166,12 +166,14 @@
     <string name="whats_new">Tse ncha ke life</string>
     <string name="whats_new_version">Ke eng e ncha ho {0}</string>
     <string name="help_voice_examples">"Khaola mohala ona."&#10;"Nka senepe hona joale."&#10;"Nka senepe ha sefahleho sa ka kaofela se le foreiming."&#10;"Nka skrini."&#10;"Mpolelle ha skrine e khantša."&#10;“Batla tepong moo nka rekang ntho e kang ena.”</string>
-    <string name="release_notes">Sehlopha se secha sa machaba sa Proactiview ho Telegram.</string>
+    <string name="release_notes">Mofuta oa app le baetsi ba eona ba se ba le karolong ea Thuso le ho ikopanya.</string>
     <string name="call_message">Molaetsa ho mohlala</string>
     <string name="call_message_send">Romela</string>
     <string name="call_message_error">Molaetsa ha oa khona ho romelloa.</string>
     <string name="call_disable_media">Tima microphone le video</string>
     <string name="call_disable_media_global">Tsela e khaoletsang ea lefats'e ea ho tima microphone le video</string>
+    <string name="about_app">About</string>
+    <string name="apple_credit">Mofuta oa dipolanete tsa Apple</string>
     <string name="settings_version">U sebelisa mofuta oa {0}.</string>
     <string name="settings_author">E entsoe ke: {0}</string>
     <string name="settings_email_label">Lengolo-tsoibila:</string>

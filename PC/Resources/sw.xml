@@ -166,12 +166,14 @@
     <string name="whats_new">Nini kipya</string>
     <string name="whats_new_version">Nini kipya katika {0}</string>
     <string name="help_voice_examples">“Katisha simu hii.”&#10;"Piga picha sasa."&#10;"Piga picha uso wangu wote ukiwa kwenye fremu."&#10;"Piga picha ya skrini."&#10;"Niambie wakati skrini inawaka."&#10;"Tafuta kwenye wavuti mahali naweza kununua kitu kama hiki."</string>
-    <string name="release_notes">Kikundi kipya cha kimataifa cha Proactiview kwenye Telegram.</string>
+    <string name="release_notes">Toleo la programu na majina ya watengenezaji sasa yanapatikana katika sehemu ya Usaidizi na mawasiliano.</string>
     <string name="call_message">Ujumbe kwa mfano</string>
     <string name="call_message_send">Tuma</string>
     <string name="call_message_error">Ujumbe haukuweza kutumwa.</string>
     <string name="call_disable_media">Zima maikrofoni na video</string>
     <string name="call_disable_media_global">Njia ya mkato ya kimataifa ya kuzima maikrofoni na video</string>
+    <string name="about_app">Kuhusu</string>
+    <string name="apple_credit">Toleo la majukwaa ya Apple</string>
     <string name="settings_version">Unatumia toleo la {0}.</string>
     <string name="settings_author">Imeundwa na: {0}</string>
     <string name="settings_email_label">Barua pepe:</string>

@@ -166,12 +166,14 @@
     <string name="whats_new">Hvat er nýtt</string>
     <string name="whats_new_version">Hvat er nýtt í {0}</string>
     <string name="help_voice_examples">„Enda hetta samrøðuna.“&#10;„Tak eina mynd nú.“&#10;“Tak eina mynd, tá alt andlitið hjá mær er í rammuni.”&#10;„Tak eina skermmynd.“&#10;„Sig mær, tá skermurin tendrar.“&#10;“Leita á netinum eftir, hvar eg kann keypa okkurt sovorðið.”</string>
-    <string name="release_notes">Nýggjur altjóða Proactiview-bólkur á Telegram.</string>
+    <string name="release_notes">Útgávan og høvundarnir eru nú undir Hjálp og samband.</string>
     <string name="call_message">Boð til fyrimyndina</string>
     <string name="call_message_send">Senda</string>
     <string name="call_message_error">Boðini kundu ikki sendast.</string>
     <string name="call_disable_media">Sløkk mikrofon og video</string>
     <string name="call_disable_media_global">Alheims snarvegur til at sløkkja mikrofon og video</string>
+    <string name="about_app">Um</string>
+    <string name="apple_credit">Apple pallar útgáva</string>
     <string name="settings_version">Tú brúkar útgávuna {0}.</string>
     <string name="settings_author">Stovnað av: {0}</string>
     <string name="settings_email_label">Teldupostur:</string>

@@ -11,11 +11,13 @@
     <string name="help_voice">通話中の音声コマンド</string>
     <string name="help_voice_examples">「この通話を終了して」\n「今すぐ写真を撮って」\n「私の顔全体が画面に入ったら写真を撮って」\n「スクリーンショットを撮って」\n「画面が明るくなったら教えて」\n「インターネットでこれと似たものが買える場所を調べて」</string>
     <string name="help_voice_light">「ライトをつけて」\n「ライトを消して」</string>
-    <string name="release_notes">TelegramにProactiviewの国際グループができました。</string>
+    <string name="release_notes">アプリのバージョン、ビルド番号、開発者情報は「ヘルプと連絡先」に移動しました。Androidでは会話履歴が独立したタブになりました。Windowsでは同じバージョンの新しいビルドも検出できます。</string>
     <string name="call_message_open">メッセージを書く</string>
     <string name="call_message">モデルさんへのメッセージ</string>
     <string name="call_message_send">送信</string>
     <string name="call_message_error">メッセージを送信できませんでした。</string>
+    <string name="about_app">このアプリについて</string>
+    <string name="apple_credit">Appleプラットフォーム版</string>
     <string name="settings_version">バージョン %1$s を使用しています。</string>
     <string name="settings_author">作成者：%1$s</string>
     <string name="settings_email_label">メール：</string>

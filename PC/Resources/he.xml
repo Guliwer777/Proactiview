@@ -166,12 +166,14 @@
     <string name="whats_new">מה חדש</string>
     <string name="whats_new_version">מה חדש ב-{0}</string>
     <string name="help_voice_examples">“סיים את השיחה.”&#10;“צלם עכשיו.”&#10;“צלם כשכל הפנים שלי בתמונה.”&#10;“צלם את המסך.”&#10;“תגיד לי כשהמסך נדלק.”&#10;“חפש באינטרנט איפה אפשר לקנות משהו כזה.”</string>
-    <string name="release_notes">קבוצת Proactiview הבינלאומית החדשה בטלגרם.</string>
+    <string name="release_notes">גרסת האפליקציה ושמות היוצרים מופיעים כעת בקטע עזרה ויצירת קשר.</string>
     <string name="call_message">הודעה לדוגמנית</string>
     <string name="call_message_send">לִשְׁלוֹחַ</string>
     <string name="call_message_error">לא ניתן היה לשלוח את ההודעה.</string>
     <string name="call_disable_media">כבה את המיקרופון והווידאו</string>
     <string name="call_disable_media_global">קיצור דרך גלובלי לכיבוי מיקרופון ווידאו</string>
+    <string name="about_app">אוֹדוֹת</string>
+    <string name="apple_credit">גרסת פלטפורמות אפל</string>
     <string name="settings_version">אתה משתמש בגרסה {0}.</string>
     <string name="settings_author">נוצר על ידי: {0}</string>
     <string name="settings_email_label">דוא"ל:</string>

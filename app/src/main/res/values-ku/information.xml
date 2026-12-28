@@ -11,11 +11,13 @@
     <string name="help_voice">Di dema bangekê de fermanên deng</string>
     <string name="help_voice_examples">\"Dawî li vê bangê bînin.\"\n\"Niha wêneyek bikişînin.\"\n\"Gava ku tevahiya rûyê min di çarçoveyê de ye wêneyek bigire.\"\n\"Screenshotek bikişîne.\"\n\"Kengî ekran ronî bibe ji min re bêje.\"\n\"Ji bo ku ez dikarim tiştek bi vî rengî bikirim li tevnê bigerim.\"</string>
     <string name="help_voice_light">\"Fronê veke.\"\n\"Fronê veke.\"</string>
-    <string name="release_notes">Koma navneteweyî ya nû ya Proactiview li ser Telegramê.</string>
+    <string name="release_notes">Guherto û nivîskarên sepanê niha di beşa Alîkarî û têkilî de ne.</string>
     <string name="call_message_open">Peyamek binivîse</string>
     <string name="call_message">Peyam ji modelê re</string>
     <string name="call_message_send">Şandin</string>
     <string name="call_message_error">Peyam nehat şandin.</string>
+    <string name="about_app">Ji dor</string>
+    <string name="apple_credit">Guhertoya platformên Apple</string>
     <string name="settings_version">Hûn guhertoya %1$s bikar tînin.</string>
     <string name="settings_author">Ji hêla: %1$s ve hatî afirandin</string>
     <string name="settings_email_label">Email:</string>

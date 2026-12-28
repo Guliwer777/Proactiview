@@ -11,11 +11,13 @@
     <string name="help_voice">Polecenia głosowe podczas rozmowy</string>
     <string name="help_voice_examples">„Zakończ rozmowę”.\n„Zrób zdjęcie teraz”.\n„Zrób zdjęcie, gdy cała moja twarz będzie w kadrze”.\n„Zrób zrzut ekranu”.\n„Daj znać, kiedy ekran się rozjaśni”.\n„Zobacz w internecie, gdzie mogę kupić coś takiego”.</string>
     <string name="help_voice_light">„Włącz latarkę”.\n„Wyłącz latarkę”.</string>
-    <string name="release_notes">Powstała międzynarodowa grupa Proactiview na Telegramie. Dołącz do niej w sekcji Pomoc i kontakt. Dodaliśmy też przycisk otwierający repozytorium na GitHubie. Na ekranie powitalnym wiadomo teraz, że wspólne ustawienia dotyczą Gemini Live Duplex 1. W Windows czytnik ekranu odczytuje instrukcję zmiany kolejności modeli tylko raz, a fokus pozostaje na przesuwanym modelu.</string>
+    <string name="release_notes">Numer wersji, numer kompilacji i informacje o autorach znajdziesz teraz w sekcji Pomoc i kontakt. Na Androidzie historia rozmów ma własną zakładkę. Aktualizator Windows wykrywa także nowsze kompilacje tej samej wersji.</string>
     <string name="call_message_open">Napisz wiadomość</string>
     <string name="call_message">Wiadomość do modelu</string>
     <string name="call_message_send">Wyślij</string>
     <string name="call_message_error">Nie udało się wysłać wiadomości.</string>
+    <string name="about_app">O aplikacji</string>
+    <string name="apple_credit">Wersja na platformy Apple</string>
     <string name="settings_version">Używasz wersji %1$s.</string>
     <string name="settings_author">Stworzone przez: %1$s</string>
     <string name="settings_email_label">E-mail:</string>

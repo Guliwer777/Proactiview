@@ -273,16 +273,30 @@ internal sealed partial class MainWindow : Window
         content.Children.Add(Button("whats_new", () => ShowWhatsNew(false)));
         content.Children.Add(Button("help_github", () => OpenUrl("https://github.com/paoscripts/Proactiview")));
         content.Children.Add(Button("help_telegram", () => OpenUrl("https://t.me/proactiview")));
-        var email = Button("help_contact", () => OpenUrl("mailto:paulinagajoch@gmail.com"));
-        SetButtonText(email, "paulinagajoch@gmail.com");
-        content.Children.Add(email);
+        content.Children.Add(Heading(strings["about_app"], false));
+        var version = new TextBlock
+        {
+            Text = strings.Format("settings_version", ReleaseUpdater.DisplayVersion(ReleaseUpdater.CurrentVersion)),
+            TextWrapping = TextWrapping.Wrap, Focusable = true
+        };
+        KeyboardNavigation.SetIsTabStop(version, true);
+        content.Children.Add(version);
+        AddContact(strings.Format("settings_author", "Paulina Gajoch"), "paulinagajoch@gmail.com");
+        AddContact(strings["apple_credit"] + " · Kazimierz Parzych", "kazek5p@gmail.com");
         content.Children.Add(Button("back", ShowHome));
         Display(Scroll(content), tips, ShowHome);
+
+        void AddContact(string credit, string address)
+        {
+            var email = Button("help_contact", () => OpenUrl("mailto:" + address, "settings_email_error"));
+            SetButtonText(email, credit + Environment.NewLine + address);
+            content.Children.Add(email);
+        }
     }
 
     private void ShowWhatsNew(bool automatic)
     {
-        ShowInformation(strings.Format("whats_new_version", ReleaseUpdater.CurrentVersion),
+        ShowInformation(strings.Format("whats_new_version", ReleaseUpdater.DisplayVersion(ReleaseUpdater.CurrentVersion)),
             strings["release_notes"], Leave);
 
         void Leave()

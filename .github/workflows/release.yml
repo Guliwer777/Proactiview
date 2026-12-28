@@ -51,12 +51,13 @@ jobs:
       - name: Set up Gradle
         uses: gradle/actions/setup-gradle@0723195856401067f7a2779048b490ace7a47d7c
 
+      - name: Select version and build
+        run: python3 .github/scripts/release_version.py "$RELEASE_TAG"
+
       - name: Build unsigned Android APK
         shell: bash
         run: |
-          version="${RELEASE_TAG#v}"
-          [[ "$version" =~ ^[0-9]+\.[0-9]+(\.[0-9]+)?$ ]]
-          ./gradlew assembleRelease "-PproactiviewVersionName=$version"
+          ./gradlew assembleRelease "-PproactiviewVersionName=$RELEASE_VERSION" "-PproactiviewReleaseBuild=$RELEASE_BUILD"
 
       - name: Upload APK for signing
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
@@ -87,9 +88,8 @@ jobs:
       - name: Validate release tag
         shell: pwsh
         run: |
-          $version = $env:RELEASE_TAG -replace '^v', ''
-          if ($version -notmatch '^\d+\.\d+(\.\d+)?$') { throw "Invalid version tag: $version" }
-          "RELEASE_VERSION=$version" | Out-File -FilePath $env:GITHUB_ENV -Encoding utf8 -Append
+          python .github/scripts/release_version.py "$env:RELEASE_TAG"
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
 
       - name: Set up .NET
         uses: actions/setup-dotnet@26b0ec14cb23fa6904739307f278c14f94c95bf1
@@ -103,18 +103,18 @@ jobs:
       - name: Build Windows installer
         shell: pwsh
         run: |
-          dotnet publish PC/Proactiview.csproj --configuration Release --runtime win-x64 --self-contained true "/p:Version=$env:RELEASE_VERSION"
+          dotnet publish PC/Proactiview.csproj --configuration Release --runtime win-x64 --self-contained true "/p:Version=$env:WINDOWS_VERSION"
           if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
           $publish = (Resolve-Path 'PC/bin/Release/net10.0-windows10.0.19041.0/win-x64/publish').Path
           Copy-Item -LiteralPath 'release-support/PC/Licenses' -Destination $publish -Recurse -Force
           New-Item -ItemType Directory -Force artifacts | Out-Null
           $iscc = (Get-Command ISCC.exe -ErrorAction Stop).Source
-          & $iscc "/DMyAppVersion=$env:RELEASE_VERSION" "/DPublishDir=$publish" "/DOutputDir=$((Resolve-Path 'artifacts').Path)" PC/Installer.iss
+          & $iscc "/DMyAppVersion=$env:WINDOWS_VERSION" "/DPublishDir=$publish" "/DOutputDir=$((Resolve-Path 'artifacts').Path)" PC/Installer.iss
 
       - name: Build portable Windows ZIP
         shell: pwsh
         run: |
-          dotnet publish PC/Proactiview.csproj --configuration Release --runtime win-x64 --self-contained true -p:PublishSingleFile=true -p:IncludeNativeLibrariesForSelfExtract=true -p:EnableCompressionInSingleFile=true -p:DebugType=None "/p:Version=$env:RELEASE_VERSION" --output "$env:RUNNER_TEMP/Proactiview-Windows"
+          dotnet publish PC/Proactiview.csproj --configuration Release --runtime win-x64 --self-contained true -p:PublishSingleFile=true -p:IncludeNativeLibrariesForSelfExtract=true -p:EnableCompressionInSingleFile=true -p:DebugType=None "/p:Version=$env:WINDOWS_VERSION" --output "$env:RUNNER_TEMP/Proactiview-Windows"
           if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
           $portable = "$env:RUNNER_TEMP/Proactiview-Windows"
           Copy-Item -LiteralPath 'PC/README.md', 'release-support/PC/Licenses' -Destination $portable -Recurse
@@ -130,8 +130,8 @@ jobs:
           $notes = ".github/github-release-notes.md"
           if (!(Test-Path $notes)) { throw "GitHub release notes are missing." }
           if (gh release view "$env:RELEASE_TAG" --repo "${{ github.repository }}" 2>$null) {
-            gh release edit "$env:RELEASE_TAG" --repo "${{ github.repository }}" --title "Proactiview $env:RELEASE_VERSION" --notes-file $notes
+            gh release edit "$env:RELEASE_TAG" --repo "${{ github.repository }}" --title "$env:RELEASE_TITLE" --notes-file $notes
             gh release upload "$env:RELEASE_TAG" $installer $portable --repo "${{ github.repository }}" --clobber
           } else {
-            gh release create "$env:RELEASE_TAG" $installer $portable --draft --verify-tag --repo "${{ github.repository }}" --title "Proactiview $env:RELEASE_VERSION" --notes-file $notes
+            gh release create "$env:RELEASE_TAG" $installer $portable --draft --verify-tag --repo "${{ github.repository }}" --title "$env:RELEASE_TITLE" --notes-file $notes
           }

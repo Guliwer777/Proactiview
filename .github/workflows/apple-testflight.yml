@@ -28,6 +28,7 @@ on:
     tags:
       - "v*"
       - "!v5.1"
+      - "!v5.3.4"
 
 permissions:
   contents: read
@@ -194,6 +195,10 @@ jobs:
               plistlib.dump(mac, handle)
           PY
 
+      - name: Select version and build from tag
+        if: github.ref_type == 'tag'
+        run: python3 .github/scripts/release_version.py "$GITHUB_REF_NAME"
+
       - name: Select build and marketing versions
         shell: bash
         env:
@@ -211,7 +216,7 @@ jobs:
             echo "BUILD_NUMBER=$((GITHUB_RUN_NUMBER + 1000))" >> "$GITHUB_ENV"
           fi
           if [[ "$GITHUB_REF_TYPE" == "tag" ]]; then
-            release_version="${GITHUB_REF_NAME#v}"
+            release_version="$RELEASE_VERSION"
             [[ "$release_version" =~ ^[0-9]+\.[0-9]+(\.[0-9]+)?$ ]]
             if [[ "$release_version" =~ ^([0-9]+)\.0([0-9]+)$ ]]; then
               release_version="${BASH_REMATCH[1]}.0.$((10#${BASH_REMATCH[2]}))"

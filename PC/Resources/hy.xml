@@ -166,12 +166,14 @@
     <string name="whats_new">Ինչ նորություն կա</string>
     <string name="whats_new_version">Ինչ նորություն կա {0}-ում</string>
     <string name="help_voice_examples">«Վերջացրեք այս զանգը»:&#10;«Հիմա լուսանկարիր»:&#10;«Լուսանկարիր, երբ ամբողջ դեմքս կադրում է»:&#10;«Վերցրեք սքրինշոթ»:&#10;«Ասա ինձ, երբ էկրանը լուսավորվի»:&#10;«Որոնեք համացանցում, որտեղ կարող եմ նման բան գնել»:</string>
-    <string name="release_notes">Proactiview-ի նոր միջազգային խումբը Telegram-ում.</string>
+    <string name="release_notes">Հավելվածի տարբերակն ու հեղինակներն այժմ նշված են «Օգնություն և կապ» բաժնում։</string>
     <string name="call_message">Հաղորդագրություն մոդելին</string>
     <string name="call_message_send">Ուղարկել</string>
     <string name="call_message_error">Հաղորդագրությունը չհաջողվեց ուղարկել:</string>
     <string name="call_disable_media">Անջատեք խոսափողը և տեսանյութը</string>
     <string name="call_disable_media_global">Գլոբալ դյուրանցում խոսափողն ու տեսանյութն անջատելու համար</string>
+    <string name="about_app">Մոտ</string>
+    <string name="apple_credit">Apple հարթակների տարբերակը</string>
     <string name="settings_version">Դուք օգտագործում եք {0} տարբերակը:</string>
     <string name="settings_author">Ստեղծվել է {0}-ի կողմից</string>
     <string name="settings_email_label">Էլ.</string>

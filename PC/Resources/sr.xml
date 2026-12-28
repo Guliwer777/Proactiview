@@ -166,12 +166,14 @@
     <string name="whats_new">Шта је ново</string>
     <string name="whats_new_version">Шта је ново у {0}</string>
     <string name="help_voice_examples">„Заврши позив.“&#10;„Сликај сада.“&#10;„Сликај кад ми цело лице буде у кадру.“&#10;„Направи снимак екрана.“&#10;„Јави ми кад се екран упали.“&#10;„Потражи на интернету где могу да купим нешто слично.“</string>
-    <string name="release_notes">Нова међународна група Proactiview на Телеграму.</string>
+    <string name="release_notes">Верзија и аутори апликације сада су у одељку Помоћ и контакт.</string>
     <string name="call_message">Порука моделу</string>
     <string name="call_message_send">Пошаљи</string>
     <string name="call_message_error">Порука није могла бити послата.</string>
     <string name="call_disable_media">Искључите микрофон и видео</string>
     <string name="call_disable_media_global">Глобална пречица за искључивање микрофона и видеа</string>
+    <string name="about_app">Абоут</string>
+    <string name="apple_credit">Верзија Аппле платформе</string>
     <string name="settings_version">Користите верзију {0}.</string>
     <string name="settings_author">Направио: {0}</string>
     <string name="settings_email_label">Емаил:</string>

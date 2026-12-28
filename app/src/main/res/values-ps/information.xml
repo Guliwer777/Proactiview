@@ -11,11 +11,13 @@
     <string name="help_voice">د زنګ وهلو پرمهال غږیز حکمونه</string>
     <string name="help_voice_examples">\"دا کال پای ته ورسوئ.\"\n\"اوس یو عکس واخلئ.\"\n\"کله چې زما ټول مخ په چوکاټ کې وي عکس واخلئ.\"\n\"یو سکرین شاټ واخلئ.\"\n\"ما ته ووایاست کله چې سکرین روښانه شي.\"\n\"د ویب پاڼې لټون وکړئ چیرې چې زه کولی شم داسې یو څه واخلم.\"</string>
     <string name="help_voice_light">\"فلش لائټ چالان کړئ.\"\n\"فلش لائټ بند کړئ.\"</string>
-    <string name="release_notes">په Telegram کې د Proactiview نوې نړیواله ډله.</string>
+    <string name="release_notes">د اپلېکېشن نسخه او د جوړوونکو نومونه اوس د مرستې او اړیکې په برخه کې دي.</string>
     <string name="call_message_open">یو پیغام ولیکئ</string>
     <string name="call_message">ماډل ته پیغام</string>
     <string name="call_message_send">لیږل</string>
     <string name="call_message_error">پیغام نشي لیږلی.</string>
+    <string name="about_app">په اړه</string>
+    <string name="apple_credit">د ایپل پلیټ فارم نسخه</string>
     <string name="settings_version">تاسو د %1$s نسخه کاروئ.</string>
     <string name="settings_author">لخوا جوړ شوی: %1$s</string>
     <string name="settings_email_label">بریښنالیک:</string>

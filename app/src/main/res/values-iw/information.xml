@@ -11,11 +11,13 @@
     <string name="help_voice">פקודות קוליות במהלך שיחה</string>
     <string name="help_voice_examples">“סיים את השיחה.”\n“צלם עכשיו.”\n“צלם כשכל הפנים שלי בתמונה.”\n“צלם את המסך.”\n“תגיד לי כשהמסך נדלק.”\n“חפש באינטרנט איפה אפשר לקנות משהו כזה.”</string>
     <string name="help_voice_light">\"תדליק את הפנס.\"\n\"תכבה את הפנס.\"</string>
-    <string name="release_notes">קבוצת Proactiview הבינלאומית החדשה בטלגרם.</string>
+    <string name="release_notes">גרסת האפליקציה ושמות היוצרים מופיעים כעת בקטע עזרה ויצירת קשר.</string>
     <string name="call_message_open">כתוב הודעה</string>
     <string name="call_message">הודעה לדוגמנית</string>
     <string name="call_message_send">לִשְׁלוֹחַ</string>
     <string name="call_message_error">לא ניתן היה לשלוח את ההודעה.</string>
+    <string name="about_app">אוֹדוֹת</string>
+    <string name="apple_credit">גרסת פלטפורמות אפל</string>
     <string name="settings_version">אתה משתמש בגרסה %1$s.</string>
     <string name="settings_author">נוצר על ידי: %1$s</string>
     <string name="settings_email_label">דוא\"ל:</string>

@@ -184,7 +184,7 @@
 "openai_api_key" = "API gakoa";
 "welcome_start" = "Has gaitezen";
 "call.options" = "Elkarrizketa-kontrol gehiago";
-"release_notes" = "Proactiview-ren nazioarteko talde berria Telegramen.";
+"release_notes" = "Aplikazioaren bertsioa eta egileak Laguntza eta kontaktua atalean daude orain.";
 "welcome.description" = "Hitz egin zuzenean laguntzaile batekin eta entzun kamerak ikusten duenaren deskribapena. Ereduaren arabera, aldaketa garrantzitsuen berri ere entzun dezakezu galdetu gabe.";
 "call.toggle_microphone" = "Isilarazi mikrofonoa / Aktibatu mikrofonoa berriro";
 "call.toggle_camera" = "Piztu kamera / Itzali kamera";

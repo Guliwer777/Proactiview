@@ -184,7 +184,7 @@
 "openai_api_key" = "API lykil";
 "welcome_start" = "Lat okkum byrja";
 "call.options" = "Fleiri samrøðustýringar";
-"release_notes" = "Nýggjur altjóða Proactiview-bólkur á Telegram.";
+"release_notes" = "Útgávan og høvundarnir eru nú undir Hjálp og samband.";
 "welcome.description" = "Tosa beinleiðis við ein hjálpara og hoyr lýsingar av tí, sum myndatólið sær. Alt eftir modellinum ber eisini til at hoyra um týðandi broytingar uttan at spyrja.";
 "call.toggle_microphone" = "Sløkk mikrofonina / Tendra mikrofonina aftur";
 "call.toggle_camera" = "Tendra myndatólið / Sløkk myndatólið";

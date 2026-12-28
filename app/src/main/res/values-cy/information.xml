@@ -11,11 +11,13 @@
     <string name="help_voice">Gorchmynion llais yn ystod galwad</string>
     <string name="help_voice_examples">“Dod â’r alwad hon i ben.”\n“Tynnwch lun nawr.”\n“Tynnwch lun pan fydd fy wyneb cyfan yn y ffrâm.”\n“Cymerwch sgrinlun.”\n“Dywedwch wrthyf pan fydd y sgrin yn goleuo.”\n“Chwiliwch ar y we am le alla i brynu rhywbeth fel hyn.”</string>
     <string name="help_voice_light">“Trowch y flashlight ymlaen.”\n“Trowch y flashlight i ffwrdd.”</string>
-    <string name="release_notes">Grŵp rhyngwladol newydd Proactiview ar Telegram.</string>
+    <string name="release_notes">Mae fersiwn yr ap a’i awduron bellach yn yr adran Cymorth a chyswllt.</string>
     <string name="call_message_open">Ysgrifennwch neges</string>
     <string name="call_message">Neges i\'r model</string>
     <string name="call_message_send">Anfon</string>
     <string name="call_message_error">Nid oedd modd anfon y neges.</string>
+    <string name="about_app">Ynghylch</string>
+    <string name="apple_credit">Fersiwn platfformau Apple</string>
     <string name="settings_version">Rydych chi\'n defnyddio fersiwn %1$s.</string>
     <string name="settings_author">Crëwyd gan: %1$s</string>
     <string name="settings_email_label">Ebost:</string>

@@ -166,12 +166,14 @@
     <string name="whats_new">Maaltu haaraa</string>
     <string name="whats_new_version">{0} keessatti maaltu haaraa ta’e</string>
     <string name="help_voice_examples">“Waamicha kana xumuraa.”&#10;“Amma suuraa kaasi.”&#10;“Fuulli koo guutuun suuraa keessatti yoo mul’ate, suuraa kaasi.”&#10;“Suuraa iskiriinii fudhadhu.”&#10;“Yommuu iskiriiniin ibsu natti himi.”&#10;“Eessaa akkan waan akkanaa bitachuu danda’u weebsaayitii irratti barbaadaa.”</string>
-    <string name="release_notes">Garee idil-addunyaa haaraa Proactiview Telegram irratti.</string>
+    <string name="release_notes">Fooyyaʼi appii fi maqaan namoota isa hojjetanii amma kutaa Gargaarsaa fi quunnamtii keessatti argamu.</string>
     <string name="call_message">Ergaa moodeelaaf</string>
     <string name="call_message_send">Erguu</string>
     <string name="call_message_error">Ergaan ergamuu hin dandeenye.</string>
     <string name="call_disable_media">Maaykiroofoonii fi viidiyoo dhaamsaa</string>
     <string name="call_disable_media_global">Karaa gabaabaa addunyaa maaykiroofoonii fi viidiyoo dhaamsuuf</string>
+    <string name="about_app">Waa'ee</string>
+    <string name="apple_credit">Vershinii waltajjiiwwan Apple</string>
     <string name="settings_version">Version {0} fayyadamaa jirta.</string>
     <string name="settings_author">Kan uume: {0}</string>
     <string name="settings_email_label">Imeelii:</string>

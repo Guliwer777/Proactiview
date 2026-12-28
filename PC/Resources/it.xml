@@ -166,12 +166,14 @@
     <string name="whats_new">Cosa c'è di nuovo</string>
     <string name="whats_new_version">Novità in {0}</string>
     <string name="help_voice_examples">«Termina la chiamata.»&#10;«Scatta una foto adesso.»&#10;«Scatta una foto quando il mio viso è interamente nell’inquadratura.»&#10;«Fai uno screenshot.»&#10;«Avvisami quando si accende lo schermo.»&#10;«Cerca su Internet dove posso comprare qualcosa del genere.»</string>
-    <string name="release_notes">Nuovo gruppo internazionale di Proactiview su Telegram.</string>
+    <string name="release_notes">La versione, il numero di build e gli autori sono ora in Aiuto e contatti. Su Android la cronologia ha una scheda dedicata. Windows rileva le nuove build della stessa versione.</string>
     <string name="call_message">Messaggio al modello</string>
     <string name="call_message_send">Inviare</string>
     <string name="call_message_error">Impossibile inviare il messaggio.</string>
     <string name="call_disable_media">Disattiva microfono e video</string>
     <string name="call_disable_media_global">Scorciatoia globale per disattivare microfono e video</string>
+    <string name="about_app">Di</string>
+    <string name="apple_credit">Versione per piattaforme Apple</string>
     <string name="settings_version">Stai utilizzando la versione {0}.</string>
     <string name="settings_author">Creato da: {0}</string>
     <string name="settings_email_label">E-mail:</string>

@@ -184,7 +184,7 @@
 "openai_api_key" = "API ključ";
 "welcome_start" = "Počnimo";
 "call.options" = "Više kontrola razgovora";
-"release_notes" = "Nova međunarodna grupa Proactiview na Telegramu.";
+"release_notes" = "Verzija i autori aplikacije sada su u odjeljku Pomoć i kontakt.";
 "welcome.description" = "Razgovarajte uživo s asistentom i slušajte opise onoga što kamera vidi. Ovisno o modelu, o važnim promjenama možete čuti i bez pitanja.";
 "call.toggle_microphone" = "Isključi mikrofon / Uključi mikrofon";
 "call.toggle_camera" = "Uključite kameru / Isključite kameru";

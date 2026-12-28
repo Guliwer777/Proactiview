@@ -11,11 +11,13 @@
     <string name="help_voice">Comandi vocali durante una chiamata</string>
     <string name="help_voice_examples">«Termina la chiamata.»\n«Scatta una foto adesso.»\n«Scatta una foto quando il mio viso è interamente nell’inquadratura.»\n«Fai uno screenshot.»\n«Avvisami quando si accende lo schermo.»\n«Cerca su Internet dove posso comprare qualcosa del genere.»</string>
     <string name="help_voice_light">\"Accendi la torcia.\"\n\"Spegni la torcia.\"</string>
-    <string name="release_notes">Nuovo gruppo internazionale di Proactiview su Telegram.</string>
+    <string name="release_notes">La versione, il numero di build e gli autori sono ora in Aiuto e contatti. Su Android la cronologia ha una scheda dedicata. Windows rileva le nuove build della stessa versione.</string>
     <string name="call_message_open">Scrivi un messaggio</string>
     <string name="call_message">Messaggio al modello</string>
     <string name="call_message_send">Inviare</string>
     <string name="call_message_error">Impossibile inviare il messaggio.</string>
+    <string name="about_app">Di</string>
+    <string name="apple_credit">Versione per piattaforme Apple</string>
     <string name="settings_version">Stai utilizzando la versione %1$s.</string>
     <string name="settings_author">Creato da: %1$s</string>
     <string name="settings_email_label">E-mail:</string>

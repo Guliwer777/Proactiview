@@ -166,12 +166,14 @@
     <string name="whats_new">X'hemm ġdid</string>
     <string name="whats_new_version">X'hemm ġdid f'{0}</string>
     <string name="help_voice_examples">"Itemm din is-sejħa."&#10;"Ħu ritratt issa."&#10;"Ħu ritratt meta wiċċi kollu jkun fil-qafas."&#10;"Ħu screenshot."&#10;"Għidli meta l-iskrin jixgħel."&#10;"Fittex fuq il-web fejn nista' nixtri xi ħaġa bħal din."</string>
-    <string name="release_notes">Grupp internazzjonali ġdid ta’ Proactiview fuq Telegram.</string>
+    <string name="release_notes">Il-verżjoni u l-awturi tal-app issa jinsabu fit-taqsima Għajnuna u kuntatt.</string>
     <string name="call_message">Messaġġ lill-mudell</string>
     <string name="call_message_send">Ibgħat</string>
     <string name="call_message_error">Il-messaġġ ma setax jintbagħat.</string>
     <string name="call_disable_media">Itfi l-mikrofonu u l-vidjo</string>
     <string name="call_disable_media_global">Shortcut globali biex jitfi l-mikrofonu u l-vidjo</string>
+    <string name="about_app">Dwar</string>
+    <string name="apple_credit">Verżjoni tal-pjattaformi tat-tuffieħ</string>
     <string name="settings_version">Qed tuża l-verżjoni {0}.</string>
     <string name="settings_author">Maħluq minn: {0}</string>
     <string name="settings_email_label">Email:</string>

@@ -11,11 +11,13 @@
     <string name="help_voice">Дуудлага хийх үед дуут тушаалууд</string>
     <string name="help_voice_examples">\"Энэ дуудлагыг дуусга.\"\n\"Одоо зураг ав.\"\n\"Миний нүүр бүхэлдээ хүрээн дотор байх үед зураг ав.\"\n\"Дэлгэцийн зураг авах.\"\n\"Дэлгэц асах үед надад хэлээч.\"\n\"Иймэрхүү зүйлийг хаанаас худалдаж авахыг вэбээс хай.\"</string>
     <string name="help_voice_light">\"Гар чийдэнг асаана уу.\"\n\"Гар чийдэнг унтраа.\"</string>
-    <string name="release_notes">Telegram дахь Proactiview-ийн шинэ олон улсын бүлэг.</string>
+    <string name="release_notes">Аппын хувилбар болон зохиогчдын нэрийг одоо Тусламж ба холбоо хэсгээс харж болно.</string>
     <string name="call_message_open">Мессеж бичнэ үү</string>
     <string name="call_message">Загвар руу мессеж илгээх</string>
     <string name="call_message_send">Илгээх</string>
     <string name="call_message_error">Зурвас илгээх боломжгүй.</string>
+    <string name="about_app">Тухай</string>
+    <string name="apple_credit">Apple-ийн платформын хувилбар</string>
     <string name="settings_version">Та %1$s хувилбарыг ашиглаж байна.</string>
     <string name="settings_author">Зохиогч: %1$s</string>
     <string name="settings_email_label">Имэйл:</string>

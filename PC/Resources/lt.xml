@@ -166,12 +166,14 @@
     <string name="whats_new">Kas naujo</string>
     <string name="whats_new_version">Kas naujo {0}</string>
     <string name="help_voice_examples">„Baik skambutį.“&#10;„Nufotografuok dabar.“&#10;„Nufotografuok, kai kadre bus visas mano veidas.“&#10;„Padaryk ekrano nuotrauką.“&#10;„Pranešk, kai ekranas įsijungs.“&#10;„Paieškok internete, kur galėčiau nusipirkti ką nors panašaus.“</string>
-    <string name="release_notes">Nauja tarptautinė „Proactiview“ grupė „Telegram“.</string>
+    <string name="release_notes">Programos versiją ir autorius dabar rasite skiltyje „Pagalba ir kontaktai“.</string>
     <string name="call_message">Žinutė modeliui</string>
     <string name="call_message_send">Siųsti</string>
     <string name="call_message_error">Pranešimo išsiųsti nepavyko.</string>
     <string name="call_disable_media">Išjunkite mikrofoną ir vaizdo įrašą</string>
     <string name="call_disable_media_global">Visuotinis spartusis klavišas, skirtas išjungti mikrofoną ir vaizdo įrašą</string>
+    <string name="about_app">Apie</string>
+    <string name="apple_credit">Apple platformos versija</string>
     <string name="settings_version">Naudojate {0} versiją.</string>
     <string name="settings_author">Sukūrė: {0}</string>
     <string name="settings_email_label">El. paštas:</string>

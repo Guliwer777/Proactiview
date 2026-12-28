@@ -184,7 +184,7 @@
 "openai_api_key" = "API kaliti";
 "welcome_start" = "Boshlaymiz";
 "call.options" = "Koʻproq suhbat boshqaruvlari";
-"release_notes" = "Telegramda yangi xalqaro Proactiview guruhi.";
+"release_notes" = "Ilova versiyasi va mualliflari endi Yordam va aloqa bo‘limida ko‘rsatiladi.";
 "welcome.description" = "Yordamchi bilan jonli suhbatlashing va kamera koʻrayotgan narsalar tavsifini tinglang. Modelga qarab, muhim o'zgarishlar haqida so'ramasdan ham eshitishingiz mumkin.";
 "call.toggle_microphone" = "Mikrofon ovozini o'chirish / Mikrofon ovozini yoqish";
 "call.toggle_camera" = "Kamerani yoqing / Kamerani o'chiring";

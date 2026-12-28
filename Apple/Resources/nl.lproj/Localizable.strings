@@ -184,7 +184,7 @@
 "openai_api_key" = "API-sleutel";
 "welcome_start" = "Aan de slag";
 "call.options" = "Meer gespreksbediening";
-"release_notes" = "Nieuwe internationale Proactiview-groep op Telegram.";
+"release_notes" = "Je vindt de appversie en de makers nu onder Help en contact.";
 "welcome.description" = "Praat live met een assistent en hoor beschrijvingen van wat de camera ziet. Afhankelijk van het model kunt u ook zonder vragen over belangrijke wijzigingen horen.";
 "call.toggle_microphone" = "Microfoon dempen / Microfoon weer inschakelen";
 "call.toggle_camera" = "Zet de camera aan / Schakel de camera uit";

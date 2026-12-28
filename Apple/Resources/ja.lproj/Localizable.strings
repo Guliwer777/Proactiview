@@ -203,7 +203,7 @@
 "openai_api_key" = "APIキー";
 "welcome_start" = "始めましょう";
 "call.options" = "その他の会話操作";
-"release_notes" = "TelegramにProactiviewの国際グループができました。";
+"release_notes" = "アプリのバージョン、ビルド番号、開発者情報は「ヘルプと連絡先」に移動しました。Androidでは会話履歴が独立したタブになりました。Windowsでは同じバージョンの新しいビルドも検出できます。";
 "welcome.description" = "アシスタントとリアルタイムで会話し、カメラに映っているものの説明を音声で聞けます。質問しなくても、アシスタントが映像の重要な変化を説明することがあります。";
 "call.toggle_microphone" = "マイクをミュート / マイクのミュートを解除";
 "call.toggle_camera" = "カメラをオンにする / カメラをオフにする";

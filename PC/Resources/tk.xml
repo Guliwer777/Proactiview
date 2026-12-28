@@ -166,12 +166,14 @@
     <string name="whats_new">Täzelik</string>
     <string name="whats_new_version">{0}-de täzelik</string>
     <string name="help_voice_examples">"Bu jaňy bes ediň."&#10;"Indi surata düşüň"&#10;"Faceüzüm çarçuwada bolanda surata düşüň."&#10;"Skrinshot alyň."&#10;"Ekranyň ýakylanda aýdyň."&#10;"Şuňa meňzeş zady satyn alyp boljak ýerimi internetden gözläň."</string>
-    <string name="release_notes">Telegram-da täze halkara Proactiview topary.</string>
+    <string name="release_notes">Programma wersiýasy we awtorlary indi Kömek we aragatnaşyk bölüminde görkezilýär.</string>
     <string name="call_message">Modeliň habary</string>
     <string name="call_message_send">Iber</string>
     <string name="call_message_error">Habar iberilip bilinmedi</string>
     <string name="call_disable_media">Mikrofony we wideony öçüriň</string>
     <string name="call_disable_media_global">Mikrofony we wideony öçürmek üçin global gysga ýol</string>
+    <string name="about_app">Takmynan</string>
+    <string name="apple_credit">Apple platforma wersiýasy</string>
     <string name="settings_version">{0} wersiýasyny ulanýarsyňyz.</string>
     <string name="settings_author">Döreden: {0}</string>
     <string name="settings_email_label">E-poçta:</string>

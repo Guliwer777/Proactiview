@@ -164,12 +164,14 @@
     <string name="whats_new">更新内容</string>
     <string name="whats_new_version">{0} 版更新内容</string>
     <string name="help_voice_examples">“结束这次通话。”&#10;“现在拍张照片。”&#10;“等我的整张脸都在画面里时拍照。”&#10;“截屏。”&#10;“屏幕亮起来时告诉我。”&#10;“在网上查一下哪里可以买到这样的东西。”</string>
-    <string name="release_notes">Proactiview 在 Telegram 上新建了国际交流群。</string>
+    <string name="release_notes">版本号、构建号和开发者信息已移至“帮助和联系方式”。Android 版的对话历史现在有独立的标签页。Windows 版可检测同一版本的更新构建。</string>
     <string name="call_message">给模特留言</string>
     <string name="call_message_send">发送</string>
     <string name="call_message_error">无法发送消息。</string>
     <string name="call_disable_media">关闭麦克风和视频</string>
     <string name="call_disable_media_global">关闭麦克风和视频的全局快捷键</string>
+    <string name="about_app">关于</string>
+    <string name="apple_credit">Apple 平台版本</string>
     <string name="settings_version">你正在使用 {0} 版。</string>
     <string name="settings_author">作者：{0}</string>
     <string name="settings_email_label">电子邮件：</string>

@@ -143,7 +143,7 @@
 "call.state_failed" = "Error: %@";
 "settings.about_section" = "Acerca de la app";
 "settings.original_author" = "Creado por";
-"settings.apple_version" = "Versi?n para plataformas Apple";
+"settings.apple_version" = "Versión para plataformas Apple";
 "call.screen_start" = "Compartir pantalla principal";
 "call.screen_stop" = "Dejar de compartir pantalla";
 "call.screen_error" = "No se pudo compartir la pantalla.";
@@ -203,7 +203,7 @@
 "openai_api_key" = "clave API";
 "welcome_start" = "Empecemos";
 "call.options" = "Más controles de conversación";
-"release_notes" = "Nuevo grupo internacional de Proactiview en Telegram.";
+"release_notes" = "Ayuda y contacto muestra ahora la versión, el número de compilación y los autores. En Android, el historial tiene su propia pestaña. Windows detecta nuevas compilaciones de la misma versión.";
 "welcome.description" = "Habla en directo con un asistente y escucha descripciones de lo que ve la cámara. El asistente puede describir cambios importantes en la imagen sin que tengas que preguntar.";
 "call.toggle_microphone" = "Silenciar micrófono / Activar micrófono";
 "call.toggle_camera" = "Activar cámara / Desactivar cámara";

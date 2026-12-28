@@ -11,11 +11,13 @@
     <string name="help_voice">Φωνητικές εντολές κατά τη διάρκεια μιας κλήσης</string>
     <string name="help_voice_examples">«Τερμάτισε την κλήση.»\n«Βγάλε μια φωτογραφία τώρα.»\n«Βγάλε μια φωτογραφία όταν φαίνεται ολόκληρο το πρόσωπό μου στο κάδρο.»\n«Τράβηξε ένα στιγμιότυπο οθόνης.»\n«Ειδοποίησέ με όταν ανάψει η οθόνη.»\n«Ψάξε στο διαδίκτυο πού μπορώ να αγοράσω κάτι παρόμοιο.»</string>
     <string name="help_voice_light">«Ενεργοποιήστε τον φακό».\n«Σβήστε τον φακό».</string>
-    <string name="release_notes">Νέα διεθνής ομάδα Proactiview στο Telegram.</string>
+    <string name="release_notes">Η έκδοση και οι δημιουργοί της εφαρμογής εμφανίζονται πλέον στην ενότητα Βοήθεια και επικοινωνία.</string>
     <string name="call_message_open">Γράψτε ένα μήνυμα</string>
     <string name="call_message">Μήνυμα στο μοντέλο</string>
     <string name="call_message_send">Στέλνω</string>
     <string name="call_message_error">Δεν ήταν δυνατή η αποστολή του μηνύματος.</string>
+    <string name="about_app">Για</string>
+    <string name="apple_credit">Έκδοση πλατφορμών Apple</string>
     <string name="settings_version">Χρησιμοποιείτε την έκδοση %1$s.</string>
     <string name="settings_author">Δημιουργήθηκε από: %1$s</string>
     <string name="settings_email_label">E-mail:</string>

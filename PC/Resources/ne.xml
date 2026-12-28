@@ -166,12 +166,14 @@
     <string name="whats_new">नयाँ के छ</string>
     <string name="whats_new_version">{0} मा नयाँ के छ</string>
     <string name="help_voice_examples">"यो कल अन्त्य गर्नुहोस्।"&#10;"अहिले फोटो खिच्नुहोस्।"&#10;"मेरो पूरै अनुहार फ्रेममा हुँदा फोटो खिच्नुहोस्।"&#10;"स्क्रिनसट लिनुहोस्।"&#10;"स्क्रिन उज्यालो हुँदा मलाई भन्नुहोस्।"&#10;"वेबमा खोज्नुहोस् जहाँ म यस्तो चीज किन्न सक्छु।"</string>
-    <string name="release_notes">Telegram मा नयाँ अन्तर्राष्ट्रिय Proactiview समूह.</string>
+    <string name="release_notes">एपको संस्करण र निर्माताहरूको नाम अब मद्दत र सम्पर्क खण्डमा छन्।</string>
     <string name="call_message">मोडेललाई सन्देश</string>
     <string name="call_message_send">पठाउनुहोस्</string>
     <string name="call_message_error">सन्देश पठाउन सकिएन।</string>
     <string name="call_disable_media">माइक्रोफोन र भिडियो बन्द गर्नुहोस्</string>
     <string name="call_disable_media_global">माइक्रोफोन र भिडियो बन्द गर्न ग्लोबल सर्टकट</string>
+    <string name="about_app">बारे</string>
+    <string name="apple_credit">एप्पल प्लेटफर्म संस्करण</string>
     <string name="settings_version">तपाइँ संस्करण {0} प्रयोग गर्दै हुनुहुन्छ।</string>
     <string name="settings_author">द्वारा सिर्जना गरिएको: {0}</string>
     <string name="settings_email_label">इमेल:</string>

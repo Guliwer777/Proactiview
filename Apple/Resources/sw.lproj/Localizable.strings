@@ -184,7 +184,7 @@
 "openai_api_key" = "Kitufe cha API";
 "welcome_start" = "Tuanze";
 "call.options" = "Vidhibiti zaidi vya mazungumzo";
-"release_notes" = "Kikundi kipya cha kimataifa cha Proactiview kwenye Telegram.";
+"release_notes" = "Toleo la programu na majina ya watengenezaji sasa yanapatikana katika sehemu ya Usaidizi na mawasiliano.";
 "welcome.description" = "Zungumza moja kwa moja na msaidizi na usikilize maelezo ya kile kamera inachoona. Kulingana na mfano, unaweza pia kusikia kuhusu mabadiliko muhimu bila kuuliza.";
 "call.toggle_microphone" = "Zima maikrofoni / Washa maikrofoni";
 "call.toggle_camera" = "Washa kamera / Zima kamera";

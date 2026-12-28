@@ -11,11 +11,13 @@
     <string name="help_voice">Litaelo tsa lentsoe nakong ea mohala</string>
     <string name="help_voice_examples">\"Khaola mohala ona.\"\n\"Nka senepe hona joale.\"\n\"Nka senepe ha sefahleho sa ka kaofela se le foreiming.\"\n\"Nka skrini.\"\n\"Mpolelle ha skrine e khantša.\"\n“Batla tepong moo nka rekang ntho e kang ena.”</string>
     <string name="help_voice_light">“Laeta toche.”\n“Tima toche.”</string>
-    <string name="release_notes">Sehlopha se secha sa machaba sa Proactiview ho Telegram.</string>
+    <string name="release_notes">Mofuta oa app le baetsi ba eona ba se ba le karolong ea Thuso le ho ikopanya.</string>
     <string name="call_message_open">Ngola molaetsa</string>
     <string name="call_message">Molaetsa ho mohlala</string>
     <string name="call_message_send">Romela</string>
     <string name="call_message_error">Molaetsa ha oa khona ho romelloa.</string>
+    <string name="about_app">About</string>
+    <string name="apple_credit">Mofuta oa dipolanete tsa Apple</string>
     <string name="settings_version">U sebelisa mofuta oa %1$s.</string>
     <string name="settings_author">E entsoe ke: %1$s</string>
     <string name="settings_email_label">Lengolo-tsoibila:</string>

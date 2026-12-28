@@ -166,12 +166,14 @@
     <string name="whats_new">Ke eng se sesha</string>
     <string name="whats_new_version">Ke eng se sesha mo {0}</string>
     <string name="help_voice_examples">“Fedisa pitso ena.”&#10;“Tsaya senepe jaanong.”&#10;“Tsaya senepe fa sefatlhego sa me sotlhe se le mo foreimeng.”&#10;“Tsaya senepe sa sekerini.”&#10;“Mpolelele gore sekerini se bonesa leng.”&#10;“Batla mo webong gore nka reka kae sengwe se se tshwanang le seno.”</string>
-    <string name="release_notes">Setlhopha se secha sa boditšhabatšhaba sa Proactiview mo Telegram.</string>
+    <string name="release_notes">Mofuta wa app le badiri ba yone jaanong ba mo karolong ya Thuso le kgolagano.</string>
     <string name="call_message">Molaetsa go sekao</string>
     <string name="call_message_send">Romela</string>
     <string name="call_message_error">Molaetsa ga o a kgona go romelwa.</string>
     <string name="call_disable_media">Tima maekerofouno le bidio</string>
     <string name="call_disable_media_global">Tlhabanyetso ya lefatshe lotlhe ya go tima maekerofouno le bidio</string>
+    <string name="about_app">Ka ga</string>
+    <string name="apple_credit">Mofuta wa dipolatefomo tsa Apple</string>
     <string name="settings_version">O dirisa mofuta wa {0}.</string>
     <string name="settings_author">E tlhamilwe ke: {0}</string>
     <string name="settings_email_label">Imeile:</string>

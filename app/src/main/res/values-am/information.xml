@@ -11,11 +11,13 @@
     <string name="help_voice">በጥሪ ጊዜ የድምፅ ትዕዛዞች</string>
     <string name="help_voice_examples">\"ይህን ጥሪ ጨርስ።\"\n\"አሁን ፎቶ አንሳ\"\n\"ፊቴ በሙሉ ፍሬም ውስጥ ሲሆን ፎቶ አንሳ።\"\n\"ቅጽበታዊ ገጽ እይታ ያንሱ።\"\n\"ስክሪኑ ሲበራ ንገረኝ\"\n\"እንዲህ ያለ ነገር የት እንደምገዛ ድሩን ፈልግ።\"</string>
     <string name="help_voice_light">\"የባትሪ መብራቱን አብራ።\"\n\"የባትሪ መብራቱን ያጥፉ።\"</string>
-    <string name="release_notes">አዲስ ዓለም አቀፍ የProactiview ቡድን በTelegram ላይ.</string>
+    <string name="release_notes">የመተግበሪያውን ስሪትና ፈጣሪዎች በእገዛ እና እውቂያ ክፍል ውስጥ ያገኛሉ።</string>
     <string name="call_message_open">መልእክት ጻፍ</string>
     <string name="call_message">ለአምሳያው መልእክት</string>
     <string name="call_message_send">ላክ</string>
     <string name="call_message_error">መልእክቱ መላክ አልተቻለም።</string>
+    <string name="about_app">ስለ</string>
+    <string name="apple_credit">የአፕል መድረኮች ስሪት</string>
     <string name="settings_version">ሥሪት %1$s እየተጠቀሙ ነው።</string>
     <string name="settings_author">የተፈጠረው በ: %1$s</string>
     <string name="settings_email_label">ኢሜይል፡-</string>

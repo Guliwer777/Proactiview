@@ -164,12 +164,14 @@
     <string name="whats_new">Neuigkeiten</string>
     <string name="whats_new_version">Neu in Version {0}</string>
     <string name="help_voice_examples">„Beende das Gespräch.“&#10;„Mach jetzt ein Foto.“&#10;„Mach ein Foto, sobald mein ganzes Gesicht im Bild ist.“&#10;„Mach einen Screenshot.“&#10;„Sag mir Bescheid, sobald der Bildschirm heller wird.“&#10;„Suche im Internet, wo ich so etwas kaufen kann.“</string>
-    <string name="release_notes">Neue internationale Proactiview-Gruppe auf Telegram.</string>
+    <string name="release_notes">Die App-Version und die Namen der Entwickler stehen jetzt unter Hilfe und Kontakt. Unter Android hat der Gesprächsverlauf einen eigenen Tab. Windows erkennt auch neue Builds derselben Version.</string>
     <string name="call_message">Nachricht an das Modell</string>
     <string name="call_message_send">Senden</string>
     <string name="call_message_error">Die Nachricht konnte nicht gesendet werden.</string>
     <string name="call_disable_media">Mikrofon und Video ausschalten</string>
     <string name="call_disable_media_global">Globales Tastenkürzel zum Ausschalten von Mikrofon und Video</string>
+    <string name="about_app">Über die App</string>
+    <string name="apple_credit">Version für Apple-Plattformen</string>
     <string name="settings_version">Du verwendest Version {0}.</string>
     <string name="settings_author">Erstellt von: {0}</string>
     <string name="settings_email_label">E-Mail:</string>

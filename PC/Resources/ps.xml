@@ -166,12 +166,14 @@
     <string name="whats_new">څه نوي دي</string>
     <string name="whats_new_version">په {0} کې څه نوي دي</string>
     <string name="help_voice_examples">"دا کال پای ته ورسوئ."&#10;"اوس یو عکس واخلئ."&#10;"کله چې زما ټول مخ په چوکاټ کې وي عکس واخلئ."&#10;"یو سکرین شاټ واخلئ."&#10;"ما ته ووایاست کله چې سکرین روښانه شي."&#10;"د ویب پاڼې لټون وکړئ چیرې چې زه کولی شم داسې یو څه واخلم."</string>
-    <string name="release_notes">په Telegram کې د Proactiview نوې نړیواله ډله.</string>
+    <string name="release_notes">د اپلېکېشن نسخه او د جوړوونکو نومونه اوس د مرستې او اړیکې په برخه کې دي.</string>
     <string name="call_message">ماډل ته پیغام</string>
     <string name="call_message_send">لیږل</string>
     <string name="call_message_error">پیغام نشي لیږلی.</string>
     <string name="call_disable_media">مایکروفون او ویډیو بند کړئ</string>
     <string name="call_disable_media_global">د مایکروفون او ویډیو بندولو لپاره نړیوال شارټ کټ</string>
+    <string name="about_app">په اړه</string>
+    <string name="apple_credit">د ایپل پلیټ فارم نسخه</string>
     <string name="settings_version">تاسو د {0} نسخه کاروئ.</string>
     <string name="settings_author">لخوا جوړ شوی: {0}</string>
     <string name="settings_email_label">بریښنالیک:</string>

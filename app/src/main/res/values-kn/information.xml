@@ -11,11 +11,13 @@
     <string name="help_voice">ಕರೆ ಸಮಯದಲ್ಲಿ ಧ್ವನಿ ಆಜ್ಞೆಗಳು</string>
     <string name="help_voice_examples">\"ಈ ಕರೆಯನ್ನು ಕೊನೆಗೊಳಿಸಿ.\"\n\"ಈಗ ಫೋಟೋ ತೆಗೆಯಿರಿ.\"\n\"ನನ್ನ ಸಂಪೂರ್ಣ ಮುಖವು ಚೌಕಟ್ಟಿನಲ್ಲಿದ್ದಾಗ ಫೋಟೋ ತೆಗೆದುಕೊಳ್ಳಿ.\"\n\"ಸ್ಕ್ರೀನ್‌ಶಾಟ್ ತೆಗೆದುಕೊಳ್ಳಿ.\"\n\"ಸ್ಕ್ರೀನ್ ಯಾವಾಗ ಬೆಳಗುತ್ತದೆ ಎಂದು ಹೇಳಿ.\"\n\"ನಾನು ಅಂತಹದನ್ನು ಎಲ್ಲಿ ಖರೀದಿಸಬಹುದು ಎಂದು ವೆಬ್‌ನಲ್ಲಿ ಹುಡುಕಿ.\"</string>
     <string name="help_voice_light">\"ಫ್ಲ್ಯಾಷ್ಲೈಟ್ ಅನ್ನು ಆನ್ ಮಾಡಿ.\"\n\"ಫ್ಲ್ಯಾಷ್ಲೈಟ್ ಅನ್ನು ಆಫ್ ಮಾಡಿ.\"</string>
-    <string name="release_notes">Telegram ನಲ್ಲಿ ಹೊಸ ಅಂತರರಾಷ್ಟ್ರೀಯ Proactiview ಗುಂಪು.</string>
+    <string name="release_notes">ಅಪ್ಲಿಕೇಶನ್‌ನ ಆವೃತ್ತಿ ಮತ್ತು ರಚನೆಕಾರರ ಹೆಸರುಗಳು ಈಗ ಸಹಾಯ ಮತ್ತು ಸಂಪರ್ಕ ವಿಭಾಗದಲ್ಲಿವೆ.</string>
     <string name="call_message_open">ಸಂದೇಶವನ್ನು ಬರೆಯಿರಿ</string>
     <string name="call_message">ಮಾದರಿಗೆ ಸಂದೇಶ</string>
     <string name="call_message_send">ಕಳುಹಿಸು</string>
     <string name="call_message_error">ಸಂದೇಶವನ್ನು ಕಳುಹಿಸಲಾಗಲಿಲ್ಲ.</string>
+    <string name="about_app">ಬಗ್ಗೆ</string>
+    <string name="apple_credit">ಆಪಲ್ ಪ್ಲಾಟ್‌ಫಾರ್ಮ್‌ಗಳ ಆವೃತ್ತಿ</string>
     <string name="settings_version">ನೀವು %1$s ಆವೃತ್ತಿಯನ್ನು ಬಳಸುತ್ತಿರುವಿರಿ.</string>
     <string name="settings_author">ಇವರಿಂದ ರಚಿಸಲಾಗಿದೆ: %1$s</string>
     <string name="settings_email_label">ಇಮೇಲ್:</string>

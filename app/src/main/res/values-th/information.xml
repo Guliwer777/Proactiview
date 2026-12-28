@@ -11,11 +11,13 @@
     <string name="help_voice">คำสั่งเสียงระหว่างการโทร</string>
     <string name="help_voice_examples">“วางสายนี้”\n“ถ่ายรูปตอนนี้เลย”\n“ถ่ายภาพโดยที่ใบหน้าของฉันอยู่ในกรอบทั้งหมด”\n“จับภาพหน้าจอ”\n“บอกฉันเมื่อหน้าจอสว่างขึ้น”\n“ค้นหาเว็บว่าฉันสามารถซื้อของแบบนี้ได้ที่ไหน”</string>
     <string name="help_voice_light">“เปิดไฟฉาย”\n“ปิดไฟฉาย”</string>
-    <string name="release_notes">กลุ่มนานาชาติใหม่ของ Proactiview บน Telegram.</string>
+    <string name="release_notes">ตอนนี้คุณดูเวอร์ชันและชื่อผู้พัฒนาแอปได้ในส่วนความช่วยเหลือและการติดต่อ</string>
     <string name="call_message_open">เขียนข้อความ</string>
     <string name="call_message">ข้อความถึงนางแบบ</string>
     <string name="call_message_send">ส่ง</string>
     <string name="call_message_error">ไม่สามารถส่งข้อความได้</string>
+    <string name="about_app">เกี่ยวกับ</string>
+    <string name="apple_credit">เวอร์ชันแพลตฟอร์มของ Apple</string>
     <string name="settings_version">คุณกำลังใช้เวอร์ชัน %1$s</string>
     <string name="settings_author">สร้างโดย: %1$s</string>
     <string name="settings_email_label">อีเมล:</string>

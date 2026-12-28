@@ -11,11 +11,13 @@
     <string name="help_voice">Stim kommando\'s tidens in oprop</string>
     <string name="help_voice_examples">\"Beëinigje dizze oprop.\"\n\"Nim in foto no.\"\n\"Nim in foto as myn hiele gesicht yn it frame is.\"\n\"Nim in skermôfbylding.\"\n\"Fertel my as it skerm opljochtet.\"\n\"Sykje op it web wêr\'t ik sa\'n ding kin keapje.\"</string>
     <string name="help_voice_light">\"Doch de zaklamp oan.\"\n\"Set de zaklamp út.\"</string>
-    <string name="release_notes">Nije ynternasjonale Proactiview-groep op Telegram.</string>
+    <string name="release_notes">De ferzje en de makkers fan de app steane no ûnder Help en kontakt.</string>
     <string name="call_message_open">Skriuw in berjocht</string>
     <string name="call_message">Berjocht oan it model</string>
     <string name="call_message_send">Stjoere</string>
     <string name="call_message_error">It berjocht koe net ferstjoerd wurde.</string>
+    <string name="about_app">Oer</string>
+    <string name="apple_credit">Apple platfoarms ferzje</string>
     <string name="settings_version">Jo brûke ferzje %1$s.</string>
     <string name="settings_author">Makke troch: %1$s</string>
     <string name="settings_email_label">E-post:</string>

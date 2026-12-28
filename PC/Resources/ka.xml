@@ -166,12 +166,14 @@
     <string name="whats_new">Რა არის ახალი</string>
     <string name="whats_new_version">Რა არის ახალი {0}-ში</string>
     <string name="help_voice_examples">"დაასრულეთ ეს ზარი."&#10;"ახლავე გადაიღე ფოტო."&#10;"გადაიღე ფოტო, როცა მთელი ჩემი სახე ჩარჩოშია."&#10;"სკრინშოტის გადაღება."&#10;"მითხარი, როცა ეკრანი ანათებს."&#10;"მოძებნე ინტერნეტში, სადაც შემიძლია ვიყიდო მსგავსი რამ."</string>
-    <string name="release_notes">Proactiview-ის ახალი საერთაშორისო ჯგუფი Telegram-ზე.</string>
+    <string name="release_notes">აპის ვერსია და ავტორები ახლა დახმარებისა და კონტაქტის განყოფილებაშია.</string>
     <string name="call_message">შეტყობინება მოდელს</string>
     <string name="call_message_send">Გაგზავნა</string>
     <string name="call_message_error">Შეტყობინების გაგზავნა ვერ მოხერხდა.</string>
     <string name="call_disable_media">Გამორთეთ მიკროფონი და ვიდეო</string>
     <string name="call_disable_media_global">Გლობალური მალსახმობი მიკროფონისა და ვიდეოს გამორთვისთვის</string>
+    <string name="about_app">Შესახებ</string>
+    <string name="apple_credit">Apple პლატფორმების ვერსია</string>
     <string name="settings_version">Თქვენ იყენებთ ვერსიას {0}.</string>
     <string name="settings_author">Შემქმნელი: {0}</string>
     <string name="settings_email_label">Ელფოსტა:</string>

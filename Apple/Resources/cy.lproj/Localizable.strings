@@ -184,7 +184,7 @@
 "openai_api_key" = "Allwedd API";
 "welcome_start" = "Dechreuwn";
 "call.options" = "Mwy o reolaethau sgwrs";
-"release_notes" = "Grŵp rhyngwladol newydd Proactiview ar Telegram.";
+"release_notes" = "Mae fersiwn yr ap a’i awduron bellach yn yr adran Cymorth a chyswllt.";
 "welcome.description" = "Sgwrsiwch yn fyw â chynorthwyydd a gwrandewch ar ddisgrifiadau o'r hyn y mae'r camera'n ei weld. Yn dibynnu ar y model, gallwch hefyd glywed am newidiadau pwysig heb ofyn.";
 "call.toggle_microphone" = "Tewi meicroffon / Dad-dewi meicroffon";
 "call.toggle_camera" = "Trowch y camera ymlaen / Trowch y camera i ffwrdd";

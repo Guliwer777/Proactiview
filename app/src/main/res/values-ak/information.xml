@@ -11,11 +11,13 @@
     <string name="help_voice">Ɛnne ahyɛde bere a wɔrefrɛ no</string>
     <string name="help_voice_examples">“Fa ɔfrɛ yi ba awiei.”\n“Twa mfonini mprempren.”\n“Twa mfonini bere a m’anim nyinaa wɔ frame no mu no.”\n“Twa mfonini a ɛwɔ screen so.”\n“Ka kyerɛ me bere a screen no hyerɛn.”\n“Hwehwɛ baabi a metumi atɔ biribi te sɛ eyi wɔ wɛbsaet no so.”</string>
     <string name="help_voice_light">“Dan kanea a wɔde tow tow no.”\n“Dum kanea a wɔde tow tow no.”</string>
-    <string name="release_notes">Proactiview amanaman ntam kuw foforo wɔ Telegram so.</string>
+    <string name="release_notes">Wubehu app no nkyerɛase ne wɔn a wɔyɛe no wɔ Mmoa ne nkitahodi mu.</string>
     <string name="call_message_open">Kyerɛw nkrasɛm bi</string>
     <string name="call_message">Nkrasɛm a wɔde kɔma model no</string>
     <string name="call_message_send">Mane</string>
     <string name="call_message_error">Wɔantumi amfa nkrasɛm no ankɔ.</string>
+    <string name="about_app">Fa ho</string>
+    <string name="apple_credit">Apple platforms nkyerɛase</string>
     <string name="settings_version">Wo de version %1$s redi dwuma.</string>
     <string name="settings_author">Ɔbɔɔ no: %1$s</string>
     <string name="settings_email_label">Email:</string>

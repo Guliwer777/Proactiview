@@ -166,12 +166,14 @@
     <string name="whats_new">Шинэ юу байна</string>
     <string name="whats_new_version">{0}-д шинэ зүйл юу байна</string>
     <string name="help_voice_examples">"Энэ дуудлагыг дуусга."&#10;"Одоо зураг ав."&#10;"Миний нүүр бүхэлдээ хүрээн дотор байх үед зураг ав."&#10;"Дэлгэцийн зураг авах."&#10;"Дэлгэц асах үед надад хэлээч."&#10;"Иймэрхүү зүйлийг хаанаас худалдаж авахыг вэбээс хай."</string>
-    <string name="release_notes">Telegram дахь Proactiview-ийн шинэ олон улсын бүлэг.</string>
+    <string name="release_notes">Аппын хувилбар болон зохиогчдын нэрийг одоо Тусламж ба холбоо хэсгээс харж болно.</string>
     <string name="call_message">Загвар руу мессеж илгээх</string>
     <string name="call_message_send">Илгээх</string>
     <string name="call_message_error">Зурвас илгээх боломжгүй.</string>
     <string name="call_disable_media">Микрофон болон видеог унтраа</string>
     <string name="call_disable_media_global">Микрофон болон видеог унтраах глобал товчлол</string>
+    <string name="about_app">Тухай</string>
+    <string name="apple_credit">Apple-ийн платформын хувилбар</string>
     <string name="settings_version">Та {0} хувилбарыг ашиглаж байна.</string>
     <string name="settings_author">Зохиогч: {0}</string>
     <string name="settings_email_label">Имэйл:</string>

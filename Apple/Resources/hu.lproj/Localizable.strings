@@ -184,7 +184,7 @@
 "openai_api_key" = "API kulcs";
 "welcome_start" = "Kezdjük";
 "call.options" = "További beszélgetésvezérlők";
-"release_notes" = "Új nemzetközi Proactiview-csoport a Telegramon.";
+"release_notes" = "Az alkalmazás verziója és készítői mostantól a Súgó és kapcsolat részben találhatók.";
 "welcome.description" = "Beszélgess élőben egy asszisztenssel, és hallgasd meg, mit lát a kamera. Modelltől függően kérés nélkül is hallhat fontos változásokról.";
 "call.toggle_microphone" = "Mikrofon némítása / Mikrofon némításának feloldása";
 "call.toggle_camera" = "Kapcsolja be a kamerát / Kapcsolja ki a kamerát";

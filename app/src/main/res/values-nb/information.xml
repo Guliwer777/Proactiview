@@ -11,11 +11,13 @@
     <string name="help_voice">Talekommandoer under en samtale</string>
     <string name="help_voice_examples">“Avslutt samtalen.”\n“Ta et bilde nå.”\n“Ta et bilde når hele ansiktet mitt er med i bildet.”\n“Ta et skjermbilde.”\n“Si fra når skjermen lyser opp.”\n“Søk på nettet etter hvor jeg kan kjøpe noe lignende.”</string>
     <string name="help_voice_light">\"Slå på lommelykten.\"\n\"Slå av lommelykten.\"</string>
-    <string name="release_notes">Ny internasjonal Proactiview-gruppe på Telegram.</string>
+    <string name="release_notes">Du finner nå appversjonen og utviklerne under Hjelp og kontakt.</string>
     <string name="call_message_open">Skriv en melding</string>
     <string name="call_message">Melding til modellen</string>
     <string name="call_message_send">Sende</string>
     <string name="call_message_error">Meldingen kunne ikke sendes.</string>
+    <string name="about_app">Om</string>
+    <string name="apple_credit">Apple-plattformversjon</string>
     <string name="settings_version">Du bruker versjon %1$s.</string>
     <string name="settings_author">Laget av: %1$s</string>
     <string name="settings_email_label">E-post:</string>

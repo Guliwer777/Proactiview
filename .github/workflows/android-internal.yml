@@ -42,6 +42,10 @@ jobs:
           printf '%s' "$ANDROID_UPLOAD_KEYSTORE_BASE64" | base64 --decode > "$RUNNER_TEMP/proactiview-upload.p12"
           chmod 600 "$RUNNER_TEMP/proactiview-upload.p12"
 
+      - name: Select version and build
+        if: github.ref_type == 'tag'
+        run: python3 .github/scripts/release_version.py "$GITHUB_REF_NAME"
+
       - name: Build signed Android bundle
         env:
           PROACTIVIEW_UPLOAD_STORE_FILE: ${{ runner.temp }}/proactiview-upload.p12
@@ -53,9 +57,7 @@ jobs:
         run: |
           version_args=()
           if [[ "$GITHUB_REF_TYPE" == "tag" ]]; then
-            release_version="${GITHUB_REF_NAME#v}"
-            [[ "$release_version" =~ ^[0-9]+\.[0-9]+(\.[0-9]+)?$ ]]
-            version_args+=("-PproactiviewVersionName=$release_version")
+            version_args+=("-PproactiviewVersionName=$RELEASE_VERSION" "-PproactiviewReleaseBuild=$RELEASE_BUILD")
           fi
           ./gradlew lintRelease bundleRelease \
             "-PproactiviewVersionCode=$((GITHUB_RUN_NUMBER + 1000))" \

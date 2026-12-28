@@ -11,11 +11,13 @@
     <string name="help_voice">دستورات صوتی در حین تماس</string>
     <string name="help_voice_examples">«این تماس را تمام کن.»\n«الان عکس بگیر.»\n«وقتی تمام صورتم در کادر بود، عکس بگیر.»\n«از صفحه عکس بگیر.»\n«وقتی صفحه روشن شد، به من خبر بده.»\n«در اینترنت بگرد و ببین از کجا می‌توانم چیزی شبیه این بخرم.»</string>
     <string name="help_voice_light">\"چراغ قوه را روشن کنید.\"\n\"چراغ قوه را خاموش کن.\"</string>
-    <string name="release_notes">گروه بین‌المللی جدید Proactiview در تلگرام.</string>
+    <string name="release_notes">نسخه و سازندگان برنامه اکنون در بخش راهنما و تماس نمایش داده می‌شوند.</string>
     <string name="call_message_open">پیام بنویس</string>
     <string name="call_message">پیام به مدل</string>
     <string name="call_message_send">ارسال کنید</string>
     <string name="call_message_error">پیام ارسال نشد.</string>
+    <string name="about_app">درباره</string>
+    <string name="apple_credit">نسخه پلتفرم اپل</string>
     <string name="settings_version">شما از نسخه %1$s استفاده می کنید.</string>
     <string name="settings_author">ایجاد شده توسط: %1$s</string>
     <string name="settings_email_label">ایمیل:</string>

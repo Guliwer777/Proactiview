@@ -14,7 +14,9 @@ Read the [privacy policy](https://paoscripts.github.io/privacy.html), [terms of 
 
 Install the APK on Android 8.0 or later. The GitHub and Google Play downloads use the same Android application ID. When switching between APKs with different signing certificates, export your Proactiview history and settings before reinstalling. On Windows, extract the ZIP to a writable folder and run `Proactiview.exe`. The Windows package includes .NET.
 
-The Windows GitHub build checks for updates at startup. It downloads a newer release in the background and verifies the file against the SHA-256 digest published by GitHub. Open the downloaded update from the app, close Proactiview, and extract the ZIP into the existing app folder to keep your `settings.json` there.
+The Windows GitHub build checks for updates at startup, including newer builds of the same version. It downloads a newer release in the background and verifies the file against the SHA-256 digest published by GitHub. Open the downloaded update from the app, close Proactiview, and extract the ZIP into the existing app folder to keep your `settings.json` there.
+
+On Android, iPhone and iPad, the bottom tabs are Home, Conversation history, Help and contact, and Settings. On all platforms, open Help and contact to find the installed version, build number and contributors.
 
 ## Start a conversation
 

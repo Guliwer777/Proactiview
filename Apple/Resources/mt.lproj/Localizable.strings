@@ -184,7 +184,7 @@
 "openai_api_key" = "Ċavetta API";
 "welcome_start" = "Nibdew";
 "call.options" = "Aktar kontrolli tal-konversazzjoni";
-"release_notes" = "Grupp internazzjonali ġdid ta’ Proactiview fuq Telegram.";
+"release_notes" = "Il-verżjoni u l-awturi tal-app issa jinsabu fit-taqsima Għajnuna u kuntatt.";
 "welcome.description" = "Tkellem direttament ma’ assistent u isma’ deskrizzjonijiet ta’ dak li tara l-kamera. Skont il-mudell, tista 'wkoll tisma' dwar bidliet importanti mingħajr ma tistaqsi.";
 "call.toggle_microphone" = "Mikrofonu mute / Attiva l-mikrofonu";
 "call.toggle_camera" = "Ixgħel il-kamera / Itfi l-kamera";

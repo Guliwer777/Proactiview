@@ -11,11 +11,13 @@
     <string name="help_voice">Awọn pipaṣẹ ohun nigba ipe kan</string>
     <string name="help_voice_examples">\"Pari ipe yii.\"\n\"Ya fọto ni bayi.\"\n“Ya fọ́tò nígbà tí gbogbo ojú mi bá hàn nínú àwòrán.”\n\"Ya sikirinifoto.\"\n\"Sọ fun mi nigbati iboju ba tan.\"\n\"Ṣawari aaye ayelujara fun ibiti mo ti le ra nkan bii eyi.\"</string>
     <string name="help_voice_light">\"Tan flashlight.\"\n\"Pa ina filaṣi naa.\"</string>
-    <string name="release_notes">Ẹgbẹ́ Proactiview àgbáyé tuntun lórí Telegram.</string>
+    <string name="release_notes">Ẹ̀yà ìṣàfilọ́lẹ̀ náà àti orúkọ àwọn tó ṣe é wà ní apá Ìrànlọ́wọ́ àti ìbánisọ̀rọ̀ báyìí.</string>
     <string name="call_message_open">Kọ ifiranṣẹ kan</string>
     <string name="call_message">Ifiranṣẹ si awoṣe</string>
     <string name="call_message_send">Firanṣẹ</string>
     <string name="call_message_error">A ko le fi ifiranṣẹ ranṣẹ.</string>
+    <string name="about_app">Nipa</string>
+    <string name="apple_credit">Apple awọn iru ẹrọ version</string>
     <string name="settings_version">O nlo ẹya %1$s.</string>
     <string name="settings_author">Ti a ṣẹda nipasẹ: %1$s</string>
     <string name="settings_email_label">Imeeli:</string>

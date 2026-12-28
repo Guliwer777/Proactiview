@@ -184,7 +184,7 @@
 "openai_api_key" = "API lykill";
 "welcome_start" = "Byrjum";
 "call.options" = "Fleiri samtalsstýringar";
-"release_notes" = "Nýr alþjóðlegur Proactiview-hópur á Telegram.";
+"release_notes" = "Útgáfa forritsins og höfundar þess eru nú undir Hjálp og samband.";
 "welcome.description" = "Talaðu í beinni við aðstoðarmann og fáðu lýsingar á því sem myndavélin sér. Það fer eftir líkaninu, þú getur líka heyrt um mikilvægar breytingar án þess að spyrja.";
 "call.toggle_microphone" = "Slökkva á hljóðnema / Kveikja á hljóðnema";
 "call.toggle_camera" = "Kveiktu á myndavélinni / Slökktu á myndavélinni";

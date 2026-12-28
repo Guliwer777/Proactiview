@@ -18,6 +18,7 @@ import android.content.res.ColorStateList;
 import android.content.res.TypedArray;
 import android.graphics.Color;
 import android.graphics.Insets;
+import android.graphics.drawable.GradientDrawable;
 import android.graphics.Rect;
 import android.graphics.Typeface;
 import android.media.AudioManager;
@@ -85,7 +86,6 @@ import java.util.function.Consumer;
 import java.util.regex.Pattern;
 
 public final class MainActivity extends Activity implements ActiveCall.Listener {
-    private static final String AUTHOR_EMAIL = "paulinagajoch@gmail.com";
     private static final String SHORTCUT_EXTRA = "pl.proactivelive.app.shortcut";
     private static final String SHORTCUT_TOKEN = UUID.randomUUID().toString();
     private static final String VOICE_PREFERENCE = "voice";
@@ -359,7 +359,7 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
     private void readInstalledVersion() {
         try {
             var installed = getPackageManager().getPackageInfo(getPackageName(), 0);
-            installedVersion = installed.versionName;
+            installedVersion = installed.versionName + " (" + BuildConfig.RELEASE_BUILD + ")";
             String previous = preferences.getString("last_run_version", null);
             releaseNotesPending = previous == null ? installed.lastUpdateTime > installed.firstInstallTime
                     : !installedVersion.equals(previous);
@@ -711,7 +711,14 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
                 () -> openInBrowser("https://github.com/paoscripts/Proactiview")), 8);
         add(content, button(R.string.help_telegram, ButtonStyle.SECONDARY,
                 () -> openInBrowser("https://t.me/proactiview")), 8);
-        add(content, authorContact(), 20);
+        add(content, heading(R.string.about_app, 20), 20);
+        TextView version = label(0, 17);
+        version.setText(getString(R.string.settings_version, installedVersion));
+        add(content, version, 4);
+        add(content, authorContact(getString(R.string.settings_author, "Paulina Gajoch"),
+                "paulinagajoch@gmail.com"), 12);
+        add(content, authorContact(getString(R.string.apple_credit) + " · Kazimierz Parzych",
+                "kazek5p@gmail.com"), 12);
     }
 
     private void showTips() {
@@ -749,7 +756,6 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
         screen(Screen.HOME, R.string.app_name, false);
         if (message != 0) setNotice(message);
         if (hasKeys()) add(content, button(R.string.start_call, ButtonStyle.PRIMARY, this::requestCall), 22);
-        add(content, button(R.string.history, ButtonStyle.SECONDARY, () -> showHistory(false, 0)), 10);
         add(content, button(R.string.favorites, ButtonStyle.SECONDARY, () -> showHistory(true, 0)), 10);
         add(content, button(R.string.capture_open, ButtonStyle.SECONDARY, this::openCaptures), 10);
         if (!pendingShortcut && releaseNotesPending) showWhatsNew(true);
@@ -850,10 +856,6 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
         add(content, button(R.string.backup_export, ButtonStyle.SECONDARY,
                 () -> pickBackup(includeKey.isChecked() ? EXPORT_BACKUP_WITH_KEY : EXPORT_BACKUP)), 0);
 
-        TextView version = label(0, 15);
-        version.setText(getString(R.string.settings_version, installedVersion));
-        add(content, version, 20);
-        add(content, authorContact(), 4);
     }
 
     private void showModelSettings() {
@@ -1256,11 +1258,10 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
         return option;
     }
 
-    private TextView authorContact() {
-        String credit = getString(R.string.settings_author, "Paulina Gajoch") + "\n"
-                + getString(R.string.settings_email_label) + " ";
-        SpannableString text = new SpannableString(credit + AUTHOR_EMAIL);
-        text.setSpan(new URLSpan("mailto:" + AUTHOR_EMAIL) {
+    private TextView authorContact(String role, String email) {
+        String credit = role + "\n" + getString(R.string.settings_email_label) + " ";
+        SpannableString text = new SpannableString(credit + email);
+        text.setSpan(new URLSpan("mailto:" + email) {
             @Override
             public void onClick(View view) {
                 try {
@@ -2316,7 +2317,7 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
     }
 
     private void historyScreen(int message) {
-        screen(Screen.HISTORY, favoritesOnly ? R.string.favorites : R.string.history, true);
+        screen(Screen.HISTORY, favoritesOnly ? R.string.favorites : R.string.history, favoritesOnly || selectingHistory);
         if (message != 0) setNotice(message);
     }
 
@@ -2711,12 +2712,16 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
         content = column();
         content.setPadding(dp(20), dp(14), dp(20), dp(24));
         scroll.addView(content, new ScrollView.LayoutParams(-1, -2));
-        if (destination == Screen.HOME || destination == Screen.SETTINGS || destination == Screen.HELP) {
+        if (!back && (destination == Screen.HOME || destination == Screen.HISTORY
+                || destination == Screen.SETTINGS || destination == Screen.HELP)) {
             LinearLayout tabs = new LinearLayout(this);
             tabs.setOrientation(LinearLayout.HORIZONTAL);
-            addTab(tabs, R.string.home_tab, Screen.HOME, () -> showHome(0));
-            addTab(tabs, R.string.settings, Screen.SETTINGS, () -> showSettings(false, 0));
-            addTab(tabs, R.string.help_contact, Screen.HELP, this::showHelp);
+            tabs.setBackgroundColor(Color.WHITE);
+            tabs.setPadding(0, dp(4), 0, dp(4));
+            addTab(tabs, R.string.home_tab, R.drawable.tab_home, Screen.HOME, () -> showHome(0));
+            addTab(tabs, R.string.history, R.drawable.tab_history, Screen.HISTORY, () -> showHistory(false, 0));
+            addTab(tabs, R.string.help_contact, R.drawable.tab_help, Screen.HELP, this::showHelp);
+            addTab(tabs, R.string.settings, R.drawable.tab_settings, Screen.SETTINGS, () -> showSettings(false, 0));
             page.addView(tabs, new LinearLayout.LayoutParams(-1, -2));
         }
         applyInsets(page);
@@ -2734,15 +2739,35 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
         add(content, notice, 0);
     }
 
-    private void addTab(LinearLayout tabs, int title, Screen destination, Runnable action) {
-        Button tab = button(title, screen == destination ? ButtonStyle.PRIMARY : ButtonStyle.SECONDARY, () -> {
+    private void addTab(LinearLayout tabs, int title, int icon, Screen destination, Runnable action) {
+        Button tab = button(title, ButtonStyle.SECONDARY, () -> {
             if (screen != destination && !backupBusy) action.run();
         });
+        tab.setBackgroundTintList(null);
+        tab.setBackgroundResource(android.R.drawable.list_selector_background);
         tab.setSelected(screen == destination);
         tab.setMinWidth(0);
-        tab.setPadding(dp(4), dp(6), dp(4), dp(6));
-        tab.setTextSize(15);
-        tabs.addView(tab, new LinearLayout.LayoutParams(0, -2, 1));
+        tab.setMinHeight(dp(60));
+        tab.setPadding(dp(2), dp(4), dp(2), dp(4));
+        tab.setCompoundDrawablesWithIntrinsicBounds(0, icon, 0, 0);
+        tab.setCompoundDrawablePadding(dp(3));
+        tab.setTextSize(12);
+        tab.setMinLines(2);
+        tab.setMaxLines(2);
+        tab.setAutoSizeTextTypeUniformWithConfiguration(9, 12, 1, android.util.TypedValue.COMPLEX_UNIT_SP);
+        tab.setContentDescription(getText(title));
+        LinearLayout cell = column();
+        cell.addView(tab, new LinearLayout.LayoutParams(-1, -2));
+        GradientDrawable indicator = new GradientDrawable();
+        indicator.setCornerRadius(dp(2));
+        indicator.setColor(screen == destination ? INK : Color.TRANSPARENT);
+        View mark = new View(this);
+        mark.setImportantForAccessibility(View.IMPORTANT_FOR_ACCESSIBILITY_NO);
+        mark.setBackground(indicator);
+        LinearLayout.LayoutParams line = new LinearLayout.LayoutParams(dp(32), dp(3));
+        line.gravity = Gravity.CENTER_HORIZONTAL;
+        cell.addView(mark, line);
+        tabs.addView(cell, new LinearLayout.LayoutParams(0, -2, 1));
     }
 
     private Toolbar addUpToolbar(LinearLayout parent, Runnable goUp) {

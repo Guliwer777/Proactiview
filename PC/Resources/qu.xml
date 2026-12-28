@@ -166,12 +166,14 @@
     <string name="whats_new">Imataq musuq</string>
     <string name="whats_new_version">Imataq musuq kachkan {0} nisqapi</string>
     <string name="help_voice_examples">“Kay waqyakuyta tukuchiy”.&#10;“Kunanqa fotota horqoy”, nispa.&#10;“Lliw uyay marcopi kachkaptin fotota hurquy”.&#10;“Pantallapa fotonta hurquy.”&#10;“Pantalla k’anchariqtin willaway”, nispa.&#10;“Web nisqapi maskhay maymantachus kay hinata rantiyman chayta”.</string>
-    <string name="release_notes">Telegram nisqapi musuq Proactiview huñu tukuy pachamanta.</string>
+    <string name="release_notes">Apppa versiyonninta hinaspa ruwaqkunata Kallpanchaywan tupay nisqapi tarinki.</string>
     <string name="call_message">Modeloman willakuy</string>
     <string name="call_message_send">Apachiy</string>
     <string name="call_message_error">Chay willakuytaqa manam apachiyta atirqakuchu.</string>
     <string name="call_disable_media">Microfonota videotapas wañuchiy</string>
     <string name="call_disable_media_global">Micrófonota videotapas wañuchinapaq pachantinpi llalliq</string>
+    <string name="about_app">Sobre</string>
+    <string name="apple_credit">Apple plataformakuna versión</string>
     <string name="settings_version">{0} nisqa laya llamk’achkanki.</string>
     <string name="settings_author">Paqarisqa: {0}</string>
     <string name="settings_email_label">Correo electrónico:</string>

@@ -166,12 +166,14 @@
     <string name="whats_new">O que hai de novo</string>
     <string name="whats_new_version">Novidades en {0}</string>
     <string name="help_voice_examples">"Finalizar esta chamada".&#10;"Saca unha foto agora".&#10;"Sacar unha foto cando todo o meu rostro estea no marco".&#10;"Fai unha captura de pantalla".&#10;"Dime cando se ilumine a pantalla".&#10;"Busca na web onde podo mercar algo así".</string>
-    <string name="release_notes">Novo grupo internacional de Proactiview en Telegram.</string>
+    <string name="release_notes">Agora podes consultar a versión e os autores da aplicación en Axuda e contacto.</string>
     <string name="call_message">Mensaxe ao modelo</string>
     <string name="call_message_send">Enviar</string>
     <string name="call_message_error">Non se puido enviar a mensaxe.</string>
     <string name="call_disable_media">Desactiva o micrófono e o vídeo</string>
     <string name="call_disable_media_global">Atallo global para desactivar o micrófono e o vídeo</string>
+    <string name="about_app">Sobre</string>
+    <string name="apple_credit">Versión de plataformas de Apple</string>
     <string name="settings_version">Estás a usar a versión {0}.</string>
     <string name="settings_author">Creado por: {0}</string>
     <string name="settings_email_label">Correo electrónico:</string>

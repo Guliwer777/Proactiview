@@ -141,7 +141,7 @@
 "call.media_paused" = "Micro, caméra et lumières désactivés.";
 "call.default_name" = "Conversation";
 "call.state_failed" = "Erreur: %@";
-"settings.about_section" = "? propos";
+"settings.about_section" = "À propos";
 "settings.original_author" = "Créé par";
 "settings.apple_version" = "Version pour les plateformes Apple";
 "call.screen_start" = "Partager l’écran principal";
@@ -203,7 +203,7 @@
 "openai_api_key" = "Clé API";
 "welcome_start" = "Commençons";
 "call.options" = "Autres commandes de conversation";
-"release_notes" = "Nouveau groupe international de Proactiview sur Telegram.";
+"release_notes" = "La rubrique Aide et contact indique désormais la version, le numéro de build et les auteurs. Sur Android, l’historique a son propre onglet. Windows détecte les nouvelles compilations d’une même version.";
 "welcome.description" = "Discutez en direct avec un assistant et écoutez la description de ce que voit la caméra. L’assistant peut décrire les changements importants dans l’image sans que vous ayez à poser de question.";
 "call.toggle_microphone" = "Couper le microphone / Réactiver le microphone";
 "call.toggle_camera" = "Activer la caméra / Désactiver la caméra";

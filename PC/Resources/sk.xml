@@ -166,12 +166,14 @@
     <string name="whats_new">Čo je nové</string>
     <string name="whats_new_version">Čo je nové v {0}</string>
     <string name="help_voice_examples">„Ukonči hovor.“&#10;„Odfoť to teraz.“&#10;„Urob fotku, keď bude celá moja tvár v zábere.“&#10;„Urob snímku obrazovky.“&#10;„Daj mi vedieť, keď sa rozsvieti obrazovka.“&#10;„Nájdi na internete, kde sa dá kúpiť niečo podobné.“</string>
-    <string name="release_notes">Nová medzinárodná skupina Proactiview na Telegrame.</string>
+    <string name="release_notes">Verziu aplikácie a jej autorov teraz nájdete v časti Pomoc a kontakt.</string>
     <string name="call_message">Správa pre modelku</string>
     <string name="call_message_send">Odoslať</string>
     <string name="call_message_error">Správu nebolo možné odoslať.</string>
     <string name="call_disable_media">Vypnite mikrofón a video</string>
     <string name="call_disable_media_global">Globálna skratka na vypnutie mikrofónu a videa</string>
+    <string name="about_app">O</string>
+    <string name="apple_credit">Verzia platformy Apple</string>
     <string name="settings_version">Používate verziu {0}.</string>
     <string name="settings_author">Vytvoril: {0}</string>
     <string name="settings_email_label">Email:</string>

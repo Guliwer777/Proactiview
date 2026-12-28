@@ -11,11 +11,13 @@
     <string name="help_voice">Orduithe gutha le linn glao</string>
     <string name="help_voice_examples">“Cuir deireadh leis an nglao seo.”\n“Glac grianghraf anois.”\n\"Glac grianghraf nuair atá m\'aghaidh iomlán sa fhráma.\"\n“Tóg seat scáileáin.”\n\"Inis dom nuair a lasann an scáileán.\"\n“Cuardaigh an gréasán áit ar féidir liom rud éigin mar seo a cheannach.”</string>
     <string name="help_voice_light">“Cuir an flashlight ar siúl.”\n“Múch an flashlight.”</string>
-    <string name="release_notes">Grúpa idirnáisiúnta nua Proactiview ar Telegram.</string>
+    <string name="release_notes">Tá leagan an aip agus ainmneacha na n-údar ar fáil anois faoi Chabhair agus teagmháil.</string>
     <string name="call_message_open">Scríobh teachtaireacht</string>
     <string name="call_message">Teachtaireacht chuig an tsamhail</string>
     <string name="call_message_send">Seol</string>
     <string name="call_message_error">Níorbh fhéidir an teachtaireacht a sheoladh.</string>
+    <string name="about_app">Maidir</string>
+    <string name="apple_credit">Leagan Apple ardán</string>
     <string name="settings_version">Tá leagan %1$s á úsáid agat.</string>
     <string name="settings_author">Cruthaithe ag: %1$s</string>
     <string name="settings_email_label">Ríomhphost:</string>

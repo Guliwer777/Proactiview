@@ -11,11 +11,13 @@
     <string name="help_voice">Ahots-aginduak dei batean zehar</string>
     <string name="help_voice_examples">\"Amaitu dei hau\".\n\"Atera argazki bat orain\".\n\"Atera argazki bat nire aurpegi osoa markoan dagoenean\".\n\"Hartu pantaila-argazkia\".\n\"Esadazu pantaila noiz pizten den\".\n\"Bilatu sarean non erosi dezakedan horrelako zerbait\".</string>
     <string name="help_voice_light">\"Piztu linterna.\"\n\"Itzali linterna.\"</string>
-    <string name="release_notes">Proactiview-ren nazioarteko talde berria Telegramen.</string>
+    <string name="release_notes">Aplikazioaren bertsioa eta egileak Laguntza eta kontaktua atalean daude orain.</string>
     <string name="call_message_open">Idatzi mezu bat</string>
     <string name="call_message">Mezua ereduari</string>
     <string name="call_message_send">Bidali</string>
     <string name="call_message_error">Ezin izan da mezua bidali.</string>
+    <string name="about_app">Buruz</string>
+    <string name="apple_credit">Apple plataformaren bertsioa</string>
     <string name="settings_version">%1$s bertsioa erabiltzen ari zara.</string>
     <string name="settings_author">Sortzailea: %1$s</string>
     <string name="settings_email_label">Posta elektronikoa:</string>

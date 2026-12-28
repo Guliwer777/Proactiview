@@ -166,12 +166,14 @@
     <string name="whats_new">Šta ima novo</string>
     <string name="whats_new_version">Šta je novo u {0}</string>
     <string name="help_voice_examples">"Završi ovaj poziv."&#10;“Uslikaj sada.”&#10;“Fotografiraj kada mi je cijelo lice u kadru.”&#10;"Napravi snimak ekrana."&#10;"Reci mi kada se ekran upali."&#10;“Potražite na webu gdje mogu kupiti ovako nešto.”</string>
-    <string name="release_notes">Nova međunarodna grupa Proactiview na Telegramu.</string>
+    <string name="release_notes">Verzija i autori aplikacije sada su u odjeljku Pomoć i kontakt.</string>
     <string name="call_message">Poruka modelu</string>
     <string name="call_message_send">Pošalji</string>
     <string name="call_message_error">Poruka nije mogla biti poslana.</string>
     <string name="call_disable_media">Isključite mikrofon i video</string>
     <string name="call_disable_media_global">Globalna prečica za isključivanje mikrofona i videa</string>
+    <string name="about_app">O</string>
+    <string name="apple_credit">Verzija Apple platforme</string>
     <string name="settings_version">Koristite verziju {0}.</string>
     <string name="settings_author">Kreirao: {0}</string>
     <string name="settings_email_label">Email:</string>

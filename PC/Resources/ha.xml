@@ -166,12 +166,14 @@
     <string name="whats_new">Me ke faruwa</string>
     <string name="whats_new_version">Menene sabo a cikin {0}</string>
     <string name="help_voice_examples">"Karshen wannan kiran."&#10;"Dauki hoto yanzu."&#10;"Ɗauki hoto lokacin da gaba ɗaya fuskata ke cikin firam."&#10;"Dauki screenshot."&#10;"Fada min lokacin da allon ya haskaka."&#10;"Bincika gidan yanar gizon inda zan iya siyan wani abu kamar wannan."</string>
-    <string name="release_notes">Sabuwar ƙungiyar Proactiview ta duniya a Telegram.</string>
+    <string name="release_notes">Yanzu za ka ga sigar manhajar da sunayen masu ƙirƙirarta a sashen Taimako da tuntuɓa.</string>
     <string name="call_message">Saƙo ga samfurin</string>
     <string name="call_message_send">Aika</string>
     <string name="call_message_error">Ba a iya aika saƙon ba.</string>
     <string name="call_disable_media">Kashe makirufo da bidiyo</string>
     <string name="call_disable_media_global">Hanyar gajeriyar hanya ta duniya don kashe makirufo da bidiyo</string>
+    <string name="about_app">Game da</string>
+    <string name="apple_credit">Apple dandamali version</string>
     <string name="settings_version">Kuna amfani da sigar {0}.</string>
     <string name="settings_author">Wanda ya kirkira: {0}</string>
     <string name="settings_email_label">Imel:</string>

@@ -11,11 +11,13 @@
     <string name="help_voice">Stemmekommandoer under et opkald</string>
     <string name="help_voice_examples">“Afslut opkaldet.”\n“Tag et billede nu.”\n“Tag et billede, når hele mit ansigt er med på billedet.”\n“Tag et skærmbillede.”\n“Sig til, når skærmen lyser op.”\n“Find ud af på nettet, hvor jeg kan købe noget lignende.”</string>
     <string name="help_voice_light">\"Tænd lommelygten.\"\n\"Sluk lommelygten.\"</string>
-    <string name="release_notes">Ny international Proactiview-gruppe på Telegram.</string>
+    <string name="release_notes">Du finder nu appens version og ophavspersoner under Hjælp og kontakt.</string>
     <string name="call_message_open">Skriv en besked</string>
     <string name="call_message">Besked til modellen</string>
     <string name="call_message_send">Sende</string>
     <string name="call_message_error">Meddelelsen kunne ikke sendes.</string>
+    <string name="about_app">Om</string>
+    <string name="apple_credit">Version til Apple-platforme</string>
     <string name="settings_version">Du bruger version %1$s.</string>
     <string name="settings_author">Skabt af: %1$s</string>
     <string name="settings_email_label">E-mail:</string>

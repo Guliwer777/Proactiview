@@ -11,11 +11,13 @@
     <string name="help_voice">Balss komandas sarunas laikā</string>
     <string name="help_voice_examples">“Pabeidz zvanu.”\n“Nofotografē tagad.”\n“Nofotografē, kad visa mana seja būs kadrā.”\n“Uzņem ekrānuzņēmumu.”\n“Pasaki, kad ekrāns iedegsies.”\n“Sameklē internetā, kur es varu nopirkt kaut ko līdzīgu.”</string>
     <string name="help_voice_light">“Ieslēdz lukturīti.”\n“Izslēdz lukturīti.”</string>
-    <string name="release_notes">Jauna starptautiska Proactiview grupa lietotnē Telegram.</string>
+    <string name="release_notes">Lietotnes versija un autori tagad ir norādīti sadaļā Palīdzība un kontakti.</string>
     <string name="call_message_open">Uzrakstiet ziņu</string>
     <string name="call_message">Ziņa modelei</string>
     <string name="call_message_send">Sūtīt</string>
     <string name="call_message_error">Ziņojumu nevarēja nosūtīt.</string>
+    <string name="about_app">Par</string>
+    <string name="apple_credit">Apple platformas versija</string>
     <string name="settings_version">Jūs izmantojat versiju %1$s.</string>
     <string name="settings_author">Izveidoja: %1$s</string>
     <string name="settings_email_label">E-pasts:</string>

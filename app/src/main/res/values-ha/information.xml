@@ -11,11 +11,13 @@
     <string name="help_voice">Umarnin murya yayin kira</string>
     <string name="help_voice_examples">\"Karshen wannan kiran.\"\n\"Dauki hoto yanzu.\"\n\"Ɗauki hoto lokacin da gaba ɗaya fuskata ke cikin firam.\"\n\"Dauki screenshot.\"\n\"Fada min lokacin da allon ya haskaka.\"\n\"Bincika gidan yanar gizon inda zan iya siyan wani abu kamar wannan.\"</string>
     <string name="help_voice_light">\"Kuna walƙiya.\"\n\"A kashe tocila.\"</string>
-    <string name="release_notes">Sabuwar ƙungiyar Proactiview ta duniya a Telegram.</string>
+    <string name="release_notes">Yanzu za ka ga sigar manhajar da sunayen masu ƙirƙirarta a sashen Taimako da tuntuɓa.</string>
     <string name="call_message_open">Rubuta sako</string>
     <string name="call_message">Saƙo ga samfurin</string>
     <string name="call_message_send">Aika</string>
     <string name="call_message_error">Ba a iya aika saƙon ba.</string>
+    <string name="about_app">Game da</string>
+    <string name="apple_credit">Apple dandamali version</string>
     <string name="settings_version">Kuna amfani da sigar %1$s.</string>
     <string name="settings_author">Wanda ya kirkira: %1$s</string>
     <string name="settings_email_label">Imel:</string>

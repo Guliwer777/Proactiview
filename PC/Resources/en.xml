@@ -167,12 +167,14 @@
     <string name="whats_new">What’s new</string>
     <string name="whats_new_version">What’s new in {0}</string>
     <string name="help_voice_examples">“End this call.”&#10;“Take a photo now.”&#10;“Take a photo when my whole face is in the frame.”&#10;“Take a screenshot.”&#10;“Tell me when the screen lights up.”&#10;“Search the web for where I can buy something like this.”</string>
-    <string name="release_notes">Join the new international Proactiview group on Telegram from Help and contact. Help and contact also links to the GitHub repository. The welcome screen now identifies Gemini Live Duplex 1 in the shared settings option. On Windows, screen readers read the model order instructions once and keyboard focus follows the model you move.</string>
+    <string name="release_notes">Help and contact now shows the installed version, build number and each contributor’s role. On Android, conversation history has its own tab. The Windows updater now detects newer builds of the same version.</string>
     <string name="call_message">Message to the model</string>
     <string name="call_message_send">Send</string>
     <string name="call_message_error">The message could not be sent.</string>
     <string name="call_disable_media">Turn off microphone and video</string>
     <string name="call_disable_media_global">Global shortcut to turn off microphone and video</string>
+    <string name="about_app">About</string>
+    <string name="apple_credit">Apple platforms version</string>
     <string name="settings_version">You’re using version {0}.</string>
     <string name="settings_author">Created by: {0}</string>
     <string name="settings_email_label">Email:</string>

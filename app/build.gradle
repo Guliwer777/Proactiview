@@ -8,8 +8,9 @@ def uploadKeyAlias = System.getenv('PROACTIVIEW_UPLOAD_KEY_ALIAS')
 def uploadKeyPassword = System.getenv('PROACTIVIEW_UPLOAD_KEY_PASSWORD')
 def hasUploadSigning = uploadStoreFile && uploadStorePassword && uploadKeyAlias && uploadKeyPassword
 def contentReportEndpoint = System.getenv('PROACTIVIEW_REPORT_ENDPOINT') ?: ''
-def proactiviewVersionCode = (project.findProperty('proactiviewVersionCode') ?: '42').toInteger()
-def proactiviewVersionName = project.findProperty('proactiviewVersionName') ?: '5.3.3'
+def proactiviewVersionCode = (project.findProperty('proactiviewVersionCode') ?: '43').toInteger()
+def proactiviewVersionName = project.findProperty('proactiviewVersionName') ?: '5.3.4'
+def proactiviewReleaseBuild = (project.findProperty('proactiviewReleaseBuild') ?: '1').toInteger()
 
 android {
     namespace 'pl.proactivelive.app'
@@ -25,6 +26,7 @@ android {
         targetSdk 36
         versionCode proactiviewVersionCode
         versionName proactiviewVersionName
+        buildConfigField 'int', 'RELEASE_BUILD', proactiviewReleaseBuild.toString()
         buildConfigField 'String', 'CONTENT_REPORT_ENDPOINT', '"' + contentReportEndpoint.replace('\\', '\\\\').replace('"', '\\"') + '"'
     }
 

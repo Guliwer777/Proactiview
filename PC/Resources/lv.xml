@@ -166,12 +166,14 @@
     <string name="whats_new">Kas jauns</string>
     <string name="whats_new_version">Kas jauns {0}</string>
     <string name="help_voice_examples">“Pabeidz zvanu.”&#10;“Nofotografē tagad.”&#10;“Nofotografē, kad visa mana seja būs kadrā.”&#10;“Uzņem ekrānuzņēmumu.”&#10;“Pasaki, kad ekrāns iedegsies.”&#10;“Sameklē internetā, kur es varu nopirkt kaut ko līdzīgu.”</string>
-    <string name="release_notes">Jauna starptautiska Proactiview grupa lietotnē Telegram.</string>
+    <string name="release_notes">Lietotnes versija un autori tagad ir norādīti sadaļā Palīdzība un kontakti.</string>
     <string name="call_message">Ziņa modelei</string>
     <string name="call_message_send">Sūtīt</string>
     <string name="call_message_error">Ziņojumu nevarēja nosūtīt.</string>
     <string name="call_disable_media">Izslēdziet mikrofonu un video</string>
     <string name="call_disable_media_global">Globālā saīsne, lai izslēgtu mikrofonu un video</string>
+    <string name="about_app">Par</string>
+    <string name="apple_credit">Apple platformas versija</string>
     <string name="settings_version">Jūs izmantojat versiju {0}.</string>
     <string name="settings_author">Izveidoja: {0}</string>
     <string name="settings_email_label">E-pasts:</string>

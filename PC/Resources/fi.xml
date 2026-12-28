@@ -166,12 +166,14 @@
     <string name="whats_new">Mitä uutta</string>
     <string name="whats_new_version">Mitä uutta {0}:ssä</string>
     <string name="help_voice_examples">”Lopeta puhelu.”&#10;”Ota kuva nyt.”&#10;”Ota kuva, kun koko kasvoni näkyvät kuvassa.”&#10;”Ota kuvakaappaus.”&#10;”Kerro, kun näyttö syttyy.”&#10;”Etsi netistä, mistä voisin ostaa jotain tällaista.”</string>
-    <string name="release_notes">Uusi kansainvälinen Proactiview-ryhmä Telegramissa.</string>
+    <string name="release_notes">Sovelluksen versio ja tekijät näkyvät nyt Ohje ja yhteystiedot -osiossa.</string>
     <string name="call_message">Viesti mallille</string>
     <string name="call_message_send">Lähetä</string>
     <string name="call_message_error">Viestiä ei voitu lähettää.</string>
     <string name="call_disable_media">Sammuta mikrofoni ja video</string>
     <string name="call_disable_media_global">Yleinen pikakuvake mikrofonin ja videon sammuttamiseen</string>
+    <string name="about_app">Noin</string>
+    <string name="apple_credit">Apple-alustojen versio</string>
     <string name="settings_version">Käytät versiota {0}.</string>
     <string name="settings_author">Luonut: {0}</string>
     <string name="settings_email_label">Sähköposti:</string>

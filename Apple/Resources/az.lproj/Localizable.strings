@@ -184,7 +184,7 @@
 "openai_api_key" = "API açarı";
 "welcome_start" = "Başlayaq";
 "call.options" = "Daha çox söhbət nəzarəti";
-"release_notes" = "Telegramda yeni beynəlxalq Proactiview qrupu.";
+"release_notes" = "Tətbiqin versiyası və müəllifləri indi Yardım və əlaqə bölməsində göstərilir.";
 "welcome.description" = "köməkçi ilə canlı danışın və kameranın gördüklərinin təsvirini dinləyin. Modeldən asılı olaraq, vacib dəyişiklikləri soruşmadan da eşidə bilərsiniz.";
 "call.toggle_microphone" = "Mikrofonu susdur / Mikrofonun səsini açın";
 "call.toggle_camera" = "Kameranı yandırın / Kameranı söndürün";

@@ -184,7 +184,7 @@
 "openai_api_key" = "የኤፒአይ ቁልፍ";
 "welcome_start" = "እንጀምር";
 "call.options" = "ተጨማሪ የውይይት መቆጣጠሪያዎች";
-"release_notes" = "አዲስ ዓለም አቀፍ የProactiview ቡድን በTelegram ላይ.";
+"release_notes" = "የመተግበሪያውን ስሪትና ፈጣሪዎች በእገዛ እና እውቂያ ክፍል ውስጥ ያገኛሉ።";
 "welcome.description" = "ከረዳት ጋር በቀጥታ ይነጋገሩ፣ ካሜራው የሚያየውንም መግለጫ ያዳምጡ። በአምሳያው ላይ በመመስረት, ሳይጠይቁ ስለ አስፈላጊ ለውጦችም መስማት ይችላሉ.";
 "call.toggle_microphone" = "ማይክሮፎን ድምጸ-ከል አድርግ / የማይክሮፎን ድምጸ-ከል አንሳ";
 "call.toggle_camera" = "ካሜራውን ያብሩ / ካሜራውን ያጥፉ";

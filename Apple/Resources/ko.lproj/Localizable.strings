@@ -184,7 +184,7 @@
 "openai_api_key" = "API 키";
 "welcome_start" = "시작하기";
 "call.options" = "더 많은 대화 제어 기능";
-"release_notes" = "Telegram에 새로운 Proactiview 국제 그룹이 생겼습니다.";
+"release_notes" = "앱 버전, 빌드 번호와 제작자 정보가 도움말 및 연락처로 이동했습니다. Android에서는 대화 기록이 별도 탭에 표시됩니다. Windows에서는 같은 버전의 새 빌드도 감지합니다.";
 "welcome.description" = "도우미와 실시간으로 대화하고 카메라에 보이는 장면에 대한 설명을 들어 보세요. 모델에 따라 중요한 변경 사항을 묻지 않고도 들을 수도 있습니다.";
 "call.toggle_microphone" = "마이크 음소거 / 마이크 음소거 해제";
 "call.toggle_camera" = "카메라 켜기 / 카메라 끄기";

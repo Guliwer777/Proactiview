@@ -184,7 +184,7 @@
 "openai_api_key" = "yawe sa API";
 "welcome_start" = "Magsugod ta";
 "call.options" = "Dugang nga kontrol sa panag-istoryahanay";
-"release_notes" = "Bag-ong internasyonal nga grupo sa Proactiview sa Telegram.";
+"release_notes" = "Makita na ang bersyon ug mga naghimo sa app sa Tabang ug kontak.";
 "welcome.description" = "Pakigsulti sa usa ka katabang sa aktuwal nga oras ug paminawa ang paghulagway sa makita sa kamera. Depende sa modelo, makadungog ka usab bahin sa hinungdanon nga mga pagbag-o nga wala’y pangutana.";
 "call.toggle_microphone" = "Ihilum ang mikropono / I-unmute ang mikropono";
 "call.toggle_camera" = "I-on ang camera / I-off ang camera";

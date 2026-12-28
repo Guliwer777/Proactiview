@@ -166,12 +166,14 @@
     <string name="whats_new">Apa yang baharu</string>
     <string name="whats_new_version">Apa yang baharu dalam {0}</string>
     <string name="help_voice_examples">“Tamatkan panggilan ini.”&#10;“Ambil gambar sekarang.”&#10;"Ambil gambar apabila seluruh wajah saya berada dalam bingkai."&#10;“Ambil tangkapan skrin.”&#10;"Beritahu saya apabila skrin menyala."&#10;"Cari di web untuk mengetahui tempat saya boleh membeli sesuatu seperti ini."</string>
-    <string name="release_notes">Kumpulan antarabangsa Proactiview baharu di Telegram.</string>
+    <string name="release_notes">Versi dan pencipta apl kini disenaraikan dalam bahagian Bantuan dan hubungan.</string>
     <string name="call_message">Mesej kepada model</string>
     <string name="call_message_send">Hantar</string>
     <string name="call_message_error">Mesej tidak dapat dihantar.</string>
     <string name="call_disable_media">Matikan mikrofon dan video</string>
     <string name="call_disable_media_global">Pintasan global untuk mematikan mikrofon dan video</string>
+    <string name="about_app">Tentang</string>
+    <string name="apple_credit">Versi platform Apple</string>
     <string name="settings_version">Anda menggunakan versi {0}.</string>
     <string name="settings_author">Dicipta oleh: {0}</string>
     <string name="settings_email_label">E-mel:</string>

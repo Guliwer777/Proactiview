@@ -184,7 +184,7 @@
 "openai_api_key" = "API金鑰";
 "welcome_start" = "開始使用";
 "call.options" = "更多對話控制";
-"release_notes" = "Proactiview 在 Telegram 上成立了新的國際交流群。";
+"release_notes" = "版本號、組建編號和開發者資訊已移至「說明與聯絡」。Android 版的對話記錄現在有獨立的分頁。Windows 版可偵測同一版本的新組建。";
 "welcome.description" = "與助理即時對話，並聆聽對相機所見內容的描述。助理也能主動描述畫面中的重要變化，無需你提問。";
 "call.toggle_microphone" = "麥克風靜音 / 取消麥克風靜音";
 "call.toggle_camera" = "開啟相機 / 關閉相機";

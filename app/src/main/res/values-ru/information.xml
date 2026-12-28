@@ -11,11 +11,13 @@
     <string name="help_voice">Голосовые команды во время звонка</string>
     <string name="help_voice_examples">«Заверши разговор».\n«Сделай фото сейчас».\n«Сделай фото, когда всё моё лицо будет видно».\n«Сделай снимок экрана».\n«Сообщи, когда экран загорится».\n«Найди в интернете, где можно купить что-то похожее».</string>
     <string name="help_voice_light">«Включи фонарик».\n«Выключи фонарик».</string>
-    <string name="release_notes">Новая международная группа Proactiview в Telegram.</string>
+    <string name="release_notes">Версия приложения, номер сборки и сведения об авторах теперь в разделе «Помощь и контакты». На Android история разговоров получила отдельную вкладку. Windows обнаруживает новые сборки одной версии.</string>
     <string name="call_message_open">Написать сообщение</string>
     <string name="call_message">Сообщение модели</string>
     <string name="call_message_send">Отправить</string>
     <string name="call_message_error">Не удалось отправить сообщение.</string>
+    <string name="about_app">О приложении</string>
+    <string name="apple_credit">Версия для платформ Apple</string>
     <string name="settings_version">Вы используете версию %1$s.</string>
     <string name="settings_author">Автор: %1$s</string>
     <string name="settings_email_label">Электронная почта:</string>

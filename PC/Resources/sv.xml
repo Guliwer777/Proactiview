@@ -166,12 +166,14 @@
     <string name="whats_new">Vad är nytt</string>
     <string name="whats_new_version">Vad är nytt i {0}</string>
     <string name="help_voice_examples">”Avsluta samtalet.”&#10;”Ta ett foto nu.”&#10;”Ta ett foto när hela mitt ansikte är med i bilden.”&#10;”Ta en skärmdump.”&#10;”Säg till när skärmen tänds.”&#10;”Sök på nätet efter var jag kan köpa något liknande.”</string>
-    <string name="release_notes">Ny internationell Proactiview-grupp på Telegram.</string>
+    <string name="release_notes">Du hittar nu appversionen och upphovspersonerna under Hjälp och kontakt.</string>
     <string name="call_message">Meddelande till modellen</string>
     <string name="call_message_send">Skicka</string>
     <string name="call_message_error">Meddelandet kunde inte skickas.</string>
     <string name="call_disable_media">Stäng av mikrofon och video</string>
     <string name="call_disable_media_global">Global genväg för att stänga av mikrofon och video</string>
+    <string name="about_app">Om</string>
+    <string name="apple_credit">Apples plattformsversion</string>
     <string name="settings_version">Du använder version {0}.</string>
     <string name="settings_author">Skapad av: {0}</string>
     <string name="settings_email_label">E-post:</string>

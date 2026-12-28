@@ -11,11 +11,13 @@
     <string name="help_voice">Гласовни команди за време на повик</string>
     <string name="help_voice_examples">„Завршете го овој повик“.\n„Фотографирајте сега“.\n„Фотографирајте кога целото мое лице е во кадарот“.\n„Направете слика од екранот“.\n„Кажи ми кога ќе светне екранот“.\n„Пребарај на интернет каде можам да купам вакво нешто“.</string>
     <string name="help_voice_light">„Вклучете ја батериската ламба“.\n„Исклучете ја батериската ламба“.</string>
-    <string name="release_notes">Нова меѓународна група на Proactiview на Telegram.</string>
+    <string name="release_notes">Верзијата и авторите на апликацијата сега се во делот Помош и контакт.</string>
     <string name="call_message_open">Напишете порака</string>
     <string name="call_message">Порака до моделот</string>
     <string name="call_message_send">Испрати</string>
     <string name="call_message_error">Пораката не можеше да се испрати.</string>
+    <string name="about_app">За</string>
+    <string name="apple_credit">Верзија на платформи на Apple</string>
     <string name="settings_version">Ја користите верзијата %1$s.</string>
     <string name="settings_author">Создадено од: %1$s</string>
     <string name="settings_email_label">Е-пошта:</string>

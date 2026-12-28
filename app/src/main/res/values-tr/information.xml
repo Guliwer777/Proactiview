@@ -11,11 +11,13 @@
     <string name="help_voice">Arama sırasında sesli komutlar</string>
     <string name="help_voice_examples">“Bu görüşmeyi bitir.”\n“Şimdi bir fotoğraf çek.”\n“Yüzümün tamamı kadraja girince fotoğraf çek.”\n“Ekran görüntüsü al.”\n“Ekran aydınlanınca bana haber ver.”\n“Buna benzer bir şeyi nereden alabileceğimi internette ara.”</string>
     <string name="help_voice_light">\"El fenerini aç.\"\n\"El fenerini kapat.\"</string>
-    <string name="release_notes">Telegram’da yeni uluslararası Proactiview grubu.</string>
+    <string name="release_notes">Uygulamanın sürümü ve geliştiricileri artık Yardım ve iletişim bölümünde yer alıyor.</string>
     <string name="call_message_open">Bir mesaj yaz</string>
     <string name="call_message">Modele mesaj</string>
     <string name="call_message_send">Göndermek</string>
     <string name="call_message_error">Mesaj gönderilemedi.</string>
+    <string name="about_app">Hakkında</string>
+    <string name="apple_credit">Apple platformları sürümü</string>
     <string name="settings_version">%1$s sürümünü kullanıyorsunuz.</string>
     <string name="settings_author">Oluşturan: %1$s</string>
     <string name="settings_email_label">E-posta:</string>

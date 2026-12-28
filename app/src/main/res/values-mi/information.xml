@@ -11,11 +11,13 @@
     <string name="help_voice">Nga tono reo i te wa e waea ana</string>
     <string name="help_voice_examples">\"Whakamutua tenei waea.\"\n\"Tangohia he whakaahua inaianei.\"\n\"Tangohia he whakaahua ina ko toku mata katoa kei roto i te anga.\"\n“Hopukina he whakaahua o te mata.”\n\"Korero mai ki ahau ina whiti te mata.\"\n\"Rapuhia te paetukutuku mo te waahi ka taea e au te hoko i tetahi mea penei.\"</string>
     <string name="help_voice_light">“Kia te rama rama.”\n\"Whakawetohia te rama rama.\"</string>
-    <string name="release_notes">He rōpū ā-ao hou mō Proactiview ki Telegram.</string>
+    <string name="release_notes">Kei te wāhanga Āwhina me te whakapā te putanga o te taupānga me ngā ingoa o ngā kaihanga.</string>
     <string name="call_message_open">Tuhia he karere</string>
     <string name="call_message">Karere ki te tauira</string>
     <string name="call_message_send">Tukua</string>
     <string name="call_message_error">Kāore i taea te tuku te karere.</string>
+    <string name="about_app">Mō</string>
+    <string name="apple_credit">Putanga tüäpapa Apple</string>
     <string name="settings_version">Kei te whakamahi koe i te putanga %1$s.</string>
     <string name="settings_author">Na: %1$s</string>
     <string name="settings_email_label">Īmēra:</string>

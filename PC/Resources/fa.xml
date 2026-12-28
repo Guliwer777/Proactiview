@@ -166,12 +166,14 @@
     <string name="whats_new">چه چیزی جدید است</string>
     <string name="whats_new_version">آنچه در {0} جدید است</string>
     <string name="help_voice_examples">«این تماس را تمام کن.»&#10;«الان عکس بگیر.»&#10;«وقتی تمام صورتم در کادر بود، عکس بگیر.»&#10;«از صفحه عکس بگیر.»&#10;«وقتی صفحه روشن شد، به من خبر بده.»&#10;«در اینترنت بگرد و ببین از کجا می‌توانم چیزی شبیه این بخرم.»</string>
-    <string name="release_notes">گروه بین‌المللی جدید Proactiview در تلگرام.</string>
+    <string name="release_notes">نسخه و سازندگان برنامه اکنون در بخش راهنما و تماس نمایش داده می‌شوند.</string>
     <string name="call_message">پیام به مدل</string>
     <string name="call_message_send">ارسال کنید</string>
     <string name="call_message_error">پیام ارسال نشد.</string>
     <string name="call_disable_media">میکروفون و ویدئو را خاموش کنید</string>
     <string name="call_disable_media_global">میانبر جهانی برای خاموش کردن میکروفون و ویدیو</string>
+    <string name="about_app">درباره</string>
+    <string name="apple_credit">نسخه پلتفرم اپل</string>
     <string name="settings_version">شما از نسخه {0} استفاده می کنید.</string>
     <string name="settings_author">ایجاد شده توسط: {0}</string>
     <string name="settings_email_label">ایمیل:</string>

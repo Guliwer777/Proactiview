@@ -184,7 +184,7 @@
 "openai_api_key" = "API kľúč";
 "welcome_start" = "Začíname";
 "call.options" = "Viac ovládacích prvkov konverzácie";
-"release_notes" = "Nová medzinárodná skupina Proactiview na Telegrame.";
+"release_notes" = "Verziu aplikácie a jej autorov teraz nájdete v časti Pomoc a kontakt.";
 "welcome.description" = "Rozprávajte sa naživo s asistentom a vypočujte si opis toho, čo vidí kamera. V závislosti od modelu môžete bez opýtania počuť aj dôležité zmeny.";
 "call.toggle_microphone" = "Stlmiť mikrofón / Zapnúť mikrofón";
 "call.toggle_camera" = "Zapnite fotoaparát / Vypnite fotoaparát";

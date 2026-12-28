@@ -166,12 +166,14 @@
     <string name="whats_new">Nea ɛyɛ foforo</string>
     <string name="whats_new_version">Nea ɛyɛ foforo wɔ {0} mu</string>
     <string name="help_voice_examples">“Fa ɔfrɛ yi ba awiei.”&#10;“Twa mfonini mprempren.”&#10;“Twa mfonini bere a m’anim nyinaa wɔ frame no mu no.”&#10;“Twa mfonini a ɛwɔ screen so.”&#10;“Ka kyerɛ me bere a screen no hyerɛn.”&#10;“Hwehwɛ baabi a metumi atɔ biribi te sɛ eyi wɔ wɛbsaet no so.”</string>
-    <string name="release_notes">Proactiview amanaman ntam kuw foforo wɔ Telegram so.</string>
+    <string name="release_notes">Wubehu app no nkyerɛase ne wɔn a wɔyɛe no wɔ Mmoa ne nkitahodi mu.</string>
     <string name="call_message">Nkrasɛm a wɔde kɔma model no</string>
     <string name="call_message_send">Mane</string>
     <string name="call_message_error">Wɔantumi amfa nkrasɛm no ankɔ.</string>
     <string name="call_disable_media">Dum afiri a wɔde kasa ne video</string>
     <string name="call_disable_media_global">Wiase nyinaa kwan tiawa a wobɛfa so adum afiri a wɔde kasa ne video</string>
+    <string name="about_app">Fa ho</string>
+    <string name="apple_credit">Apple platforms nkyerɛase</string>
     <string name="settings_version">Wo de version {0} redi dwuma.</string>
     <string name="settings_author">Ɔbɔɔ no: {0}</string>
     <string name="settings_email_label">Email:</string>

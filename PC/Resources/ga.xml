@@ -166,12 +166,14 @@
     <string name="whats_new">Cad atá nua</string>
     <string name="whats_new_version">Cad atá nua i {0}</string>
     <string name="help_voice_examples">“Cuir deireadh leis an nglao seo.”&#10;“Glac grianghraf anois.”&#10;"Glac grianghraf nuair atá m'aghaidh iomlán sa fhráma."&#10;“Tóg seat scáileáin.”&#10;"Inis dom nuair a lasann an scáileán."&#10;“Cuardaigh an gréasán áit ar féidir liom rud éigin mar seo a cheannach.”</string>
-    <string name="release_notes">Grúpa idirnáisiúnta nua Proactiview ar Telegram.</string>
+    <string name="release_notes">Tá leagan an aip agus ainmneacha na n-údar ar fáil anois faoi Chabhair agus teagmháil.</string>
     <string name="call_message">Teachtaireacht chuig an tsamhail</string>
     <string name="call_message_send">Seol</string>
     <string name="call_message_error">Níorbh fhéidir an teachtaireacht a sheoladh.</string>
     <string name="call_disable_media">Múch an micreafón agus an físeán</string>
     <string name="call_disable_media_global">Aicearra domhanda chun micreafón agus físeáin a mhúchadh</string>
+    <string name="about_app">Maidir</string>
+    <string name="apple_credit">Leagan Apple ardán</string>
     <string name="settings_version">Tá leagan {0} á úsáid agat.</string>
     <string name="settings_author">Cruthaithe ag: {0}</string>
     <string name="settings_email_label">Ríomhphost:</string>

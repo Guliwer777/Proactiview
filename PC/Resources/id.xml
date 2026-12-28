@@ -164,12 +164,14 @@
     <string name="whats_new">Yang baru</string>
     <string name="whats_new_version">Yang baru di versi {0}</string>
     <string name="help_voice_examples">“Akhiri panggilan ini.”&#10;“Ambil foto sekarang.”&#10;“Ambil foto saat seluruh wajah saya terlihat.”&#10;“Ambil tangkapan layar.”&#10;“Beri tahu saya saat layar menyala.”&#10;“Cari di internet tempat membeli barang seperti ini.”</string>
-    <string name="release_notes">Grup internasional Proactiview baru di Telegram.</string>
+    <string name="release_notes">Versi dan pembuat aplikasi kini tercantum di bagian Bantuan dan kontak.</string>
     <string name="call_message">Pesan untuk model</string>
     <string name="call_message_send">Kirim</string>
     <string name="call_message_error">Pesan tidak dapat dikirim.</string>
     <string name="call_disable_media">Matikan mikrofon dan video</string>
     <string name="call_disable_media_global">Pintasan global untuk mematikan mikrofon dan video</string>
+    <string name="about_app">Tentang aplikasi</string>
+    <string name="apple_credit">Versi platform Apple</string>
     <string name="settings_version">Anda menggunakan versi {0}.</string>
     <string name="settings_author">Dibuat oleh: {0}</string>
     <string name="settings_email_label">Email:</string>

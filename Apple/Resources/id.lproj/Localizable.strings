@@ -203,7 +203,7 @@
 "openai_api_key" = "Kunci API";
 "welcome_start" = "Mari mulai";
 "call.options" = "Kontrol percakapan lainnya";
-"release_notes" = "Grup internasional Proactiview baru di Telegram.";
+"release_notes" = "Versi dan pembuat aplikasi kini tercantum di bagian Bantuan dan kontak.";
 "welcome.description" = "Ngobrol langsung dengan asisten dan dengarkan deskripsi yang dilihat kamera. Tergantung pada modelnya, Anda juga dapat mendengar perubahan penting tanpa bertanya.";
 "call.toggle_microphone" = "Bisukan mikrofon / Aktifkan mikrofon";
 "call.toggle_camera" = "Aktifkan kamera / Nonaktifkan kamera";

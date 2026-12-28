@@ -341,10 +341,22 @@ private struct HelpView: View {
             NavigationLink(L("home.whats_new")) { WhatsNewView() }
             Button(L("help_github")) { openURL(URL(string: "https://github.com/paoscripts/Proactiview")!) }
             Button(L("help_telegram")) { openURL(URL(string: "https://t.me/proactiview")!) }
-            Link("paulinagajoch@gmail.com", destination: URL(string: "mailto:paulinagajoch@gmail.com")!)
-            Link("kazek5p@gmail.com", destination: URL(string: "mailto:kazek5p@gmail.com")!)
+            Section(L("settings.about_section")) {
+                Text(String(format: L("settings.version"), installedAppVersion))
+                contact(L("settings.original_author"), name: "Paulina Gajoch", email: "paulinagajoch@gmail.com")
+                contact(L("settings.apple_version"), name: "Kazimierz Parzych", email: "kazek5p@gmail.com")
+            }
         }
         .navigationTitle(L("help_contact"))
+    }
+
+    private func contact(_ role: String, name: String, email: String) -> some View {
+        VStack(alignment: .leading, spacing: 4) {
+            Text(role).font(.headline)
+            Text(name)
+            Link(email, destination: URL(string: "mailto:" + email)!)
+        }
+        .padding(.vertical, 4)
     }
 }
 
@@ -385,7 +397,9 @@ private struct WhatsNewView: View {
 }
 
 private var installedAppVersion: String {
-    Bundle.main.object(forInfoDictionaryKey: "CFBundleShortVersionString") as? String ?? "5.3.3"
+    let version = Bundle.main.object(forInfoDictionaryKey: "CFBundleShortVersionString") as? String ?? "5.3.4"
+    guard let build = Bundle.main.object(forInfoDictionaryKey: "CFBundleVersion") as? String else { return version }
+    return "\(version) (\(build))"
 }
 
 private struct HomeNavigationLabel: View {
@@ -1186,24 +1200,6 @@ private struct SettingsView: View {
                     .font(.footnote)
             }
 
-            Section(L("settings.about_section")) {
-                Text(String(format: L("settings.version"), installedAppVersion))
-                VStack(alignment: .leading, spacing: 4) {
-                    Text(L("settings.original_author"))
-                        .font(.headline)
-                    Text("Paulina Gajoch")
-                    Link("paulinagajoch@gmail.com", destination: URL(string: "mailto:paulinagajoch@gmail.com")!)
-                }
-                .padding(.vertical, 4)
-
-                VStack(alignment: .leading, spacing: 4) {
-                    Text(L("settings.apple_version"))
-                        .font(.headline)
-                    Text("Kazimierz Parzych")
-                    Link("kazek5p@gmail.com", destination: URL(string: "mailto:kazek5p@gmail.com")!)
-                }
-                .padding(.vertical, 4)
-            }
         }
         #if os(iOS)
         .toggleStyle(.switch)

@@ -184,7 +184,7 @@
 "openai_api_key" = "Eochair API";
 "welcome_start" = "Tosaímis";
 "call.options" = "Tuilleadh rialuithe comhrá";
-"release_notes" = "Grúpa idirnáisiúnta nua Proactiview ar Telegram.";
+"release_notes" = "Tá leagan an aip agus ainmneacha na n-údar ar fáil anois faoi Chabhair agus teagmháil.";
 "welcome.description" = "Labhair beo le cúntóir agus éist le cur síos ar a bhfeiceann an ceamara. Ag brath ar an tsamhail, is féidir leat a chloisteáil freisin faoi athruithe tábhachtacha gan iarraidh.";
 "call.toggle_microphone" = "Balbhaigh micreafón / Díbhalbhaigh micreafón";
 "call.toggle_camera" = "Cuir an ceamara ar siúl / Múch an ceamara";

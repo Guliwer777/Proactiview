@@ -166,12 +166,14 @@
     <string name="whats_new">Що нового</string>
     <string name="whats_new_version">Що нового в {0}</string>
     <string name="help_voice_examples">«Заверши дзвінок.»&#10;«Зроби фото зараз.»&#10;«Зроби фото, коли все моє обличчя буде в кадрі.»&#10;«Зроби знімок екрана.»&#10;«Дай знати, коли екран засвітиться.»&#10;«Знайди в інтернеті, де можна купити щось подібне.»</string>
-    <string name="release_notes">Нова міжнародна група Proactiview у Telegram.</string>
+    <string name="release_notes">Версію програми, номер збірки та відомості про авторів перенесено до розділу «Довідка й контакти». На Android історія розмов має окрему вкладку. Windows виявляє нові збірки тієї самої версії.</string>
     <string name="call_message">Повідомлення моделі</string>
     <string name="call_message_send">Надіслати</string>
     <string name="call_message_error">Не вдалося надіслати повідомлення.</string>
     <string name="call_disable_media">Вимкніть мікрофон і відео</string>
     <string name="call_disable_media_global">Глобальний ярлик для вимкнення мікрофона та відео</string>
+    <string name="about_app">Про</string>
+    <string name="apple_credit">Версія для платформ Apple</string>
     <string name="settings_version">Ви використовуєте версію {0}.</string>
     <string name="settings_author">Автор: {0}</string>
     <string name="settings_email_label">Електронна пошта:</string>

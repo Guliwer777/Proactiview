@@ -166,12 +166,14 @@
     <string name="whats_new">Што новага</string>
     <string name="whats_new_version">Што новага ў {0}</string>
     <string name="help_voice_examples">«Завяршы размову.»&#10;«Зрабі фота зараз.»&#10;«Зрабі фота, калі ўвесь мой твар будзе ў кадры.»&#10;«Зрабі здымак экрана.»&#10;«Дай знаць, калі экран загарыцца.»&#10;«Пашукай у інтэрнэце, дзе можна купіць нешта падобнае.»</string>
-    <string name="release_notes">Новая міжнародная група Proactiview у Telegram.</string>
+    <string name="release_notes">Звесткі пра версію і аўтараў праграмы цяпер у раздзеле «Дапамога і кантакты».</string>
     <string name="call_message">Паведамленне мадэлі</string>
     <string name="call_message_send">Адправіць</string>
     <string name="call_message_error">Паведамленне не можа быць адпраўлена.</string>
     <string name="call_disable_media">Выключыць мікрафон і відэа</string>
     <string name="call_disable_media_global">Глабальны ярлык для выключэння мікрафона і відэа</string>
+    <string name="about_app">Аб</string>
+    <string name="apple_credit">Версія платформы Apple</string>
     <string name="settings_version">Вы выкарыстоўваеце версію {0}.</string>
     <string name="settings_author">Стварыў: {0}</string>
     <string name="settings_email_label">Электронная пошта:</string>

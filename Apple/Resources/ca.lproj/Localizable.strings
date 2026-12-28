@@ -184,7 +184,7 @@
 "openai_api_key" = "Clau de l'API";
 "welcome_start" = "Comencem";
 "call.options" = "Més controls de conversa";
-"release_notes" = "Nou grup internacional de Proactiview a Telegram.";
+"release_notes" = "Ara trobaràs la versió i els autors de l’aplicació a Ajuda i contacte.";
 "welcome.description" = "Parla en directe amb un assistent i escolta la descripció del que veu la càmera. Depenent del model, també podeu escoltar canvis importants sense demanar-los.";
 "call.toggle_microphone" = "Silencia el micròfon / Activa el micròfon";
 "call.toggle_camera" = "Enceneu la càmera / Apagueu la càmera";

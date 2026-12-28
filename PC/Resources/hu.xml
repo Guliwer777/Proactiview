@@ -166,12 +166,14 @@
     <string name="whats_new">Újdonságok</string>
     <string name="whats_new_version">A {0} újdonságai</string>
     <string name="help_voice_examples">„Fejezd be a hívást.”&#10;„Most készíts egy fotót.”&#10;„Készíts fotót, amikor az egész arcom látszik a képen.”&#10;„Készíts képernyőképet.”&#10;„Szólj, amikor felvillan a képernyő.”&#10;„Keresd meg az interneten, hol vehetek ilyesmit.”</string>
-    <string name="release_notes">Új nemzetközi Proactiview-csoport a Telegramon.</string>
+    <string name="release_notes">Az alkalmazás verziója és készítői mostantól a Súgó és kapcsolat részben találhatók.</string>
     <string name="call_message">Üzenet a modellnek</string>
     <string name="call_message_send">Elküld</string>
     <string name="call_message_error">Az üzenetet nem sikerült elküldeni.</string>
     <string name="call_disable_media">Kapcsolja ki a mikrofont és a videót</string>
     <string name="call_disable_media_global">Globális parancsikon a mikrofon és a videó kikapcsolásához</string>
+    <string name="about_app">Körülbelül</string>
+    <string name="apple_credit">Apple platform verzió</string>
     <string name="settings_version">Ön a {0} verziót használja.</string>
     <string name="settings_author">Készítette: {0}</string>
     <string name="settings_email_label">Email:</string>

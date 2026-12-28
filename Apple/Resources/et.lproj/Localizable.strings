@@ -184,7 +184,7 @@
 "openai_api_key" = "API võti";
 "welcome_start" = "Alustame";
 "call.options" = "Rohkem vestluse juhtelemente";
-"release_notes" = "Uus rahvusvaheline Proactiviewi grupp Telegramis.";
+"release_notes" = "Rakenduse versioon ja autorid on nüüd jaotises Abi ja kontakt.";
 "welcome.description" = "Vestle reaalajas abilisega ja kuula, mida kaamera näeb. Olenevalt mudelist saad olulistest muudatustest kuulda ka küsimata.";
 "call.toggle_microphone" = "Mikrofoni vaigistamine / Tühista mikrofoni vaigistus";
 "call.toggle_camera" = "Lülitage kaamera sisse / Lülitage kaamera välja";

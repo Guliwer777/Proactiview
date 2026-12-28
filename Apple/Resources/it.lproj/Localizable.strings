@@ -184,7 +184,7 @@
 "openai_api_key" = "Chiave API";
 "welcome_start" = "Iniziamo";
 "call.options" = "Più controlli di conversazione";
-"release_notes" = "Nuovo gruppo internazionale di Proactiview su Telegram.";
+"release_notes" = "La versione, il numero di build e gli autori sono ora in Aiuto e contatti. Su Android la cronologia ha una scheda dedicata. Windows rileva le nuove build della stessa versione.";
 "welcome.description" = "Parla in diretta con un assistente e ascolta le descrizioni di ciò che vede la fotocamera. L’assistente può descrivere i cambiamenti importanti nell’immagine anche senza una domanda.";
 "call.toggle_microphone" = "Microfono muto / Attiva il microfono";
 "call.toggle_camera" = "Accendi la fotocamera / Spegni la fotocamera";

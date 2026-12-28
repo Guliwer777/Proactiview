@@ -11,11 +11,13 @@
     <string name="help_voice">کال کے دوران صوتی احکامات</string>
     <string name="help_voice_examples">”یہ کال ختم کرو۔“\n”ابھی تصویر کھینچو۔“\n”جب میرا پورا چہرہ فریم میں ہو تو تصویر کھینچو۔“\n”اسکرین شاٹ لو۔“\n”اسکرین روشن ہو جائے تو مجھے بتاؤ۔“\n”انٹرنیٹ پر تلاش کرو کہ ایسی چیز کہاں خرید سکتا ہوں۔“</string>
     <string name="help_voice_light">”ٹارچ آن کرو۔“\n”ٹارچ آف کرو۔“</string>
-    <string name="release_notes">Telegram پر نیا بین الاقوامی Proactiview گروپ.</string>
+    <string name="release_notes">ایپ کا ورژن اور اسے بنانے والوں کے نام اب مدد اور رابطے کے حصے میں ہیں۔</string>
     <string name="call_message_open">پیغام لکھیں</string>
     <string name="call_message">ماڈل کو پیغام</string>
     <string name="call_message_send">بھیجیں</string>
     <string name="call_message_error">پیغام نہیں بھیجا جا سکا۔</string>
+    <string name="about_app">ایپ کے بارے میں</string>
+    <string name="apple_credit">Apple پلیٹ فارمز کے لیے ورژن</string>
     <string name="settings_version">آپ ورژن %1$s استعمال کر رہے ہیں۔</string>
     <string name="settings_author">تخلیق کار: %1$s</string>
     <string name="settings_email_label">ای میل:</string>

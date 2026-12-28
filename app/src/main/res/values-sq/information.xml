@@ -11,11 +11,13 @@
     <string name="help_voice">Komandat zanore gjatë një telefonate</string>
     <string name="help_voice_examples">\"Përfundoni këtë telefonatë.\"\n\"Bëni një foto tani.\"\n\"Bëni një foto kur e gjithë fytyra ime është në kornizë.\"\n\"Bëni një pamje nga ekrani.\"\n\"Më thuaj kur të ndizet ekrani.\"\n\"Kërko në ueb se ku mund të blej diçka të tillë.\"</string>
     <string name="help_voice_light">\"Ndizni elektrik dore.\"\n\"Fike elektrik dore.\"</string>
-    <string name="release_notes">Grupi i ri ndërkombëtar i Proactiview në Telegram.</string>
+    <string name="release_notes">Versionin dhe autorët e aplikacionit tani i gjeni te Ndihma dhe kontakti.</string>
     <string name="call_message_open">Shkruani një mesazh</string>
     <string name="call_message">Mesazh modeles</string>
     <string name="call_message_send">Dërgo</string>
     <string name="call_message_error">Mesazhi nuk mund të dërgohej.</string>
+    <string name="about_app">Rreth</string>
+    <string name="apple_credit">Versioni i platformave Apple</string>
     <string name="settings_version">Po përdorni versionin %1$s.</string>
     <string name="settings_author">Krijuar nga: %1$s</string>
     <string name="settings_email_label">Email:</string>

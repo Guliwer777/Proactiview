@@ -166,12 +166,14 @@
     <string name="whats_new">Wat is nuut</string>
     <string name="whats_new_version">Wat is nuut in {0}</string>
     <string name="help_voice_examples">"Beëindig hierdie oproep."&#10;"Neem nou 'n foto."&#10;"Neem 'n foto wanneer my hele gesig in die raam is."&#10;"Neem 'n skermskoot."&#10;"Sê vir my wanneer die skerm lig."&#10;"Soek op die web waar ek so iets kan koop."</string>
-    <string name="release_notes">Nuwe internasionale Proactiview-groep op Telegram.</string>
+    <string name="release_notes">Die weergawe en outeurs verskyn nou onder Hulp en kontak.</string>
     <string name="call_message">Boodskap aan die model</string>
     <string name="call_message_send">Stuur</string>
     <string name="call_message_error">Die boodskap kon nie gestuur word nie.</string>
     <string name="call_disable_media">Skakel mikrofoon en video af</string>
     <string name="call_disable_media_global">Globale kortpad om mikrofoon en video af te skakel</string>
+    <string name="about_app">Oor</string>
+    <string name="apple_credit">Apple platforms weergawe</string>
     <string name="settings_version">Jy gebruik weergawe {0}.</string>
     <string name="settings_author">Geskep deur: {0}</string>
     <string name="settings_email_label">E-pos:</string>

@@ -11,11 +11,13 @@
     <string name="help_voice">الأوامر الصوتية أثناء المكالمة</string>
     <string name="help_voice_examples">«أنهِ هذه المكالمة».\n«التقط صورة الآن».\n«التقط صورة عندما يظهر وجهي بالكامل».\n«التقط لقطة شاشة».\n«أخبرني عندما تضيء الشاشة».\n«ابحث في الإنترنت عن مكان شراء شيء كهذا».</string>
     <string name="help_voice_light">«شغّل المصباح».\n«أطفئ المصباح».</string>
-    <string name="release_notes">مجموعة Proactiview الدولية الجديدة على Telegram.</string>
+    <string name="release_notes">يمكنك الآن معرفة إصدار التطبيق وأسماء المطورين في قسم المساعدة والتواصل.</string>
     <string name="call_message_open">كتابة رسالة</string>
     <string name="call_message">رسالة إلى النموذج</string>
     <string name="call_message_send">إرسال</string>
     <string name="call_message_error">تعذر إرسال الرسالة.</string>
+    <string name="about_app">حول التطبيق</string>
+    <string name="apple_credit">نسخة منصات Apple</string>
     <string name="settings_version">أنت تستخدم الإصدار %1$s.</string>
     <string name="settings_author">من تطوير: %1$s</string>
     <string name="settings_email_label">البريد الإلكتروني:</string>

@@ -166,12 +166,14 @@
     <string name="whats_new">Wat is nij</string>
     <string name="whats_new_version">Wat is nij yn {0}</string>
     <string name="help_voice_examples">"Beëinigje dizze oprop."&#10;"Nim in foto no."&#10;"Nim in foto as myn hiele gesicht yn it frame is."&#10;"Nim in skermôfbylding."&#10;"Fertel my as it skerm opljochtet."&#10;"Sykje op it web wêr't ik sa'n ding kin keapje."</string>
-    <string name="release_notes">Nije ynternasjonale Proactiview-groep op Telegram.</string>
+    <string name="release_notes">De ferzje en de makkers fan de app steane no ûnder Help en kontakt.</string>
     <string name="call_message">Berjocht oan it model</string>
     <string name="call_message_send">Stjoere</string>
     <string name="call_message_error">It berjocht koe net ferstjoerd wurde.</string>
     <string name="call_disable_media">Mikrofoan en fideo útsette</string>
     <string name="call_disable_media_global">Globale fluchtoets om mikrofoan en fideo út te skeakeljen</string>
+    <string name="about_app">Oer</string>
+    <string name="apple_credit">Apple platfoarms ferzje</string>
     <string name="settings_version">Jo brûke ferzje {0}.</string>
     <string name="settings_author">Makke troch: {0}</string>
     <string name="settings_email_label">E-post:</string>

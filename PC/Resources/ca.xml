@@ -166,12 +166,14 @@
     <string name="whats_new">Què hi ha de nou</string>
     <string name="whats_new_version">Novetats a {0}</string>
     <string name="help_voice_examples">«Acaba la trucada.»&#10;«Fes una foto ara.»&#10;«Fes una foto quan se’m vegi tota la cara a la imatge.»&#10;«Fes una captura de pantalla.»&#10;«Avisa’m quan s’encengui la pantalla.»&#10;«Busca a Internet on puc comprar una cosa semblant.»</string>
-    <string name="release_notes">Nou grup internacional de Proactiview a Telegram.</string>
+    <string name="release_notes">Ara trobaràs la versió i els autors de l’aplicació a Ajuda i contacte.</string>
     <string name="call_message">Missatge al model</string>
     <string name="call_message_send">Enviar</string>
     <string name="call_message_error">No s'ha pogut enviar el missatge.</string>
     <string name="call_disable_media">Apagueu el micròfon i el vídeo</string>
     <string name="call_disable_media_global">Drecera global per desactivar el micròfon i el vídeo</string>
+    <string name="about_app">Sobre</string>
+    <string name="apple_credit">Versió de plataformes Apple</string>
     <string name="settings_version">Esteu utilitzant la versió {0}.</string>
     <string name="settings_author">Creat per: {0}</string>
     <string name="settings_email_label">Correu electrònic:</string>

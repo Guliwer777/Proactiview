@@ -11,11 +11,13 @@
     <string name="help_voice">Codka amarrada inta lagu jiro wicitaanka</string>
     <string name="help_voice_examples">\"Dhamee wicitaankan.\"\n\"Hadda sawir qaad.\"\n\"Sawir ka qaad marka wejigayga oo dhan uu ku dhex jiro qaabka.\"\n“Ka qaad sawir shaashadda.”\n\"Ii sheeg marka ay shaashadu iftiimiso.\"\n\"Ka raadi shabakada meesha aan ka iibsan karo wax sidan oo kale ah.\"</string>
     <string name="help_voice_light">\"Daar tooshashka.\"\n\"Dami tooshashka.\"</string>
-    <string name="release_notes">Kooxda cusub ee caalamiga ah ee Proactiview ee Telegram.</string>
+    <string name="release_notes">Nooca abka iyo magacyada dadka sameeyay hadda waxay ku jiraan qaybta Caawimaad iyo xiriir.</string>
     <string name="call_message_open">Qor fariin</string>
     <string name="call_message">Fariinta ku socota qaabka</string>
     <string name="call_message_send">Dir</string>
     <string name="call_message_error">Fariinta waa la diri waayay</string>
+    <string name="about_app">Ku saabsan</string>
+    <string name="apple_credit">Version dhufto ee Apple</string>
     <string name="settings_version">Waxaad isticmaalaysaa nooca %1$s.</string>
     <string name="settings_author">Waxaa sameeyay: %1$s</string>
     <string name="settings_email_label">Iimayl:</string>

@@ -11,11 +11,13 @@
     <string name="help_voice">Glasovne naredbe tijekom poziva</string>
     <string name="help_voice_examples">„Završi poziv.”\n„Fotografiraj sada.”\n„Fotografiraj kad mi cijelo lice bude u kadru.”\n„Napravi snimku zaslona.”\n„Javi mi kad se zaslon upali.”\n„Potraži na internetu gdje mogu kupiti nešto slično.”</string>
     <string name="help_voice_light">\"Uključi svjetiljku.\"\n\"Isključi svjetiljku.\"</string>
-    <string name="release_notes">Nova međunarodna grupa Proactiview na Telegramu.</string>
+    <string name="release_notes">Verzija i autori aplikacije sada su u odjeljku Pomoć i kontakt.</string>
     <string name="call_message_open">Napiši poruku</string>
     <string name="call_message">Poruka modelu</string>
     <string name="call_message_send">Poslati</string>
     <string name="call_message_error">Poruka nije mogla biti poslana.</string>
+    <string name="about_app">Oko</string>
+    <string name="apple_credit">Verzija platforme Apple</string>
     <string name="settings_version">Vi koristite verziju %1$s.</string>
     <string name="settings_author">Kreirao: %1$s</string>
     <string name="settings_email_label">Email:</string>

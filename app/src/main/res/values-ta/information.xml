@@ -11,11 +11,13 @@
     <string name="help_voice">அழைப்பின் போது குரல் கட்டளைகள்</string>
     <string name="help_voice_examples">\"இந்த அழைப்பை முடிக்கவும்.\"\n\"இப்போது புகைப்படம் எடு.\"\n\"எனது முழு முகமும் சட்டத்தில் இருக்கும்போது புகைப்படம் எடு.\"\n\"ஸ்கிரீன்ஷாட் எடு.\"\n\"திரை ஒளிரும் போது சொல்லுங்கள்.\"\n\"இது போன்ற ஒன்றை நான் எங்கே வாங்க முடியும் என்று இணையத்தில் தேடவும்.\"</string>
     <string name="help_voice_light">\"ஒளிவிளக்கை இயக்கவும்.\"\n\"விளக்கை அணைக்கவும்.\"</string>
-    <string name="release_notes">Telegram இல் புதிய சர்வதேச Proactiview குழு.</string>
+    <string name="release_notes">செயலியின் பதிப்பும் உருவாக்கியவர்களின் பெயர்களும் இப்போது உதவி மற்றும் தொடர்பு பிரிவில் உள்ளன.</string>
     <string name="call_message_open">ஒரு செய்தியை எழுதுங்கள்</string>
     <string name="call_message">மாதிரிக்கு செய்தி</string>
     <string name="call_message_send">அனுப்பு</string>
     <string name="call_message_error">செய்தியை அனுப்ப முடியவில்லை.</string>
+    <string name="about_app">பற்றி</string>
+    <string name="apple_credit">ஆப்பிள் இயங்குதளங்களின் பதிப்பு</string>
     <string name="settings_version">நீங்கள் %1$s பதிப்பைப் பயன்படுத்துகிறீர்கள்.</string>
     <string name="settings_author">உருவாக்கியவர்: %1$s</string>
     <string name="settings_email_label">மின்னஞ்சல்:</string>

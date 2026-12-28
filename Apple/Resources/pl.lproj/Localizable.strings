@@ -205,7 +205,7 @@
 "openai_api_key" = "Klucz API";
 "welcome_start" = "Zaczynamy";
 "call.options" = "Więcej opcji sterowania rozmową";
-"release_notes" = "Powstała międzynarodowa grupa Proactiview na Telegramie. Dołącz do niej w sekcji Pomoc i kontakt. Dodaliśmy też przycisk otwierający repozytorium na GitHubie. Na ekranie powitalnym wiadomo teraz, że wspólne ustawienia dotyczą Gemini Live Duplex 1. W Windows czytnik ekranu odczytuje instrukcję zmiany kolejności modeli tylko raz, a fokus pozostaje na przesuwanym modelu.";
+"release_notes" = "Numer wersji, numer kompilacji i informacje o autorach znajdziesz teraz w sekcji Pomoc i kontakt. Na Androidzie historia rozmów ma własną zakładkę. Aktualizator Windows wykrywa także nowsze kompilacje tej samej wersji.";
 "welcome.description" = "Rozmawiaj na żywo z asystentem i słuchaj opisów tego, co widzi kamera. Asystent może samodzielnie opisać istotną zmianę w obrazie, nawet gdy o nic nie pytasz.";
 "call.toggle_microphone" = "Przełącz mikrofon";
 "call.toggle_camera" = "Przełącz kamerę";

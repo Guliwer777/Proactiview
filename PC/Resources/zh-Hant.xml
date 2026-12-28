@@ -166,12 +166,14 @@
     <string name="whats_new">什麼是新的</string>
     <string name="whats_new_version">{0} 的新功能</string>
     <string name="help_voice_examples">「結束通話。」&#10;「現在拍一張照片。」&#10;「等我的整張臉都入鏡時再拍照。」&#10;「擷取螢幕畫面。」&#10;「螢幕亮起時告訴我。」&#10;「上網查一下哪裡能買到類似的東西。」</string>
-    <string name="release_notes">Proactiview 在 Telegram 上成立了新的國際交流群。</string>
+    <string name="release_notes">版本號、組建編號和開發者資訊已移至「說明與聯絡」。Android 版的對話記錄現在有獨立的分頁。Windows 版可偵測同一版本的新組建。</string>
     <string name="call_message">給模特兒留言</string>
     <string name="call_message_send">傳送</string>
     <string name="call_message_error">訊息無法發送。</string>
     <string name="call_disable_media">關閉麥克風和視頻</string>
     <string name="call_disable_media_global">關閉麥克風和視訊的全局快捷方式</string>
+    <string name="about_app">關於</string>
+    <string name="apple_credit">蘋果平台版本</string>
     <string name="settings_version">您使用的是 {0} 版本。</string>
     <string name="settings_author">創建者： {0}</string>
     <string name="settings_email_label">電子郵件：</string>

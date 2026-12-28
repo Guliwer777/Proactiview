@@ -11,11 +11,13 @@
     <string name="help_voice">Äänikomennot puhelun aikana</string>
     <string name="help_voice_examples">”Lopeta puhelu.”\n”Ota kuva nyt.”\n”Ota kuva, kun koko kasvoni näkyvät kuvassa.”\n”Ota kuvakaappaus.”\n”Kerro, kun näyttö syttyy.”\n”Etsi netistä, mistä voisin ostaa jotain tällaista.”</string>
     <string name="help_voice_light">\"Kytke taskulamppu päälle.\"\n\"Sammuta taskulamppu.\"</string>
-    <string name="release_notes">Uusi kansainvälinen Proactiview-ryhmä Telegramissa.</string>
+    <string name="release_notes">Sovelluksen versio ja tekijät näkyvät nyt Ohje ja yhteystiedot -osiossa.</string>
     <string name="call_message_open">Kirjoita viesti</string>
     <string name="call_message">Viesti mallille</string>
     <string name="call_message_send">Lähetä</string>
     <string name="call_message_error">Viestiä ei voitu lähettää.</string>
+    <string name="about_app">Noin</string>
+    <string name="apple_credit">Apple-alustojen versio</string>
     <string name="settings_version">Käytät versiota %1$s.</string>
     <string name="settings_author">Luonut: %1$s</string>
     <string name="settings_email_label">Sähköposti:</string>

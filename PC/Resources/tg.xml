@@ -166,12 +166,14 @@
     <string name="whats_new">Чӣ чизи нав</string>
     <string name="whats_new_version">Дар {0} чӣ нав аст</string>
     <string name="help_voice_examples">"Ин зангро хотима диҳед."&#10;"Ҳозир акс гиред."&#10;"Вақте ки тамоми чеҳраи ман дар чаҳорчӯба аст, акс гиред."&#10;"Скриншот гиред."&#10;"Ба ман бигӯед, ки экран кай фурӯзон мешавад."&#10;"Дар веб ҷустуҷӯ кунед, ки аз куҷо ман метавонам чунин чизе бихарам."</string>
-    <string name="release_notes">Гурӯҳи нави байналмилалии Proactiview дар Telegram.</string>
+    <string name="release_notes">Версия ва муаллифони барнома ҳоло дар бахши Кумак ва тамос ҳастанд.</string>
     <string name="call_message">Паём ба модел</string>
     <string name="call_message_send">Ирсол</string>
     <string name="call_message_error">Паём фиристода нашуд.</string>
     <string name="call_disable_media">Микрофон ва видеоро хомӯш кунед</string>
     <string name="call_disable_media_global">Миёнабури глобалӣ барои хомӯш кардани микрофон ва видео</string>
+    <string name="about_app">Дар бораи</string>
+    <string name="apple_credit">Версияи платформаҳои Apple</string>
     <string name="settings_version">Шумо версияи {0}-ро истифода мебаред.</string>
     <string name="settings_author">Муаллиф: {0}</string>
     <string name="settings_email_label">Почтаи электронӣ:</string>

@@ -166,12 +166,14 @@
     <string name="whats_new">Çi nû ye</string>
     <string name="whats_new_version">Di {0} de çi nû ye</string>
     <string name="help_voice_examples">"Dawî li vê bangê bînin."&#10;"Niha wêneyek bikişînin."&#10;"Gava ku tevahiya rûyê min di çarçoveyê de ye wêneyek bigire."&#10;"Screenshotek bikişîne."&#10;"Kengî ekran ronî bibe ji min re bêje."&#10;"Ji bo ku ez dikarim tiştek bi vî rengî bikirim li tevnê bigerim."</string>
-    <string name="release_notes">Koma navneteweyî ya nû ya Proactiview li ser Telegramê.</string>
+    <string name="release_notes">Guherto û nivîskarên sepanê niha di beşa Alîkarî û têkilî de ne.</string>
     <string name="call_message">Peyam ji modelê re</string>
     <string name="call_message_send">Şandin</string>
     <string name="call_message_error">Peyam nehat şandin.</string>
     <string name="call_disable_media">Mîkrofon û vîdyoyê vekin</string>
     <string name="call_disable_media_global">Kurtebirra gerdûnî ya ku mîkrofon û vîdyoyê qut bike</string>
+    <string name="about_app">Ji dor</string>
+    <string name="apple_credit">Guhertoya platformên Apple</string>
     <string name="settings_version">Hûn guhertoya {0} bikar tînin.</string>
     <string name="settings_author">Ji hêla: {0} ve hatî afirandin</string>
     <string name="settings_email_label">Email:</string>

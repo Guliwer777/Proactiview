@@ -11,11 +11,13 @@
     <string name="help_voice">Amri za sauti wakati wa simu</string>
     <string name="help_voice_examples">“Katisha simu hii.”\n\"Piga picha sasa.\"\n\"Piga picha uso wangu wote ukiwa kwenye fremu.\"\n\"Piga picha ya skrini.\"\n\"Niambie wakati skrini inawaka.\"\n\"Tafuta kwenye wavuti mahali naweza kununua kitu kama hiki.\"</string>
     <string name="help_voice_light">\"Washa tochi.\"\n\"Zima tochi.\"</string>
-    <string name="release_notes">Kikundi kipya cha kimataifa cha Proactiview kwenye Telegram.</string>
+    <string name="release_notes">Toleo la programu na majina ya watengenezaji sasa yanapatikana katika sehemu ya Usaidizi na mawasiliano.</string>
     <string name="call_message_open">Andika ujumbe</string>
     <string name="call_message">Ujumbe kwa mfano</string>
     <string name="call_message_send">Tuma</string>
     <string name="call_message_error">Ujumbe haukuweza kutumwa.</string>
+    <string name="about_app">Kuhusu</string>
+    <string name="apple_credit">Toleo la majukwaa ya Apple</string>
     <string name="settings_version">Unatumia toleo la %1$s.</string>
     <string name="settings_author">Imeundwa na: %1$s</string>
     <string name="settings_email_label">Barua pepe:</string>

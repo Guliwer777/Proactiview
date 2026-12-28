@@ -164,12 +164,14 @@
     <string name="whats_new">ما الجديد</string>
     <string name="whats_new_version">ما الجديد في الإصدار {0}</string>
     <string name="help_voice_examples">«أنهِ هذه المكالمة».&#10;«التقط صورة الآن».&#10;«التقط صورة عندما يظهر وجهي بالكامل».&#10;«التقط لقطة شاشة».&#10;«أخبرني عندما تضيء الشاشة».&#10;«ابحث في الإنترنت عن مكان شراء شيء كهذا».</string>
-    <string name="release_notes">مجموعة Proactiview الدولية الجديدة على Telegram.</string>
+    <string name="release_notes">يمكنك الآن معرفة إصدار التطبيق وأسماء المطورين في قسم المساعدة والتواصل.</string>
     <string name="call_message">رسالة إلى النموذج</string>
     <string name="call_message_send">إرسال</string>
     <string name="call_message_error">تعذر إرسال الرسالة.</string>
     <string name="call_disable_media">إيقاف الميكروفون والفيديو</string>
     <string name="call_disable_media_global">اختصار عام لإيقاف الميكروفون والفيديو</string>
+    <string name="about_app">حول التطبيق</string>
+    <string name="apple_credit">نسخة منصات Apple</string>
     <string name="settings_version">أنت تستخدم الإصدار {0}.</string>
     <string name="settings_author">من تطوير: {0}</string>
     <string name="settings_email_label">البريد الإلكتروني:</string>

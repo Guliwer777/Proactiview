@@ -166,12 +166,14 @@
     <string name="whats_new">He aha te mea hou</string>
     <string name="whats_new_version">He aha nga mea hou i roto i te {0}</string>
     <string name="help_voice_examples">"Whakamutua tenei waea."&#10;"Tangohia he whakaahua inaianei."&#10;"Tangohia he whakaahua ina ko toku mata katoa kei roto i te anga."&#10;“Hopukina he whakaahua o te mata.”&#10;"Korero mai ki ahau ina whiti te mata."&#10;"Rapuhia te paetukutuku mo te waahi ka taea e au te hoko i tetahi mea penei."</string>
-    <string name="release_notes">He rōpū ā-ao hou mō Proactiview ki Telegram.</string>
+    <string name="release_notes">Kei te wāhanga Āwhina me te whakapā te putanga o te taupānga me ngā ingoa o ngā kaihanga.</string>
     <string name="call_message">Karere ki te tauira</string>
     <string name="call_message_send">Tukua</string>
     <string name="call_message_error">Kāore i taea te tuku te karere.</string>
     <string name="call_disable_media">Whakawetohia te hopuoro me te ataata</string>
     <string name="call_disable_media_global">Pokatata huri noa hei whakaweto i te hopuoro me te ataata</string>
+    <string name="about_app">Mō</string>
+    <string name="apple_credit">Putanga tüäpapa Apple</string>
     <string name="settings_version">Kei te whakamahi koe i te putanga {0}.</string>
     <string name="settings_author">Na: {0}</string>
     <string name="settings_email_label">Īmēra:</string>

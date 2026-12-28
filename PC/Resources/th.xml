@@ -166,12 +166,14 @@
     <string name="whats_new">มีอะไรใหม่</string>
     <string name="whats_new_version">มีอะไรใหม่ใน {0}</string>
     <string name="help_voice_examples">“วางสายนี้”&#10;“ถ่ายรูปตอนนี้เลย”&#10;“ถ่ายภาพโดยที่ใบหน้าของฉันอยู่ในกรอบทั้งหมด”&#10;“จับภาพหน้าจอ”&#10;“บอกฉันเมื่อหน้าจอสว่างขึ้น”&#10;“ค้นหาเว็บว่าฉันสามารถซื้อของแบบนี้ได้ที่ไหน”</string>
-    <string name="release_notes">กลุ่มนานาชาติใหม่ของ Proactiview บน Telegram.</string>
+    <string name="release_notes">ตอนนี้คุณดูเวอร์ชันและชื่อผู้พัฒนาแอปได้ในส่วนความช่วยเหลือและการติดต่อ</string>
     <string name="call_message">ข้อความถึงนางแบบ</string>
     <string name="call_message_send">ส่ง</string>
     <string name="call_message_error">ไม่สามารถส่งข้อความได้</string>
     <string name="call_disable_media">ปิดไมโครโฟนและวิดีโอ</string>
     <string name="call_disable_media_global">ทางลัดส่วนกลางเพื่อปิดไมโครโฟนและวิดีโอ</string>
+    <string name="about_app">เกี่ยวกับ</string>
+    <string name="apple_credit">เวอร์ชันแพลตฟอร์มของ Apple</string>
     <string name="settings_version">คุณกำลังใช้เวอร์ชัน {0}</string>
     <string name="settings_author">สร้างโดย: {0}</string>
     <string name="settings_email_label">อีเมล:</string>

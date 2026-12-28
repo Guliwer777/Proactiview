@@ -291,38 +291,11 @@ internal sealed partial class MainWindow
         actions.Margin = new Thickness(0, 10, 0, 0);
         var save = Button("save", SaveAll);
         actions.Children.Add(save);
-        var version = new TextBlock
-        {
-            Text = strings.Format("settings_version", ReleaseUpdater.CurrentVersion), TextWrapping = TextWrapping.Wrap,
-            Focusable = true
-        };
-        KeyboardNavigation.SetIsTabStop(version, true);
-        AutomationProperties.SetName(version, version.Text);
-        actions.Children.Add(version);
-        const string authorEmail = "paulinagajoch@gmail.com";
-        var attribution = strings.Format("settings_author", "Paulina Gajoch");
-        var emailLabel = strings["settings_email_label"] + " ";
-        var emailLink = new Hyperlink(new Run(authorEmail))
-        {
-            NavigateUri = new Uri("mailto:" + authorEmail), Focusable = true
-        };
-        AutomationProperties.SetName(emailLink, $"{attribution}. {emailLabel}{authorEmail}");
-        emailLink.RequestNavigate += (_, args) =>
-        {
-            args.Handled = true;
-            OpenUrl(args.Uri.AbsoluteUri, "settings_email_error");
-        };
-        var credit = new TextBlock { TextWrapping = TextWrapping.Wrap, Margin = new Thickness(0, 4, 0, 0) };
-        credit.Inlines.Add(new Run(attribution));
-        credit.Inlines.Add(new LineBreak());
-        credit.Inlines.Add(new Run(emailLabel));
-        credit.Inlines.Add(emailLink);
-        actions.Children.Add(credit);
         Grid.SetRow(actions, 1);
         layout.Children.Add(actions);
         layout.PreviewKeyDown += (_, args) =>
         {
-            if (args.Key != Key.Enter || emailLink.IsKeyboardFocused || ReferenceEquals(args.OriginalSource, emailLink)) return;
+            if (args.Key != Key.Enter) return;
             if ((args.OriginalSource as Button ?? Keyboard.FocusedElement as Button) is { } button)
             {
                 args.Handled = true;

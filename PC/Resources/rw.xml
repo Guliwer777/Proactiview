@@ -166,12 +166,14 @@
     <string name="whats_new">Ni iki gishya</string>
     <string name="whats_new_version">Niki gishya muri {0}</string>
     <string name="help_voice_examples">“Kurangiza umuhamagaro.”&#10;“Fata ifoto ubu.”&#10;“Fata ifoto mugihe isura yanjye yose iri murwego.”&#10;“Fata ifoto y’ibiri kuri ecran.”&#10;“Mbwira igihe ecran yaka.”&#10;“Shakisha ku rubuga aho nshobora kugura ikintu nk'iki.”</string>
-    <string name="release_notes">Itsinda rishya mpuzamahanga rya Proactiview kuri Telegram.</string>
+    <string name="release_notes">Verisiyo y’iyi porogaramu n’abayikoze ubu biri mu gice cy’Ubufasha n’itumanaho.</string>
     <string name="call_message">Ubutumwa kuri moderi</string>
     <string name="call_message_send">Ohereza</string>
     <string name="call_message_error">Ubutumwa ntibushobora koherezwa.</string>
     <string name="call_disable_media">Zimya mikoro na videwo</string>
     <string name="call_disable_media_global">Kwihuta kwisi yose kuzimya mikoro na videwo</string>
+    <string name="about_app">Ibyerekeye</string>
+    <string name="apple_credit">Urubuga rwa Apple</string>
     <string name="settings_version">Ukoresha verisiyo {0}.</string>
     <string name="settings_author">Byakozwe na: {0}</string>
     <string name="settings_email_label">Imeri:</string>

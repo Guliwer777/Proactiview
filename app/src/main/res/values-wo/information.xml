@@ -11,11 +11,13 @@
     <string name="help_voice">Komàndu baat ci biir woote</string>
     <string name="help_voice_examples">\"Jeexal woote bii.\"\n\"Defal benn nataal leegi.\"\n\"Defal foto bi sama kanam yépp nekk ci kaadar bi.\"\n\"Jëlal ab nataalu ekraŋ.\"\n\"Wax ma kañ la ekraŋ bi leer.\"\n\"Seetal ci net bi fan laa mëna jëndee lu mel nii.\"</string>
     <string name="help_voice_light">\"Taalal làmp-tors bi.\"\n\"Fay làmp-tors bi.\"</string>
-    <string name="release_notes">Gurub Proactiview bu bees ci Telegram ngir ñépp ci àdduna.</string>
+    <string name="release_notes">Sumb bi ak ñi defar jëfekaay bi ñu ngi léegi ci Ndimbal ak jokkoo.</string>
     <string name="call_message_open">Bindal ab mesaas</string>
     <string name="call_message">mesaas ci model bi</string>
     <string name="call_message_send">Yónnee</string>
     <string name="call_message_error">Mënu ñu yónnee mesaas bi.</string>
+    <string name="about_app">Lu jëm ci</string>
+    <string name="apple_credit">Weersu platform Apple</string>
     <string name="settings_version">Yaa ngi jëfandikoo xeetu %1$s.</string>
     <string name="settings_author">Ki ko defar mooy: %1$s</string>
     <string name="settings_email_label">Imeel:</string>

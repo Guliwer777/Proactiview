@@ -11,11 +11,13 @@
     <string name="help_voice">Ordres de veu durant una trucada</string>
     <string name="help_voice_examples">«Acaba la trucada.»\n«Fes una foto ara.»\n«Fes una foto quan se’m vegi tota la cara a la imatge.»\n«Fes una captura de pantalla.»\n«Avisa’m quan s’encengui la pantalla.»\n«Busca a Internet on puc comprar una cosa semblant.»</string>
     <string name="help_voice_light">\"Enceneu la llanterna\".\n\"Apaga la llanterna\".</string>
-    <string name="release_notes">Nou grup internacional de Proactiview a Telegram.</string>
+    <string name="release_notes">Ara trobaràs la versió i els autors de l’aplicació a Ajuda i contacte.</string>
     <string name="call_message_open">Escriu un missatge</string>
     <string name="call_message">Missatge al model</string>
     <string name="call_message_send">Enviar</string>
     <string name="call_message_error">No s\'ha pogut enviar el missatge.</string>
+    <string name="about_app">Sobre</string>
+    <string name="apple_credit">Versió de plataformes Apple</string>
     <string name="settings_version">Esteu utilitzant la versió %1$s.</string>
     <string name="settings_author">Creat per: %1$s</string>
     <string name="settings_email_label">Correu electrònic:</string>

@@ -11,11 +11,13 @@
     <string name="help_voice">Ხმოვანი ბრძანებები ზარის დროს</string>
     <string name="help_voice_examples">\"დაასრულეთ ეს ზარი.\"\n\"ახლავე გადაიღე ფოტო.\"\n\"გადაიღე ფოტო, როცა მთელი ჩემი სახე ჩარჩოშია.\"\n\"სკრინშოტის გადაღება.\"\n\"მითხარი, როცა ეკრანი ანათებს.\"\n\"მოძებნე ინტერნეტში, სადაც შემიძლია ვიყიდო მსგავსი რამ.\"</string>
     <string name="help_voice_light">\"ჩართეთ ფანარი.\"\n\"გამორთეთ ფანარი.\"</string>
-    <string name="release_notes">Proactiview-ის ახალი საერთაშორისო ჯგუფი Telegram-ზე.</string>
+    <string name="release_notes">აპის ვერსია და ავტორები ახლა დახმარებისა და კონტაქტის განყოფილებაშია.</string>
     <string name="call_message_open">Დაწერეთ შეტყობინება</string>
     <string name="call_message">შეტყობინება მოდელს</string>
     <string name="call_message_send">Გაგზავნა</string>
     <string name="call_message_error">Შეტყობინების გაგზავნა ვერ მოხერხდა.</string>
+    <string name="about_app">Შესახებ</string>
+    <string name="apple_credit">Apple პლატფორმების ვერსია</string>
     <string name="settings_version">Თქვენ იყენებთ ვერსიას %1$s.</string>
     <string name="settings_author">Შემქმნელი: %1$s</string>
     <string name="settings_email_label">Ელფოსტა:</string>

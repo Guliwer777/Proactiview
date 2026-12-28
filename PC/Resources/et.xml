@@ -166,12 +166,14 @@
     <string name="whats_new">Mis on uut</string>
     <string name="whats_new_version">Mis on {0} uut?</string>
     <string name="help_voice_examples">„Lõpeta kõne.“&#10;„Tee kohe foto.“&#10;„Tee foto, kui kogu mu nägu on kaadris.“&#10;„Tee ekraanipilt.“&#10;„Anna teada, kui ekraan süttib.“&#10;„Otsi veebist, kust ma saaksin midagi sarnast osta.“</string>
-    <string name="release_notes">Uus rahvusvaheline Proactiviewi grupp Telegramis.</string>
+    <string name="release_notes">Rakenduse versioon ja autorid on nüüd jaotises Abi ja kontakt.</string>
     <string name="call_message">Sõnum modellile</string>
     <string name="call_message_send">Saada</string>
     <string name="call_message_error">Sõnumit ei saanud saata.</string>
     <string name="call_disable_media">Lülitage mikrofon ja video välja</string>
     <string name="call_disable_media_global">Globaalne otsetee mikrofoni ja video väljalülitamiseks</string>
+    <string name="about_app">Umbes</string>
+    <string name="apple_credit">Apple'i platvormide versioon</string>
     <string name="settings_version">Kasutate versiooni {0}.</string>
     <string name="settings_author">Loodud: {0}</string>
     <string name="settings_email_label">E-post:</string>

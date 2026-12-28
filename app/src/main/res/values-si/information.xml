@@ -11,11 +11,13 @@
     <string name="help_voice">ඇමතුමක් අතරතුර හඬ විධාන</string>
     <string name="help_voice_examples">\"මෙම ඇමතුම අවසන් කරන්න.\"\n\"දැන් ඡායාරූපයක් ගන්න.\"\n\"මගේ මුළු මුහුණම රාමුවේ ඇති විට ඡායාරූපයක් ගන්න.\"\n\"තිර රුවක් ගන්න.\"\n\"තිරය දැල්වෙන විට මට කියන්න.\"\n\"මට මෙවැනි දෙයක් මිලදී ගත හැක්කේ කොහිදැයි වෙබයේ සොයන්න.\"</string>
     <string name="help_voice_light">\"ෆ්ලෑෂ් ලයිට් එක ඔන් කරන්න.\"\n\"ෆ්ලෑෂ් ලයිට් එක නිවා දමන්න.\"</string>
-    <string name="release_notes">Telegram හි නව ජාත්‍යන්තර Proactiview කණ්ඩායම.</string>
+    <string name="release_notes">යෙදුමේ අනුවාදය සහ නිර්මාණකරුවන්ගේ නම් දැන් උදව් සහ සම්බන්ධතා කොටසේ ඇත.</string>
     <string name="call_message_open">පණිවිඩයක් ලියන්න</string>
     <string name="call_message">ආකෘතියට පණිවිඩයක්</string>
     <string name="call_message_send">යවන්න</string>
     <string name="call_message_error">පණිවිඩය යැවීමට නොහැකි විය.</string>
+    <string name="about_app">ගැන</string>
+    <string name="apple_credit">ඇපල් වේදිකා අනුවාදය</string>
     <string name="settings_version">ඔබ %1$s අනුවාදය භාවිතා කරයි.</string>
     <string name="settings_author">නිර්මාණය කළේ: %1$s</string>
     <string name="settings_email_label">විද්‍යුත් තැපෑල:</string>

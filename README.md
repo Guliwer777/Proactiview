@@ -4,7 +4,7 @@ Proactiview is an Android, Windows, iPhone, iPad, and Mac app for live voice con
 
 ## Privacy and support
 
-Read the [privacy policy](https://paoscripts.github.io/privacy.html), [terms of service](https://paoscripts.github.io/terms.html) and [data deletion instructions](https://paoscripts.github.io/delete-data.html). Platform-specific policies are available for [Android](https://paoscripts.github.io/privacy-android.html) and [Apple platforms](https://paoscripts.github.io/privacy-apple.html).
+Read the [privacy policy](https://proactiview.github.io/privacy.html), [terms of service](https://proactiview.github.io/terms.html) and [data deletion instructions](https://proactiview.github.io/delete-data.html). Platform-specific policies are available for [Android](https://proactiview.github.io/privacy-android.html) and [Apple platforms](https://proactiview.github.io/privacy-apple.html).
 
 ## Download
 

@@ -317,7 +317,7 @@ internal sealed partial class MainWindow : Window
         SetStatus("");
         try
         {
-            var path = await store.Diagnostics.PrepareReportAsync();
+            var path = await store.Diagnostics.PrepareReportAsync(settings);
             if (!source.IsLoaded || closingRequested) return;
             var subject = $"Proactiview · Windows · {ReleaseUpdater.DisplayVersion(ReleaseUpdater.CurrentVersion)}";
             if (!ReportMail.Compose(new WindowInteropHelper(this).Handle, recipient, subject,
@@ -393,6 +393,8 @@ internal sealed partial class MainWindow : Window
         bool? echoProtection = null)
     {
         if (activeCall is not null) return;
+        if (echoProtection is null)
+            store.Diagnostics.Record(settings.EchoProtection ? DiagnosticEvent.ECHO_SETTING_ON : DiagnosticEvent.ECHO_SETTING_OFF);
         var callSettings = settings with
         {
             WindowsLiveProvider = provider ?? settings.Available.FirstOrDefault() ?? settings.Order[0],

@@ -12,6 +12,8 @@ import java.io.File;
 import java.nio.charset.StandardCharsets;
 import java.nio.file.Files;
 import java.time.Instant;
+import java.util.ArrayList;
+import java.util.List;
 
 import javax.xml.parsers.DocumentBuilderFactory;
 
@@ -33,20 +35,21 @@ public final class DiagnosticLogTest {
         assertTrue(text.contains("CONNECTED_MS 159"));
         byte[] report = relaunched.report(later + 1);
         assertArrayEquals(Files.readAllBytes(file.toPath()), report);
-        assertEquals(Instant.ofEpochMilli(later) + " FOREGROUND\n", new String(report, StandardCharsets.UTF_8));
+        assertEquals("2026-01-04 UTC\n00:00:00.000 FOREGROUND\n", new String(report, StandardCharsets.UTF_8));
     }
 
     @Test
     public void sizeLimitDropsOnlyWholeOldestRowsAtWriteAndOnRestart() throws Exception {
         File file = folder.newFile();
-        String old = Instant.ofEpochMilli(NOW) + " API_ERROR\n";
-        String latest = Instant.ofEpochMilli(NOW + 1) + " CONNECTED_MS 123\n";
-        DiagnosticLog small = new DiagnosticLog(file, old.length() + latest.length() - 1);
+        String old = "00:00:00.000 API_ERROR\n";
+        String latest = "00:00:00.001 CONNECTED_MS 123\n";
+        String day = "2026-01-03 UTC\n";
+        DiagnosticLog small = new DiagnosticLog(file, day.length() + old.length() + latest.length() - 1);
         small.record(NOW, API_ERROR, 0);
         small.record(NOW + 1, CONNECTED_MS, 123);
-        assertEquals(latest, new String(Files.readAllBytes(file.toPath()), StandardCharsets.UTF_8));
+        assertEquals(day + latest, new String(Files.readAllBytes(file.toPath()), StandardCharsets.UTF_8));
 
-        Files.write(file.toPath(), (old.repeat(1_000_000 / old.length() + 1) + latest).getBytes(StandardCharsets.UTF_8));
+        Files.write(file.toPath(), (day + old.repeat(1_000_000 / old.length() + 1) + latest).getBytes(StandardCharsets.UTF_8));
         byte[] report = new DiagnosticLog(file).report(NOW + 1);
         assertTrue(report.length <= 1_000_000 && report.length + old.length() > 1_000_000);
         assertArrayEquals(Files.readAllBytes(file.toPath()), report);
@@ -61,8 +64,52 @@ public final class DiagnosticLogTest {
                 + time + " CONNECTED_MS invalid\n" + time + " CONNECTED_MS 999999999\n"
                 + time + " BACKGROUND\n" + Instant.ofEpochMilli(NOW + 1) + " FOREGROUND\n").getBytes(StandardCharsets.UTF_8));
         byte[] report = new DiagnosticLog(file).report(NOW);
-        assertEquals(time + " BACKGROUND\n", new String(report, StandardCharsets.UTF_8));
+        assertEquals("2026-01-03 UTC\n00:00:00.000 BACKGROUND\n", new String(report, StandardCharsets.UTF_8));
         assertArrayEquals(Files.readAllBytes(file.toPath()), report);
+    }
+
+    @Test
+    public void midnightAndLegacyRowsKeepAbsoluteAge() throws Exception {
+        File file = folder.newFile();
+        Files.write(file.toPath(), "2026-01-02T23:59:59.999Z CAMERA_READY\n".getBytes(StandardCharsets.UTF_8));
+        var log = new DiagnosticLog(file);
+        log.record(NOW, ECHO_SETTING_ON, 0);
+        log.record(NOW + 2, ECHO_CALL_OFF, 0);
+        String today = "2026-01-03 UTC\n00:00:00.000 ECHO_SETTING_ON\n00:00:00.002 ECHO_CALL_OFF\n";
+        assertEquals("2026-01-02 UTC\n23:59:59.999 CAMERA_READY\n" + today, new String(Files.readAllBytes(file.toPath()), StandardCharsets.UTF_8));
+        var restarted = new DiagnosticLog(file);
+        assertEquals(today, new String(restarted.report(NOW + DiagnosticLog.MAX_AGE_MS - 1), StandardCharsets.UTF_8));
+        assertEquals(today, new String(Files.readAllBytes(file.toPath()), StandardCharsets.UTF_8));
+    }
+
+    @Test
+    public void reportIncludesOnlySelectedSettingsAndWholeRows() throws Exception {
+        File file = folder.newFile();
+        var settings = new DiagnosticLog.Settings(true, List.of("openai", "PRYWATNE", "gemini", "duplex"),
+                false, true, true, true, true, ShakeGesture.Sensitivity.HIGH, false, true, false);
+        var log = new DiagnosticLog(file, 560);
+        for (int i = 0; i < 50; i++) log.record(NOW + i, MIC_STREAMING, 0);
+        byte[] report = log.report(NOW + 50, settings);
+        String text = new String(report, StandardCharsets.UTF_8);
+        assertTrue(report.length <= 560);
+        assertTrue(text.contains("ochrona przed echem – włączona"));
+        assertTrue(text.contains("GPT Live, Gemini, Duplex"));
+        assertTrue(text.contains("Duplex nie (jak Gemini)"));
+        assertTrue(text.contains("wysoka czułość"));
+        assertFalse(text.contains("PRYWATNE"));
+        assertTrue(text.contains("\n2026-01-03 UTC\n00:00:00."));
+        assertTrue(text.endsWith("00:00:00.049 MIC_STREAMING\n"));
+        assertFalse(new String(Files.readAllBytes(file.toPath()), StandardCharsets.UTF_8).contains("Ustawienia"));
+        var draft = ReportDraft.prepare("Opis", false, () -> log.report(NOW + 50, settings));
+        assertNull(draft.attachment());
+    }
+
+    @Test
+    public void echoRecordsChangesOnly() {
+        List<DiagnosticLog.Event> events = new ArrayList<>();
+        var monitor = new DiagnosticLog.EchoMonitor(events::add);
+        for (boolean state : new boolean[]{false, true, true, true, false, false}) monitor.observe(state);
+        assertEquals(List.of(ECHO_BLOCK_START, ECHO_BLOCK_END), events);
     }
 
     @Test

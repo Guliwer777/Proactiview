@@ -64,7 +64,12 @@ internal sealed class LiveCall
     public bool EchoProtection
     {
         get => echoProtection;
-        set => echoProtection = value;
+        set
+        {
+            if (echoProtection == value) return;
+            echoProtection = value;
+            store.Diagnostics.Record(value ? DiagnosticEvent.ECHO_CALL_ON : DiagnosticEvent.ECHO_CALL_OFF);
+        }
     }
     public string? VideoError { get; private set; }
     public bool MicrophoneEnabled { get; private set; } = true;
@@ -166,6 +171,11 @@ internal sealed class LiveCall
     {
         store.Diagnostics.Record(settings.UsesDuplex ? DiagnosticEvent.GeminiLiveDuplex1
             : settings.UsesOpenAi ? DiagnosticEvent.GptLive12 : DiagnosticEvent.Gemini4Live);
+        store.Diagnostics.Record(echoProtection ? DiagnosticEvent.ECHO_CALL_ON : DiagnosticEvent.ECHO_CALL_OFF);
+        if (settings.UsesDuplex) store.Diagnostics.Record(DiagnosticEvent.ECHO_BYPASS_DUPLEX);
+        var search = settings.UsesOpenAi ? settings.AllowOpenAiSearch
+            : settings.UsesDuplex && !settings.DuplexUseGemini ? settings.AllowDuplexSearch : settings.AllowGoogleSearch;
+        store.Diagnostics.Record(search ? DiagnosticEvent.CALL_SEARCH_ON : DiagnosticEvent.CALL_SEARCH_OFF);
         try
         {
             output.Start();
@@ -272,9 +282,12 @@ internal sealed class LiveCall
         var token = live.ReplaceMicrophone();
         microphoneToken = token;
         var device = new WaveInEvent { DeviceNumber = -1, WaveFormat = new WaveFormat(16_000, 16, 1), BufferMilliseconds = 40 };
+        var monitor = new EchoMonitor(kind => store.Diagnostics.Record(kind));
         device.DataAvailable += (_, args) =>
         {
-            if (live is DuplexLive || !echoProtection || !output.IsSpeaking)
+            bool blocked = live is not DuplexLive && echoProtection && output.IsSpeaking;
+            monitor.Observe(blocked);
+            if (!blocked)
                 live.SendAudio(token, args.Buffer.AsSpan(0, args.BytesRecorded));
         };
         device.RecordingStopped += (_, args) =>

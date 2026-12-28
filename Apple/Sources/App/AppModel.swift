@@ -74,6 +74,7 @@ final class AppModel: ObservableObject {
     private var shouldStartCameraForSession = false
     private var connectionCuePlayed = false
     private var responsePlaybackActive = false
+    private var echoMonitor = EchoMonitor()
     private var voicePreviewPlayer: AVAudioPlayer?
     private var voicePreviewGeneration = UUID()
     private var shakeRestoreState: (microphone: Bool, camera: Bool, screen: Bool, light: Bool)?
@@ -457,6 +458,7 @@ final class AppModel: ObservableObject {
             restoringModelAfterFailedSwitch = false
             isMicrophoneEnabled = true
             callEchoProtection = settings.echoProtection
+            log.record(callEchoProtection ? .echoSettingOn : .echoSettingOff)
             isUsingFrontCamera = false
             isTranscriptVisible = false
         }
@@ -475,6 +477,10 @@ final class AppModel: ObservableObject {
             activeProvider = switchTo ?? availableProviders.first ?? "gemini"
             log.record(usesDuplex ? .geminiLiveDuplex1 : activeProvider == "openai" ? .gptLive12 : .gemini4Live)
             usesOpenAi = activeProvider == "openai"
+            echoMonitor = EchoMonitor()
+            log.record(callEchoProtection ? .echoCallOn : .echoCallOff)
+            if usesDuplex { log.record(.echoBypassDuplex) }
+            if usesOpenAi { log.record(.echoWebRTC) }
             sessionReady = false
             let storedKey = try credentials(for: activeProvider).read() ?? ""
             guard !storedKey.isEmpty else {
@@ -540,6 +546,7 @@ final class AppModel: ObservableObject {
                 useOpenAi: usesOpenAi,
                 useDuplex: activeProvider == "duplex"
             )
+            log.record(configuration.allowGoogleSearch ? .searchOn : .searchOff)
             try await transport.connect(apiKey: key, configuration: configuration)
             return true
         } catch {
@@ -667,12 +674,16 @@ final class AppModel: ObservableObject {
 
     func toggleCallEchoProtection() {
         callEchoProtection.toggle()
+        log.record(callEchoProtection ? .echoCallOn : .echoCallOff)
         updateAudioCapture()
         callSounds.play(callEchoProtection ? .enable : .disable)
     }
 
     private func updateAudioCapture() {
-        audio.setCaptureEnabled(isMicrophoneEnabled && !(activeProvider != "duplex" && callEchoProtection && responsePlaybackActive))
+        let blocked = isMicrophoneEnabled && !usesDuplex && callEchoProtection && responsePlaybackActive
+        audio.setCaptureEnabled(isMicrophoneEnabled && !blocked)
+        // W GPT Live na Apple o wysyłaniu dźwięku decyduje osobna ścieżka WebRTC.
+        if !usesOpenAi, let event = echoMonitor.transition(blocked: blocked) { log.record(event) }
     }
 
     #if os(iOS)

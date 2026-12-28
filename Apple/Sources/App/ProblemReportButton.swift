@@ -37,7 +37,8 @@ struct ProblemReportButton: View {
     #if os(macOS)
     @MainActor private func prepare() async {
         do {
-            let mail = ReportDraft(version: version, data: try await DiagnosticLog.shared.report())
+            let settings = DiagnosticSettings(model.settings)
+            let mail = ReportDraft(version: version, data: try await DiagnosticLog.shared.report(settings: settings))
             let service = MacReportComposer()
             composer = service
             try service.open(mail) { failed in
@@ -76,6 +77,7 @@ struct ReportDraft: Identifiable {
 #if os(iOS)
 private struct ReportEditor: View {
     let version: String
+    @EnvironmentObject private var model: AppModel
     @Environment(\.dismiss) private var dismiss
     @State private var details = ""
     @State private var includeLogs = true
@@ -164,7 +166,9 @@ private struct ReportEditor: View {
     @MainActor private func prepare() async {
         defer { preparing = false }
         do {
-            let message = try await ReportDraft.prepare(version: version, body: details, includeLogs: includeLogs)
+            let message = try await ReportDraft.prepare(version: version, body: details, includeLogs: includeLogs) {
+                try await DiagnosticLog.shared.report(settings: DiagnosticSettings(model.settings))
+            }
             writing = false
             if let url = message.mailLink {
                 guard await UIApplication.shared.open(url) else { throw ReportError.unavailable }
@@ -198,7 +202,7 @@ extension ReportDraft {
     var attachmentURL: URL? { data.isEmpty ? nil : Self.attachment }
 
     static func prepare(version: String, body: String, includeLogs: Bool,
-                        loadLogs: () async throws -> Data = { try await DiagnosticLog.shared.report() }) async throws -> ReportDraft {
+                        loadLogs: () async throws -> Data) async throws -> ReportDraft {
         let data = includeLogs ? try await loadLogs() : Data()
         return ReportDraft(version: version, data: data, body: body)
     }

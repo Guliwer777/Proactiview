@@ -120,6 +120,7 @@ final class ActiveCall implements GeminiLive.Listener {
         this.storage = storage;
         this.listener = listener;
         this.echoProtection = echoProtection;
+        app.record(echoProtection ? Event.ECHO_SETTING_ON : Event.ECHO_SETTING_OFF);
         this.models = List.copyOf(models);
         this.model = models.get(0);
         id = conversation == null ? UUID.randomUUID().toString() : conversation.id();
@@ -149,6 +150,9 @@ final class ActiveCall implements GeminiLive.Listener {
             case "duplex" -> Event.GEMINI_LIVE_DUPLEX_1;
             default -> Event.GEMINI_4_LIVE;
         });
+        app.record(echoProtection ? Event.ECHO_CALL_ON : Event.ECHO_CALL_OFF);
+        if (usesDuplex()) app.record(Event.ECHO_BYPASS_DUPLEX);
+        app.record(model.webSearch ? Event.CALL_SEARCH_ON : Event.CALL_SEARCH_OFF);
         apiKey = model.id.equals("openai") ? "" : model.key;
         gemini.start(model.key);
     }
@@ -165,6 +169,7 @@ final class ActiveCall implements GeminiLive.Listener {
 
     void toggleEchoProtection() {
         echoProtection = !echoProtection;
+        app.record(echoProtection ? Event.ECHO_CALL_ON : Event.ECHO_CALL_OFF);
         sounds.play(echoProtection ? CallSounds.Cue.ENABLE : CallSounds.Cue.DISABLE);
     }
 
@@ -202,6 +207,7 @@ final class ActiveCall implements GeminiLive.Listener {
         if (isMediaPaused()) return;
         stopMicrophone();
         microphoneState = enabled ? MediaState.STARTING : MediaState.OFF;
+        app.record(enabled ? Event.MIC_ON : Event.MIC_OFF);
         microphoneEnableCue = enabled;
         if (enabled && connected) startMicrophone();
         if (!enabled) sounds.play(CallSounds.Cue.DISABLE);
@@ -213,6 +219,7 @@ final class ActiveCall implements GeminiLive.Listener {
         if (enabled) stopScreenSharing(false);
         stopCamera();
         cameraState = enabled ? MediaState.STARTING : MediaState.OFF;
+        app.record(enabled ? Event.CAMERA_ON : Event.CAMERA_OFF);
         cameraEnableCue = enabled;
         if (enabled && connected) startCamera();
         if (!enabled) restoreLight();
@@ -579,8 +586,12 @@ final class ActiveCall implements GeminiLive.Listener {
         LiveSession session = gemini;
         int token = microphoneToken = session.replaceMicrophone();
         CallAudio.Speaker playback = speaker;
-        microphone = new CallAudio.Microphone(context, (pcm, length) ->
-                (session instanceof DuplexLive || !echoProtection || !playback.mayEcho()) && session.audio(token, pcm, length),
+        var monitor = new DiagnosticLog.EchoMonitor(app::record);
+        microphone = new CallAudio.Microphone(context, (pcm, length) -> {
+                    boolean blocked = !(session instanceof DuplexLive) && echoProtection && playback.mayEcho();
+                    monitor.observe(blocked);
+                    return !blocked && session.audio(token, pcm, length);
+                },
                 () -> main.post(() -> {
                     if (closed || session != gemini || token != microphoneToken) return;
                     microphoneState = MediaState.ON;

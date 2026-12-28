@@ -30,19 +30,82 @@ final class DiagnosticTests: XCTestCase {
     func testObaLimityZostawiajaWylaczniePelneWiersze() async throws {
         let file = try testFile()
         XCTAssertEqual(DiagnosticLog.maxBytes, 1_000_000)
-        let journal = DiagnosticLog(file: file, limit: 80)
+        let journal = DiagnosticLog(file: file, limit: 70)
         journal.record(.cameraReady, at: time)
         journal.record(.cameraFront, at: time.addingTimeInterval(1))
         journal.record(.cameraBack, at: time.addingTimeInterval(2))
         let result = try await journal.report(at: time.addingTimeInterval(2))
-        XCTAssertLessThanOrEqual(result.count, 80)
+        XCTAssertLessThanOrEqual(result.count, 70)
         XCTAssertEqual(result, try Data(contentsOf: file))
         let lines = String(decoding: result, as: UTF8.self).split(separator: "\n")
-        XCTAssertEqual(lines.count, 2)
-        XCTAssertTrue(lines[0].hasSuffix(" cameraFront"))
-        XCTAssertTrue(lines[1].hasSuffix(" cameraBack"))
+        XCTAssertEqual(lines.count, 3)
+        XCTAssertTrue(lines[0].hasSuffix(" UTC"))
+        XCTAssertTrue(lines[1].hasSuffix(" cameraFront"))
+        XCTAssertTrue(lines[2].hasSuffix(" cameraBack"))
         let after = try await journal.report(at: time.addingTimeInterval(86_401))
-        XCTAssertEqual(String(decoding: after, as: UTF8.self), lines[1] + "\n")
+        XCTAssertEqual(String(decoding: after, as: UTF8.self), "\(lines[0])\n\(lines[2])\n")
+    }
+
+    func testPoZmniejszeniuLimituPozostajeDataNajnowszychWpisow() async throws {
+        let file = try testFile()
+        let log = DiagnosticLog(file: file)
+        for i in 0..<10 { log.record(.cameraReady, at: time.addingTimeInterval(Double(i))) }
+        let now = time.addingTimeInterval(10)
+        let original = try await log.report(at: now)
+        let rows = String(decoding: original, as: UTF8.self).split(separator: "\n")
+        let expected = ([rows[0]] + rows.suffix(2)).joined(separator: "\n") + "\n"
+        let restored = try await DiagnosticLog(file: file, limit: expected.utf8.count).report(at: now)
+        XCTAssertEqual(String(decoding: restored, as: UTF8.self), expected)
+        XCTAssertEqual(try Data(contentsOf: file), restored)
+    }
+
+    func testDwieDatyPoPolnocyIMigracjaStarszegoDziennika() async throws {
+        let file = try testFile()
+        let midnight = try XCTUnwrap(ISO8601DateFormatter().date(from: "2026-01-03T00:00:00Z"))
+        try "2026-01-02T23:59:59.999Z cameraReady\n".write(to: file, atomically: true, encoding: .utf8)
+        let log = DiagnosticLog(file: file)
+        log.record(.echoSettingOn, at: midnight)
+        log.record(.echoCallOff, at: midnight.addingTimeInterval(1))
+        let today = "2026-01-03 UTC\n00:00:00.000 ECHO_SETTING_ON\n00:00:01.000 ECHO_CALL_OFF\n"
+        let data = try await log.report(at: midnight.addingTimeInterval(1))
+        XCTAssertEqual(String(decoding: data, as: UTF8.self), "2026-01-02 UTC\n23:59:59.999 cameraReady\n" + today)
+        let after = try await DiagnosticLog(file: file).report(at: midnight.addingTimeInterval(86_400 - 0.0005))
+        XCTAssertEqual(String(decoding: after, as: UTF8.self), today)
+        XCTAssertEqual(try Data(contentsOf: file), after)
+    }
+
+    @MainActor
+    func testBezpieczneUstawieniaILimitRaportu() async throws {
+        let file = try testFile()
+        let log = DiagnosticLog(file: file, limit: 560)
+        for i in 0..<50 { log.record(.microphoneStreaming, at: time.addingTimeInterval(Double(i))) }
+        let marker = "PRYWATNA_TRESC"
+        var settings = AppSettings()
+        settings.echoProtection = true
+        settings.modelOrder = ["openai", marker, "gemini", "duplex"]
+        settings.allowGoogleSearch = false
+        settings.duplexUseGemini = true
+        settings.allowDuplexSearch = true
+        settings.systemInstruction = marker
+        settings.voiceName = marker
+        settings.captureAlbumName = marker
+        settings.callControlPreparedMessage = marker
+        let report = try await log.report(at: time.addingTimeInterval(50), settings: DiagnosticSettings(settings))
+        let text = String(decoding: report, as: UTF8.self)
+        XCTAssertLessThanOrEqual(report.count, 560)
+        XCTAssertTrue(text.contains("ochrona przed echem – włączona"))
+        XCTAssertTrue(text.contains("GPT Live, Gemini, Duplex"))
+        XCTAssertTrue(text.contains("Duplex nie (jak Gemini)"))
+        XCTAssertFalse(text.contains(marker))
+        XCTAssertTrue(text.contains(" UTC\n"))
+        XCTAssertTrue(text.hasSuffix(" microphoneStreaming\n"))
+        XCTAssertFalse(try String(contentsOf: file, encoding: .utf8).contains("Ustawienia"))
+    }
+
+    func testOchronaRejestrujeTylkoZmianyBlokady() {
+        var monitor = EchoMonitor()
+        let events = [false, true, true, true, false, false].compactMap { monitor.transition(blocked: $0) }
+        XCTAssertEqual(events, [.echoBlockStart, .echoBlockEnd])
     }
 
     func testNiePobieraTekstuBledowAniObcychWpisow() async throws {

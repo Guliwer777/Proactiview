@@ -30,7 +30,7 @@ public final class ProactiviewApp extends Application {
         storage.execute(() -> diagnostics.record(now, event, elapsedMs));
     }
 
-    byte[] diagnosticReport() throws IOException {
-        return diagnostics.report(System.currentTimeMillis());
+    byte[] diagnosticReport(DiagnosticLog.Settings settings) throws IOException {
+        return diagnostics.report(System.currentTimeMillis(), settings);
     }
 }

@@ -67,6 +67,7 @@ final class CallAudio {
                     echoCanceler = AcousticEchoCanceler.create(recorder.getAudioSessionId());
                     if (echoCanceler != null) echoCanceler.setEnabled(true);
                 }
+                ((ProactiviewApp) context.getApplicationContext()).record(echoState(echoCanceler));
                 synchronized (lock) {
                     if (closed) return;
                     recorder.startRecording();
@@ -96,6 +97,15 @@ final class CallAudio {
                     if (echoCanceler != null) echoCanceler.release();
                     if (recorder != null) recorder.release();
                 }
+            }
+        }
+
+        private static DiagnosticLog.Event echoState(AcousticEchoCanceler effect) {
+            if (effect == null) return DiagnosticLog.Event.SYSTEM_AEC_UNAVAILABLE;
+            try {
+                return effect.getEnabled() ? DiagnosticLog.Event.SYSTEM_AEC_ON : DiagnosticLog.Event.SYSTEM_AEC_OFF;
+            } catch (RuntimeException ignored) {
+                return DiagnosticLog.Event.SYSTEM_AEC_UNKNOWN;
             }
         }
 

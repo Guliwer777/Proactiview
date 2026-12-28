@@ -793,13 +793,24 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
             includeLogs.setEnabled(false);
             field.setEnabled(false);
             ProactiviewApp app = (ProactiviewApp) getApplication();
-            load(() -> ReportDraft.prepare(text, attach, app::diagnosticReport), draft -> {
+            load(() -> ReportDraft.prepare(text, attach, () -> app.diagnosticReport(diagnosticSettings())), draft -> {
                 if (!editor.isShowing()) return;
                 if (visible && composeReport(draft)) editor.dismiss();
                 else retry.run();
             }, retry);
         });
         showEditorWithKeyboard(editor, field);
+    }
+
+    private DiagnosticLog.Settings diagnosticSettings() {
+        return new DiagnosticLog.Settings(
+                preferences.getBoolean(ECHO_PROTECTION_PREFERENCE, false), modelOrder(),
+                preferences.getBoolean(ALLOW_GOOGLE_SEARCH, true), preferences.getBoolean(OPEN_AI_SEARCH, true),
+                preferences.getBoolean(SHARED, true), preferences.getBoolean(DUPLEX_SEARCH, true),
+                preferences.getBoolean(SHAKE_ENABLED, true), shakeSensitivity(),
+                preferences.getBoolean(CALL_CONTROLS_LINKED, true),
+                preferences.getBoolean(CallPhoto.FRIENDLY_PREFERENCE, true),
+                preferences.getBoolean(CallPhoto.DATE_PREFERENCE, true));
     }
 
     private boolean composeReport(ReportDraft draft) {

@@ -87,16 +87,19 @@ def ensure_profile(identifier:, profile_type:, label:, certificate:)
     label = "#{label} Associated Domains"
   end
   profiles = collection("/v1/bundleIds/#{bundle.fetch("id")}/profiles?limit=200")
+  names = profiles.map { |item| item.dig("attributes", "name") }
   profile = profiles.find do |item|
     attributes = item.fetch("attributes")
     attributes["profileState"] == "ACTIVE" &&
       attributes["profileType"] == profile_type &&
       attributes["name"].to_s.start_with?("Proactiview CI #{label}") &&
+      names.count(attributes["name"]) == 1 &&
       profile_uses_certificate?(item.fetch("id"), certificate.fetch("id"))
   end
 
   unless profile
-    name = "Proactiview CI #{label} #{certificate.fetch("id")[0, 8]}"
+    base = "Proactiview CI #{label} #{certificate.fetch("id")[0, 8]}"
+    name = "#{base} #{ENV.fetch('GITHUB_RUN_ID', Time.now.to_i)}"
     profile = request(:post, "/v1/profiles", {
       data: {
         type: "profiles",

@@ -4,7 +4,7 @@ This directory contains the SwiftUI implementation of Proactiview for iPhone, iP
 
 ## Install the Apple beta
 
-Proactiview uses TestFlight for iPhone, iPad, and Mac betas. Install TestFlight on a device with iOS or iPadOS 17 or later or macOS 14 or later, then open your Proactiview invitation and select **Install**. Existing testers can open Proactiview in TestFlight and select **Update** when a new build is available. [Apple’s TestFlight instructions](https://testflight.apple.com/)
+Proactiview uses TestFlight for iPhone, iPad, and Mac betas. Install TestFlight on a device with iOS or iPadOS 17.2 or later or macOS 14 or later, then open your Proactiview invitation and select **Install**. Existing testers can open Proactiview in TestFlight and select **Update** when a new build is available. [Apple’s TestFlight instructions](https://testflight.apple.com/)
 
 The TestFlight workflow builds the shared iPhone and iPad app and the separate Mac app. Both use the same release version. Apple reviews builds for external testing before they become available to external testers. [GitHub Releases](https://github.com/paoscripts/Proactiview/releases/latest) · [TestFlight publishing workflow](../.github/workflows/apple-testflight.yml) · [Release guide](../.github/RELEASING.md)
 

@@ -88,7 +88,8 @@ final class DiagnosticLog: @unchecked Sendable {
     private let file: URL
     private let limit: Int
     private let queue = DispatchQueue(label: "pl.proactivelive.diagnostics", qos: .utility)
-    private let formatter: ISO8601DateFormatter = {
+    private let formatter = ISO8601DateFormatter()
+    private let fractionalFormatter: ISO8601DateFormatter = {
         let formatter = ISO8601DateFormatter()
         formatter.formatOptions = [.withInternetDateTime, .withFractionalSeconds]
         return formatter
@@ -206,14 +207,15 @@ final class DiagnosticLog: @unchecked Sendable {
                 guard fields.count == 2 || fields.count == 3 else { continue }
                 let legacy = fields[0].hasSuffix("Z")
                 let stamp = legacy ? String(fields[0]) : "\(day)T\(fields[0])Z"
-                guard let date = formatter.date(from: stamp), formatter.string(from: date) == stamp,
+                let reader = stamp.contains(".") ? fractionalFormatter : formatter
+                guard let date = reader.date(from: stamp), reader.string(from: date) == stamp,
                       date >= (entries.last?.date ?? .distantPast),
                       date <= now, now.timeIntervalSince(date) < Self.retention,
                       let event = DiagnosticEvent(rawValue: String(fields[1])) else { continue }
                 let duration = fields.count == 3 ? Int(fields[2]) ?? -1 : 0
                 guard (0...86_400_000).contains(duration) else { continue }
                 let item = entry(date, event, duration)
-                let expected = legacy ? stamp + item.row.dropFirst(12) : item.row
+                let expected = String(fields[0]) + item.row.drop(while: { $0 != " " })
                 guard expected.dropLast() == raw else { continue }
                 append(item)
             }

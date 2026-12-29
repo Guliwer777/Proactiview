@@ -26,23 +26,23 @@ public final class DiagnosticLogTest {
         File file = folder.newFile();
         DiagnosticLog log = new DiagnosticLog(file);
         log.record(NOW, APP_START, 0);
-        log.record(NOW + 1, CONNECTED_MS, 159);
+        log.record(NOW + 1_000, CONNECTED_MS, 159);
         long later = NOW + 24 * 60 * 60 * 1000L;
         DiagnosticLog relaunched = new DiagnosticLog(file);
         relaunched.record(later, FOREGROUND, 0);
         String text = new String(Files.readAllBytes(file.toPath()), StandardCharsets.UTF_8);
         assertFalse(text.contains("APP_START"));
         assertTrue(text.contains("CONNECTED_MS 159"));
-        byte[] report = relaunched.report(later + 1);
+        byte[] report = relaunched.report(later + 1_000);
         assertArrayEquals(Files.readAllBytes(file.toPath()), report);
-        assertEquals("2026-01-04 UTC\n00:00:00.000 FOREGROUND\n", new String(report, StandardCharsets.UTF_8));
+        assertEquals("2026-01-04 UTC\n00:00:00 FOREGROUND\n", new String(report, StandardCharsets.UTF_8));
     }
 
     @Test
     public void sizeLimitDropsOnlyWholeOldestRowsAtWriteAndOnRestart() throws Exception {
         File file = folder.newFile();
-        String old = "00:00:00.000 API_ERROR\n";
-        String latest = "00:00:00.001 CONNECTED_MS 123\n";
+        String old = "00:00:00 API_ERROR\n";
+        String latest = "00:00:00 CONNECTED_MS 123\n";
         String day = "2026-01-03 UTC\n";
         DiagnosticLog small = new DiagnosticLog(file, day.length() + old.length() + latest.length() - 1);
         small.record(NOW, API_ERROR, 0);
@@ -64,7 +64,7 @@ public final class DiagnosticLogTest {
                 + time + " CONNECTED_MS invalid\n" + time + " CONNECTED_MS 999999999\n"
                 + time + " BACKGROUND\n" + Instant.ofEpochMilli(NOW + 1) + " FOREGROUND\n").getBytes(StandardCharsets.UTF_8));
         byte[] report = new DiagnosticLog(file).report(NOW);
-        assertEquals("2026-01-03 UTC\n00:00:00.000 BACKGROUND\n", new String(report, StandardCharsets.UTF_8));
+        assertEquals("2026-01-03 UTC\n00:00:00 BACKGROUND\n", new String(report, StandardCharsets.UTF_8));
         assertArrayEquals(Files.readAllBytes(file.toPath()), report);
     }
 
@@ -75,11 +75,26 @@ public final class DiagnosticLogTest {
         var log = new DiagnosticLog(file);
         log.record(NOW, ECHO_SETTING_ON, 0);
         log.record(NOW + 2, ECHO_CALL_OFF, 0);
-        String today = "2026-01-03 UTC\n00:00:00.000 ECHO_SETTING_ON\n00:00:00.002 ECHO_CALL_OFF\n";
-        assertEquals("2026-01-02 UTC\n23:59:59.999 CAMERA_READY\n" + today, new String(Files.readAllBytes(file.toPath()), StandardCharsets.UTF_8));
+        String today = "2026-01-03 UTC\n00:00:00 ECHO_SETTING_ON\n00:00:00 ECHO_CALL_OFF\n";
+        assertEquals("2026-01-02 UTC\n23:59:59 CAMERA_READY\n" + today, new String(Files.readAllBytes(file.toPath()), StandardCharsets.UTF_8));
         var restarted = new DiagnosticLog(file);
         assertEquals(today, new String(restarted.report(NOW + DiagnosticLog.MAX_AGE_MS - 1), StandardCharsets.UTF_8));
         assertEquals(today, new String(Files.readAllBytes(file.toPath()), StandardCharsets.UTF_8));
+    }
+
+    @Test
+    public void secondsPreserveOrderAndDurationAfterMigration() throws Exception {
+        File file = folder.newFile();
+        long now = Instant.parse("2026-01-03T23:19:01Z").toEpochMilli();
+        String old = "2026-01-03 UTC\n23:19:01.278 FOREGROUND\n23:19:01.501 CONNECTED_MS 159\n";
+        Files.write(file.toPath(), old.getBytes(StandardCharsets.UTF_8));
+        var log = new DiagnosticLog(file);
+        log.record(now + 999, CAMERA_READY, 0);
+        String expected = "2026-01-03 UTC\n23:19:01 FOREGROUND\n23:19:01 CONNECTED_MS 159\n23:19:01 CAMERA_READY\n";
+        byte[] data = expected.getBytes(StandardCharsets.UTF_8);
+        assertArrayEquals(data, log.report(now + 1_000));
+        assertArrayEquals(data, Files.readAllBytes(file.toPath()));
+        assertArrayEquals(data, new DiagnosticLog(file).report(now + 1_000));
     }
 
     @Test
@@ -97,8 +112,8 @@ public final class DiagnosticLogTest {
         assertTrue(text.contains("Duplex nie (jak Gemini)"));
         assertTrue(text.contains("wysoka czułość"));
         assertFalse(text.contains("PRYWATNE"));
-        assertTrue(text.contains("\n2026-01-03 UTC\n00:00:00."));
-        assertTrue(text.endsWith("00:00:00.049 MIC_STREAMING\n"));
+        assertTrue(text.contains("\n2026-01-03 UTC\n00:00:00 MIC_STREAMING\n"));
+        assertTrue(text.endsWith("00:00:00 MIC_STREAMING\n"));
         assertFalse(new String(Files.readAllBytes(file.toPath()), StandardCharsets.UTF_8).contains("Ustawienia"));
         var draft = ReportDraft.prepare("Opis", false, () -> log.report(NOW + 50, settings));
         assertNull(draft.attachment());

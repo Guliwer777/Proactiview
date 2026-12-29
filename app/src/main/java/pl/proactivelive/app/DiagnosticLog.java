@@ -19,7 +19,9 @@ import java.util.function.Consumer;
 final class DiagnosticLog {
     static final int MAX_BYTES = 1_000_000;
     static final long MAX_AGE_MS = 24 * 60 * 60 * 1000L;
-    private static final DateTimeFormatter CLOCK = DateTimeFormatter.ofPattern("HH:mm:ss.SSS", Locale.ROOT)
+    private static final DateTimeFormatter CLOCK = DateTimeFormatter.ofPattern("HH:mm:ss", Locale.ROOT)
+            .withZone(ZoneOffset.UTC);
+    private static final DateTimeFormatter PREVIOUS_CLOCK = DateTimeFormatter.ofPattern("HH:mm:ss.SSS", Locale.ROOT)
             .withZone(ZoneOffset.UTC);
 
     enum Event {
@@ -142,7 +144,12 @@ final class DiagnosticLog {
                     if (time <= now - MAX_AGE_MS || time > now || (!rows.isEmpty() && time < rows.getLast().time())) continue;
                     Event code = Event.valueOf(parts[1]);
                     Row safe = row(time, code, parts.length == 3 ? Long.parseLong(parts[2]) : 0);
-                    String expected = legacy ? Instant.ofEpochMilli(time) + safe.line().substring(12) : safe.line();
+                    String expected = safe.line();
+                    if (legacy || parts[0].length() == 12) {
+                        Instant at = Instant.ofEpochMilli(time);
+                        String previous = legacy ? at.toString() : PREVIOUS_CLOCK.format(at);
+                        expected = previous + expected.substring(expected.indexOf(' '));
+                    }
                     if (expected.equals(line + "\n") && (legacy || safe.day().equals(date + " UTC\n"))) add(safe);
                 } catch (IllegalArgumentException | DateTimeParseException | ArithmeticException ignored) {
                     // Nie przekazujemy do raportu uszkodzonego lub nieznanego wiersza.

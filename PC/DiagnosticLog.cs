@@ -32,8 +32,8 @@ internal sealed class EchoMonitor(Action<DiagnosticEvent> record)
 internal sealed class DiagnosticLog(string directory, TimeProvider? clock = null)
 {
     internal const int MaximumBytes = 1_000_000;
-    private const string Timestamp = "yyyy-MM-dd'T'HH:mm:ss.fff'Z'";
-    private const string Clock = "HH:mm:ss.fff";
+    private static readonly string[] Timestamps = ["yyyy-MM-dd'T'HH:mm:ss'Z'", "yyyy-MM-dd'T'HH:mm:ss.fff'Z'"];
+    private const string Clock = "HH:mm:ss";
     private const string Day = "yyyy-MM-dd' UTC'";
     private readonly string journal = Path.Combine(directory, "events.log");
     private readonly string attachment = Path.Combine(directory, "Proactiview.txt");
@@ -198,7 +198,7 @@ internal sealed class DiagnosticLog(string directory, TimeProvider? clock = null
             if (!legacy && date is null) continue;
             var stamp = legacy ? parts[0] : date + "T" + parts[0] + "Z";
             if (parts.Length is < 2 or > 3
-                || !DateTimeOffset.TryParseExact(stamp, Timestamp, CultureInfo.InvariantCulture,
+                || !DateTimeOffset.TryParseExact(stamp, Timestamps, CultureInfo.InvariantCulture,
                     DateTimeStyles.AssumeUniversal, out var at) || at <= cutoff || at > now || at < latest
                 || !Enum.TryParse<DiagnosticEvent>(parts[1], out var kind)
                 || !Enum.IsDefined(kind) || parts[1] != kind.ToString()) continue;

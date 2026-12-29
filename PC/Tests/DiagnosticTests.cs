@@ -33,12 +33,12 @@ public sealed class DiagnosticTests : IDisposable
         next.Record(DiagnosticEvent.Gemini4Live);
         next.Record((DiagnosticEvent)999);
         var path = await next.PrepareReportAsync();
-        Assert.Equal("2026-12-01 UTC\r\n11:00:00.000 Connected 123ms\r\n2026-12-02 UTC\r\n10:00:00.000 Gemini4Live\r\n",
+        Assert.Equal("2026-12-01 UTC\r\n11:00:00 Connected 123ms\r\n2026-12-02 UTC\r\n10:00:00 Gemini4Live\r\n",
             File.ReadAllText(path));
         Assert.Equal(File.ReadAllText(journal), File.ReadAllText(path));
         clock.Now = clock.Now.AddHours(1);
         await next.PrepareReportAsync();
-        Assert.Equal("2026-12-02 UTC\r\n10:00:00.000 Gemini4Live\r\n", File.ReadAllText(path));
+        Assert.Equal("2026-12-02 UTC\r\n10:00:00 Gemini4Live\r\n", File.ReadAllText(path));
         Assert.Equal(File.ReadAllText(journal), File.ReadAllText(path));
         next.DeleteAttachment();
         Assert.False(File.Exists(path));
@@ -64,7 +64,7 @@ public sealed class DiagnosticTests : IDisposable
     public async Task SizeLimitKeepsCompleteNewestEntriesAcrossRestart()
     {
         const string day = "2026-12-01 UTC\r\n";
-        const string row = "09:00:00.000 Connected 10ms\r\n";
+        const string row = "09:00:00 Connected 10ms\r\n";
         var file = Path.Combine(root, "events.log");
         File.WriteAllText(file, day + string.Concat(Enumerable.Repeat(row, DiagnosticLog.MaximumBytes / row.Length + 100)));
         var log = new DiagnosticLog(root, new Clock());
@@ -73,13 +73,13 @@ public sealed class DiagnosticTests : IDisposable
         var lines = File.ReadAllLines(path);
         Assert.InRange(new FileInfo(path).Length, DiagnosticLog.MaximumBytes - row.Length, DiagnosticLog.MaximumBytes);
         Assert.Equal(day.TrimEnd(), lines[0]);
-        Assert.Equal("10:00:00.000 FirstAudioAfterConnect 555ms", lines[^1]);
+        Assert.Equal("10:00:00 FirstAudioAfterConnect 555ms", lines[^1]);
         Assert.All(lines[1..^1], line => Assert.Equal(row.TrimEnd(), line));
         Assert.Equal(File.ReadAllText(path), File.ReadAllText(file));
         var full = File.ReadAllBytes(file);
         await log.PrepareReportAsync(new Settings { EchoProtection = true });
         Assert.InRange(new FileInfo(path).Length, DiagnosticLog.MaximumBytes - row.Length, DiagnosticLog.MaximumBytes);
-        Assert.Contains("\r\n2026-12-01 UTC\r\n09:00:00.000 Connected 10ms", File.ReadAllText(path));
+        Assert.Contains("\r\n2026-12-01 UTC\r\n09:00:00 Connected 10ms", File.ReadAllText(path));
         Assert.Equal(full, File.ReadAllBytes(file));
     }
 
@@ -105,11 +105,27 @@ public sealed class DiagnosticTests : IDisposable
         Assert.Contains("GPT Live, Gemini, Duplex", report);
         Assert.Contains("Duplex nie (jak Gemini)", report);
         Assert.DoesNotContain(marker, report);
-        const string today = "2026-12-02 UTC\r\n00:00:00.000 ECHO_SETTING_ON\r\n00:00:00.000 ECHO_CALL_OFF\r\n";
-        Assert.Equal("2026-12-01 UTC\r\n23:59:59.999 CameraOn\r\n" + today, File.ReadAllText(file));
+        const string today = "2026-12-02 UTC\r\n00:00:00 ECHO_SETTING_ON\r\n00:00:00 ECHO_CALL_OFF\r\n";
+        Assert.Equal("2026-12-01 UTC\r\n23:59:59 CameraOn\r\n" + today, File.ReadAllText(file));
         clock.Now = clock.Now.AddHours(24).AddMilliseconds(-1);
         await new DiagnosticLog(root, clock).PrepareReportAsync();
         Assert.Equal(today, File.ReadAllText(path));
+    }
+
+    [Fact]
+    public async Task SecondsPreserveOrderAndDurationAfterMigration()
+    {
+        var clock = new Clock { Now = new DateTimeOffset(2026, 12, 1, 23, 19, 1, 999, TimeSpan.Zero) };
+        var file = Path.Combine(root, "events.log");
+        File.WriteAllText(file, "2026-12-01 UTC\r\n23:19:01.278 AppStarted\r\n23:19:01.501 Connected 159ms\r\n");
+        var log = new DiagnosticLog(root, clock);
+        log.Record(DiagnosticEvent.CameraOn);
+        const string expected = "2026-12-01 UTC\r\n23:19:01 AppStarted\r\n23:19:01 Connected 159ms\r\n23:19:01 CameraOn\r\n";
+        var path = await log.PrepareReportAsync();
+        Assert.Equal(expected, File.ReadAllText(path));
+        Assert.Equal(expected, File.ReadAllText(file));
+        await new DiagnosticLog(root, clock).PrepareReportAsync();
+        Assert.Equal(expected, File.ReadAllText(path));
     }
 
     [Fact]

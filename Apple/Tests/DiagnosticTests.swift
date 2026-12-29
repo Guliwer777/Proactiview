@@ -66,12 +66,27 @@ final class DiagnosticTests: XCTestCase {
         let log = DiagnosticLog(file: file)
         log.record(.echoSettingOn, at: midnight)
         log.record(.echoCallOff, at: midnight.addingTimeInterval(1))
-        let today = "2026-01-03 UTC\n00:00:00.000 ECHO_SETTING_ON\n00:00:01.000 ECHO_CALL_OFF\n"
+        let today = "2026-01-03 UTC\n00:00:00 ECHO_SETTING_ON\n00:00:01 ECHO_CALL_OFF\n"
         let data = try await log.report(at: midnight.addingTimeInterval(1))
-        XCTAssertEqual(String(decoding: data, as: UTF8.self), "2026-01-02 UTC\n23:59:59.999 cameraReady\n" + today)
+        XCTAssertEqual(String(decoding: data, as: UTF8.self), "2026-01-02 UTC\n23:59:59 cameraReady\n" + today)
         let after = try await DiagnosticLog(file: file).report(at: midnight.addingTimeInterval(86_400 - 0.0005))
         XCTAssertEqual(String(decoding: after, as: UTF8.self), today)
         XCTAssertEqual(try Data(contentsOf: file), after)
+    }
+
+    func testSekundyZachowujaKolejnoscIPomiarPoMigracji() async throws {
+        let file = try testFile()
+        let now = try XCTUnwrap(ISO8601DateFormatter().date(from: "2026-01-03T23:19:01Z"))
+        let old = "2026-01-03 UTC\n23:19:01.278 appStart\n23:19:01.501 connectedMs 159\n"
+        try old.write(to: file, atomically: true, encoding: .utf8)
+        let log = DiagnosticLog(file: file)
+        log.record(.cameraReady, at: now.addingTimeInterval(0.999))
+        let expected = Data("2026-01-03 UTC\n23:19:01 appStart\n23:19:01 connectedMs 159\n23:19:01 cameraReady\n".utf8)
+        let report = try await log.report(at: now.addingTimeInterval(1))
+        XCTAssertEqual(report, expected)
+        XCTAssertEqual(try Data(contentsOf: file), expected)
+        let restored = try await DiagnosticLog(file: file).report(at: now.addingTimeInterval(1))
+        XCTAssertEqual(restored, expected)
     }
 
     @MainActor

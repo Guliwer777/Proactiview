@@ -1,5 +1,8 @@
 import Foundation
 import AVFoundation
+#if os(iOS)
+import UIKit
+#endif
 
 @MainActor
 final class AppModel: ObservableObject {
@@ -144,7 +147,7 @@ final class AppModel: ObservableObject {
         audio.setCaptureEnabled(false)
         try? await transport.suspendForSystemInterruption()
         if isCameraEnabled {
-            camera.stop()
+            stopVideoSources()
             isCameraEnabled = false
             isLightEnabled = false
             await transport.stopVideo()
@@ -513,8 +516,13 @@ final class AppModel: ObservableObject {
         #if os(iOS)
         camera.resetAutomaticLighting()
         #endif
+        #if os(iOS)
+        shouldStartCameraForSession = (switchTo == nil || previousCamera) &&
+            (RayBan.shared.enabled || (cameraAuthorized && (camera.hasBackCamera || camera.hasFrontCamera)))
+        #else
         shouldStartCameraForSession = (switchTo == nil || previousCamera) && cameraAuthorized &&
             (camera.hasBackCamera || camera.hasFrontCamera)
+        #endif
 
         do {
             let stream = await transport.eventStream()
@@ -590,7 +598,7 @@ final class AppModel: ObservableObject {
         if !automatic { eventTask?.cancel() }
         eventTask = nil
         audio.stop()
-        camera.stop()
+        stopVideoSources()
         isCameraEnabled = false
         isLightEnabled = false
         restoreScreenOnConnect = isScreenSharing
@@ -621,7 +629,7 @@ final class AppModel: ObservableObject {
         callID = UUID()
         eventTask = nil
         audio.stop()
-        camera.stop()
+        stopVideoSources()
         isCameraEnabled = false
         isLightEnabled = false
         await transport.close()
@@ -644,7 +652,7 @@ final class AppModel: ObservableObject {
         eventTask?.cancel()
         eventTask = nil
         audio.stop()
-        camera.stop()
+        stopVideoSources()
         #if os(macOS) || os(iOS)
         await screenCapture.stop()
         #endif
@@ -719,7 +727,7 @@ final class AppModel: ObservableObject {
             guard textEntryVideoRestoreState == nil else { return }
             textEntryVideoRestoreState = (isCameraEnabled, isScreenSharing)
             if isCameraEnabled {
-                camera.stop()
+                stopVideoSources()
                 isCameraEnabled = false
                 isCameraRequestedEnabled = false
                 isLightEnabled = false
@@ -775,7 +783,7 @@ final class AppModel: ObservableObject {
         shakeRestoreState = (isMicrophoneEnabled, isCameraEnabled, isScreenSharing, isLightEnabled)
         if isMicrophoneEnabled { toggleMicrophone(playSound: false) }
         if isCameraEnabled {
-            camera.stop()
+            stopVideoSources()
             isCameraEnabled = false
             isCameraRequestedEnabled = false
             isLightEnabled = false
@@ -798,7 +806,7 @@ final class AppModel: ObservableObject {
             audio.setCaptureEnabled(false)
         }
         if isCameraEnabled {
-            camera.stop()
+            stopVideoSources()
             isCameraEnabled = false
             isCameraRequestedEnabled = false
             isLightEnabled = false
@@ -840,7 +848,7 @@ final class AppModel: ObservableObject {
             return
         }
         if isCameraEnabled {
-            camera.stop()
+            stopVideoSources()
             isCameraEnabled = false
             isCameraRequestedEnabled = false
         }
@@ -861,7 +869,7 @@ final class AppModel: ObservableObject {
     private func applyCameraState(enabled: Bool, playSound: Bool = true) async {
         if !enabled {
             log.record(.cameraOff)
-            camera.stop()
+            stopVideoSources()
             await transport.stopVideo()
             #if os(macOS) || os(iOS)
             await screenCapture.stop()
@@ -873,7 +881,13 @@ final class AppModel: ObservableObject {
             if playSound { callSounds.play(.disable) }
             return
         }
-        guard await LiveCameraController.requestPermission() else {
+        let cameraAuthorized = await LiveCameraController.requestPermission()
+        #if os(iOS)
+        let canUseGlasses = RayBan.shared.enabled
+        #else
+        let canUseGlasses = false
+        #endif
+        guard cameraAuthorized || canUseGlasses else {
             log.record(.cameraError)
             isCameraRequestedEnabled = false
             presentedError = L("call.camera_permission")
@@ -886,6 +900,8 @@ final class AppModel: ObservableObject {
             isCameraEnabled = true
             isCameraRequestedEnabled = true
             if playSound { callSounds.play(.enable) }
+        } catch is CancellationError {
+            return
         } catch {
             log.record(.cameraError)
             isCameraRequestedEnabled = isCameraEnabled
@@ -893,24 +909,149 @@ final class AppModel: ObservableObject {
         }
     }
 
-    private func startCameraVideo(position: LiveCameraController.CameraPosition) async throws {
+    @Published private(set) var usingRayBan=false
+    private var videoID=UUID()
+    private var monitor:Task<Void,Never>?
+    private var glassesPhoto:(Data,Date)?
+    private var lastSent=Date.distantPast
+    private var glassesFPS: UInt = 7
+    private var nextFrame = 0.0
+    private var fallbackTask: Task<Void, Never>?
+    private var cameraWanted=false
+    private func activePhoto()->Data? {
+        guard usingRayBan else { return camera.photoFrame() }
+        guard let (data,stamp)=glassesPhoto, -stamp.timeIntervalSinceNow<3 else {return nil}
+        return data
+    }
+    private func stopVideoSources() {
+        fallbackTask?.cancel(); fallbackTask=nil; nextFrame=0
+        cameraWanted=false; videoID=UUID();monitor?.cancel();monitor=nil
+        glassesPhoto=nil;usingRayBan=false;camera.stop()
+    }
+    private func forwardVideo(_ jpeg:Data,id:UUID,glasses:Bool) {
+        guard cameraWanted, videoID==id, glasses==usingRayBan else {return}
+        if glasses && usesOpenAi {
+            let now = ProcessInfo.processInfo.systemUptime
+            guard now >= nextFrame else { return }
+            let interval = 1.0 / Double(glassesFPS)
+            nextFrame = max(nextFrame + interval, now + 0.8 * interval)
+        } else if glasses && !usesOpenAi && -lastSent.timeIntervalSinceNow < 1 { return }
+        lastSent = Date()
+        Task { [weak self] in
+            guard let self, self.videoID==id, self.usingRayBan==glasses else {return}
+            await self.transport.sendVideo(jpeg)
+        }
+    }
+    private func startCameraVideo(position:LiveCameraController.CameraPosition) async throws {
+        stopVideoSources();cameraWanted=true
+        let id=videoID
+        #if os(iOS)
+        let useGlasses = RayBan.shared.enabled
+        var phoneError: Error?
+        do {
+            guard AVCaptureDevice.authorizationStatus(for: .video) == .authorized else {
+                throw NSError(domain: "Camera", code: 2, userInfo: [NSLocalizedDescriptionKey: L("call.camera_permission")])
+            }
+            try await startPhone(position:position,id:id)
+        }
+        catch {
+            guard videoID == id else { throw CancellationError() }
+            if Task.isCancelled { stopVideoSources(); throw CancellationError() }
+            guard useGlasses else { stopVideoSources(); throw error }
+            phoneError = error
+        }
+        guard videoID==id, !Task.isCancelled else { if videoID == id { stopVideoSources() }; throw CancellationError() }
+        glassesFPS = usesOpenAi ? 7 : 2
+        guard useGlasses else { return }
+        #else
+        do {try await startPhone(position:position,id:id)} catch { if videoID==id {stopVideoSources()};throw error }
+        guard videoID==id else {throw CancellationError()}
+        #endif
+        #if os(iOS)
+        monitor=Task { [weak self] in
+            await RayBan.shared.watch(fps: self?.glassesFPS ?? 7) { [weak self] data in
+                guard let self, self.videoID==id, self.cameraWanted else {return}
+                if let data {
+                    if !self.usingRayBan {
+                        self.fallbackTask?.cancel(); self.fallbackTask=nil
+                        let audioSession = AVAudioSession.sharedInstance()
+                        if !audioSession.currentRoute.inputs.contains(where: { $0.portType == .bluetoothHFP }),
+                           let input = audioSession.availableInputs?.first(where: {
+                               $0.portType == .bluetoothHFP && $0.portName.lowercased().filter { $0.isLetter }.contains("rayban")
+                           }) {
+                            try? audioSession.setPreferredInput(input)
+                        }
+                        self.usingRayBan=true;self.camera.stop();self.isLightEnabled=false
+                        UIAccessibility.post(notification:.announcement,argument:"Kamera okularów Ray-Ban")
+                    }
+                    self.glassesPhoto=(data,Date());self.forwardVideo(data,id:id,glasses:true)
+                } else if self.usingRayBan {
+                    self.usingRayBan=false;self.glassesPhoto=nil
+                    self.fallbackTask = Task { [weak self] in
+                        while UIApplication.shared.applicationState != .active {
+                            do { try await Task.sleep(for: .milliseconds(500)) } catch { return }
+                        }
+                        guard !Task.isCancelled, let self, self.videoID==id, !self.usingRayBan else {return}
+                        do {
+                            guard AVCaptureDevice.authorizationStatus(for: .video) == .authorized else {
+                                throw NSError(domain: "Camera", code: 2, userInfo: [NSLocalizedDescriptionKey: L("call.camera_permission")])
+                            }
+                            try await self.startPhone(position:self.isUsingFrontCamera ? .front:.back,id:id)
+                            guard self.videoID==id else {return}
+                            if self.usingRayBan { self.camera.stop(); return }
+                            UIAccessibility.post(notification:.announcement,argument:"Utracono obraz z okularów. Kamera iPhone’a")
+                        } catch {
+                            guard !Task.isCancelled, self.videoID==id, !self.usingRayBan else {return}
+                            self.stopVideoSources();self.isCameraEnabled=false;self.isCameraRequestedEnabled=false
+                            self.presentedError=error.localizedDescription
+                        }
+                    }
+                }
+            }
+        }
+        if let phoneError {
+            let deadline = ContinuousClock.now.advanced(by: .seconds(35))
+            do {
+                while videoID == id && !usingRayBan && ContinuousClock.now < deadline {
+                    try await Task.sleep(for: .milliseconds(200))
+                }
+                try Task.checkCancellation()
+                guard videoID == id else { throw CancellationError() }
+                guard usingRayBan else {
+                    stopVideoSources()
+                    throw NSError(domain: "Camera", code: 1, userInfo: [NSLocalizedDescriptionKey:
+                        "Nie uzyskano obrazu z okularów. Kamera iPhone’a: \(phoneError.localizedDescription)"])
+                }
+            } catch {
+                if videoID == id { stopVideoSources() }
+                throw error
+            }
+        }
+        #endif
+    }
+    private func startPhone(position: LiveCameraController.CameraPosition,id:UUID) async throws {
+        #if os(iOS)
+        guard AVCaptureDevice.authorizationStatus(for: .video) == .authorized else {
+            throw NSError(domain: "Camera", code: 2, userInfo: [NSLocalizedDescriptionKey: L("call.camera_permission")])
+        }
+        #endif
         try await camera.start(position: position) { [weak self] in
             #if os(iOS)
             Task { @MainActor in
-                guard let self else { return }
+                guard let self, self.videoID==id, !self.usingRayBan else { return }
                 let status = self.camera.lightStatus
                 guard status.enabled || status.checking else { return }
                 self.isLightEnabled = true
                 self.callSounds.play(.enable)
             }
             #endif
-        } frameHandler: { [transport] jpeg in
-            Task { await transport.sendVideo(jpeg) }
+        } frameHandler: { [weak self] jpeg in
+            Task { @MainActor in self?.forwardVideo(jpeg,id:id,glasses:false) }
         }
     }
 
     func switchCamera() async {
-        guard isCameraEnabled, !changingCamera else { return }
+        guard isCameraEnabled, !changingCamera, !usingRayBan else { return }
         changingCamera = true
         defer { changingCamera = false }
         let id = callID
@@ -928,6 +1069,7 @@ final class AppModel: ObservableObject {
     }
 
     func setLight(enabled: Bool) async throws {
+        guard !usingRayBan else { throw LiveCameraError.torchUnavailable }
         if enabled, isUsingFrontCamera {
             try await camera.switchCamera(to: .back)
             isUsingFrontCamera = false
@@ -948,7 +1090,7 @@ final class AppModel: ObservableObject {
 
     func takePhoto(announceFailure: Bool = true) async -> CallPhoto.Result? {
         guard !isSavingPhoto, isCameraEnabled,
-              let jpeg = camera.photoFrame() else {
+              let jpeg = activePhoto() else {
             if announceFailure { presentedError = L("call.photo_failed") }
             return nil
         }
@@ -1233,7 +1375,7 @@ final class AppModel: ObservableObject {
             diagnostic("sesja zakończona")
             log.record(.disconnected)
             audio.stop()
-            camera.stop()
+            stopVideoSources()
             #if os(macOS) || os(iOS)
             await screenCapture.stop()
             #endif
@@ -1304,7 +1446,7 @@ final class AppModel: ObservableObject {
         eventTask?.cancel()
         eventTask = nil
         audio.stop()
-        camera.stop()
+        stopVideoSources()
         #if os(macOS) || os(iOS)
         await screenCapture.stop()
         #endif
@@ -1389,6 +1531,8 @@ final class AppModel: ObservableObject {
             isCameraRequestedEnabled = true
             diagnostic("kamera: uruchomiona automatycznie po połączeniu")
             log.record(.cameraReady)
+        } catch is CancellationError {
+            return
         } catch {
             log.record(.cameraError)
             shouldStartCameraForSession = false

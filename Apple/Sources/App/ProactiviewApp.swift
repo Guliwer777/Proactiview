@@ -28,6 +28,13 @@ struct ProactiviewApp: App {
 
     private func handleOpenURL(_ url: URL) {
         #if os(iOS)
+        if RayBan.shared.accepts(url) {
+            Task {
+                do { try await RayBan.shared.callback(url); RayBan.shared.refresh() }
+                catch { RayBan.shared.failure = error.localizedDescription }
+            }
+            return
+        }
         guard url.host == "start" else { return }
         model.shouldOpenCallFromShortcut = true
         #endif

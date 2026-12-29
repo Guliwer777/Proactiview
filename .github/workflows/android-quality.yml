@@ -17,6 +17,8 @@ on:
       - ".github/localization-quality-baseline.json"
       - ".github/scripts/check_accessibility_contracts.py"
       - ".github/scripts/check_localizations.py"
+      - ".github/scripts/release_notes.py"
+      - ".github/google-play-release-notes-*.txt"
       - ".github/workflows/android-*.yml"
   push:
     branches: [main]
@@ -34,6 +36,8 @@ on:
       - ".github/localization-quality-baseline.json"
       - ".github/scripts/check_accessibility_contracts.py"
       - ".github/scripts/check_localizations.py"
+      - ".github/scripts/release_notes.py"
+      - ".github/google-play-release-notes-*.txt"
       - ".github/workflows/android-*.yml"
 
 permissions:
@@ -54,6 +58,9 @@ jobs:
 
       - name: Validate localizations
         run: python3 .github/scripts/check_localizations.py
+
+      - name: Sprawdź polski i angielski opis zmian w Google Play
+        run: python3 .github/scripts/release_notes.py --store google-play
 
       - name: Validate accessibility contracts
         run: python3 .github/scripts/check_accessibility_contracts.py

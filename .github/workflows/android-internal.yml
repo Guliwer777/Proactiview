@@ -66,15 +66,18 @@ jobs:
       - name: Prepare release notes
         shell: bash
         run: |
-          mkdir -p "$RUNNER_TEMP/whatsnew"
-          python3 .github/scripts/release_notes.py --max-chars 480 --notes-file .github/google-play-release-notes-pl.txt > "$RUNNER_TEMP/whatsnew/whatsnew-pl-PL"
+          python3 .github/scripts/release_notes.py --store google-play --output-dir "$RUNNER_TEMP/whatsnew"
           {
             echo "## Google Play internal test"
             echo
             echo "Build code: $((GITHUB_RUN_NUMBER + 1000))"
             if [[ "$GITHUB_REF_TYPE" == "tag" ]]; then echo "Version: ${GITHUB_REF_NAME#v}"; fi
             echo
-            cat "$RUNNER_TEMP/whatsnew/whatsnew-pl-PL"
+            for locale in pl-PL en-US; do
+              echo "### $locale"
+              cat "$RUNNER_TEMP/whatsnew/whatsnew-$locale"
+              echo
+            done
           } >> "$GITHUB_STEP_SUMMARY"
 
       - name: Upload to Google Play internal testing

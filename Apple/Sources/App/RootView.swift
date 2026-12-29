@@ -726,7 +726,7 @@ private struct CallView: View {
                     .fixedSize(horizontal: false, vertical: true)
             }
             .toggleStyle(.switch)
-            .disabled(!model.isCameraEnabled)
+            .disabled(!model.isCameraEnabled || model.usingRayBan)
             .frame(minHeight: 44)
 #else
             Button {
@@ -735,8 +735,8 @@ private struct CallView: View {
                 Label(L("call.camera_switch"), systemImage: "camera.rotate")
                     .frame(maxWidth: .infinity, minHeight: 44)
             }
-            .disabled(!model.isCameraEnabled)
-            .accessibilityValue(model.isUsingFrontCamera
+            .disabled(!model.isCameraEnabled || model.usingRayBan)
+            .accessibilityValue(model.usingRayBan ? "Ray-Ban Meta" : model.isUsingFrontCamera
                 ? L("call.camera_front")
                 : L("call.camera_back"))
 #endif
@@ -797,7 +797,7 @@ private struct CallView: View {
                 )
                 .frame(maxWidth: .infinity, minHeight: 44)
             }
-            .disabled(!model.isCameraEnabled)
+            .disabled(!model.isCameraEnabled || model.usingRayBan)
 
         case .message:
             Button {
@@ -1124,6 +1124,11 @@ private struct SettingsView: View {
 
     var body: some View {
         Form {
+            #if os(iOS)
+            if RayBan.configured {
+                NavigationLink("Okulary Ray-Ban Meta") { RayBanSettings() }
+            }
+            #endif
             NavigationLink(L("settings.model_configuration")) {
                 ModelSettingsView(draft: $draft)
             }

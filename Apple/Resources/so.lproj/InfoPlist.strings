@@ -4,3 +4,5 @@
 "NSScreenCaptureUsageDescription" = "Proactiview waxay la wadaagtaa shaashaddaada moodeelka si ay u qeexdo waxa muuqda.";
 "NSPhotoLibraryUsageDescription" = "Fur sawirada la qabtay";
 "START_CONVERSATION" = "Bilow wada hadalka";
+"NSBluetoothAlwaysUsageDescription" = "Proactiview waxay isticmaashaa Bluetooth si ay ugu xidho muraayadaha Ray-Ban Meta.";
+"NSLocalNetworkUsageDescription" = "Proactiview waxay isticmaashaa shabakada maxaliga ah si ay uga hesho muqaalka muraayadaha Ray-Ban Meta.";

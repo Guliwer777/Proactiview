@@ -34,12 +34,12 @@ GPT-Live requires an OpenAI Platform project with access to `gpt-live-1.2`. Its 
 ## Requirements
 
 - macOS 14 or later for development.
-- Xcode 16 or later with the iOS 17 and macOS 14 SDKs.
+- Xcode 16 or later with the iOS 17.2 and macOS 14 SDKs.
 - [XcodeGen](https://github.com/yonaskolb/XcodeGen) 2.38 or later.
 - An Apple Development team for device builds.
 - An API key for the model you want to use.
 
-The deployed applications support iOS and iPadOS 17 or later and macOS 14 or later.
+The deployed applications support iOS and iPadOS 17.2 or later and macOS 14 or later.
 
 ## Generate and open the project
 

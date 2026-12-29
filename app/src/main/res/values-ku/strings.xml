@@ -204,4 +204,22 @@
     <string name="tips">Serişteyên Bikaranîna</string>
     <string name="speaker_gemini">Cins</string>
     <string name="duplex_shared">Mîhengên Gemini 4 Live bi kar bîne</string>
+    <string name="rayban_title">qedehên Ray-Ban Meta</string>
+    <string name="rayban_instructions">Çavên xwe di Meta AI-ê de hev bikin. Li vir girêdin û destûr bidin ku bigihîjin kameraya qedehan. Di dema têlefonek vîdyoyê de, Proactiview gava ku wêne aram be, li şûşeyan diguhere. Ger wêne winda bibe, heke hûn destûr bidin ku hûn gihîştinê, sepan dikare vegere kameraya têlefonê dema ku li pêşiyê ye.</string>
+    <string name="rayban_connect">Bi Meta ve girêdayî ye</string>
+    <string name="rayban_disconnect">Ji Meta veqetin</string>
+    <string name="rayban_allow">Destûrê bide gihîştina kameraya qedehan</string>
+    <string name="rayban_allowed">Gihîştina kameraya şûşeyan hat dayîn.</string>
+    <string name="rayban_disconnected">Ne girêdayî Meta ye</string>
+    <string name="rayban_waiting">Bi Meta ve girêdayî ye. Glasses ne berdest in.</string>
+    <string name="rayban_ready">Glasses hene</string>
+    <string name="rayban_hint">Di dema bangekê de, modela AI-ê ya hilbijartî ji qedehên we wêneyan distîne. Ger hûn pêwendiyê winda bikin, dibe ku sepan kamera têlefonê bikar bîne.</string>
+    <string name="rayban_active">Kamera camên Ray-Ban</string>
+    <string name="rayban_fallback">Vîdyoya şûşeyan winda bû. Kamera têlefonê bikar tînin.</string>
+    <string name="rayban_connect_first">Pêşî bi Meta ve girêdin.</string>
+    <string name="rayban_denied">Meta AI destûr neda gihîştina kameraya şûşeyan.</string>
+    <string name="rayban_retry">Destûrê bide gihîştina kameraya şûşeyan û dîsa biceribîne.</string>
+    <string name="rayban_failed">Nekarî bi qedehan ve were girêdan. Meta AI-ê kontrol bikin û dîsa biceribînin.</string>
+    <string name="rayban_unavailable">Vîdyoyek ji qedehan an kameraya têlefonê tune.</string>
+    <string name="rayban_bluetooth">Destûrê bide gihîştina cîhazên nêzîk da ku qedehên we girêdin.</string>
 </resources>

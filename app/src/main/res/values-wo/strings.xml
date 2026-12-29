@@ -204,4 +204,22 @@
     <string name="tips">Tegtal ci jëfandikoo gi</string>
     <string name="speaker_gemini">Royuwaay</string>
     <string name="duplex_shared">Jëfandikoo tëralinu Gemini 4 Live</string>
+    <string name="rayban_title">Lunett Meta Ray-Ban</string>
+    <string name="rayban_instructions">boole say weer ci Meta AI. Konekteel fii nga may jëfandikoo kameraa lonet yi. Sooy woote wideo, Proactiview dafay soppi ci lonet yi su nataal bi stabilee. Sudee nataal bi réer na, app bi mën na dellusi ci kameraa telefon bi fekk mu nekk ci kanam sudee nangu nga ko dugg.</string>
+    <string name="rayban_connect">Jokko ak Meta</string>
+    <string name="rayban_disconnect">Taqaloo ak Meta</string>
+    <string name="rayban_allow">May ñu dugg ci kameraa weer yi</string>
+    <string name="rayban_allowed">Lunette yi ñu may ñu jëfandikoo kameraa bi.</string>
+    <string name="rayban_disconnected">Konektewul ak Meta</string>
+    <string name="rayban_waiting">Konekte ci Meta. Lunettes amul.</string>
+    <string name="rayban_ready">Lunett amna</string>
+    <string name="rayban_hint">Sooy woote, modelu IA bi nga tann dafay jot ay nataal ci say lonet. Soo ñàkkee lëkkaloo gi, app bi mën na jëfandikoo kameraa telefon bi.</string>
+    <string name="rayban_active">Lunettes Ray-Ban camera</string>
+    <string name="rayban_fallback">Lunettes video perdu. Jëfandikoo kamera telefon bi.</string>
+    <string name="rayban_connect_first">Jëkkal jëflante ak Meta.</string>
+    <string name="rayban_denied">Meta AI nanguwul dugg ci kameraa lonet yi.</string>
+    <string name="rayban_retry">May ñu dugg ci kameraa weer yi nga jéemaat.</string>
+    <string name="rayban_failed">Mënu ñu ko boole ak lonet yi. Saytu Meta AI nga jéemaat.</string>
+    <string name="rayban_unavailable">Amul wideo bu bawoo ci weer yi wala ci kameraa telefon bi.</string>
+    <string name="rayban_bluetooth">May aparey yi la gëna jege ngir boole say lonet.</string>
 </resources>

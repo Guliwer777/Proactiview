@@ -204,4 +204,22 @@
     <string name="tips">Cussegls d\'utilisaziun</string>
     <string name="speaker_gemini">Modello</string>
     <string name="duplex_shared">Duvrar las configuraziuns da Gemini 4 Live</string>
+    <string name="rayban_title">Egliers Ray-Ban Meta</string>
+    <string name="rayban_instructions">Collegia tes egliers en Meta AI. Connectescha els qua e permetta l\'access a la camera dals egliers. Durant ina conversaziun cun video mida Proactiview als egliers uschespert che l maletg è stabil. Sche l maletg svanescha, po l app turnar a la camera dal telefon, sch ella è en il prim plan e sche ti has permess l\'access.</string>
+    <string name="rayban_connect">Connectar cun Meta</string>
+    <string name="rayban_disconnect">Interrumper la connexiun cun Meta</string>
+    <string name="rayban_allow">Permetter l\'access a la camera dals egliers</string>
+    <string name="rayban_allowed">Access a la camera dals egliers permess.</string>
+    <string name="rayban_disconnected">Nagina connexiun cun Meta</string>
+    <string name="rayban_waiting">Connectà cun Meta. Egliers betg disponibels.</string>
+    <string name="rayban_ready">Egliers disponibels</string>
+    <string name="rayban_hint">Durant ina conversaziun survegn il model d\'intelligenza artifiziala tschernì maletgs da tes egliers. Sche la connexiun vegn interrutta, po l app duvrar la camera dal telefon.</string>
+    <string name="rayban_active">Camera dals egliers Ray-Ban</string>
+    <string name="rayban_fallback">Il video dals egliers è interrut. La camera dal telefon è activa.</string>
+    <string name="rayban_connect_first">Connectescha l\'emprim cun Meta.</string>
+    <string name="rayban_denied">Meta AI n\'ha betg permess l\'access a la camera dals egliers.</string>
+    <string name="rayban_retry">Permetta l\'access a la camera dals egliers ed emprova anc ina giada.</string>
+    <string name="rayban_failed">Impussibel da connectar ils egliers. Controllescha Meta AI ed emprova anc ina giada.</string>
+    <string name="rayban_unavailable">Nagin video dals egliers u da la camera dal telefon.</string>
+    <string name="rayban_bluetooth">Permetta l\'access als apparats en la vischinanza per connectar tes egliers.</string>
 </resources>

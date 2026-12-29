@@ -4,3 +4,5 @@
 "NSScreenCaptureUsageDescription" = "શું દૃશ્યમાન છે તેનું વર્ણન કરવા માટે પ્રોએક્ટિવ્યુ તમારી સ્ક્રીનને મોડેલ સાથે શેર કરે છે.";
 "NSPhotoLibraryUsageDescription" = "કેપ્ચર કરેલી છબીઓ ખોલો";
 "START_CONVERSATION" = "વાતચીત શરૂ કરો";
+"NSBluetoothAlwaysUsageDescription" = "Proactiveew Ray-Ban મેટા ચશ્મા સાથે જોડાવા માટે બ્લૂટૂથનો ઉપયોગ કરે છે.";
+"NSLocalNetworkUsageDescription" = "પ્રોએક્ટિવ્યુ રે-બૅન મેટા ચશ્મામાંથી વિડિયો મેળવવા માટે સ્થાનિક નેટવર્કનો ઉપયોગ કરે છે.";

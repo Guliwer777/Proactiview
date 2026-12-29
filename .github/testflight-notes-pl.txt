@@ -1,5 +1,8 @@
 Proactiview 5.3.4 na iPhone’a, iPada i Maca
 
+Dziękujemy Guliwer777 za wdrożenie WebRTC dla Gemini Live Duplex oraz obsługi okularów Ray-Ban Meta na iOS.
+Na iPhonie sprawdź Gemini Live Duplex z kamerą i bez niej, wyciszanie, ponowne połączenie i powrót po rozmowie telefonicznej. Jeśli masz zaproszenie do testów beta Meta, sparuj okulary w Meta AI, połącz je w ustawieniach i zezwól na dostęp do kamery. Sprawdź przełączenie na okulary i powrót do aparatu telefonu po utracie obrazu.
+
 Rozmowa bez zapisywania
 Na iPhonie lub iPadzie przytrzymaj „Rozpocznij rozmowę” i wybierz „Rozpocznij rozmowę bez zapisywania”. W VoiceOver użyj czynności na tym przycisku. Na Macu otwórz menu kontekstowe przycisku. Zmień model podczas rozmowy, a potem zakończ połączenie. Sprawdź, czy rozmowa nie pojawiła się w historii i czy następna, rozpoczęta zwykłym sposobem, została zapisana. Po zakończeniu sprawdź też, czy nowa rozmowa zaczyna się bez kontekstu poprzedniej i jej wyszukiwań.
 

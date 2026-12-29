@@ -4,3 +4,5 @@
 "NSScreenCaptureUsageDescription" = "Proactiview isangira ecran yawe nicyitegererezo kugirango isobanure ibigaragara.";
 "NSPhotoLibraryUsageDescription" = "Fungura amashusho yafashwe";
 "START_CONVERSATION" = "Tangira ikiganiro";
+"NSBluetoothAlwaysUsageDescription" = "Proactiview ikoresha Bluetooth kugirango ihuze ibirahuri bya Ray-Ban Meta.";
+"NSLocalNetworkUsageDescription" = "Proactiview ikoresha umuyoboro waho kugirango yakire amashusho mubirahuri bya Ray-Ban Meta.";

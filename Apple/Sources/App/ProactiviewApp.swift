@@ -31,7 +31,7 @@ struct ProactiviewApp: App {
         if RayBan.shared.accepts(url) {
             Task {
                 do { try await RayBan.shared.callback(url); RayBan.shared.refresh() }
-                catch { RayBan.shared.failure = error.localizedDescription }
+                catch { RayBan.shared.failure = L("rayban.failed") }
             }
             return
         }

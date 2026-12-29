@@ -204,4 +204,22 @@
     <string name="tips">Erabilerarako aholkuak</string>
     <string name="speaker_gemini">Eredua</string>
     <string name="duplex_shared">Erabili Gemini 4 Live-ren ezarpenak</string>
+    <string name="rayban_title">Ray-Ban Meta betaurrekoak</string>
+    <string name="rayban_instructions">Parekatu betaurrekoak Meta AI-n. Konektatu hemen eta baimendu betaurrekoen kamerarako sarbidea. Bideo-dei batean, Proactiview betaurrekoetara aldatzen da argazkia egonkorra denean. Argazkia galtzen bada, aplikazioa telefonoaren kamerara itzul daiteke lehen planoan dagoen bitartean sarbidea baimentzen baduzu.</string>
+    <string name="rayban_connect">Konektatu Meta-ra</string>
+    <string name="rayban_disconnect">Deskonektatu Metatik</string>
+    <string name="rayban_allow">Baimendu betaurrekoen kamerarako sarbidea</string>
+    <string name="rayban_allowed">Betaurrekoen kamerarako sarbidea eman da.</string>
+    <string name="rayban_disconnected">Ez dago Meta-ra konektatuta</string>
+    <string name="rayban_waiting">Meta-ra konektatuta. Betaurrekoak ez daude erabilgarri.</string>
+    <string name="rayban_ready">Betaurrekoak eskuragarri</string>
+    <string name="rayban_hint">Dei batean, hautatutako AI ereduak zure betaurrekoetatik irudiak jasotzen ditu. Konexioa galtzen baduzu, baliteke aplikazioak telefonoaren kamera erabiltzea.</string>
+    <string name="rayban_active">Ray-Ban betaurreko kamera</string>
+    <string name="rayban_fallback">Betaurrekoen bideoa galdu da. Telefonoaren kamera erabiliz.</string>
+    <string name="rayban_connect_first">Konektatu Meta-ra lehenik.</string>
+    <string name="rayban_denied">Meta AI-ak ez zuen betaurrekoen kamerarako sarbidea eman.</string>
+    <string name="rayban_retry">Baimendu betaurrekoen kamerarako sarbidea eta saiatu berriro.</string>
+    <string name="rayban_failed">Ezin izan da betaurrekoetara konektatu. Egiaztatu Meta AI eta saiatu berriro.</string>
+    <string name="rayban_unavailable">Ez dago betaurrekoetatik edo telefonoko kameratik ateratako bideorik.</string>
+    <string name="rayban_bluetooth">Baimendu inguruko gailuetara sarbidea betaurrekoak konektatzeko.</string>
 </resources>

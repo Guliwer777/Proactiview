@@ -4,3 +4,5 @@
 "NSScreenCaptureUsageDescription" = "Proactiview pin iboju rẹ pẹlu awoṣe lati ṣapejuwe ohun ti o han.";
 "NSPhotoLibraryUsageDescription" = "Ṣii awọn aworan ti o ya";
 "START_CONVERSATION" = "Bẹrẹ ibaraẹnisọrọ";
+"NSBluetoothAlwaysUsageDescription" = "Proactiview nlo Bluetooth lati sopọ si awọn gilaasi Ray-Ban Meta.";
+"NSLocalNetworkUsageDescription" = "Proactiview nlo nẹtiwọọki agbegbe lati gba fidio lati awọn gilaasi Ray-Ban Meta.";

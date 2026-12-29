@@ -4,3 +4,5 @@
 "NSScreenCaptureUsageDescription" = "የሚታየውን ለመግለጽ Proactiview የእርስዎን ማያ ገጽ ከአምሳያው ጋር ይጋራል።";
 "NSPhotoLibraryUsageDescription" = "የተቀረጹ ምስሎችን ይክፈቱ";
 "START_CONVERSATION" = "ውይይት ጀምር";
+"NSBluetoothAlwaysUsageDescription" = "Proactiview ከ Ray-Ban Meta መነጽሮች ጋር ለመገናኘት ብሉቱዝን ይጠቀማል።";
+"NSLocalNetworkUsageDescription" = "ፕሮአክቲቪው ከሬይ-ባን ሜታ መነጽሮች ቪዲዮ ለመቀበል የአካባቢውን አውታረመረብ ይጠቀማል።";

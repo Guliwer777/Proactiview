@@ -204,4 +204,22 @@
     <string name="tips">Хэрэглэх зөвлөмжүүд</string>
     <string name="speaker_gemini">Загвар</string>
     <string name="duplex_shared">Gemini 4 Live-ийн тохиргоог ашиглах</string>
+    <string name="rayban_title">Рэй-Бан Мета нүдний шил</string>
+    <string name="rayban_instructions">Мета AI дээр нүдний шилээ хослуулаарай. Энд холбогдож, нүдний шилний камерт хандахыг зөвшөөрнө үү. Видео дуудлагын үеэр зураг тогтвортой байх үед Proactiview нүдний шил рүү шилждэг. Хэрэв зураг алдагдсан бол, хэрэв та хандахыг зөвшөөрвөл програм нь утасны камер руу буцаж очих боломжтой.</string>
+    <string name="rayban_connect">Мета руу холбогдоно уу</string>
+    <string name="rayban_disconnect">Метагаас салгах</string>
+    <string name="rayban_allow">Нүдний шилний камерт хандахыг зөвшөөрнө үү</string>
+    <string name="rayban_allowed">Нүдний шилний камерт хандах эрх олгосон.</string>
+    <string name="rayban_disconnected">Мета-тай холбогдоогүй байна</string>
+    <string name="rayban_waiting">Мета-д холбогдсон. Нүдний шил байхгүй.</string>
+    <string name="rayban_ready">Нүдний шил авах боломжтой</string>
+    <string name="rayban_hint">Дуудлагын үеэр сонгосон AI загвар нь таны нүдний шилнээс зургийг хүлээн авдаг. Хэрэв та холболтоо алдвал апп нь утасны камерыг ашиглаж болзошгүй.</string>
+    <string name="rayban_active">Рэй-Бан нүдний шилний камер</string>
+    <string name="rayban_fallback">Нүдний шилний видео алдагдсан. Утасны камер ашиглах.</string>
+    <string name="rayban_connect_first">Эхлээд Мета руу холбогдоно уу.</string>
+    <string name="rayban_denied">Meta AI нь нүдний шилний камерт хандах эрх өгөөгүй.</string>
+    <string name="rayban_retry">Нүдний шилний камерт хандахыг зөвшөөрөөд дахин оролдоно уу.</string>
+    <string name="rayban_failed">Нүдний шилтэй холбогдож чадсангүй. Meta AI-г шалгаад дахин оролдоно уу.</string>
+    <string name="rayban_unavailable">Нүдний шил эсвэл утасны камераас ямар ч видео байхгүй.</string>
+    <string name="rayban_bluetooth">Нүдний шилээ холбохын тулд ойролцоох төхөөрөмжүүдэд хандахыг зөвшөөрнө үү.</string>
 </resources>

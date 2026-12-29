@@ -4,3 +4,5 @@
 "NSScreenCaptureUsageDescription" = "Proactiview экрани шуморо бо модел мубодила мекунад, то чизи намоёнро тавсиф кунад.";
 "NSPhotoLibraryUsageDescription" = "Тасвирҳои гирифташударо кушоед";
 "START_CONVERSATION" = "Сӯҳбатро оғоз кунед";
+"NSBluetoothAlwaysUsageDescription" = "Proactiview Bluetooth-ро барои пайвастшавӣ ба айнакҳои Ray-Ban Meta истифода мебарад.";
+"NSLocalNetworkUsageDescription" = "Proactiview шабакаи маҳаллиро барои гирифтани видео аз айнакҳои Ray-Ban Meta истифода мебарад.";

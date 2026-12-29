@@ -4,3 +4,5 @@
 "NSScreenCaptureUsageDescription" = "প্রোঅ্যাক্টিভিউ কি দৃশ্যমান তা বর্ণনা করতে মডেলের সাথে আপনার স্ক্রীন শেয়ার করে।";
 "NSPhotoLibraryUsageDescription" = "সংরক্ষিত ছবি খুলুন";
 "START_CONVERSATION" = "কথোপকথন শুরু করুন";
+"NSBluetoothAlwaysUsageDescription" = "প্রোঅ্যাক্টিভিউ রে-ব্যান মেটা গ্লাসের সাথে সংযোগ করতে ব্লুটুথ ব্যবহার করে।";
+"NSLocalNetworkUsageDescription" = "Proactivew রে-ব্যান মেটা চশমা থেকে ভিডিও পেতে স্থানীয় নেটওয়ার্ক ব্যবহার করে।";

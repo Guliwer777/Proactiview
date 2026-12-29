@@ -4,3 +4,5 @@
 "NSScreenCaptureUsageDescription" = "Proactiview は、画面をモデルと共有して、何が表示されているかを説明します。";
 "NSPhotoLibraryUsageDescription" = "保存した画像を開く";
 "START_CONVERSATION" = "会話を始める";
+"NSBluetoothAlwaysUsageDescription" = "Proactiview は Bluetooth を使用して Ray-Ban メタ メガネに接続します。";
+"NSLocalNetworkUsageDescription" = "Proactiview は、ローカル ネットワークを使用して、Ray-Ban メタ メガネからビデオを受信します。";

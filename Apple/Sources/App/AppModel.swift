@@ -170,10 +170,9 @@ final class AppModel: ObservableObject {
         guard isCallActive else { return }
         log.record(.phoneResume)
         try? await Task.sleep(for: .milliseconds(500))
-        if usesDuplex { await transport.resumeAfterSystemInterruption() }
+        if usesWebRTCAudio { await transport.resumeAfterSystemInterruption() }
         if restore.microphone && isMicrophoneEnabled {
-            if usesOpenAi { await transport.resumeAfterSystemInterruption() }
-            else { updateAudioCapture() }
+            if !usesWebRTCAudio { updateAudioCapture() }
             diagnostic("pauza systemowa: mikrofon wznowiony")
         }
         if restore.camera && isCameraRequestedEnabled {
@@ -491,7 +490,7 @@ final class AppModel: ObservableObject {
             echoMonitor = EchoMonitor()
             log.record(callEchoProtection ? .echoCallOn : .echoCallOff)
             if usesDuplex { log.record(.echoBypassDuplex) }
-            if usesOpenAi { log.record(.echoWebRTC) }
+            if usesWebRTCAudio { log.record(.echoWebRTC) }
             sessionReady = false
             let storedKey = try credentials(for: activeProvider).read() ?? ""
             guard !storedKey.isEmpty else {
@@ -931,6 +930,16 @@ final class AppModel: ObservableObject {
     private var videoID=UUID()
     private var monitor:Task<Void,Never>?
     private var glassesPhoto:(Data,Date)?
+    #if os(iOS)
+    private var preferredRayBanInput: String?
+    private func releaseRayBanAudio() {
+        let session = AVAudioSession.sharedInstance()
+        if let preferredRayBanInput, session.preferredInput?.uid == preferredRayBanInput {
+            try? session.setPreferredInput(nil)
+        }
+        preferredRayBanInput = nil
+    }
+    #endif
     private var lastSent=Date.distantPast
     private var glassesFPS: UInt = 7
     private var nextFrame = 0.0
@@ -944,6 +953,9 @@ final class AppModel: ObservableObject {
     private func stopVideoSources() {
         fallbackTask?.cancel(); fallbackTask=nil; nextFrame=0
         cameraWanted=false; videoID=UUID();monitor?.cancel();monitor=nil
+        #if os(iOS)
+        releaseRayBanAudio()
+        #endif
         glassesPhoto=nil;usingRayBan=false;camera.stop()
     }
     private func forwardVideo(_ jpeg:Data,id:UUID,glasses:Bool) {
@@ -997,13 +1009,16 @@ final class AppModel: ObservableObject {
                            let input = audioSession.availableInputs?.first(where: {
                                $0.portType == .bluetoothHFP && $0.portName.lowercased().filter { $0.isLetter }.contains("rayban")
                            }) {
-                            try? audioSession.setPreferredInput(input)
+                            if (try? audioSession.setPreferredInput(input)) != nil {
+                                self.preferredRayBanInput = input.uid
+                            }
                         }
                         self.usingRayBan=true;self.camera.stop();self.isLightEnabled=false
-                        UIAccessibility.post(notification:.announcement,argument:"Kamera okularów Ray-Ban")
+                        UIAccessibility.post(notification:.announcement,argument:L("rayban.active"))
                     }
                     self.glassesPhoto=(data,Date());self.forwardVideo(data,id:id,glasses:true)
                 } else if self.usingRayBan {
+                    self.releaseRayBanAudio()
                     self.usingRayBan=false;self.glassesPhoto=nil
                     self.fallbackTask = Task { [weak self] in
                         while UIApplication.shared.applicationState != .active {
@@ -1017,7 +1032,7 @@ final class AppModel: ObservableObject {
                             try await self.startPhone(position:self.isUsingFrontCamera ? .front:.back,id:id)
                             guard self.videoID==id else {return}
                             if self.usingRayBan { self.camera.stop(); return }
-                            UIAccessibility.post(notification:.announcement,argument:"Utracono obraz z okularów. Kamera iPhone’a")
+                            UIAccessibility.post(notification:.announcement,argument:L("rayban.fallback"))
                         } catch {
                             guard !Task.isCancelled, self.videoID==id, !self.usingRayBan else {return}
                             self.stopVideoSources();self.isCameraEnabled=false;self.isCameraRequestedEnabled=false
@@ -1027,7 +1042,7 @@ final class AppModel: ObservableObject {
                 }
             }
         }
-        if let phoneError {
+        if phoneError != nil {
             let deadline = ContinuousClock.now.advanced(by: .seconds(35))
             do {
                 while videoID == id && !usingRayBan && ContinuousClock.now < deadline {
@@ -1038,7 +1053,7 @@ final class AppModel: ObservableObject {
                 guard usingRayBan else {
                     stopVideoSources()
                     throw NSError(domain: "Camera", code: 1, userInfo: [NSLocalizedDescriptionKey:
-                        "Nie uzyskano obrazu z okularów. Kamera iPhone’a: \(phoneError.localizedDescription)"])
+                        L("rayban.unavailable")])
                 }
             } catch {
                 if videoID == id { stopVideoSources() }

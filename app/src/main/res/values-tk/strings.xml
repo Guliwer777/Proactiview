@@ -204,4 +204,22 @@
     <string name="tips">Ulanyş maslahatlary</string>
     <string name="speaker_gemini">Model</string>
     <string name="duplex_shared">Gemini 4 Live sazlamalaryny ulan</string>
+    <string name="rayban_title">Reý-Ban Meta äýnegi</string>
+    <string name="rayban_instructions">Aýnalaryňyzy Meta AI-de jübütläň. Bu ýere birigiň we äýnek kamerasyna girmäge rugsat beriň. Wideo jaň wagtynda “Proactiview” surat durnukly bolanda äýnege geçýär. Surat ýitirilen bolsa, girmäge rugsat berseňiz, programma öňdäki hatarda telefon kamerasyna gaýdyp biler.</string>
+    <string name="rayban_connect">Meta birikdiriň</string>
+    <string name="rayban_disconnect">Metadan aýryň</string>
+    <string name="rayban_allow">Aýna kamerasyna girmäge rugsat beriň</string>
+    <string name="rayban_allowed">Aýna kamerasyna ygtyýar berildi.</string>
+    <string name="rayban_disconnected">Meta birikdirilmedik</string>
+    <string name="rayban_waiting">Meta birikdirildi. Aýna elýeterli däl</string>
+    <string name="rayban_ready">Aýnalar</string>
+    <string name="rayban_hint">Çagyryş wagtynda saýlanan AI modeli äýnegiňizden şekilleri alýar. Baglanyşygy ýitirseňiz, programma telefon kamerasyny ulanyp biler.</string>
+    <string name="rayban_active">Reý-Ban äýnek kamerasy</string>
+    <string name="rayban_fallback">Aýna wideo ýitdi. Telefon kamerasyny ulanmak.</string>
+    <string name="rayban_connect_first">Ilki Meta birikdiriň.</string>
+    <string name="rayban_denied">Meta AI äýnek kamerasyna girmäge rugsat bermedi.</string>
+    <string name="rayban_retry">Aýna kamerasyna girmäge rugsat beriň we gaýtadan synanyşyň.</string>
+    <string name="rayban_failed">Stakana birigip bilmedim. Meta AI-ni barlaň we gaýtadan synanyşyň.</string>
+    <string name="rayban_unavailable">Aýnadan ýa-da telefon kamerasyndan wideo ýok.</string>
+    <string name="rayban_bluetooth">Stakanyňyzy birikdirmek üçin ýakyn enjamlara girmäge rugsat beriň.</string>
 </resources>

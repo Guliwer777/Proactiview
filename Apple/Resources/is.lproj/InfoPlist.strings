@@ -4,3 +4,5 @@
 "NSScreenCaptureUsageDescription" = "Proactiview deilir skjánum þínum með líkaninu til að lýsa því sem er sýnilegt.";
 "NSPhotoLibraryUsageDescription" = "Opnaðu teknar myndir";
 "START_CONVERSATION" = "Byrjaðu samtal";
+"NSBluetoothAlwaysUsageDescription" = "Proactiview notar Bluetooth til að tengjast Ray-Ban Meta gleraugu.";
+"NSLocalNetworkUsageDescription" = "Proactiview notar staðarnetið til að taka á móti myndböndum frá Ray-Ban Meta gleraugu.";

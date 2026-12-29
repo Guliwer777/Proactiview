@@ -4,3 +4,5 @@
 "NSScreenCaptureUsageDescription" = "Proactiview kyɛ wo screen no ne model no de kyerɛkyerɛ nea wotumi hu mu.";
 "NSPhotoLibraryUsageDescription" = "Bue mfonini ahorow a wɔakyere no";
 "START_CONVERSATION" = "Fi ase bɔ nkɔmmɔ";
+"NSBluetoothAlwaysUsageDescription" = "Proactiview de Bluetooth di dwuma de kɔ Ray-Ban Meta ahwehwɛ so.";
+"NSLocalNetworkUsageDescription" = "Proactiview de mpɔtam hɔ ntam nkitahodi no di dwuma de gye video fi Ray-Ban Meta ahwehwɛ mu.";

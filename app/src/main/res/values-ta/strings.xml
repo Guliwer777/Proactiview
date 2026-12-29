@@ -204,4 +204,22 @@
     <string name="tips">பயன்பாட்டு குறிப்புகள்</string>
     <string name="speaker_gemini">மாதிரி</string>
     <string name="duplex_shared">Gemini 4 Live அமைப்புகளைப் பயன்படுத்து</string>
+    <string name="rayban_title">ரே-பான் மெட்டா கண்ணாடிகள்</string>
+    <string name="rayban_instructions">Meta AI இல் உங்கள் கண்ணாடிகளை இணைக்கவும். இங்கே இணைத்து கண்ணாடி கேமராவை அணுக அனுமதிக்கவும். வீடியோ அழைப்பின் போது, ​​படம் நிலையாக இருக்கும்போது Proactiview கண்ணாடிகளுக்கு மாறுகிறது. படம் தொலைந்து விட்டால், நீங்கள் அணுகலை அனுமதித்தால், முன்புறத்தில் இருக்கும் போது ஆப்ஸ் ஃபோன் கேமராவிற்குத் திரும்பும்.</string>
+    <string name="rayban_connect">மெட்டாவுடன் இணைக்கவும்</string>
+    <string name="rayban_disconnect">மெட்டாவிலிருந்து துண்டிக்கவும்</string>
+    <string name="rayban_allow">கண்ணாடி கேமராவை அணுக அனுமதிக்கவும்</string>
+    <string name="rayban_allowed">கண்ணாடி கேமரா அணுகல் வழங்கப்பட்டது.</string>
+    <string name="rayban_disconnected">மெட்டாவுடன் இணைக்கப்படவில்லை</string>
+    <string name="rayban_waiting">மெட்டாவுடன் இணைக்கப்பட்டது. கண்ணாடிகள் கிடைக்கவில்லை.</string>
+    <string name="rayban_ready">கண்ணாடிகள் கிடைக்கும்</string>
+    <string name="rayban_hint">அழைப்பின் போது, ​​தேர்ந்தெடுக்கப்பட்ட AI மாடல் உங்கள் கண்ணாடியிலிருந்து படங்களைப் பெறுகிறது. நீங்கள் இணைப்பை இழந்தால், ஆப்ஸ் ஃபோன் கேமராவைப் பயன்படுத்தலாம்.</string>
+    <string name="rayban_active">ரே-பான் கண்ணாடி கேமரா</string>
+    <string name="rayban_fallback">கண்ணாடி வீடியோ தொலைந்தது. தொலைபேசி கேமராவைப் பயன்படுத்துதல்.</string>
+    <string name="rayban_connect_first">முதலில் மெட்டாவுடன் இணைக்கவும்.</string>
+    <string name="rayban_denied">Meta AI ஆனது கண்ணாடி கேமராவுக்கான அணுகலை வழங்கவில்லை.</string>
+    <string name="rayban_retry">கண்ணாடி கேமராவை அணுக அனுமதித்து மீண்டும் முயலவும்.</string>
+    <string name="rayban_failed">கண்ணாடியுடன் இணைக்க முடியவில்லை. Meta AIஐச் சரிபார்த்து மீண்டும் முயலவும்.</string>
+    <string name="rayban_unavailable">கண்ணாடிகள் அல்லது தொலைபேசி கேமராவிலிருந்து வீடியோ இல்லை.</string>
+    <string name="rayban_bluetooth">உங்கள் கண்ணாடிகளை இணைக்க அருகிலுள்ள சாதனங்களை அணுக அனுமதிக்கவும்.</string>
 </resources>

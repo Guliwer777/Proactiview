@@ -204,4 +204,22 @@
     <string name="tips">Kasutusnõuanded</string>
     <string name="speaker_gemini">Mudel</string>
     <string name="duplex_shared">Kasuta Gemini 4 Live’i seadeid</string>
+    <string name="rayban_title">Ray-Ban Meta prillid</string>
+    <string name="rayban_instructions">Siduge oma prillid Meta AI-s. Ühendage siin ja lubage juurdepääs prillide kaamerale. Videokõne ajal lülitub Proactiview prillidele, kui pilt on stabiilne. Kui pilt kaob, võib rakendus naasta esiplaanil olles telefoni kaamerasse, kui lubasite juurdepääsu.</string>
+    <string name="rayban_connect">Ühendage Metaga</string>
+    <string name="rayban_disconnect">Katkestage ühendus Metaga</string>
+    <string name="rayban_allow">Lubage juurdepääs prillide kaamerale</string>
+    <string name="rayban_allowed">Prillide kaamera juurdepääs võimaldatud.</string>
+    <string name="rayban_disconnected">Pole Metaga ühendatud</string>
+    <string name="rayban_waiting">Metaga ühendatud. Prillid pole saadaval.</string>
+    <string name="rayban_ready">Prillid saadaval</string>
+    <string name="rayban_hint">Kõne ajal saab valitud tehisintellekti mudel teie prillidelt pilte. Kui ühendus katkeb, võib rakendus kasutada telefoni kaamerat.</string>
+    <string name="rayban_active">Ray-Bani prillide kaamera</string>
+    <string name="rayban_fallback">Prillide video on kadunud. Telefoni kaamera kasutamine.</string>
+    <string name="rayban_connect_first">Ühendage kõigepealt Metaga.</string>
+    <string name="rayban_denied">Meta AI ei andnud juurdepääsu prillide kaamerale.</string>
+    <string name="rayban_retry">Lubage juurdepääs prillide kaamerale ja proovige uuesti.</string>
+    <string name="rayban_failed">Prillidega ei saanud ühendust. Kontrollige Meta AI-d ja proovige uuesti.</string>
+    <string name="rayban_unavailable">Ei prillidest ega telefonikaamerast videot.</string>
+    <string name="rayban_bluetooth">Lubage prillide ühendamiseks juurdepääs lähedal asuvatele seadmetele.</string>
 </resources>

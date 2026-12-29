@@ -204,4 +204,22 @@
     <string name="tips">Használati tippek</string>
     <string name="speaker_gemini">Modell</string>
     <string name="duplex_shared">A Gemini 4 Live beállításainak használata</string>
+    <string name="rayban_title">Ray-Ban Meta szemüveg</string>
+    <string name="rayban_instructions">Párosítsa szemüvegét a Meta AI segítségével. Csatlakozzon ide, és engedélyezze a hozzáférést a szemüveg kamerájához. Videohívás közben a Proactiview szemüvegre vált, ha a kép stabil. Ha a kép elveszik, az alkalmazás visszatérhet a telefon kamerájához, miközben az előtérben van, ha engedélyezte a hozzáférést.</string>
+    <string name="rayban_connect">Csatlakozzon a Metához</string>
+    <string name="rayban_disconnect">Szüntesse meg a kapcsolatot a Metával</string>
+    <string name="rayban_allow">Engedélyezze a hozzáférést a szemüveg kamerájához</string>
+    <string name="rayban_allowed">Szemüveg kamera hozzáférés biztosított.</string>
+    <string name="rayban_disconnected">Nem kapcsolódik a Metához</string>
+    <string name="rayban_waiting">Csatlakozva a Metához. Szemüveg nem elérhető.</string>
+    <string name="rayban_ready">Szemüveg kapható</string>
+    <string name="rayban_hint">Hívás közben a kiválasztott mesterséges intelligencia modell képeket kap a szemüvegéről. Ha megszakad a kapcsolat, az alkalmazás használhatja a telefon kameráját.</string>
+    <string name="rayban_active">Ray-Ban szemüveges kamera</string>
+    <string name="rayban_fallback">A szemüveges videó elveszett. A telefon kamerájának használata.</string>
+    <string name="rayban_connect_first">Először csatlakozzon a Metához.</string>
+    <string name="rayban_denied">A Meta AI nem biztosított hozzáférést a szemüveg kamerájához.</string>
+    <string name="rayban_retry">Engedélyezze a hozzáférést a szemüveg kamerájához, és próbálja újra.</string>
+    <string name="rayban_failed">Nem sikerült csatlakozni a szemüveghez. Ellenőrizze a Meta AI-t, és próbálja újra.</string>
+    <string name="rayban_unavailable">Nincs videó a szemüvegről vagy a telefon kamerájáról.</string>
+    <string name="rayban_bluetooth">A szemüveg csatlakoztatásához engedélyezze a közeli eszközökhöz való hozzáférést.</string>
 </resources>

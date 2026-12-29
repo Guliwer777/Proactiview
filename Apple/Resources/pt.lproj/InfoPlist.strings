@@ -4,3 +4,5 @@
 "NSScreenCaptureUsageDescription" = "O Proactivview compartilha sua tela com o modelo para descrever o que está visível.";
 "NSPhotoLibraryUsageDescription" = "Abrir imagens salvas";
 "START_CONVERSATION" = "Iniciar conversa";
+"NSBluetoothAlwaysUsageDescription" = "Proactivview usa Bluetooth para se conectar aos óculos Ray-Ban Meta.";
+"NSLocalNetworkUsageDescription" = "O Proactivview usa a rede local para receber vídeo dos óculos Ray-Ban Meta.";

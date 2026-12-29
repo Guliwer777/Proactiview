@@ -204,4 +204,22 @@
     <string name="tips">Këshilla për përdorimin</string>
     <string name="speaker_gemini">Model</string>
     <string name="duplex_shared">Përdor cilësimet e Gemini 4 Live</string>
+    <string name="rayban_title">Syzet Ray-Ban Meta</string>
+    <string name="rayban_instructions">Çiftoni syzet tuaja në Meta AI. Lidhu këtu dhe lejo qasjen te kamera e syzeve. Gjatë një videotelefonate, Proactiview kalon te syzet kur fotografia është e qëndrueshme. Nëse fotografia humbet, aplikacioni mund të kthehet në kamerën e telefonit ndërsa është në plan të parë, nëse e keni lejuar aksesin.</string>
+    <string name="rayban_connect">Lidhu me Meta</string>
+    <string name="rayban_disconnect">Shkëputeni nga Meta</string>
+    <string name="rayban_allow">Lejo qasjen te kamera e syzeve</string>
+    <string name="rayban_allowed">Lejohet qasja në kamerën e syzeve.</string>
+    <string name="rayban_disconnected">Nuk është i lidhur me Meta</string>
+    <string name="rayban_waiting">Lidhur me Meta. Syzet nuk janë të disponueshme.</string>
+    <string name="rayban_ready">Syzet në dispozicion</string>
+    <string name="rayban_hint">Gjatë një telefonate, modeli i zgjedhur i AI merr imazhe nga syzet tuaja. Nëse e humbet lidhjen, aplikacioni mund të përdorë kamerën e telefonit.</string>
+    <string name="rayban_active">Kamera e syzeve Ray-Ban</string>
+    <string name="rayban_fallback">Videoja e syzeve humbi. Duke përdorur kamerën e telefonit.</string>
+    <string name="rayban_connect_first">Lidhu me Meta fillimisht.</string>
+    <string name="rayban_denied">Meta AI nuk dha akses në kamerën e syzeve.</string>
+    <string name="rayban_retry">Lejo qasjen te kamera e syzeve dhe provo sërish.</string>
+    <string name="rayban_failed">Nuk mund të lidhej me syzet. Kontrolloni Meta AI dhe provoni përsëri.</string>
+    <string name="rayban_unavailable">Asnjë video nga syzet apo kamera e telefonit.</string>
+    <string name="rayban_bluetooth">Lejo qasjen në pajisjet në afërsi për të lidhur syzet.</string>
 </resources>

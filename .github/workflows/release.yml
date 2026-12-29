@@ -69,6 +69,9 @@ jobs:
         run: python3 .github/scripts/release_version.py "$RELEASE_TAG"
 
       - name: Build unsigned Android APK
+        env:
+          META_APP_ID: ${{ secrets.META_APP_ID }}
+          META_CLIENT_TOKEN: ${{ secrets.META_CLIENT_TOKEN }}
         shell: bash
         run: |
           ./gradlew assembleRelease "-PproactiviewVersionName=$RELEASE_VERSION" "-PproactiviewReleaseBuild=$RELEASE_BUILD"

@@ -57,7 +57,7 @@ private final class HEVCStreamDecoder: @unchecked Sendable {
 private struct Problem: LocalizedError {
     let errorDescription:String?
     init(_ message:String,_ cause:Error?=nil) {
-        errorDescription=message+(cause.map { ": "+$0.localizedDescription } ?? "") }
+        errorDescription = message }
 }
 enum MetaReturn {
     static func accepts(_ url: URL, callback: String) -> Bool {
@@ -80,7 +80,7 @@ enum MetaReturn {
               let team = settings["TeamID"] as? String, !team.isEmpty else { return false }
         return true
     }
-    @Published var status="Nie połączono"
+    @Published var status = L("rayban.disconnected")
     @Published var registered=false
     @Published var busy=false
     @Published var failure:String?
@@ -99,14 +99,14 @@ enum MetaReturn {
         return Wearables.shared
     }
     func refresh() {
-        guard enabled, let api=try? configure() else { registered=false;status="Nie połączono";return }
+        guard enabled, let api=try? configure() else { registered=false;status=L("rayban.disconnected");return }
         registered=api.registrationState == .registered
-        status = !registered ? "Brak połączenia z Meta" : selector?.activeDevice == nil ? "Połączono z Meta. Okulary niedostępne" : "Okulary dostępne"
+        status = !registered ? L("rayban.disconnected") : selector?.activeDevice == nil ? L("rayban.waiting") : L("rayban.ready")
     }
     func perform(_ action:() async throws -> Void) async {
         guard !busy else {return};busy=true;failure=nil
         defer { busy=false;refresh() }
-        do {try await action()} catch {failure=error.localizedDescription}
+        do {try await action()} catch {failure = (error as? Problem)?.errorDescription ?? L("rayban.failed")}
     }
     func connect() async throws {
         enabled=true
@@ -133,9 +133,9 @@ enum MetaReturn {
     }
     func authorize() async throws {
         let api = try configure()
-        guard api.registrationState == .registered else { throw Problem("Najpierw wybierz Połącz z Meta.") }
+        guard api.registrationState == .registered else { throw Problem(L("rayban.connect_first")) }
         if try await api.checkPermissionStatus(.camera) != .granted {
-            guard try await api.requestPermission(.camera) == .granted else { throw Problem("Meta AI nie przyznała zgody na kamerę okularów.") }
+            guard try await api.requestPermission(.camera) == .granted else { throw Problem(L("rayban.denied")) }
         }
     }
     private var owner = UUID()
@@ -160,7 +160,7 @@ enum MetaReturn {
                 continue
             }
             streaming = true
-            var reason = "Koniec transmisji"
+            var reason = L("rayban.stopped")
             var deliverySince: ContinuousClock.Instant?
             var lastDelivery: ContinuousClock.Instant?
             do {try await streamFrames(id, fps: fps) { data in
@@ -176,7 +176,7 @@ enum MetaReturn {
                 }
                 deliver(data)
             }} catch {
-                reason = error.localizedDescription
+                reason = (error as? Problem)?.errorDescription ?? L("rayban.failed")
             }
             streaming = false
             guard owner == id, !Task.isCancelled else {return}
@@ -184,7 +184,7 @@ enum MetaReturn {
             guard enabled else {return}
             failure = reason
             guard retries < retryDelays.count else {
-                failure = "Wstrzymano próby. Aby ponowić, wyłącz i włącz kamerę."
+                failure = L("rayban.paused")
                 return
             }
             let wait = retryDelays[retries]
@@ -195,13 +195,13 @@ enum MetaReturn {
     }
     private func streamFrames(_ id:UUID, fps: UInt, _ deliver:@escaping (Data?)->Void) async throws {
         let api = try configure()
-        guard api.registrationState == .registered else { throw Problem("Wybierz Połącz z Meta.") }
-        guard try await api.checkPermissionStatus(.camera) == .granted else { throw Problem("Wybierz Zezwól na kamerę okularów, a potem ponów próbę.") }
-        guard let selector else { throw Problem("Nie uruchomiono selektora Meta.") }
+        guard api.registrationState == .registered else { throw Problem(L("rayban.connect_first")) }
+        guard try await api.checkPermissionStatus(.camera) == .granted else { throw Problem(L("rayban.retry")) }
+        guard let selector else { throw Problem(L("rayban.failed")) }
         let deadline = ContinuousClock.now.advanced(by: .seconds(8))
         while selector.activeDevice == nil || ending.map({ $0.state != .stopped && $0.state != .idle }) == true || endingStream.map({ $0.state != .stopped }) == true {
             guard enabled, owner == id else { return }
-            guard ContinuousClock.now < deadline else { throw Problem("Brak gotowego urządzenia Meta lub poprzednia kamera jeszcze się zatrzymuje. Widoczne urządzenia: \(api.devices.count).") }
+            guard ContinuousClock.now < deadline else { throw Problem(L("rayban.failed")) }
             try await Task.sleep(for: .milliseconds(150))
         }
         try Task.checkCancellation()
@@ -211,7 +211,7 @@ enum MetaReturn {
         var stream: MWDATCamera.Stream?
         let decoder = HEVCStreamDecoder()
         let (frames, pipe) = AsyncThrowingStream<DecodedFrame, Error>.makeStream(bufferingPolicy: .bufferingNewest(1))
-        var tokens: [any AnyListenerToken] = [device.errorPublisher.listen { pipe.finish(throwing: Problem("Sesja Meta", $0)) }, device.statePublisher.listen { if $0 == .stopped { pipe.finish(throwing: Problem("Meta zakończyła sesję.") ) } }]
+        var tokens: [any AnyListenerToken] = [device.errorPublisher.listen { pipe.finish(throwing: Problem(L("rayban.failed"), $0)) }, device.statePublisher.listen { if $0 == .stopped { pipe.finish(throwing: Problem(L("rayban.stopped")) ) } }]
         defer {
             pipe.finish(); stream?.stop(); device.stop(); ending = device; endingStream = stream
             let old = tokens
@@ -221,13 +221,13 @@ enum MetaReturn {
         let startedBy = ContinuousClock.now.advanced(by: .seconds(12))
         while device.state != .started {
             guard enabled, owner == id else { return }
-            if device.state == .stopped || ContinuousClock.now >= startedBy { throw Problem("Sesja Meta nie potwierdziła startu.") }
+            if device.state == .stopped || ContinuousClock.now >= startedBy { throw Problem(L("rayban.failed")) }
             try await Task.sleep(for: .milliseconds(100))
         }
         try Task.checkCancellation()
         guard enabled, owner == id else { return }
         let config=StreamConfiguration(videoCodec:.hvc1, resolution: .high, frameRate: fps)
-        guard let camera = try device.addCamera(config: config) else { throw Problem("Meta nie udostępniła kamery.") }
+        guard let camera = try device.addCamera(config: config) else { throw Problem(L("rayban.failed")) }
         let video = camera.stream
         stream = video
         tokens += [video.videoFramePublisher.listen { frame in
@@ -235,10 +235,10 @@ enum MetaReturn {
         }, video.errorPublisher.listen { error in
             let stage: String
             switch error {
-            case .audioStreamingError: stage = "Strumień Meta: błąd toru audio"
-            case .videoStreamingError: stage = "Strumień Meta: błąd toru wideo"
-            case .permissionDenied: stage = "Strumień Meta: odmowa dostępu do kamery"
-            default: stage = "Strumień Meta"
+            case .audioStreamingError: stage = L("rayban.failed")
+            case .videoStreamingError: stage = L("rayban.failed")
+            case .permissionDenied: stage = L("rayban.denied")
+            default: stage = L("rayban.failed")
             }
             pipe.finish(throwing: Problem(stage, error))
         }]
@@ -253,7 +253,7 @@ enum MetaReturn {
                 guard enabled, owner == id else { pipe.finish(); return }
                 // Dostępność selektora nie przesądza o stanie otwartej sesji.
                 if ContinuousClock.now >= deadlineFrame {
-                    pipe.finish(throwing:Problem(active ? "Brak obrazu przez 18 s" : "Brak stabilnego obrazu przez 20 s"))
+                    pipe.finish(throwing:Problem(L("rayban.timeout")))
                     return
                 }
             }
@@ -289,16 +289,16 @@ struct RayBanSettings:View {
     var body:some View {
         Form {
             Text(ray.status)
-            Text("Sparuj okulary w Meta AI. Po połączeniu zezwól na kamerę okularów. W rozmowie z obrazem aplikacja przełączy się z telefonu na okulary po uzyskaniu stabilnego obrazu. Po jego utracie może wrócić do aparatu telefonu na pierwszym planie, jeśli ma zgodę na jego użycie.")
+            Text(L("rayban.instructions"))
             if let error=ray.failure { Text(error) }
-            Button(ray.registered ? "Rozłącz z Meta":"Połącz z Meta") {
+            Button(ray.registered ? L("rayban.disconnect"):L("rayban.connect")) {
                 Task { await ray.perform { if ray.registered {try await ray.disconnect()} else {try await ray.connect()} } }
             }.disabled(ray.busy)
-            Button("Zezwól na kamerę okularów") {
-                Task {await ray.perform {try await ray.authorize(); UIAccessibility.post(notification:.announcement,argument:"Dostęp do kamery przyznany")}}
+            Button(L("rayban.allow")) {
+                Task {await ray.perform {try await ray.authorize(); UIAccessibility.post(notification:.announcement,argument:L("rayban.allowed"))}}
             }.disabled(!ray.registered || ray.busy)
-            .accessibilityHint("Podczas rozmowy obraz jest wysyłany do wybranego modelu. Po utracie połączenia aplikacja użyje kamery telefonu.")
-        }.navigationTitle("Okulary Ray-Ban Meta").task {
+            .accessibilityHint(L("rayban.hint"))
+        }.navigationTitle(L("rayban.title")).task {
             while !Task.isCancelled { ray.refresh();do { try await Task.sleep(for:.seconds(2)) } catch {return} }
         }
     }

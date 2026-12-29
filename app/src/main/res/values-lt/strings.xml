@@ -204,4 +204,22 @@
     <string name="tips">Naudojimo patarimai</string>
     <string name="speaker_gemini">Modelis</string>
     <string name="duplex_shared">Naudoti „Gemini 4 Live“ nustatymus</string>
+    <string name="rayban_title">Ray-Ban Meta akiniai</string>
+    <string name="rayban_instructions">Susiekite akinius naudodami Meta AI. Prisijunkite čia ir leiskite pasiekti akinių kamerą. Vaizdo skambučio metu „Proactiview“ persijungia į akinius, kai vaizdas yra stabilus. Jei vaizdas prarandamas, programa gali grįžti į telefono kamerą, kai ji yra pirmame plane, jei leidote prieigą.</string>
+    <string name="rayban_connect">Prisijunkite prie Meta</string>
+    <string name="rayban_disconnect">Atsijungti nuo Meta</string>
+    <string name="rayban_allow">Leiskite pasiekti akinių kamerą</string>
+    <string name="rayban_allowed">Suteikta prieiga prie akinių fotoaparato.</string>
+    <string name="rayban_disconnected">Prie Meta neprisijungęs</string>
+    <string name="rayban_waiting">Prisijungta prie Meta. Akinių nėra.</string>
+    <string name="rayban_ready">Galimi akiniai</string>
+    <string name="rayban_hint">Pokalbio metu pasirinktas AI modelis gauna vaizdus iš jūsų akinių. Jei nutrūksta ryšys, programa gali naudoti telefono kamerą.</string>
+    <string name="rayban_active">Ray-Ban akinių kamera</string>
+    <string name="rayban_fallback">Pamestas akinių vaizdo įrašas. Naudojant telefono kamerą.</string>
+    <string name="rayban_connect_first">Pirmiausia prisijunkite prie Meta.</string>
+    <string name="rayban_denied">Meta AI nesuteikė prieigos prie akinių kameros.</string>
+    <string name="rayban_retry">Leiskite pasiekti akinių kamerą ir bandykite dar kartą.</string>
+    <string name="rayban_failed">Nepavyko prisijungti prie akinių. Patikrinkite Meta AI ir bandykite dar kartą.</string>
+    <string name="rayban_unavailable">Nėra vaizdo iš akinių ar telefono kameros.</string>
+    <string name="rayban_bluetooth">Leiskite pasiekti netoliese esančius įrenginius, kad galėtumėte prijungti akinius.</string>
 </resources>

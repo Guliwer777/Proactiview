@@ -4,3 +4,5 @@
 "NSScreenCaptureUsageDescription" = "Proactivew آپ کی سکرین کو ماڈل کے ساتھ شیئر کرتا ہے تاکہ یہ بیان کیا جا سکے کہ کیا نظر آتا ہے۔";
 "NSPhotoLibraryUsageDescription" = "محفوظ تصاویر کھولیں";
 "START_CONVERSATION" = "گفتگو شروع کریں";
+"NSBluetoothAlwaysUsageDescription" = "Proactiveew بلوٹوتھ کو Ray-Ban Meta گلاسز سے منسلک کرنے کے لیے استعمال کرتا ہے۔";
+"NSLocalNetworkUsageDescription" = "Proactivew رے-بان میٹا شیشوں سے ویڈیو حاصل کرنے کے لیے مقامی نیٹ ورک کا استعمال کرتا ہے۔";

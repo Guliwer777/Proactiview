@@ -204,4 +204,22 @@
     <string name="tips">प्रयोग सुझावहरू</string>
     <string name="speaker_gemini">मोडेल</string>
     <string name="duplex_shared">Gemini 4 Live का सेटिङहरू प्रयोग गर्नुहोस्</string>
+    <string name="rayban_title">रे-ब्यान मेटा चश्मा</string>
+    <string name="rayban_instructions">Meta AI मा आफ्नो चश्मा जोडा। यहाँ जडान गर्नुहोस् र चश्मा क्यामेरामा पहुँच अनुमति दिनुहोस्। भिडियो कलको बेला, तस्विर स्थिर हुँदा Proactivew ले चश्मामा स्विच गर्छ। यदि तस्बिर हराएको छ भने, यदि तपाईंले पहुँच अनुमति दिनुभयो भने एप अग्रभूमिमा हुँदा फोनको क्यामेरामा फर्कन सक्छ।</string>
+    <string name="rayban_connect">Meta मा जडान गर्नुहोस्</string>
+    <string name="rayban_disconnect">मेटाबाट जडान विच्छेद गर्नुहोस्</string>
+    <string name="rayban_allow">चश्मा क्यामेरामा पहुँच अनुमति दिनुहोस्</string>
+    <string name="rayban_allowed">चश्मा क्यामेरा पहुँच प्रदान गरियो।</string>
+    <string name="rayban_disconnected">मेटासँग जोडिएको छैन</string>
+    <string name="rayban_waiting">Meta मा जडान भयो। चश्मा उपलब्ध छैन।</string>
+    <string name="rayban_ready">चश्मा उपलब्ध छ</string>
+    <string name="rayban_hint">कलको समयमा, चयन गरिएको AI मोडेलले तपाईंको चश्माबाट छविहरू प्राप्त गर्दछ। यदि तपाईंले जडान गुमाउनुभयो भने, एपले फोनको क्यामेरा प्रयोग गर्न सक्छ।</string>
+    <string name="rayban_active">रे-बान चश्मा क्यामेरा</string>
+    <string name="rayban_fallback">चश्मा भिडियो हरायो। फोन क्यामेरा प्रयोग गर्दै।</string>
+    <string name="rayban_connect_first">पहिले मेटामा जडान गर्नुहोस्।</string>
+    <string name="rayban_denied">Meta AI ले चश्मा क्यामेरामा पहुँच प्रदान गरेन।</string>
+    <string name="rayban_retry">चश्मा क्यामेरामा पहुँच अनुमति दिनुहोस् र फेरि प्रयास गर्नुहोस्।</string>
+    <string name="rayban_failed">चश्मा जडान गर्न सकिएन। Meta AI जाँच गर्नुहोस् र फेरि प्रयास गर्नुहोस्।</string>
+    <string name="rayban_unavailable">चश्मा वा फोन क्यामेराबाट कुनै भिडियो छैन।</string>
+    <string name="rayban_bluetooth">आफ्नो चश्मा जडान गर्न नजिकैका उपकरणहरूमा पहुँच अनुमति दिनुहोस्।</string>
 </resources>

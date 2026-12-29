@@ -4,3 +4,5 @@
 "NSScreenCaptureUsageDescription" = "ப்ரோஆக்டிவியூ உங்கள் திரையை மாதிரியுடன் பகிர்ந்துகொண்டு என்ன தெரியும் என்பதை விவரிக்கிறது.";
 "NSPhotoLibraryUsageDescription" = "கைப்பற்றப்பட்ட படங்களைத் திறக்கவும்";
 "START_CONVERSATION" = "உரையாடலைத் தொடங்குங்கள்";
+"NSBluetoothAlwaysUsageDescription" = "ரே-பான் மெட்டா கண்ணாடிகளுடன் இணைக்க Proactiview புளூடூத்தைப் பயன்படுத்துகிறது.";
+"NSLocalNetworkUsageDescription" = "ரே-பான் மெட்டா கண்ணாடிகளில் இருந்து வீடியோவைப் பெற Proactiview உள்ளூர் நெட்வொர்க்கைப் பயன்படுத்துகிறது.";

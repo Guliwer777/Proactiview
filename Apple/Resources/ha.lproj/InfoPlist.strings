@@ -4,3 +4,5 @@
 "NSScreenCaptureUsageDescription" = "Proactiview yana raba allon ku tare da ƙirar don bayyana abin da ke bayyane.";
 "NSPhotoLibraryUsageDescription" = "Buɗe hotunan da aka ɗauka";
 "START_CONVERSATION" = "Fara tattaunawa";
+"NSBluetoothAlwaysUsageDescription" = "Proactiview yana amfani da Bluetooth don haɗawa da tabarau na Ray-Ban Meta.";
+"NSLocalNetworkUsageDescription" = "Proactiview yana amfani da hanyar sadarwar gida don karɓar bidiyo daga gilashin Ray-Ban Meta.";

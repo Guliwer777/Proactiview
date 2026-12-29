@@ -204,4 +204,22 @@
     <string name="tips">Leideanna úsáide</string>
     <string name="speaker_gemini">Múnla</string>
     <string name="duplex_shared">Úsáid socruithe Gemini 4 Live</string>
+    <string name="rayban_title">Gloiní Ray-Ban Meta</string>
+    <string name="rayban_instructions">Péireáil do spéaclaí i Meta AI. Ceangail anseo agus cead a thabhairt rochtain ar an gceamara spéaclaí. Le linn físghlao, aistríonn Proactiview chuig na spéaclaí nuair a bhíonn an pictiúr cobhsaí. Má chailltear an pictiúr, is féidir leis an aip filleadh ar cheamara an ghutháin agus é sa tulra má cheadaíonn tú rochtain.</string>
+    <string name="rayban_connect">Ceangail le Meta</string>
+    <string name="rayban_disconnect">Dícheangail ó Meta</string>
+    <string name="rayban_allow">Ceadaigh rochtain ar an gceamara spéaclaí</string>
+    <string name="rayban_allowed">Ceadaíodh rochtain ceamara spéaclaí.</string>
+    <string name="rayban_disconnected">Níl sé ceangailte le Meta</string>
+    <string name="rayban_waiting">Ceangailte le Meta. Gloiní ar fáil.</string>
+    <string name="rayban_ready">Gloiní ar fáil</string>
+    <string name="rayban_hint">Le linn glao, faigheann an tsamhail AI roghnaithe íomhánna ó do spéaclaí. Má chailleann tú an nasc, féadfaidh an aip ceamara an ghutháin a úsáid.</string>
+    <string name="rayban_active">Ceamara spéaclaí Ray-Ban</string>
+    <string name="rayban_fallback">Físeán spéaclaí caillte. Ag baint úsáide as an ceamara fón.</string>
+    <string name="rayban_connect_first">Ceangail le Meta ar dtús.</string>
+    <string name="rayban_denied">Níor thug Meta AI rochtain ar cheamara na spéaclaí.</string>
+    <string name="rayban_retry">Ceadaigh rochtain ar cheamara na spéaclaí agus bain triail eile as.</string>
+    <string name="rayban_failed">Níorbh fhéidir ceangal leis na spéaclaí. Seiceáil Meta AI agus bain triail eile as.</string>
+    <string name="rayban_unavailable">Níl aon fhíseán ó na spéaclaí nó ó cheamara an fhóin.</string>
+    <string name="rayban_bluetooth">Ceadaigh rochtain ar ghléasanna in aice láimhe chun do spéaclaí a nascadh.</string>
 </resources>

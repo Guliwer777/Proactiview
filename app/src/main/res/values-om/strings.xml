@@ -204,4 +204,22 @@
     <string name="tips">Gorsa itti fayyadama</string>
     <string name="speaker_gemini">Adda duree</string>
     <string name="duplex_shared">Qindaa’ina Gemini 4 Live fayyadami</string>
+    <string name="rayban_title">Ray-Ban Meetaa koochoo</string>
+    <string name="rayban_instructions">Meta AI keessatti koochoo keessan walfaana kaa\'aa. Asitti walqabsiisaa fi kaameeraa koobilii akka seenan hayyamaa. Yeroo bilbila viidiyoo, Proactiview yeroo suuraan tasgabbaa\'u gara koochootti jijjiira. Yoo suuraan sun bade, appichi yoo akka seenu hayyamte osoo fuuldura jiruu gara kaameraa bilbilaa deebi\'uu danda\'a.</string>
+    <string name="rayban_connect">Meeta waliin wal qunnamsiisaa</string>
+    <string name="rayban_disconnect">Meetaa irraa walitti hidhamiinsa addaan kutuu</string>
+    <string name="rayban_allow">Kaameeraa koobilii (glases camera) akka seenan hayyamaa</string>
+    <string name="rayban_allowed">Glasses camera access hayyamameera.</string>
+    <string name="rayban_disconnected">Meta waliin wal hin qabanne</string>
+    <string name="rayban_waiting">Meetaa waliin walqabatee. Glasses hin argamu.</string>
+    <string name="rayban_ready">Glasses ni argamu</string>
+    <string name="rayban_hint">Yeroo bilbilaa, moodeelli AI filatame fakkiiwwan koobilii keessan irraa fudhata. Yoo qunnamtii dhabde appichi kaameraa bilbilaa fayyadamuu danda\'a.</string>
+    <string name="rayban_active">Kaameeraa koobilii Ray-Ban</string>
+    <string name="rayban_fallback">Viidiyoon koochoo bade. Kaameeraa bilbilaa fayyadamuudhaan.</string>
+    <string name="rayban_connect_first">Dura Meta waliin wal qunnamsiisaa.</string>
+    <string name="rayban_denied">Meta AI kaameeraa glasses kana akka seenan hin hayyamne.</string>
+    <string name="rayban_retry">Kaameeraa koobilii akka seenan hayyamii irra deebi\'ii yaali.</string>
+    <string name="rayban_failed">Glasses waliin walqabsiisuu hin dandeenye. Meta AI ilaaliitii irra deebi\'ii yaali.</string>
+    <string name="rayban_unavailable">Viidiyoon koobilii ykn kaameraa bilbilaa irraa hin jiru.</string>
+    <string name="rayban_bluetooth">Meeshaalee dhiyoo jiran akka argattan hayyamaa, kunis koobilii keessan walitti hidhu.</string>
 </resources>

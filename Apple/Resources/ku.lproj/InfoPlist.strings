@@ -4,3 +4,5 @@
 "NSScreenCaptureUsageDescription" = "Proactiview dîmendera we bi modelê re parve dike da ku tiştê ku xuya ye diyar bike.";
 "NSPhotoLibraryUsageDescription" = "Wêneyên hatine girtin vekin";
 "START_CONVERSATION" = "Gotûbêjê dest pê bikin";
+"NSBluetoothAlwaysUsageDescription" = "Proactiview Bluetooth-ê bikar tîne da ku bi qedehên Ray-Ban Meta ve girêbide.";
+"NSLocalNetworkUsageDescription" = "Proactiview tora herêmî bikar tîne da ku vîdyoyê ji camên Ray-Ban Meta bistîne.";

@@ -204,4 +204,22 @@
     <string name="tips">Tukwici na amfani</string>
     <string name="speaker_gemini">Samfura</string>
     <string name="duplex_shared">Yi amfani da saitunan Gemini 4 Live</string>
+    <string name="rayban_title">Ray-Ban Meta tabarau</string>
+    <string name="rayban_instructions">Haɗa gilashin ku a cikin Meta AI. Haɗa anan kuma ba da damar shiga kyamarar tabarau. Yayin kiran bidiyo, Proactiview yana juyawa zuwa tabarau lokacin da hoton ya tsaya tsayin daka. Idan hoton ya ɓace, ƙa\'idar na iya komawa zuwa kyamarar wayar yayin da ke gaba idan kun ba da izinin shiga.</string>
+    <string name="rayban_connect">Haɗa zuwa Meta</string>
+    <string name="rayban_disconnect">Cire haɗin kai daga Meta</string>
+    <string name="rayban_allow">Bada damar zuwa kyamarar tabarau</string>
+    <string name="rayban_allowed">An ba da damar shiga kyamarar tabarau.</string>
+    <string name="rayban_disconnected">Ba a haɗa da Meta ba</string>
+    <string name="rayban_waiting">Haɗa zuwa Meta. Babu gilashin.</string>
+    <string name="rayban_ready">Gilashin samuwa</string>
+    <string name="rayban_hint">Yayin kira, samfurin AI da aka zaɓa yana karɓar hotuna daga gilashin ku. Idan ka rasa haɗin, ƙa\'idar na iya amfani da kyamarar wayar.</string>
+    <string name="rayban_active">Ray-Ban gilashin kyamara</string>
+    <string name="rayban_fallback">Bidiyon tabarau ya ɓace. Amfani da kyamarar wayar.</string>
+    <string name="rayban_connect_first">Haɗa zuwa Meta da farko.</string>
+    <string name="rayban_denied">Meta AI bai ba da damar yin amfani da kyamarar tabarau ba.</string>
+    <string name="rayban_retry">Bada damar zuwa kyamarar tabarau kuma a sake gwadawa.</string>
+    <string name="rayban_failed">An kasa haɗawa da tabarau. Duba Meta AI kuma sake gwadawa.</string>
+    <string name="rayban_unavailable">Babu bidiyo daga gilashin ko kyamarar wayar.</string>
+    <string name="rayban_bluetooth">Bada damar zuwa na\'urorin da ke kusa don haɗa gilashin ku.</string>
 </resources>

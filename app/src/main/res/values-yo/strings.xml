@@ -204,4 +204,22 @@
     <string name="tips">Awọn imọran lilo</string>
     <string name="speaker_gemini">Awoṣe</string>
     <string name="duplex_shared">Lo àwọn ètò Gemini 4 Live</string>
+    <string name="rayban_title">Ray-Ban Meta gilaasi</string>
+    <string name="rayban_instructions">So awọn gilaasi rẹ pọ ni Meta AI. Sopọ si ibi ati gba iraye si kamẹra gilaasi. Lakoko ipe fidio, Proactiview yipada si awọn gilaasi nigbati aworan ba wa ni iduroṣinṣin. Ti aworan ba sọnu, ohun elo naa le pada si kamẹra foonu lakoko ti o wa ni iwaju ti o ba gba iwọle si.</string>
+    <string name="rayban_connect">Sopọ si Meta</string>
+    <string name="rayban_disconnect">Ge asopọ lati Meta</string>
+    <string name="rayban_allow">Gba wiwọle si kamẹra gilaasi</string>
+    <string name="rayban_allowed">A fun ni wiwọle si kamẹra gilaasi.</string>
+    <string name="rayban_disconnected">Ko sopọ si Meta</string>
+    <string name="rayban_waiting">Ti sopọ si Meta. Awọn gilaasi ko si.</string>
+    <string name="rayban_ready">Awọn gilaasi wa</string>
+    <string name="rayban_hint">Lakoko ipe, awoṣe AI ti o yan gba awọn aworan lati awọn gilaasi rẹ. Ti o ba padanu asopọ, app le lo kamẹra foonu.</string>
+    <string name="rayban_active">Ray-Ban gilaasi kamẹra</string>
+    <string name="rayban_fallback">Fidio gilaasi ti sọnu. Lilo kamẹra foonu.</string>
+    <string name="rayban_connect_first">Sopọ si Meta akọkọ.</string>
+    <string name="rayban_denied">Meta AI ko funni ni iwọle si kamẹra gilaasi.</string>
+    <string name="rayban_retry">Gba wiwọle si kamẹra gilaasi ki o tun gbiyanju lẹẹkansi.</string>
+    <string name="rayban_failed">Ko le sopọ si awọn gilaasi. Ṣayẹwo Meta AI ki o tun gbiyanju lẹẹkansi.</string>
+    <string name="rayban_unavailable">Ko si fidio lati awọn gilaasi tabi kamẹra foonu.</string>
+    <string name="rayban_bluetooth">Gba wiwọle si awọn ẹrọ nitosi lati so awọn gilaasi rẹ pọ.</string>
 </resources>

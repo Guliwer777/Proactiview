@@ -204,4 +204,22 @@
     <string name="tips">Foydalanish bo\'yicha maslahatlar</string>
     <string name="speaker_gemini">Model</string>
     <string name="duplex_shared">Gemini 4 Live sozlamalaridan foydalanish</string>
+    <string name="rayban_title">Ray-Ban Meta ko\'zoynaklari</string>
+    <string name="rayban_instructions">Ko\'zoynaklaringizni Meta AI-da ulang. Bu yerga ulaning va ko\'zoynak kamerasiga kirishga ruxsat bering. Video qo\'ng\'iroq paytida Proactiview tasvir barqaror bo\'lganda ko\'zoynakga o\'tadi. Agar rasm yo\'qolsa, kirishga ruxsat bergan bo\'lsangiz, ilova oldingi planda telefon kamerasiga qaytishi mumkin.</string>
+    <string name="rayban_connect">Meta-ga ulaning</string>
+    <string name="rayban_disconnect">Meta-dan uzing</string>
+    <string name="rayban_allow">Ko\'zoynak kamerasiga kirishga ruxsat bering</string>
+    <string name="rayban_allowed">Koʻzoynak kamerasiga ruxsat berildi.</string>
+    <string name="rayban_disconnected">Meta-ga ulanmagan</string>
+    <string name="rayban_waiting">Meta-ga ulangan. Ko‘zoynak mavjud emas.</string>
+    <string name="rayban_ready">Ko\'zoynaklar mavjud</string>
+    <string name="rayban_hint">Qo\'ng\'iroq paytida tanlangan AI modeli ko\'zoynaklaringizdan tasvirlarni oladi. Agar ulanish uzilib qolsa, ilova telefon kamerasidan foydalanishi mumkin.</string>
+    <string name="rayban_active">Ray-Ban ko\'zoynak kamerasi</string>
+    <string name="rayban_fallback">Ko\'zoynakli video yo\'qolgan. Telefon kamerasidan foydalanish.</string>
+    <string name="rayban_connect_first">Avval Meta-ga ulaning.</string>
+    <string name="rayban_denied">Meta AI ko\'zoynak kamerasiga kirishga ruxsat bermadi.</string>
+    <string name="rayban_retry">Ko‘zoynak kamerasiga kirishga ruxsat bering va qayta urinib ko‘ring.</string>
+    <string name="rayban_failed">Ko‘zoynakga ulanib bo‘lmadi. Meta AI-ni tekshiring va qaytadan urinib ko\'ring.</string>
+    <string name="rayban_unavailable">Ko\'zoynak yoki telefon kamerasidan video yo\'q.</string>
+    <string name="rayban_bluetooth">Ko\'zoynakni ulash uchun yaqin-atrofdagi qurilmalarga kirishga ruxsat bering.</string>
 </resources>

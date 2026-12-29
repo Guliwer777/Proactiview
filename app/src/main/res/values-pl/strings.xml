@@ -202,4 +202,22 @@
     <string name="tips">Porady na temat użytkowania</string>
     <string name="speaker_gemini">Odpowiedź modelu</string>
     <string name="duplex_shared">Użyj ustawień Gemini 4 Live</string>
+    <string name="rayban_title">Okulary Ray-Ban Meta</string>
+    <string name="rayban_instructions">Sparuj okulary w Meta AI. Połącz je tutaj i zezwól na dostęp do kamery okularów. Podczas rozmowy wideo Proactiview przełączy się na okulary, gdy obraz będzie stabilny. Po utracie obrazu aplikacja może wrócić do aparatu telefonu, jeśli jest na pierwszym planie i ma do niego dostęp.</string>
+    <string name="rayban_connect">Połącz z Meta</string>
+    <string name="rayban_disconnect">Rozłącz z Meta</string>
+    <string name="rayban_allow">Zezwól na dostęp do kamery okularów</string>
+    <string name="rayban_allowed">Przyznano dostęp do kamery okularów.</string>
+    <string name="rayban_disconnected">Brak połączenia z Meta</string>
+    <string name="rayban_waiting">Połączono z Meta. Okulary niedostępne.</string>
+    <string name="rayban_ready">Okulary dostępne</string>
+    <string name="rayban_hint">Podczas rozmowy wybrany model AI otrzymuje obraz z okularów. Po utracie połączenia aplikacja może użyć aparatu telefonu.</string>
+    <string name="rayban_active">Kamera okularów Ray-Ban</string>
+    <string name="rayban_fallback">Utracono obraz z okularów. Włączono aparat telefonu.</string>
+    <string name="rayban_connect_first">Najpierw połącz się z Meta.</string>
+    <string name="rayban_denied">Meta AI nie przyznała dostępu do kamery okularów.</string>
+    <string name="rayban_retry">Zezwól na dostęp do kamery okularów i spróbuj ponownie.</string>
+    <string name="rayban_failed">Nie udało się połączyć z okularami. Sprawdź Meta AI i spróbuj ponownie.</string>
+    <string name="rayban_unavailable">Brak obrazu z okularów i aparatu telefonu.</string>
+    <string name="rayban_bluetooth">Zezwól na dostęp do urządzeń w pobliżu, aby połączyć okulary.</string>
 </resources>

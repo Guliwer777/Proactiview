@@ -1,5 +1,6 @@
 plugins {
     id 'com.android.application'
+    id 'org.jetbrains.kotlin.android'
 }
 
 def uploadStoreFile = System.getenv('PROACTIVIEW_UPLOAD_STORE_FILE')
@@ -8,9 +9,12 @@ def uploadKeyAlias = System.getenv('PROACTIVIEW_UPLOAD_KEY_ALIAS')
 def uploadKeyPassword = System.getenv('PROACTIVIEW_UPLOAD_KEY_PASSWORD')
 def hasUploadSigning = uploadStoreFile && uploadStorePassword && uploadKeyAlias && uploadKeyPassword
 def contentReportEndpoint = System.getenv('PROACTIVIEW_REPORT_ENDPOINT') ?: ''
-def proactiviewVersionCode = (project.findProperty('proactiviewVersionCode') ?: '47').toInteger()
+def proactiviewVersionCode = (project.findProperty('proactiviewVersionCode') ?: '48').toInteger()
 def proactiviewVersionName = project.findProperty('proactiviewVersionName') ?: '5.3.4'
-def proactiviewReleaseBuild = (project.findProperty('proactiviewReleaseBuild') ?: '5').toInteger()
+def proactiviewReleaseBuild = (project.findProperty('proactiviewReleaseBuild') ?: '6').toInteger()
+def metaId = System.getenv('META_APP_ID') ?: ''
+def metaToken = System.getenv('META_CLIENT_TOKEN') ?: ''
+def metaConfigured = metaId ==~ /[1-9][0-9]+/ && !metaToken.isEmpty()
 
 android {
     namespace 'pl.proactivelive.app'
@@ -26,6 +30,8 @@ android {
         targetSdk 36
         versionCode proactiviewVersionCode
         versionName proactiviewVersionName
+        manifestPlaceholders = [metaId: metaConfigured ? metaId : '0', metaToken: metaConfigured ? metaToken : '0']
+        buildConfigField 'boolean', 'META_ENABLED', metaConfigured.toString()
         buildConfigField 'int', 'RELEASE_BUILD', proactiviewReleaseBuild.toString()
         buildConfigField 'String', 'CONTENT_REPORT_ENDPOINT', '"' + contentReportEndpoint.replace('\\', '\\\\').replace('"', '\\"') + '"'
     }
@@ -48,6 +54,8 @@ android {
 
     buildTypes {
         debug {
+            manifestPlaceholders = [metaId: '0', metaToken: '0']
+            buildConfigField 'boolean', 'META_ENABLED', 'true'
             applicationIdSuffix '.debug'
             versionNameSuffix '-debug'
         }
@@ -65,6 +73,9 @@ android {
 }
 
 dependencies {
+    implementation 'com.meta.wearable:mwdat-core:1.2.0'
+    implementation 'com.meta.wearable:mwdat-camera:1.2.0'
+    implementation 'org.jetbrains.kotlinx:kotlinx-coroutines-android:1.11.0'
     implementation 'com.squareup.okhttp3:okhttp:4.12.1'
     testImplementation 'junit:junit:4.13.2'
 }

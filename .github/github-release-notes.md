@@ -1,4 +1,9 @@
-## Proactiview 5.3.4
+## Proactiview 5.3.4 build 6
+
+### WebRTC and Ray-Ban Meta glasses
+
+- Gemini Live Duplex on iPhone now uses WebRTC to reduce audio delay. Thanks to [Guliwer777](https://github.com/Guliwer777) for implementing [WebRTC](https://github.com/paoscripts/Proactiview/pull/48) and [Ray-Ban Meta camera support](https://github.com/paoscripts/Proactiview/pull/49) on iOS.
+- The glasses camera is also available on Android 10 and later. Pair the glasses in Meta AI, then open Settings in Proactiview to connect and grant camera access. The Meta beta requires a separate invitation. The app can switch back to the phone camera in the foreground if you have granted permission.
 
 ### Conversations
 

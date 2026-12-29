@@ -204,4 +204,22 @@
     <string name="tips">Συμβουλές χρήσης</string>
     <string name="speaker_gemini">Μοντέλο</string>
     <string name="duplex_shared">Χρήση των ρυθμίσεων του Gemini 4 Live</string>
+    <string name="rayban_title">Γυαλιά Ray-Ban Meta</string>
+    <string name="rayban_instructions">Συνδυάστε τα γυαλιά σας στο Meta AI. Συνδεθείτε εδώ και επιτρέψτε την πρόσβαση στην κάμερα των γυαλιών. Κατά τη διάρκεια μιας βιντεοκλήσης, το Proactiview αλλάζει στα γυαλιά όταν η εικόνα είναι σταθερή. Εάν η εικόνα χαθεί, η εφαρμογή μπορεί να επιστρέψει στην κάμερα του τηλεφώνου ενώ βρίσκεται στο προσκήνιο, εάν επιτρέψετε την πρόσβαση.</string>
+    <string name="rayban_connect">Συνδεθείτε στο Meta</string>
+    <string name="rayban_disconnect">Αποσύνδεση από το Meta</string>
+    <string name="rayban_allow">Επιτρέψτε την πρόσβαση στην κάμερα των γυαλιών</string>
+    <string name="rayban_allowed">Παραχωρήθηκε πρόσβαση στην κάμερα γυαλιών.</string>
+    <string name="rayban_disconnected">Δεν είναι συνδεδεμένο στο Meta</string>
+    <string name="rayban_waiting">Συνδέθηκε με το Meta. Τα γυαλιά δεν είναι διαθέσιμα.</string>
+    <string name="rayban_ready">Γυαλιά διαθέσιμα</string>
+    <string name="rayban_hint">Κατά τη διάρκεια μιας κλήσης, το επιλεγμένο μοντέλο AI λαμβάνει εικόνες από τα γυαλιά σας. Εάν χάσετε τη σύνδεση, η εφαρμογή μπορεί να χρησιμοποιήσει την κάμερα του τηλεφώνου.</string>
+    <string name="rayban_active">Κάμερα γυαλιών Ray-Ban</string>
+    <string name="rayban_fallback">Το βίντεο με τα γυαλιά χάθηκε. Χρήση της κάμερας του τηλεφώνου.</string>
+    <string name="rayban_connect_first">Συνδεθείτε πρώτα στο Meta.</string>
+    <string name="rayban_denied">Η Meta AI δεν παραχώρησε πρόσβαση στην κάμερα των γυαλιών.</string>
+    <string name="rayban_retry">Επιτρέψτε την πρόσβαση στην κάμερα των γυαλιών και δοκιμάστε ξανά.</string>
+    <string name="rayban_failed">Δεν ήταν δυνατή η σύνδεση με τα γυαλιά. Ελέγξτε το Meta AI και δοκιμάστε ξανά.</string>
+    <string name="rayban_unavailable">Κανένα βίντεο από τα γυαλιά ή την κάμερα του τηλεφώνου.</string>
+    <string name="rayban_bluetooth">Επιτρέψτε την πρόσβαση σε κοντινές συσκευές για τη σύνδεση των γυαλιών σας.</string>
 </resources>

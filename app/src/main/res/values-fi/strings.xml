@@ -204,4 +204,22 @@
     <string name="tips">Käyttövinkkejä</string>
     <string name="speaker_gemini">Malli</string>
     <string name="duplex_shared">Käytä Gemini 4 Liven asetuksia</string>
+    <string name="rayban_title">Ray-Ban Meta lasit</string>
+    <string name="rayban_instructions">Yhdistä silmälasit Meta AI:lla. Yhdistä tähän ja salli pääsy lasien kameraan. Videopuhelun aikana Proactiview vaihtaa laseihin, kun kuva on vakaa. Jos kuva katoaa, sovellus voi palata puhelimen kameraan ollessasi etualalla, jos sallit pääsyn.</string>
+    <string name="rayban_connect">Yhdistä Metaan</string>
+    <string name="rayban_disconnect">Katkaise yhteys Metaan</string>
+    <string name="rayban_allow">Salli pääsy silmälasikameraan</string>
+    <string name="rayban_allowed">Lasikameran käyttöoikeus myönnetty.</string>
+    <string name="rayban_disconnected">Ei yhdistetty Metaan</string>
+    <string name="rayban_waiting">Yhdistetty Metaan. Silmälaseja ei saatavilla.</string>
+    <string name="rayban_ready">Lasit saatavilla</string>
+    <string name="rayban_hint">Puhelun aikana valittu tekoälymalli vastaanottaa kuvia laseistasi. Jos yhteys katkeaa, sovellus voi käyttää puhelimen kameraa.</string>
+    <string name="rayban_active">Ray-Ban lasit kamera</string>
+    <string name="rayban_fallback">Lasivideo katosi. Puhelimen kameran käyttö.</string>
+    <string name="rayban_connect_first">Yhdistä ensin Metaan.</string>
+    <string name="rayban_denied">Meta AI ei antanut pääsyä silmälasien kameraan.</string>
+    <string name="rayban_retry">Salli pääsy lasien kameraan ja yritä uudelleen.</string>
+    <string name="rayban_failed">Ei saatu yhteyttä laseihin. Tarkista Meta AI ja yritä uudelleen.</string>
+    <string name="rayban_unavailable">Ei videota laseista tai puhelimen kamerasta.</string>
+    <string name="rayban_bluetooth">Salli lähellä olevien laitteiden käyttö silmälasien yhdistämiseksi.</string>
 </resources>

@@ -204,4 +204,22 @@
     <string name="tips">Afotu a ɛfa sɛnea wɔde bedi dwuma ho</string>
     <string name="speaker_gemini">Nhwɛsoɔ</string>
     <string name="duplex_shared">Fa Gemini 4 Live nhyehyɛe no di dwuma</string>
+    <string name="rayban_title">Ray-Ban Meta ahwehwɛ a wɔde yɛ ahwehwɛ</string>
+    <string name="rayban_instructions">Fa w’aniwa ahwehwɛ no bom wɔ Meta AI mu. Fa wo ho hyɛ ha na ma kwan ma wokɔ ahwehwɛ mfoninitwa afiri no so. Wɔ video frɛ mu no, Proactiview dan kɔ ahwehwɛ no so bere a mfonini no gyina hɔ pintinn no. Sɛ mfonini no yera a, app no ​​betumi asan akɔ telefon no mfoninitwa afiri no so bere a ɛwɔ anim no sɛ womaa kwan sɛ wobɛkɔ mu a.</string>
+    <string name="rayban_connect">Fa wo ho to Meta so</string>
+    <string name="rayban_disconnect">Twa nkitahodi mu fi Meta ho</string>
+    <string name="rayban_allow">Ma kwan ma wokɔ ahwehwɛ mfoninitwa afiri no so</string>
+    <string name="rayban_allowed">Glasses camera kwan a wɔfa so kɔ mu.</string>
+    <string name="rayban_disconnected">Ɛnyɛ nea ɛne Meta wɔ abusuabɔ</string>
+    <string name="rayban_waiting">Wɔaka Meta ho. Glasses a wontumi nnya.</string>
+    <string name="rayban_ready">Glasses a ɛwɔ hɔ</string>
+    <string name="rayban_hint">Bere a worefrɛ no, AI mfonini a woapaw no nya mfonini ahorow fi w’aniwa ahwehwɛ no mu. Sɛ wohwere nkitahodi no a, ebia app no ​​de telefon no mfoninitwa afiri no bedi dwuma.</string>
+    <string name="rayban_active">Ray-Ban ahwehwɛ mfoninitwa afiri</string>
+    <string name="rayban_fallback">Glasses video ayera. Sɛ wode telefon so mfoninitwa afiri no di dwuma.</string>
+    <string name="rayban_connect_first">Di kan kɔ Meta so.</string>
+    <string name="rayban_denied">Meta AI amma kwan amma wɔankɔ ahwehwɛ mfoninitwa afiri no so.</string>
+    <string name="rayban_retry">Ma kwan ma wokɔ ahwehwɛ mfoninitwa afiri no so na sɔ hwɛ bio.</string>
+    <string name="rayban_failed">Antumi ankɔka ahwehwɛ no ho. Hwɛ Meta AI na sɔ hwɛ bio.</string>
+    <string name="rayban_unavailable">Video biara nni hɔ a efi ahwehwɛ anaa telefon so mfoninitwa afiri no mu.</string>
+    <string name="rayban_bluetooth">Ma kwan ma wokɔ mfiri a ɛbɛn wo so na fa w’aniwa ahwehwɛ no nkɔ.</string>
 </resources>

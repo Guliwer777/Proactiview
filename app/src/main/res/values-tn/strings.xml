@@ -204,4 +204,22 @@
     <string name="tips">Dikeletso tsa tiriso</string>
     <string name="speaker_gemini">Mmotlolo</string>
     <string name="duplex_shared">Dirisa dipeakanyo tsa Gemini 4 Live</string>
+    <string name="rayban_title">Digalase tsa Meta tsa Ray-Ban</string>
+    <string name="rayban_instructions">Para digalase tsa gago mo Meta AI. Golagana fa mme o letle phitlhelelo ya khamera ya digalase. Ka nako ya mogala wa bidio, Proactiview e fetogela kwa digalaseng fa setshwantsho se tlhomame. Fa setshwantsho se latlhegile, tiriswa e ka boela kwa khamera ya founo fa e le kwa pele fa o letlile go tsena.</string>
+    <string name="rayban_connect">Golagana le Meta</string>
+    <string name="rayban_disconnect">Kgaoganya le Meta</string>
+    <string name="rayban_allow">Letla phitlhelelo ya khemera ya digalase</string>
+    <string name="rayban_allowed">Phitlhelelo ya khamera ya digalase e neetswe.</string>
+    <string name="rayban_disconnected">Ga e golagane le Meta</string>
+    <string name="rayban_waiting">E golagantswe le Meta. Digalase ga di yo.</string>
+    <string name="rayban_ready">Digalase di teng</string>
+    <string name="rayban_hint">Ka nako ya mogala, sekai sa AI se se tlhophilweng se amogela ditshwantsho go tswa mo digalaseng tsa gago. Fa o latlhegelwa ke kgolagano, app e ka nna ya dirisa khamera ya founo.</string>
+    <string name="rayban_active">Khemera ya digalase tsa Ray-Ban</string>
+    <string name="rayban_fallback">Video ya digalase e latlhegile. Go dirisa khamera ya founo.</string>
+    <string name="rayban_connect_first">Golagana le Meta pele.</string>
+    <string name="rayban_denied">Meta AI ga e a neela phitlhelelo ya khamera ya digalase.</string>
+    <string name="rayban_retry">Letla phitlhelelo ya khamera ya digalase mme o leke gape.</string>
+    <string name="rayban_failed">Ga e kgone go golagana le digalase. Tlhola Meta AI mme o leke gape.</string>
+    <string name="rayban_unavailable">Ga go na bidio e e tswang mo digalaseng kgotsa mo khamera ya founo.</string>
+    <string name="rayban_bluetooth">Letla phitlhelelo ya didiriswa tse di gaufi go golaganya digalase tsa gago.</string>
 </resources>

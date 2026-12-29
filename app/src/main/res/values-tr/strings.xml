@@ -204,4 +204,22 @@
     <string name="tips">Kullanım ipuçları</string>
     <string name="speaker_gemini">Modeli</string>
     <string name="duplex_shared">Gemini 4 Live ayarlarını kullan</string>
+    <string name="rayban_title">Ray-Ban Meta gözlük</string>
+    <string name="rayban_instructions">Gözlüklerinizi Meta AI\'da eşleştirin. Buraya bağlanın ve gözlük kamerasına erişime izin verin. Görüntülü arama sırasında Proactiview, görüntü sabit olduğunda gözlüğe geçiş yapar. Resim kaybolursa, erişime izin verdiyseniz uygulama ön plandayken telefon kamerasına geri dönebilir.</string>
+    <string name="rayban_connect">Meta\'ya bağlanın</string>
+    <string name="rayban_disconnect">Meta ile bağlantıyı kes</string>
+    <string name="rayban_allow">Gözlük kamerasına erişime izin ver</string>
+    <string name="rayban_allowed">Gözlük kamerasına erişim izni verildi.</string>
+    <string name="rayban_disconnected">Meta\'ya bağlı değil</string>
+    <string name="rayban_waiting">Meta\'ya bağlanıldı. Gözlük mevcut değil.</string>
+    <string name="rayban_ready">Gözlük mevcut</string>
+    <string name="rayban_hint">Bir çağrı sırasında seçilen AI modeli gözlüğünüzden görüntüler alır. Bağlantıyı kaybederseniz uygulama telefon kamerasını kullanabilir.</string>
+    <string name="rayban_active">Ray-Ban gözlüklü kamera</string>
+    <string name="rayban_fallback">Gözlük videosu kayboldu. Telefon kamerasını kullanma.</string>
+    <string name="rayban_connect_first">Önce Meta\'ya bağlanın.</string>
+    <string name="rayban_denied">Meta AI, gözlük kamerasına erişim izni vermedi.</string>
+    <string name="rayban_retry">Gözlük kamerasına erişime izin verin ve tekrar deneyin.</string>
+    <string name="rayban_failed">Gözlüklere bağlanılamadı. Meta AI\'yi kontrol edin ve tekrar deneyin.</string>
+    <string name="rayban_unavailable">Gözlüklerden veya telefon kamerasından görüntü gelmiyor.</string>
+    <string name="rayban_bluetooth">Gözlüklerinizi bağlamak için yakındaki cihazlara erişime izin verin.</string>
 </resources>

@@ -204,4 +204,22 @@
     <string name="tips">Användningstips</string>
     <string name="speaker_gemini">Modell</string>
     <string name="duplex_shared">Använd inställningarna för Gemini 4 Live</string>
+    <string name="rayban_title">Ray-Ban Meta glasögon</string>
+    <string name="rayban_instructions">Para ihop dina glasögon i Meta AI. Anslut här och ge åtkomst till glasögonkameran. Under ett videosamtal växlar Proactiview till glasögonen när bilden är stabil. Om bilden försvinner kan appen återgå till telefonkameran i förgrunden om du tillät åtkomst.</string>
+    <string name="rayban_connect">Anslut till Meta</string>
+    <string name="rayban_disconnect">Koppla från Meta</string>
+    <string name="rayban_allow">Tillåt åtkomst till glasögonkameran</string>
+    <string name="rayban_allowed">Tillgång till glasögonkamera beviljad.</string>
+    <string name="rayban_disconnected">Inte ansluten till Meta</string>
+    <string name="rayban_waiting">Ansluten till Meta. Glasögon är inte tillgängliga.</string>
+    <string name="rayban_ready">Glasögon finns</string>
+    <string name="rayban_hint">Under ett samtal tar den valda AI-modellen emot bilder från dina glasögon. Om du förlorar anslutningen kan appen använda telefonens kamera.</string>
+    <string name="rayban_active">Ray-Ban glasögonkamera</string>
+    <string name="rayban_fallback">Glasögonvideo förlorad. Använda telefonens kamera.</string>
+    <string name="rayban_connect_first">Anslut till Meta först.</string>
+    <string name="rayban_denied">Meta AI gav inte åtkomst till glasögonkameran.</string>
+    <string name="rayban_retry">Tillåt åtkomst till glasögonkameran och försök igen.</string>
+    <string name="rayban_failed">Kunde inte ansluta till glasögonen. Kontrollera Meta AI och försök igen.</string>
+    <string name="rayban_unavailable">Ingen video från glasögonen eller telefonkameran.</string>
+    <string name="rayban_bluetooth">Tillåt åtkomst till enheter i närheten för att ansluta dina glasögon.</string>
 </resources>

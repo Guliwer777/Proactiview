@@ -4,3 +4,5 @@
 "NSScreenCaptureUsageDescription" = "A Proactiview megosztja a képernyőt a modellel, hogy leírja, mi látható.";
 "NSPhotoLibraryUsageDescription" = "Nyissa meg a rögzített képeket";
 "START_CONVERSATION" = "Indítsa el a beszélgetést";
+"NSBluetoothAlwaysUsageDescription" = "A Proactiview Bluetooth segítségével csatlakozik a Ray-Ban Meta szemüveghez.";
+"NSLocalNetworkUsageDescription" = "A Proactiview a helyi hálózatot használja a Ray-Ban Meta szemüvegek videó fogadására.";

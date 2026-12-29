@@ -204,4 +204,22 @@
     <string name="tips">အသုံးပြုမှုအကြံပြုချက်များ</string>
     <string name="speaker_gemini">မော်ဒယ်</string>
     <string name="duplex_shared">Gemini 4 Live ၏ ဆက်တင်များကို သုံးပါ</string>
+    <string name="rayban_title">Ray-Ban Meta မျက်မှန်</string>
+    <string name="rayban_instructions">Meta AI တွင် သင့်မျက်မှန်ကို တွဲချိတ်ပါ။ ဤနေရာတွင် ချိတ်ဆက်ပြီး မျက်မှန်ကင်မရာကို အသုံးပြုခွင့်ပေးပါ။ ဗီဒီယိုခေါ်ဆိုမှုတစ်ခုအတွင်း၊ ရုပ်ပုံတည်ငြိမ်သောအခါတွင် Proactiview သည် မျက်မှန်သို့ပြောင်းသည်။ အကယ်၍ ဓာတ်ပုံပျောက်ဆုံးသွားပါက၊ သင်ဝင်ရောက်ခွင့်ပြုပါက အက်ပ်သည် အရှေ့ဘက်တွင်ရှိနေစဉ် ဖုန်းကင်မရာသို့ ပြန်သွားနိုင်သည်။</string>
+    <string name="rayban_connect">Meta သို့ ချိတ်ဆက်ပါ။</string>
+    <string name="rayban_disconnect">Meta မှ ချိတ်ဆက်မှုဖြုတ်ပါ။</string>
+    <string name="rayban_allow">မျက်မှန်ကင်မရာကို အသုံးပြုခွင့်ပေးပါ။</string>
+    <string name="rayban_allowed">မျက်မှန်ကင်မရာကို အသုံးပြုခွင့်ပေးထားသည်။</string>
+    <string name="rayban_disconnected">Meta နှင့် မချိတ်ဆက်ပါ။</string>
+    <string name="rayban_waiting">Meta သို့ ချိတ်ဆက်ထားသည်။ မျက်မှန် မရနိုင်ပါ။</string>
+    <string name="rayban_ready">မျက်မှန်များ ရနိုင်သည်။</string>
+    <string name="rayban_hint">ခေါ်ဆိုမှုတစ်ခုအတွင်း၊ ရွေးချယ်ထားသော AI မော်ဒယ်သည် သင့်မျက်မှန်မှပုံများကို လက်ခံရရှိမည်ဖြစ်သည်။ ချိတ်ဆက်မှုပြတ်တောက်ပါက အက်ပ်သည် ဖုန်းကင်မရာကို အသုံးပြုနိုင်သည်။</string>
+    <string name="rayban_active">Ray-Ban မျက်မှန်ကင်မရာ</string>
+    <string name="rayban_fallback">မျက်မှန်ပျောက် ဗီဒီယို။ ဖုန်းကင်မရာကိုအသုံးပြုခြင်း။</string>
+    <string name="rayban_connect_first">Meta သို့ ဦးစွာချိတ်ဆက်ပါ။</string>
+    <string name="rayban_denied">Meta AI သည် မျက်မှန်ကင်မရာကို အသုံးပြုခွင့် မပြုပါ။</string>
+    <string name="rayban_retry">မျက်မှန်ကင်မရာကို အသုံးပြုခွင့်ပေးပြီး ထပ်စမ်းကြည့်ပါ။</string>
+    <string name="rayban_failed">မျက်မှန်နှင့် ချိတ်ဆက်၍မရပါ။ Meta AI ကိုစစ်ဆေးပြီး ထပ်စမ်းကြည့်ပါ။</string>
+    <string name="rayban_unavailable">မျက်မှန် သို့မဟုတ် ဖုန်းကင်မရာမှ ဗီဒီယိုမရှိပါ။</string>
+    <string name="rayban_bluetooth">သင့်မျက်မှန်ကို ချိတ်ဆက်ရန် အနီးနားရှိ စက်ပစ္စည်းများသို့ ဝင်ရောက်ခွင့်ပြုပါ။</string>
 </resources>

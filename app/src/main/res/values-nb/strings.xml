@@ -204,4 +204,22 @@
     <string name="tips">Brukstips</string>
     <string name="speaker_gemini">Modell</string>
     <string name="duplex_shared">Bruk innstillingene for Gemini 4 Live</string>
+    <string name="rayban_title">Ray-Ban Meta briller</string>
+    <string name="rayban_instructions">Koble sammen brillene dine i Meta AI. Koble til her og gi tilgang til brillekameraet. Under en videosamtale bytter Proactiview til brillene når bildet er stabilt. Hvis bildet går tapt, kan appen gå tilbake til telefonkameraet mens du er i forgrunnen hvis du ga tilgang.</string>
+    <string name="rayban_connect">Koble til Meta</string>
+    <string name="rayban_disconnect">Koble fra Meta</string>
+    <string name="rayban_allow">Gi tilgang til brillekameraet</string>
+    <string name="rayban_allowed">Brillekamera tilgang gitt.</string>
+    <string name="rayban_disconnected">Ikke koblet til Meta</string>
+    <string name="rayban_waiting">Koblet til Meta. Briller ikke tilgjengelig.</string>
+    <string name="rayban_ready">Briller tilgjengelig</string>
+    <string name="rayban_hint">Under en samtale mottar den valgte AI-modellen bilder fra brillene dine. Hvis du mister forbindelsen, kan appen bruke telefonkameraet.</string>
+    <string name="rayban_active">Ray-Ban brillekamera</string>
+    <string name="rayban_fallback">Brillevideo tapt. Bruke telefonkameraet.</string>
+    <string name="rayban_connect_first">Koble til Meta først.</string>
+    <string name="rayban_denied">Meta AI ga ikke tilgang til brillekameraet.</string>
+    <string name="rayban_retry">Gi tilgang til brillekameraet og prøv igjen.</string>
+    <string name="rayban_failed">Kunne ikke koble til brillene. Sjekk Meta AI og prøv igjen.</string>
+    <string name="rayban_unavailable">Ingen video fra brillene eller telefonkameraet.</string>
+    <string name="rayban_bluetooth">Gi tilgang til enheter i nærheten for å koble til brillene dine.</string>
 </resources>

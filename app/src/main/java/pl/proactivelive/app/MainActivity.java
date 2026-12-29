@@ -124,6 +124,8 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
     private static final int EXPORT_BACKUP_WITH_KEY = 6;
     private static final int CHOOSE_CAPTURE_FOLDER = 7;
     private static final int SCREEN_SHARE_PERMISSION = 8;
+    private static final int META_BLUETOOTH = 9;
+    private static final int META_CAMERA = 10;
     private static final int INK = 0xff172d25;
     private static final int SECONDARY_INK = 0xff3d5148;
     private static final int PRIMARY = 0xff165b42;
@@ -283,6 +285,7 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
         voicePreview = new VoicePreview(voiceCache, voiceRequests);
         contentReports = new ContentReportClient(main);
         preferences = keys.preferences();
+        if (Build.VERSION.SDK_INT >= 29) RayBan.handleReturn(this, getIntent());
         migrateSettings();
         readInstalledVersion();
         ProactiviewApp app = (ProactiviewApp) getApplication();
@@ -378,12 +381,14 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
         super.onStart();
         ((ProactiviewApp) getApplication()).record(DiagnosticLog.Event.FOREGROUND);
         visible = true;
+        if (call != null) call.setForeground(true);
         if (call != null) renderLiveTranscript();
     }
 
     @Override
     protected void onPostResume() {
         super.onPostResume();
+        if (screen == Screen.SETTINGS && glassesStatus != null) refreshGlasses();
         applyScreenConsent();
         if (callPermissionsReady) connect();
         processShortcut();
@@ -393,6 +398,7 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
     protected void onNewIntent(Intent intent) {
         super.onNewIntent(intent);
         setIntent(intent);
+        if (Build.VERSION.SDK_INT >= 29) RayBan.handleReturn(this, intent);
         readShortcut(intent);
         getWindow().getDecorView().post(this::processShortcut);
     }
@@ -437,8 +443,10 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
 
     @Override
     protected void onStop() {
+        main.removeCallbacks(refreshGlassesStatus);
         ((ProactiviewApp) getApplication()).record(DiagnosticLog.Event.BACKGROUND);
         visible = false;
+        if (call != null) call.setForeground(false);
         cancelVolumeHold();
         volumePress = null;
         pairedVolumeKey = 0;
@@ -936,6 +944,7 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
 
         add(content, button(R.string.model_configuration, ButtonStyle.SECONDARY,
                 this::showModelSettings), 8);
+        if (Build.VERSION.SDK_INT >= 29 && RayBan.available()) addGlassesSettings();
 
         if (continueToCall) {
             add(content, button(R.string.start_call, ButtonStyle.PRIMARY, () -> leaveSettings(true)), 8);
@@ -1023,6 +1032,50 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
         add(content, button(R.string.backup_export, ButtonStyle.SECONDARY,
                 () -> pickBackup(includeKey.isChecked() ? EXPORT_BACKUP_WITH_KEY : EXPORT_BACKUP)), 0);
 
+    }
+
+    private TextView glassesStatus;
+    private Button glassesConnection;
+    private Button glassesPermission;
+    private final Runnable refreshGlassesStatus = this::refreshGlasses;
+
+    private void addGlassesSettings() {
+        add(content, label(R.string.rayban_title, 18), 16);
+        add(content, label(R.string.rayban_instructions, 15), 4);
+        glassesStatus = label(R.string.rayban_disconnected, 15);
+        glassesStatus.setAccessibilityLiveRegion(View.ACCESSIBILITY_LIVE_REGION_POLITE);
+        add(content, glassesStatus, 4);
+        glassesConnection = button(R.string.rayban_connect, ButtonStyle.SECONDARY, this::toggleGlasses);
+        add(content, glassesConnection, 4);
+        glassesPermission = button(R.string.rayban_allow, ButtonStyle.SECONDARY, () -> {
+            if (Build.VERSION.SDK_INT >= 29 && !RayBan.requestCamera(this, META_CAMERA)) {
+                setNotice(R.string.rayban_failed);
+            }
+        });
+        add(content, glassesPermission, 4);
+        add(content, label(R.string.rayban_hint, 15), 4);
+        refreshGlasses();
+    }
+
+    private void refreshGlasses() {
+        main.removeCallbacks(refreshGlassesStatus);
+        if (screen != Screen.SETTINGS || glassesStatus == null || Build.VERSION.SDK_INT < 29) return;
+        int status = RayBan.status(this);
+        boolean connected = status != R.string.rayban_disconnected;
+        textIfChanged(glassesStatus, status);
+        textIfChanged(glassesConnection, connected ? R.string.rayban_disconnect : R.string.rayban_connect);
+        glassesPermission.setEnabled(connected);
+        if (visible) main.postDelayed(refreshGlassesStatus, 2000);
+    }
+
+    private void toggleGlasses() {
+        if (Build.VERSION.SDK_INT < 29) return;
+        if (Build.VERSION.SDK_INT >= 31 && !hasPermission(Manifest.permission.BLUETOOTH_CONNECT)) {
+            requestPermissions(new String[]{Manifest.permission.BLUETOOTH_CONNECT}, META_BLUETOOTH);
+            return;
+        }
+        if (!RayBan.connect(this, !RayBan.registered())) setNotice(R.string.rayban_failed);
+        refreshGlasses();
     }
 
     private void showModelSettings() {
@@ -1502,6 +1555,10 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
     @SuppressWarnings("deprecation")
     protected void onActivityResult(int requestCode, int resultCode, Intent result) {
         super.onActivityResult(requestCode, resultCode, result);
+        if (requestCode == META_CAMERA && Build.VERSION.SDK_INT >= 29) {
+            setNotice(RayBan.granted(resultCode, result) ? R.string.rayban_allowed : R.string.rayban_denied);
+            return;
+        }
         if (requestCode == SCREEN_SHARE_PERMISSION) {
             if (resultCode == RESULT_OK && result != null) {
                 pendingScreenConsent = result;
@@ -1909,6 +1966,11 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
     @Override
     public void onRequestPermissionsResult(int code, String[] permissions, int[] results) {
         super.onRequestPermissionsResult(code, permissions, results);
+        if (code == META_BLUETOOTH && Build.VERSION.SDK_INT >= 31) {
+            if (hasPermission(Manifest.permission.BLUETOOTH_CONNECT)) toggleGlasses();
+            else setNotice(R.string.rayban_bluetooth);
+            return;
+        }
         if (code == CALL_PERMISSIONS) {
             awaitingCallPermissions = false;
             callPermissionsReady = starting && results.length > 0;
@@ -1951,7 +2013,7 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
         cameraButton = button(0, ButtonStyle.SECONDARY, () -> {
             setNotice(0);
             if (call.wantsCamera()) call.setCamera(false);
-            else if (hasPermission(Manifest.permission.CAMERA)) enableCallMedia(false);
+            else if (hasPermission(Manifest.permission.CAMERA) || callService != null && callService.glassesEnabled()) enableCallMedia(false);
             else requestPermissions(new String[]{Manifest.permission.CAMERA}, CAMERA_PERMISSION);
         });
         add(content, cameraButton, 10);
@@ -2396,11 +2458,12 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
         }
         String currentModel = getString(R.string.talking_to, providerName(call.modelId()));
         if (!currentModel.contentEquals(talkingToModel.getText())) talkingToModel.setText(currentModel);
-        cameraLens.setEnabled(controlsEnabled && !call.isSharingScreen());
+        cameraLens.setEnabled(controlsEnabled && !call.isSharingScreen() && !call.usingGlasses());
         cameraLens.setChecked(call.frontCamera);
         textIfChanged(cameraLens, call.frontCamera ? R.string.switch_to_back : R.string.switch_to_front);
         if (Build.VERSION.SDK_INT >= 30) {
-            cameraLens.setStateDescription(getText(call.frontCamera ? R.string.lens_front : R.string.lens_back));
+            cameraLens.setStateDescription(getText(call.usingGlasses() ? R.string.rayban_active
+                    : call.frontCamera ? R.string.lens_front : R.string.lens_back));
         }
         textIfChanged(microphoneButton, call.wantsMicrophone() ? R.string.mic_mute : R.string.mic_unmute);
         textIfChanged(cameraButton, call.wantsCamera() ? R.string.camera_disable : R.string.camera_enable);

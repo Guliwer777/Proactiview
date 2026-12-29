@@ -4,3 +4,5 @@
 "NSScreenCaptureUsageDescription" = "ଦୃଶ୍ୟମାନ ହେଉଥିବା ବର୍ଣ୍ଣନା କରିବାକୁ ପ୍ରାକ୍ଟିଭ୍ୟୁ ଆପଣଙ୍କ ସ୍କ୍ରିନକୁ ମଡେଲ ସହିତ ଅଂଶୀଦାର କରେ |";
 "NSPhotoLibraryUsageDescription" = "କଏଦ ହୋଇଥିବା ପ୍ରତିଛବିଗୁଡିକ ଖୋଲନ୍ତୁ |";
 "START_CONVERSATION" = "ବାର୍ତ୍ତାଳାପ ଆରମ୍ଭ କରନ୍ତୁ |";
+"NSBluetoothAlwaysUsageDescription" = "ରାଇ-ବାନ୍ ମେଟା ଗ୍ଲାସ୍ ସହିତ ସଂଯୋଗ କରିବାକୁ ପ୍ରାକ୍ଟିଭ୍ୟୁ ବ୍ଲୁଟୁଥ୍ ବ୍ୟବହାର କରେ |";
+"NSLocalNetworkUsageDescription" = "ରାଇ-ବାନ୍ ମେଟା ଚଷମା ଠାରୁ ଭିଡିଓ ଗ୍ରହଣ କରିବାକୁ ପ୍ରାକ୍ଟିଭ୍ୟୁ ସ୍ଥାନୀୟ ନେଟୱାର୍କ ବ୍ୟବହାର କରେ |";

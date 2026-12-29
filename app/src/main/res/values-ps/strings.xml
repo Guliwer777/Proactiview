@@ -204,4 +204,22 @@
     <string name="tips">د کارولو لارښوونې</string>
     <string name="speaker_gemini">ماډل</string>
     <string name="duplex_shared">د Gemini 4 Live امستنې وکاروئ</string>
+    <string name="rayban_title">د Ray-بان میټا شیشې</string>
+    <string name="rayban_instructions">خپل شیشې په میټا AI کې جوړه کړئ. دلته وصل شئ او د شیشې کیمرې ته د لاسرسي اجازه ورکړئ. د ویډیو کال په جریان کې ، پروایکټیو شیشې ته واړوي کله چې عکس مستحکم وي. که عکس ورک شوی وي ، نو ایپ کولی شي د تلیفون کیمرې ته بیرته راستون شي پداسې حال کې چې په مخکینۍ برخه کې که تاسو لاسرسي ته اجازه ورکړئ.</string>
+    <string name="rayban_connect">میټا سره وصل کړئ</string>
+    <string name="rayban_disconnect">له میټا څخه جلا کړئ</string>
+    <string name="rayban_allow">د شیشې کیمرې ته د لاسرسي اجازه ورکړئ</string>
+    <string name="rayban_allowed">شیشې کیمرې ته لاسرسی ورکړل شو.</string>
+    <string name="rayban_disconnected">د میټا سره تړلی ندی</string>
+    <string name="rayban_waiting">میټا سره وصل دی. شیشې شتون نلري.</string>
+    <string name="rayban_ready">شیشې شتون لري</string>
+    <string name="rayban_hint">د زنګ وهلو په جریان کې، ټاکل شوی AI ماډل ستاسو د شیشې څخه عکسونه ترلاسه کوي. که تاسو اړیکه له لاسه ورکړئ، نو ایپ ممکن د تلیفون کیمره وکاروي.</string>
+    <string name="rayban_active">د Ray-بان شیشې کیمره</string>
+    <string name="rayban_fallback">د شیشې ویډیو له لاسه ورکړه. د تلیفون کیمرې کارول.</string>
+    <string name="rayban_connect_first">لومړی میټا سره وصل شئ.</string>
+    <string name="rayban_denied">میټا AI د شیشې کیمرې ته لاسرسی ندی ورکړی.</string>
+    <string name="rayban_retry">د شیشې کیمرې ته د لاسرسي اجازه ورکړئ او بیا هڅه وکړئ.</string>
+    <string name="rayban_failed">شیشې سره وصل نشو. میټا AI وګورئ او بیا هڅه وکړئ.</string>
+    <string name="rayban_unavailable">د شیشې یا د تلیفون کیمرې څخه هیڅ ویډیو نشته.</string>
+    <string name="rayban_bluetooth">ستاسو د شیشې سره نښلولو لپاره نږدې وسایلو ته د لاسرسي اجازه ورکړئ.</string>
 </resources>

@@ -4,3 +4,5 @@
 "NSScreenCaptureUsageDescription" = "काय दृश्यमान आहे याचे वर्णन करण्यासाठी प्रोएक्टिव्ह्यू तुमची स्क्रीन मॉडेलसह शेअर करते.";
 "NSPhotoLibraryUsageDescription" = "कॅप्चर केलेल्या प्रतिमा उघडा";
 "START_CONVERSATION" = "संभाषण सुरू करा";
+"NSBluetoothAlwaysUsageDescription" = "Proactiveew रे-बॅन मेटा ग्लासेसशी कनेक्ट करण्यासाठी ब्लूटूथ वापरते.";
+"NSLocalNetworkUsageDescription" = "Proactivew रे-बॅन मेटा ग्लासेसमधून व्हिडिओ प्राप्त करण्यासाठी स्थानिक नेटवर्क वापरते.";

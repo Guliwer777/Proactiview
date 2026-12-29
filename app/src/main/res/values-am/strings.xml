@@ -204,4 +204,22 @@
     <string name="tips">የአጠቃቀም ምክሮች</string>
     <string name="speaker_gemini">ሞዴል</string>
     <string name="duplex_shared">የGemini 4 Live ቅንብሮችን ተጠቀም</string>
+    <string name="rayban_title">Ray-Ban Meta መነጽሮች</string>
+    <string name="rayban_instructions">መነጽርዎን በMeta AI ውስጥ ያጣምሩ። እዚህ ይገናኙ እና ወደ መነፅር ካሜራ መዳረሻ ይፍቀዱ። በቪዲዮ ጥሪ ጊዜ ፕሮአክቲቪው ምስሉ ሲረጋጋ ወደ መነጽሮች ይቀየራል። ምስሉ ከጠፋ፣ መዳረሻ ከፈቀዱ አፕሊኬሽኑ ወደ ስልኩ ካሜራ ሊመለስ ይችላል።</string>
+    <string name="rayban_connect">ከሜታ ጋር ይገናኙ</string>
+    <string name="rayban_disconnect">ከሜታ ግንኙነት አቋርጥ</string>
+    <string name="rayban_allow">የመነጽር ካሜራ መዳረሻ ፍቀድ</string>
+    <string name="rayban_allowed">የመነጽር ካሜራ መዳረሻ ተፈቅዷል።</string>
+    <string name="rayban_disconnected">ከሜታ ጋር አልተገናኘም።</string>
+    <string name="rayban_waiting">ከሜታ ጋር ተገናኝቷል። መነጽር አይገኝም።</string>
+    <string name="rayban_ready">መነጽሮች ይገኛሉ</string>
+    <string name="rayban_hint">በጥሪ ጊዜ የተመረጠው AI ሞዴል ከመነጽሮችዎ ምስሎችን ይቀበላል። ግንኙነቱ ከጠፋብዎት መተግበሪያው የስልክ ካሜራውን ሊጠቀም ይችላል።</string>
+    <string name="rayban_active">ሬይ-ባን መነጽር ካሜራ</string>
+    <string name="rayban_fallback">የመነጽር ቪዲዮ ጠፍቷል። የስልክ ካሜራውን በመጠቀም.</string>
+    <string name="rayban_connect_first">መጀመሪያ ከሜታ ጋር ይገናኙ።</string>
+    <string name="rayban_denied">Meta AI የመነጽር ካሜራውን እንዲደርስ አልፈቀደም።</string>
+    <string name="rayban_retry">የመነጽር ካሜራ መዳረሻን ይፍቀዱ እና እንደገና ይሞክሩ።</string>
+    <string name="rayban_failed">ከብርጭቆቹ ጋር መገናኘት አልተቻለም። Meta AIን ይፈትሹ እና እንደገና ይሞክሩ።</string>
+    <string name="rayban_unavailable">ከመስታወት ወይም ከስልክ ካሜራ ምንም ቪዲዮ የለም።</string>
+    <string name="rayban_bluetooth">መነጽርዎን ለማገናኘት በአቅራቢያ ላሉ መሳሪያዎች መዳረሻ ይፍቀዱ።</string>
 </resources>

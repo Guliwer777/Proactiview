@@ -204,4 +204,22 @@
     <string name="tips">نصائح الاستخدام</string>
     <string name="speaker_gemini">نموذج</string>
     <string name="duplex_shared">استخدام إعدادات Gemini 4 Live</string>
+    <string name="rayban_title">نظارات راي بان ميتا</string>
+    <string name="rayban_instructions">قم بإقران نظارتك في Meta AI. اتصل هنا واسمح بالوصول إلى كاميرا النظارات. أثناء مكالمة فيديو، يتحول Proactiview إلى النظارات عندما تكون الصورة مستقرة. إذا فقدت الصورة، يمكن للتطبيق العودة إلى كاميرا الهاتف أثناء وجوده في المقدمة إذا سمحت له بالوصول.</string>
+    <string name="rayban_connect">الاتصال ميتا</string>
+    <string name="rayban_disconnect">قطع الاتصال من ميتا</string>
+    <string name="rayban_allow">السماح بالوصول إلى كاميرا النظارات</string>
+    <string name="rayban_allowed">تم منح الوصول إلى كاميرا النظارات.</string>
+    <string name="rayban_disconnected">غير متصل بالميتا</string>
+    <string name="rayban_waiting">متصل بالميتا. النظارات غير متوفرة.</string>
+    <string name="rayban_ready">النظارات متاحة</string>
+    <string name="rayban_hint">أثناء المكالمة، يتلقى نموذج الذكاء الاصطناعي المحدد الصور من نظارتك. إذا فقدت الاتصال، فقد يستخدم التطبيق كاميرا الهاتف.</string>
+    <string name="rayban_active">كاميرا نظارة راي بان</string>
+    <string name="rayban_fallback">فقدت نظارات الفيديو. استخدام كاميرا الهاتف.</string>
+    <string name="rayban_connect_first">اتصل بـ Meta أولاً.</string>
+    <string name="rayban_denied">لم يمنح Meta AI إمكانية الوصول إلى كاميرا النظارات.</string>
+    <string name="rayban_retry">اسمح بالوصول إلى كاميرا النظارات وحاول مرة أخرى.</string>
+    <string name="rayban_failed">لا يمكن الاتصال بالنظارات. تحقق من Meta AI وحاول مرة أخرى.</string>
+    <string name="rayban_unavailable">لا يوجد فيديو من النظارة أو كاميرا الهاتف.</string>
+    <string name="rayban_bluetooth">السماح بالوصول إلى الأجهزة القريبة لتوصيل نظارتك.</string>
 </resources>

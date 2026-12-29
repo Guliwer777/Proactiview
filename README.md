@@ -4,13 +4,15 @@ Proactiview helps blind and low-vision people understand their surroundings thro
 
 ## Privacy and support
 
+Ray-Ban Meta camera support requires a Meta beta invitation and Android 10 or later or iOS 17.2 or later. Pair the glasses in Meta AI, connect in Settings and grant access to the glasses camera.
+
 Read the [privacy policy](https://proactiview.github.io/privacy.html), [terms of service](https://proactiview.github.io/terms.html) and [data deletion instructions](https://proactiview.github.io/delete-data.html). Platform-specific policies are available for [Android](https://proactiview.github.io/privacy-android.html) and [Apple platforms](https://proactiview.github.io/privacy-apple.html).
 
 ## Download
 
 - [Latest Android version (APK)](https://github.com/paoscripts/Proactiview/releases/latest/download/Proactiview-Android.apk)
 - [Latest Windows x64 version (ZIP)](https://github.com/paoscripts/Proactiview/releases/latest/download/Proactiview-Windows-x64.zip)
-- iPhone, iPad, and Mac beta builds are distributed through TestFlight. Install TestFlight and open your Proactiview invitation on the device you want to use. Existing testers can update from the Proactiview entry in TestFlight. Proactiview supports iOS and iPadOS 17 or later and macOS 14 or later. [Apple’s TestFlight instructions](https://testflight.apple.com/) · [Proactiview for Apple platforms](Apple/README.md#install-the-apple-beta)
+- iPhone, iPad, and Mac beta builds are distributed through TestFlight. Install TestFlight and open your Proactiview invitation on the device you want to use. Existing testers can update from the Proactiview entry in TestFlight. Proactiview supports iOS and iPadOS 17.2 or later and macOS 14 or later. [Apple’s TestFlight instructions](https://testflight.apple.com/) · [Proactiview for Apple platforms](Apple/README.md#install-the-apple-beta)
 
 Install the APK on Android 8.0 or later. The GitHub and Google Play downloads use the same Android application ID. When switching between APKs with different signing certificates, export your Proactiview history and settings before reinstalling. On Windows, extract the ZIP to a writable folder and run `Proactiview.exe`. The Windows package includes .NET.
 

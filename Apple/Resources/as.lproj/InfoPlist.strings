@@ -4,3 +4,5 @@
 "NSScreenCaptureUsageDescription" = "Proactiview এ আপোনাৰ পৰ্দাক মডেলৰ সৈতে অংশীদাৰী কৰে কি দৃশ্যমান হৈছে বৰ্ণনা কৰিবলে।";
 "NSPhotoLibraryUsageDescription" = "ধৰা পৰা ছবিসমূহ খোলক";
 "START_CONVERSATION" = "কথা-বতৰা আৰম্ভ কৰক";
+"NSBluetoothAlwaysUsageDescription" = "Proactiview এ Ray-Ban Meta চশমাৰ সৈতে সংযোগ কৰিবলৈ ব্লুটুথ ব্যৱহাৰ কৰে।";
+"NSLocalNetworkUsageDescription" = "Proactiview এ ৰে-বেন মেটা চশমাৰ পৰা ভিডিঅ’ গ্ৰহণ কৰিবলৈ স্থানীয় নেটৱৰ্ক ব্যৱহাৰ কৰে।";

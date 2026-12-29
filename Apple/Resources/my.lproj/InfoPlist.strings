@@ -4,3 +4,5 @@
 "NSScreenCaptureUsageDescription" = "Proactiview သည် မြင်နိုင်သောအရာများကို ဖော်ပြရန် သင့်စခရင်ကို မော်ဒယ်နှင့် မျှဝေသည်။";
 "NSPhotoLibraryUsageDescription" = "ရိုက်ကူးထားသောပုံများကိုဖွင့်ပါ။";
 "START_CONVERSATION" = "စကားဝိုင်းကို စတင်ပါ။";
+"NSBluetoothAlwaysUsageDescription" = "Proactiview သည် Ray-Ban Meta မျက်မှန်များနှင့် ချိတ်ဆက်ရန် Bluetooth ကို အသုံးပြုသည်။";
+"NSLocalNetworkUsageDescription" = "Proactiview သည် Ray-Ban Meta မျက်မှန်မှ ဗီဒီယိုကို လက်ခံရယူရန် ဒေသတွင်းကွန်ရက်ကို အသုံးပြုသည်။";

@@ -204,4 +204,22 @@
     <string name="tips">Consellos de uso</string>
     <string name="speaker_gemini">Modelo</string>
     <string name="duplex_shared">Usar a configuración de Gemini 4 Live</string>
+    <string name="rayban_title">Gafas Ray-Ban Meta</string>
+    <string name="rayban_instructions">Empareja as túas lentes en Meta AI. Conéctate aquí e permite o acceso á cámara das lentes. Durante unha videochamada, Proactiview cambia ás lentes cando a imaxe está estable. Se a imaxe se perde, a aplicación pode volver á cámara do teléfono mentres estea en primeiro plano se permitiu o acceso.</string>
+    <string name="rayban_connect">Conéctate a Meta</string>
+    <string name="rayban_disconnect">Desconectar de Meta</string>
+    <string name="rayban_allow">Permitir o acceso á cámara das lentes</string>
+    <string name="rayban_allowed">Concedeuse acceso á cámara de lentes.</string>
+    <string name="rayban_disconnected">Non conectado a Meta</string>
+    <string name="rayban_waiting">Conectado a Meta. Gafas non dispoñibles.</string>
+    <string name="rayban_ready">Gafas dispoñibles</string>
+    <string name="rayban_hint">Durante unha chamada, o modelo de IA seleccionado recibe imaxes das túas lentes. Se perde a conexión, a aplicación pode usar a cámara do teléfono.</string>
+    <string name="rayban_active">Cámara de gafas Ray-Ban</string>
+    <string name="rayban_fallback">Vídeo de lentes perdido. Usando a cámara do teléfono.</string>
+    <string name="rayban_connect_first">Conéctate a Meta primeiro.</string>
+    <string name="rayban_denied">Meta AI non concedeu acceso á cámara das lentes.</string>
+    <string name="rayban_retry">Permite o acceso á cámara das lentes e téntao de novo.</string>
+    <string name="rayban_failed">Non se puido conectar ás lentes. Comproba Meta AI e téntao de novo.</string>
+    <string name="rayban_unavailable">Non hai vídeo das lentes nin da cámara do teléfono.</string>
+    <string name="rayban_bluetooth">Permite o acceso aos dispositivos próximos para conectar as túas lentes.</string>
 </resources>

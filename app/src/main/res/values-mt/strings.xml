@@ -204,4 +204,22 @@
     <string name="tips">Suġġerimenti dwar l-użu</string>
     <string name="speaker_gemini">Mudell</string>
     <string name="duplex_shared">Uża s-settings ta’ Gemini 4 Live</string>
+    <string name="rayban_title">Nuċċalijiet Ray-Ban Meta</string>
+    <string name="rayban_instructions">Għaqqad in-nuċċali tiegħek f\'Meta AI. Qabbad hawn u ħalli aċċess għall-kamera tan-nuċċalijiet. Waqt sejħa bil-vidjo, Proactiview jaqleb għan-nuċċalijiet meta l-istampa tkun stabbli. Jekk l-istampa tintilef, l-app tista’ terġa’ lura għall-kamera tat-telefon waqt li tkun fit-tagħrif miksub jekk ppermettiet aċċess.</string>
+    <string name="rayban_connect">Qabbad mal-Meta</string>
+    <string name="rayban_disconnect">Skonnettja minn Meta</string>
+    <string name="rayban_allow">Ħalli aċċess għall-kamera tan-nuċċalijiet</string>
+    <string name="rayban_allowed">Aċċess għall-kamera tan-nuċċalijiet mogħti.</string>
+    <string name="rayban_disconnected">Mhux konness mal-Meta</string>
+    <string name="rayban_waiting">Konnessi mal-Meta. Nuċċalijiet mhux disponibbli.</string>
+    <string name="rayban_ready">Nuċċalijiet disponibbli</string>
+    <string name="rayban_hint">Waqt sejħa, il-mudell AI magħżul jirċievi immaġini min-nuċċalijiet tiegħek. Jekk titlef il-konnessjoni, l-app tista\' tuża l-kamera tat-telefon.</string>
+    <string name="rayban_active">Kamera tan-nuċċalijiet Ray-Ban</string>
+    <string name="rayban_fallback">Video nuċċali mitluf. Uża l-kamera tat-telefon.</string>
+    <string name="rayban_connect_first">Qabbad mal-Meta l-ewwel.</string>
+    <string name="rayban_denied">Meta AI ma tatx aċċess għall-kamera tan-nuċċalijiet.</string>
+    <string name="rayban_retry">Ħalli aċċess għall-kamera tan-nuċċalijiet u erġa\' pprova.</string>
+    <string name="rayban_failed">Ma setgħetx tikkonnettja mal-nuċċalijiet. Iċċekkja Meta AI u erġa\' pprova.</string>
+    <string name="rayban_unavailable">L-ebda vidjo mill-nuċċalijiet jew mill-kamera tat-telefon.</string>
+    <string name="rayban_bluetooth">Ħalli aċċess għal apparati fil-qrib biex tgħaqqad in-nuċċalijiet tiegħek.</string>
 </resources>

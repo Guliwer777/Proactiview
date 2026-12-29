@@ -4,3 +4,5 @@
 "NSScreenCaptureUsageDescription" = "Proactiview görünənləri təsvir etmək üçün ekranınızı modellə paylaşır.";
 "NSPhotoLibraryUsageDescription" = "Çəkilmiş şəkilləri açın";
 "START_CONVERSATION" = "Söhbətə başlayın";
+"NSBluetoothAlwaysUsageDescription" = "Proactiview, Ray-Ban Meta eynəklərinə qoşulmaq üçün Bluetooth-dan istifadə edir.";
+"NSLocalNetworkUsageDescription" = "Proactiview Ray-Ban Meta eynəklərindən video qəbul etmək üçün yerli şəbəkədən istifadə edir.";

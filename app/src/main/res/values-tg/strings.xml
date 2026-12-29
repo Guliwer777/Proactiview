@@ -204,4 +204,22 @@
     <string name="tips">Маслиҳатҳои истифода</string>
     <string name="speaker_gemini">Модели</string>
     <string name="duplex_shared">Танзимоти Gemini 4 Live-ро истифода баред</string>
+    <string name="rayban_title">Айнакҳои Meta Ray-Ban</string>
+    <string name="rayban_instructions">Айнакҳои худро дар Meta AI ҷуфт кунед. Дар ин ҷо пайваст шавед ва дастрасӣ ба камераи айнакро иҷозат диҳед. Ҳангоми занги видеоӣ, Proactiview ба айнак мегузарад, вақте ки тасвир устувор аст. Агар тасвир гум шавад, агар шумо ба дастрасӣ иҷозат дода бошед, барнома метавонад ба камераи телефон баргардад.</string>
+    <string name="rayban_connect">Ба Meta пайваст шавед</string>
+    <string name="rayban_disconnect">Аз Meta ҷудо кунед</string>
+    <string name="rayban_allow">Ба дастрасӣ ба камераи айнак иҷозат диҳед</string>
+    <string name="rayban_allowed">Дастрасӣ ба камераи айнак дода шудааст.</string>
+    <string name="rayban_disconnected">Ба Meta пайваст нест</string>
+    <string name="rayban_waiting">Ба Meta пайваст шудааст. Айнак дастрас нест.</string>
+    <string name="rayban_ready">Айнак дастрас</string>
+    <string name="rayban_hint">Ҳангоми занг, модели интихобшудаи AI тасвирҳоро аз айнаки шумо қабул мекунад. Агар шумо пайвастро гум кунед, барнома метавонад камераи телефонро истифода барад.</string>
+    <string name="rayban_active">Камераи айнаки Ray-Ban</string>
+    <string name="rayban_fallback">Видеои айнак гум шуд. Истифодаи камераи телефон.</string>
+    <string name="rayban_connect_first">Аввал ба Meta пайваст шавед.</string>
+    <string name="rayban_denied">Meta AI дастрасӣ ба камераи айнакро надодааст.</string>
+    <string name="rayban_retry">Ба дастрасӣ ба камераи айнак иҷозат диҳед ва дубора кӯшиш кунед.</string>
+    <string name="rayban_failed">Ба айнак пайваст шуда натавонист. Meta AI-ро санҷед ва бори дигар кӯшиш кунед.</string>
+    <string name="rayban_unavailable">Видео аз айнак ё камераи телефон нест.</string>
+    <string name="rayban_bluetooth">Барои пайваст кардани айнакҳои худ дастрасӣ ба дастгоҳҳои наздикро иҷозат диҳед.</string>
 </resources>

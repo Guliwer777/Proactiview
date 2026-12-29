@@ -204,4 +204,22 @@
     <string name="tips">使用技巧</string>
     <string name="speaker_gemini">模型</string>
     <string name="duplex_shared">使用 Gemini 4 Live 的设置</string>
+    <string name="rayban_title">雷朋 Meta 眼镜</string>
+    <string name="rayban_instructions">在 Meta AI 中配对您的眼镜。连接此处并允许访问眼镜相机。在视频通话期间，当图像稳定时，Proactiview 会切换到眼镜。如果图片丢失，如果您允许访问，应用程序可以在前台返回手机摄像头。</string>
+    <string name="rayban_connect">连接到元</string>
+    <string name="rayban_disconnect">与元断开连接</string>
+    <string name="rayban_allow">允许访问眼镜相机</string>
+    <string name="rayban_allowed">已授予眼镜相机访问权限。</string>
+    <string name="rayban_disconnected">未连接到元</string>
+    <string name="rayban_waiting">连接到元。眼镜不可用。</string>
+    <string name="rayban_ready">提供眼镜</string>
+    <string name="rayban_hint">在通话过程中，选定的 AI 模型会从您的眼镜接收图像。如果您失去连接，该应用程序可能会使用手机摄像头。</string>
+    <string name="rayban_active">雷朋眼镜相机</string>
+    <string name="rayban_fallback">眼镜视频丢失。使用手机摄像头。</string>
+    <string name="rayban_connect_first">首先连接到 Meta。</string>
+    <string name="rayban_denied">Meta AI 未授予对眼镜摄像头的访问权限。</string>
+    <string name="rayban_retry">允许访问眼镜相机并重试。</string>
+    <string name="rayban_failed">无法连接到眼镜。检查 Meta AI 并重试。</string>
+    <string name="rayban_unavailable">眼镜或手机摄像头没有视频。</string>
+    <string name="rayban_bluetooth">允许访问附近的设备以连接您的眼镜。</string>
 </resources>

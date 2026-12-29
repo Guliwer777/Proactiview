@@ -4,3 +4,5 @@
 "NSScreenCaptureUsageDescription" = "Proactiview cundivida tes visur cun il model per descriver quai ch'è visibel.";
 "NSPhotoLibraryUsageDescription" = "Mussar maletgs averts.";
 "START_CONVERSATION" = "Cumenzar cun ils discurs";
+"NSBluetoothAlwaysUsageDescription" = "Proactiview dovra Bluetooth per connectar ils egliers Ray-Ban Meta.";
+"NSLocalNetworkUsageDescription" = "Proactiview dovra la rait locala per retschaiver video dals egliers Ray-Ban Meta.";

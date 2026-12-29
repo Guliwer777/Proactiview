@@ -204,4 +204,22 @@
     <string name="tips">Савети за употребу</string>
     <string name="speaker_gemini">Модел</string>
     <string name="duplex_shared">Користи подешавања за Gemini 4 Live</string>
+    <string name="rayban_title">Раи-Бан Мета наочаре</string>
+    <string name="rayban_instructions">Упарите наочаре у Мета АИ. Повежите се овде и дозволите приступ камери наочара. Током видео позива, Проацтивиев се пребацује на наочаре када је слика стабилна. Ако се слика изгуби, апликација може да се врати на камеру телефона док је у првом плану ако сте дозволили приступ.</string>
+    <string name="rayban_connect">Повежите се на Мета</string>
+    <string name="rayban_disconnect">Прекините везу са Мета</string>
+    <string name="rayban_allow">Дозволите приступ камери наочара</string>
+    <string name="rayban_allowed">Приступ камери наочарима је одобрен.</string>
+    <string name="rayban_disconnected">Није повезан са Мета</string>
+    <string name="rayban_waiting">Повезано са Мета. Наочаре недоступне.</string>
+    <string name="rayban_ready">Наочаре доступне</string>
+    <string name="rayban_hint">Током позива, изабрани АИ модел прима слике са ваших наочара. Ако изгубите везу, апликација може да користи камеру телефона.</string>
+    <string name="rayban_active">Камера за наочаре Раи-Бан</string>
+    <string name="rayban_fallback">Видео за наочаре је изгубљен. Коришћење камере телефона.</string>
+    <string name="rayban_connect_first">Прво се повежите на Мета.</string>
+    <string name="rayban_denied">Мета АИ није одобрио приступ камери за наочаре.</string>
+    <string name="rayban_retry">Дозволите приступ камери наочара и покушајте поново.</string>
+    <string name="rayban_failed">Повезивање са наочарима није успело. Проверите Мета АИ и покушајте поново.</string>
+    <string name="rayban_unavailable">Нема видеа са наочара или камере телефона.</string>
+    <string name="rayban_bluetooth">Дозволите приступ уређајима у близини да бисте повезали наочаре.</string>
 </resources>

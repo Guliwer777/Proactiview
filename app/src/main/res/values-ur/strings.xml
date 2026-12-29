@@ -204,4 +204,22 @@
     <string name="tips">استعمال کی تجاویز</string>
     <string name="speaker_gemini">ماڈل</string>
     <string name="duplex_shared">Gemini 4 Live کی ترتیبات استعمال کریں</string>
+    <string name="rayban_title">رے بان میٹا شیشے</string>
+    <string name="rayban_instructions">اپنے شیشوں کو میٹا اے آئی میں جوڑیں۔ یہاں جڑیں اور شیشے والے کیمرے تک رسائی کی اجازت دیں۔ ویڈیو کال کے دوران، تصویر کے مستحکم ہونے پر Proactivew شیشے پر سوئچ کرتا ہے۔ اگر تصویر گم ہو جاتی ہے، اگر آپ رسائی کی اجازت دیتے ہیں تو ایپ پیش منظر میں رہتے ہوئے فون کے کیمرے پر واپس آ سکتی ہے۔</string>
+    <string name="rayban_connect">میٹا سے جڑیں۔</string>
+    <string name="rayban_disconnect">میٹا سے رابطہ منقطع کریں۔</string>
+    <string name="rayban_allow">شیشے والے کیمرے تک رسائی کی اجازت دیں۔</string>
+    <string name="rayban_allowed">شیشے والے کیمرے تک رسائی دی گئی۔</string>
+    <string name="rayban_disconnected">میٹا سے منسلک نہیں ہے۔</string>
+    <string name="rayban_waiting">میٹا سے منسلک ہے۔ شیشے دستیاب نہیں ہیں۔</string>
+    <string name="rayban_ready">شیشے دستیاب ہیں۔</string>
+    <string name="rayban_hint">کال کے دوران، منتخب کردہ AI ماڈل آپ کے شیشوں سے تصاویر وصول کرتا ہے۔ اگر آپ کنکشن کھو دیتے ہیں تو ایپ فون کیمرہ استعمال کر سکتی ہے۔</string>
+    <string name="rayban_active">رے بان شیشے کا کیمرہ</string>
+    <string name="rayban_fallback">شیشے کی ویڈیو کھو گئی۔ فون کیمرہ استعمال کرنا۔</string>
+    <string name="rayban_connect_first">پہلے میٹا سے جڑیں۔</string>
+    <string name="rayban_denied">میٹا اے آئی نے شیشے والے کیمرے تک رسائی کی اجازت نہیں دی۔</string>
+    <string name="rayban_retry">شیشے والے کیمرے تک رسائی کی اجازت دیں اور دوبارہ کوشش کریں۔</string>
+    <string name="rayban_failed">شیشے سے رابطہ نہیں ہو سکا۔ Meta AI چیک کریں اور دوبارہ کوشش کریں۔</string>
+    <string name="rayban_unavailable">شیشے یا فون کے کیمرے سے کوئی ویڈیو نہیں ہے۔</string>
+    <string name="rayban_bluetooth">اپنے شیشے کو جوڑنے کے لیے قریبی آلات تک رسائی کی اجازت دیں۔</string>
 </resources>

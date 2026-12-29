@@ -4,3 +4,5 @@
 "NSScreenCaptureUsageDescription" = "Proactivew ستاسو سکرین د ماډل سره شریکوي ترڅو تشریح کړي چې څه لیدل کیږي.";
 "NSPhotoLibraryUsageDescription" = "نیول شوي عکسونه خلاص کړئ";
 "START_CONVERSATION" = "خبرې اترې پیل کړئ";
+"NSBluetoothAlwaysUsageDescription" = "Proactiview د Ray-Ban میټا شیشې سره وصل کولو لپاره بلوتوټ کاروي.";
+"NSLocalNetworkUsageDescription" = "Proactiview د Ray-Ban میټا شیشې څخه ویډیو ترلاسه کولو لپاره محلي شبکه کاروي.";

@@ -204,4 +204,22 @@
     <string name="tips">Tilmaamaha isticmaalka</string>
     <string name="speaker_gemini">Qaabka</string>
     <string name="duplex_shared">Adeegso dejimaha Gemini 4 Live</string>
+    <string name="rayban_title">muraayadaha Ray-Ban Meta</string>
+    <string name="rayban_instructions">Ku xidh muraayadahaaga Meta AI. Halkan ku xidh oo oggolow gelitaanka kamaradda muraayadaha Inta lagu jiro wicitaanka fiidyowga, Proactiview wuxuu u wareegayaa muraayadaha marka sawirku xasiloon yahay. Haddii sawirku lumo, abka waxa uu ku soo noqon karaa kamarada telefoonka inta uu ku jiro goobta hore haddii aad ogolaatay gelitaanka.</string>
+    <string name="rayban_connect">Ku xidh Meta</string>
+    <string name="rayban_disconnect">Ka jar Meta</string>
+    <string name="rayban_allow">Oggolow gelitaanka kamarada muraayadaha</string>
+    <string name="rayban_allowed">Gelitaanka kamarada muraayadaha waa la oggolaaday.</string>
+    <string name="rayban_disconnected">Kuma xidhna Meta</string>
+    <string name="rayban_waiting">Ku xidhan Meta Muraayadaha lama heli karo</string>
+    <string name="rayban_ready">Muraayadaha la heli karo</string>
+    <string name="rayban_hint">Inta lagu jiro wicitaanka, qaabka AI ee la doortay wuxuu ka helayaa sawirada muraayadahaaga. Haddii aad lumiso xidhiidhka, abka waxa laga yaabaa inuu isticmaalo kamaradda taleefanka.</string>
+    <string name="rayban_active">Kaamirada muraayadaha Ray-Ban</string>
+    <string name="rayban_fallback">Muqaal muraayadaha ayaa lumay. Isticmaalka kamarada telefoonka.</string>
+    <string name="rayban_connect_first">Marka hore ku xidh Meta</string>
+    <string name="rayban_denied">Meta AI ma aysan siinin gelitaanka kamarada muraayadaha.</string>
+    <string name="rayban_retry">Oggolow gelitaanka kamarada muraayadaha oo isku day mar kale.</string>
+    <string name="rayban_failed">Waa lagu xidhi waayey muraayadaha Hubi Meta AI oo isku day mar kale.</string>
+    <string name="rayban_unavailable">Ma jiro muuqaal ka soo baxay muraayadaha ama kamarada taleefanka.</string>
+    <string name="rayban_bluetooth">Oggolow gelitaanka aaladaha kuu dhow si aad ugu xidho muraayadahaaga.</string>
 </resources>

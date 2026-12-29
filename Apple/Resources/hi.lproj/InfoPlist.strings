@@ -4,3 +4,5 @@
 "NSScreenCaptureUsageDescription" = "जो दिखाई दे रहा है उसका वर्णन करने के लिए प्रोएक्टिवव्यू आपकी स्क्रीन को मॉडल के साथ साझा करता है।";
 "NSPhotoLibraryUsageDescription" = "सेव की गई तस्वीरें खोलें";
 "START_CONVERSATION" = "बातचीत शुरू करें";
+"NSBluetoothAlwaysUsageDescription" = "प्रोएक्टिवव्यू रे-बैन मेटा ग्लास से कनेक्ट करने के लिए ब्लूटूथ का उपयोग करता है।";
+"NSLocalNetworkUsageDescription" = "प्रोएक्टिवव्यू रे-बैन मेटा ग्लास से वीडियो प्राप्त करने के लिए स्थानीय नेटवर्क का उपयोग करता है।";

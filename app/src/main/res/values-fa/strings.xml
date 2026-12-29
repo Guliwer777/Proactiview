@@ -204,4 +204,22 @@
     <string name="tips">نکات استفاده</string>
     <string name="speaker_gemini">مدل</string>
     <string name="duplex_shared">استفاده از تنظیمات Gemini 4 Live</string>
+    <string name="rayban_title">عینک Ray-Ban Meta</string>
+    <string name="rayban_instructions">عینک خود را در Meta AI جفت کنید. به اینجا متصل شوید و اجازه دسترسی به دوربین عینک را بدهید. در طول یک تماس ویدیویی، وقتی تصویر ثابت است، Proactiview به عینک سوئیچ می‌کند. اگر تصویر گم شود، در صورتی که اجازه دسترسی داشته باشید، برنامه می‌تواند در حالی که در پیش‌زمینه است به دوربین تلفن بازگردد.</string>
+    <string name="rayban_connect">به متا متصل شوید</string>
+    <string name="rayban_disconnect">از متا جدا شوید</string>
+    <string name="rayban_allow">اجازه دسترسی به دوربین عینک را بدهید</string>
+    <string name="rayban_allowed">دسترسی به دوربین عینک داده شده است.</string>
+    <string name="rayban_disconnected">به متا متصل نیست</string>
+    <string name="rayban_waiting">به متا متصل شد. عینک در دسترس نیست</string>
+    <string name="rayban_ready">عینک موجود</string>
+    <string name="rayban_hint">در طول تماس، مدل AI انتخاب شده تصاویری از عینک شما دریافت می کند. اگر اتصال را قطع کنید، برنامه ممکن است از دوربین تلفن استفاده کند.</string>
+    <string name="rayban_active">دوربین عینک ری بن</string>
+    <string name="rayban_fallback">ویدیوی عینک گم شد. با استفاده از دوربین گوشی</string>
+    <string name="rayban_connect_first">ابتدا به متا وصل شوید.</string>
+    <string name="rayban_denied">هوش مصنوعی متا اجازه دسترسی به دوربین عینک را نداد.</string>
+    <string name="rayban_retry">اجازه دسترسی به دوربین عینک را بدهید و دوباره امتحان کنید.</string>
+    <string name="rayban_failed">امکان اتصال به عینک وجود ندارد. متا AI را بررسی کنید و دوباره امتحان کنید.</string>
+    <string name="rayban_unavailable">بدون فیلمبرداری از عینک یا دوربین گوشی.</string>
+    <string name="rayban_bluetooth">برای اتصال عینک خود به دستگاه های اطراف اجازه دسترسی داشته باشید.</string>
 </resources>

@@ -204,4 +204,22 @@
     <string name="tips">ବ୍ୟବହାର ଟିପ୍ସ |</string>
     <string name="speaker_gemini">ମଡେଲ୍ |</string>
     <string name="duplex_shared">Gemini 4 Liveର ସେଟିଂ ବ୍ୟବହାର କରନ୍ତୁ</string>
+    <string name="rayban_title">ରେ-ବାନ୍ ମେଟା ଗ୍ଲାସ୍ |</string>
+    <string name="rayban_instructions">ମେଟା AI ରେ ତୁମର ଚଷମା ଯୋଡ | ଏଠାରେ ସଂଯୋଗ କରନ୍ତୁ ଏବଂ ଗ୍ଲାସ୍ କ୍ୟାମେରାକୁ ପ୍ରବେଶ କରିବାକୁ ଅନୁମତି ଦିଅନ୍ତୁ | ଏକ ଭିଡିଓ କଲ୍ ସମୟରେ, ଚିତ୍ର ସ୍ଥିର ଥିବାବେଳେ ପ୍ରାକ୍ଟିଭ୍ୟୁ ଗ୍ଲାସ୍କୁ ସୁଇଚ୍ କରେ | ଯଦି ଚିତ୍ର ହଜିଯାଇଛି, ଯଦି ଆପଣ ପ୍ରବେଶ ଅନୁମତି ଦିଅନ୍ତି ତେବେ ଅଗ୍ରଭାଗରେ ଥିବାବେଳେ ଆପ୍ ଫୋନ୍ କ୍ୟାମେରାକୁ ଫେରିପାରିବ |</string>
+    <string name="rayban_connect">ମେଟା ସହିତ ସଂଯୋଗ କରନ୍ତୁ |</string>
+    <string name="rayban_disconnect">ମେଟା ଠାରୁ ବିଚ୍ଛିନ୍ନ କରନ୍ତୁ |</string>
+    <string name="rayban_allow">ଗ୍ଲାସ୍ କ୍ୟାମେରାକୁ ପ୍ରବେଶ ଅନୁମତି ଦିଅନ୍ତୁ |</string>
+    <string name="rayban_allowed">ଗ୍ଲାସ୍ କ୍ୟାମେରା ପ୍ରବେଶ ଅନୁମତି ଦିଆଯାଇଛି |</string>
+    <string name="rayban_disconnected">ମେଟା ସହିତ ସଂଯୁକ୍ତ ନୁହେଁ |</string>
+    <string name="rayban_waiting">ମେଟା ସହିତ ସଂଯୁକ୍ତ | ଚଷମା ଉପଲବ୍ଧ ନାହିଁ |</string>
+    <string name="rayban_ready">ଚଷମା ଉପଲବ୍ଧ |</string>
+    <string name="rayban_hint">ଏକ କଲ୍ ସମୟରେ, ମନୋନୀତ AI ମଡେଲ୍ ଆପଣଙ୍କ ଚଷମା ଠାରୁ ପ୍ରତିଛବି ଗ୍ରହଣ କରେ | ଯଦି ଆପଣ ସଂଯୋଗ ହରାନ୍ତି, ଆପ୍ ଫୋନ୍ କ୍ୟାମେରା ବ୍ୟବହାର କରିପାରେ |</string>
+    <string name="rayban_active">ରାଇ-ବ୍ୟାନ୍ ଗ୍ଲାସ୍ କ୍ୟାମେରା |</string>
+    <string name="rayban_fallback">ଚଷମା ଭିଡିଓ ହଜିଯାଇଛି | ଫୋନ୍ କ୍ୟାମେରା ବ୍ୟବହାର କରିବା |</string>
+    <string name="rayban_connect_first">ପ୍ରଥମେ ମେଟା ସହିତ ସଂଯୋଗ କରନ୍ତୁ |</string>
+    <string name="rayban_denied">ମେଟା ଏଇ ଗ୍ଲାସ୍ କ୍ୟାମେରାକୁ ପ୍ରବେଶ ଅନୁମତି ଦେଇନାହିଁ |</string>
+    <string name="rayban_retry">ଗ୍ଲାସ୍ କ୍ୟାମେରାକୁ ପ୍ରବେଶ ଅନୁମତି ଦିଅନ୍ତୁ ଏବଂ ପୁନର୍ବାର ଚେଷ୍ଟା କରନ୍ତୁ |</string>
+    <string name="rayban_failed">ଚଷମା ସହିତ ସଂଯୋଗ ହୋଇପାରିଲା ନାହିଁ | ମେଟା AI ଯାଞ୍ଚ କରନ୍ତୁ ଏବଂ ପୁନର୍ବାର ଚେଷ୍ଟା କରନ୍ତୁ |</string>
+    <string name="rayban_unavailable">ଚଷମା କିମ୍ବା ଫୋନ୍ କ୍ୟାମେରାରୁ କ video ଣସି ଭିଡିଓ ନାହିଁ |</string>
+    <string name="rayban_bluetooth">ଆପଣଙ୍କ ଚଷମାକୁ ସଂଯୋଗ କରିବା ପାଇଁ ନିକଟସ୍ଥ ଉପକରଣଗୁଡ଼ିକୁ ପ୍ରବେଶ ଅନୁମତି ଦିଅନ୍ତୁ |</string>
 </resources>

@@ -4,3 +4,5 @@
 "NSScreenCaptureUsageDescription" = "Proactiview jagab teie ekraani mudeliga, et kirjeldada nähtavat.";
 "NSPhotoLibraryUsageDescription" = "Avage jäädvustatud pildid";
 "START_CONVERSATION" = "Alusta vestlust";
+"NSBluetoothAlwaysUsageDescription" = "Proactiview kasutab Ray-Ban Meta prillidega ühenduse loomiseks Bluetoothi.";
+"NSLocalNetworkUsageDescription" = "Proactiview kasutab Ray-Ban Meta prillidest video vastuvõtmiseks kohalikku võrku.";

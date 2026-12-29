@@ -4,3 +4,5 @@
 "NSScreenCaptureUsageDescription" = "Proactiview ចែករំលែកអេក្រង់របស់អ្នកជាមួយគំរូដើម្បីពិពណ៌នាអំពីអ្វីដែលអាចមើលឃើញ។";
 "NSPhotoLibraryUsageDescription" = "បើករូបភាពដែលបានថត";
 "START_CONVERSATION" = "ចាប់ផ្តើមការសន្ទនា";
+"NSBluetoothAlwaysUsageDescription" = "Proactiview ប្រើប៊្លូធូសដើម្បីភ្ជាប់ទៅវ៉ែនតា Ray-Ban Meta ។";
+"NSLocalNetworkUsageDescription" = "Proactiview ប្រើបណ្តាញមូលដ្ឋានដើម្បីទទួលវីដេអូពីវ៉ែនតា Ray-Ban Meta ។";

@@ -204,4 +204,22 @@
     <string name="tips">Поради щодо використання</string>
     <string name="speaker_gemini">Модель</string>
     <string name="duplex_shared">Використовувати налаштування Gemini 4 Live</string>
+    <string name="rayban_title">Окуляри Ray-Ban Meta</string>
+    <string name="rayban_instructions">Підключіть свої окуляри в Meta AI. Підключіться тут і надайте доступ до камери окулярів. Під час відеодзвінка Proactiview перемикається на окуляри, коли зображення стабільне. Якщо зображення втрачено, програма може повернутися до камери телефону, перебуваючи на передньому плані, якщо ви дозволили доступ.</string>
+    <string name="rayban_connect">Підключіться до Meta</string>
+    <string name="rayban_disconnect">Відключитися від Meta</string>
+    <string name="rayban_allow">Дозволити доступ до камери окулярів</string>
+    <string name="rayban_allowed">Доступ до камери окулярів надано.</string>
+    <string name="rayban_disconnected">Не підключено до Meta</string>
+    <string name="rayban_waiting">Підключено до Meta. Окуляри недоступні.</string>
+    <string name="rayban_ready">Окуляри в наявності</string>
+    <string name="rayban_hint">Під час розмови вибрана модель ШІ отримує зображення з ваших окулярів. У разі втрати з’єднання програма може використовувати камеру телефону.</string>
+    <string name="rayban_active">Камера в окулярах Ray-Ban</string>
+    <string name="rayban_fallback">Втрачено відео окулярів. Використання камери телефону.</string>
+    <string name="rayban_connect_first">Спочатку підключіться до Meta.</string>
+    <string name="rayban_denied">Meta AI не надав доступ до камери окулярів.</string>
+    <string name="rayban_retry">Надайте доступ до камери окулярів і повторіть спробу.</string>
+    <string name="rayban_failed">Не вдалося підключитися до окулярів. Перевірте Meta AI і повторіть спробу.</string>
+    <string name="rayban_unavailable">Немає відео з окулярів чи камери телефону.</string>
+    <string name="rayban_bluetooth">Надайте доступ до пристроїв поблизу, щоб підключити окуляри.</string>
 </resources>

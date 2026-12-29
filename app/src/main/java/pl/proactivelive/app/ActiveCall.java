@@ -96,6 +96,9 @@ final class ActiveCall implements GeminiLive.Listener {
     private CallAudio.Speaker speaker;
     private CommunicationAudio audioRoute;
     private CameraFeed camera;
+    private GlassesFeed glasses;
+    private boolean usingGlasses;
+    private boolean foreground = true;
     private ScreenFeed screenFeed;
     private ScreenFeed screenshotFeed;
     private PendingScreenshot pendingScreenshot;
@@ -201,6 +204,17 @@ final class ActiveCall implements GeminiLive.Listener {
 
     boolean wantsCamera() {
         return cameraState == MediaState.STARTING || cameraState == MediaState.ON;
+    }
+
+    boolean usingGlasses() {
+        return usingGlasses;
+    }
+
+    void setForeground(boolean visible) {
+        foreground = visible;
+        if (visible && glasses != null && !usingGlasses && camera == null && wantsCamera() && connected) {
+            startPhoneCamera(true);
+        }
     }
 
     void setMicrophone(boolean enabled) {
@@ -349,7 +363,7 @@ final class ActiveCall implements GeminiLive.Listener {
     }
 
     private LightResult setFlashlight(boolean enabled, boolean cue) {
-        if (closed || isMediaPaused()) return LightResult.UNAVAILABLE;
+        if (closed || isMediaPaused() || (usingGlasses && enabled)) return LightResult.UNAVAILABLE;
         boolean previous = flashlightOn();
         restoreFlashlight = false;
         boolean applied;
@@ -373,7 +387,7 @@ final class ActiveCall implements GeminiLive.Listener {
 
     @Override
     public GeminiLive.LightStatus lightStatus() {
-        boolean rearVideo = connected && !isMediaPaused() && !composingMessage && screenFeed == null && !frontCamera;
+        boolean rearVideo = connected && !isMediaPaused() && !composingMessage && screenFeed == null && !frontCamera && !usingGlasses;
         boolean checking = automaticLightAllowed && rearVideo && (cameraState == MediaState.STARTING || checkingLight);
         boolean canOffer = automaticLightAllowed && rearVideo && camera != null && camera.canSetLight() && !checking;
         return new GeminiLive.LightStatus(flashlightOn(), checking, canOffer);
@@ -434,8 +448,9 @@ final class ActiveCall implements GeminiLive.Listener {
             return;
         }
         byte[] screen = screenshot && connected && !isMediaPaused() && screenFeed != null ? screenFeed.latest() : null;
-        byte[] frame = screenshot ? screen
-                : canTakePhoto() && camera != null ? camera.photoFrame() : null;
+        byte[] frame = screenshot ? screen : !canTakePhoto() ? null
+                : Build.VERSION.SDK_INT >= 29 && usingGlasses ? glasses.photoFrame()
+                : camera != null ? camera.photoFrame() : null;
         if (frame == null) {
             complete.accept(CallPhoto.Result.failed(screenshot ? "Start screen sharing before taking a screenshot"
                     : "The active camera has no fresh frame"));
@@ -569,7 +584,7 @@ final class ActiveCall implements GeminiLive.Listener {
     }
 
     void setFrontCamera(boolean front) {
-        if (frontCamera == front || isMediaPaused()) return;
+        if (frontCamera == front || isMediaPaused() || usingGlasses) return;
         frontCamera = front;
         if (wantsCamera() || cameraState == MediaState.ERROR) {
             stopCamera();
@@ -631,11 +646,63 @@ final class ActiveCall implements GeminiLive.Listener {
 
     private void startCamera() {
         if (composingMessage) return;
+        if (Build.VERSION.SDK_INT >= 29 && RayBan.enabled(context)) {
+            LiveSession session = gemini;
+            glasses = new GlassesFeed(model.id.equals("openai") ? 7 : 2, jpeg -> {
+                if (closed || session != gemini || !connected || glasses == null || !wantsCamera()) return;
+                if (!usingGlasses) {
+                    if (camera != null) {
+                        camera.close();
+                        camera = null;
+                    }
+                    checkingLight = false;
+                    restoreFlashlight = false;
+                    flashlight.turnOff();
+                    usingGlasses = true;
+                    cameraToken = session.replaceCamera();
+                    cameraReady();
+                    listener.onMediaNotice(R.string.rayban_active);
+                }
+                session.video(cameraToken, jpeg);
+            }, () -> {
+                if (closed || session != gemini || glasses == null || !wantsCamera()) return;
+                if (usingGlasses) {
+                    usingGlasses = false;
+                    cameraToken = session.replaceCamera();
+                    cameraState = MediaState.STARTING;
+                    if (foreground) startPhoneCamera(true);
+                    else listener.onStateChanged();
+                } else if (camera == null) {
+                    cameraState = MediaState.ERROR;
+                    listener.onStateChanged();
+                    listener.onMediaNotice(R.string.rayban_unavailable);
+                }
+            });
+            glasses.start();
+        }
+        startPhoneCamera(false);
+    }
+
+    private void startPhoneCamera(boolean fallback) {
+        if (context.checkSelfPermission(Manifest.permission.CAMERA) != PackageManager.PERMISSION_GRANTED) {
+            if (fallback) {
+                cameraState = MediaState.ERROR;
+                listener.onStateChanged();
+                listener.onMediaNotice(R.string.rayban_unavailable);
+            }
+            return;
+        }
         flashlight.releaseForCamera();
         LiveSession session = gemini;
         int token = cameraToken = session.replaceCamera();
         Runnable unavailable = () -> {
             if (closed || session != gemini || token != cameraToken) return;
+            if (glasses != null && !fallback) {
+                if (camera != null) camera.close();
+                camera = null;
+                checkingLight = false;
+                return;
+            }
             stopCamera();
             cameraState = MediaState.ERROR;
             app.record(Event.CAMERA_ERROR);
@@ -660,17 +727,22 @@ final class ActiveCall implements GeminiLive.Listener {
             session.video(token, frame.jpeg());
         }, () -> {
             if (closed || session != gemini || token != cameraToken) return;
-            cameraState = MediaState.ON;
-            app.record(Event.CAMERA_READY);
-            if (cameraEnableCue) sounds.play(CallSounds.Cue.ENABLE);
-            cameraEnableCue = false;
-            restoreLight();
-            listener.onStateChanged();
+            cameraReady();
+            if (fallback) listener.onMediaNotice(R.string.rayban_fallback);
         }, unavailable);
         camera.start();
         main.postDelayed(() -> {
             if (cameraState == MediaState.STARTING) unavailable.run();
         }, 8000);
+    }
+
+    private void cameraReady() {
+        cameraState = MediaState.ON;
+        app.record(Event.CAMERA_READY);
+        if (cameraEnableCue) sounds.play(CallSounds.Cue.ENABLE);
+        cameraEnableCue = false;
+        if (!usingGlasses) restoreLight();
+        listener.onStateChanged();
     }
 
     private void stopCamera() {
@@ -680,6 +752,11 @@ final class ActiveCall implements GeminiLive.Listener {
 
     private void releaseCamera() {
         checkingLight = false;
+        if (Build.VERSION.SDK_INT >= 29 && glasses != null) {
+            glasses.close();
+            glasses = null;
+            usingGlasses = false;
+        }
         if (camera != null) {
             camera.close();
             camera = null;
@@ -711,7 +788,7 @@ final class ActiveCall implements GeminiLive.Listener {
         }
         wasConnected = true;
         if (microphone == null && wantsMicrophone()) startMicrophone();
-        if (camera == null && wantsCamera()) startCamera();
+        if (camera == null && glasses == null && wantsCamera()) startCamera();
         playConnectionCueWhenReady();
         listener.onStateChanged();
         if (modelSwitchPending) {

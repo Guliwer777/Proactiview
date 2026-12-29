@@ -84,7 +84,7 @@ public final class CallService extends Service implements ActiveCall.Listener {
             return null;
         }
         call = new ActiveCall(this, ((ProactiviewApp) getApplication()).captures, models,
-                echoProtection, microphone, camera, keepHistory, conversation, entries, this);
+                echoProtection, microphone, camera || glassesEnabled(), keepHistory, conversation, entries, this);
         call.start();
         return call;
     }
@@ -124,6 +124,10 @@ public final class CallService extends Service implements ActiveCall.Listener {
         return checkSelfPermission(permission) == PackageManager.PERMISSION_GRANTED;
     }
 
+    boolean glassesEnabled() {
+        return Build.VERSION.SDK_INT >= 29 && RayBan.enabled(this);
+    }
+
     boolean refreshMediaTypes() {
         if (call == null) return false;
         try {
@@ -157,6 +161,7 @@ public final class CallService extends Service implements ActiveCall.Listener {
         if (Build.VERSION.SDK_INT >= 29) {
             int types = ServiceInfo.FOREGROUND_SERVICE_TYPE_MEDIA_PLAYBACK;
             if (projecting) types |= ServiceInfo.FOREGROUND_SERVICE_TYPE_MEDIA_PROJECTION;
+            if (glassesEnabled()) types |= ServiceInfo.FOREGROUND_SERVICE_TYPE_CONNECTED_DEVICE;
             if (Build.VERSION.SDK_INT >= 30) {
                 if (microphone) types |= ServiceInfo.FOREGROUND_SERVICE_TYPE_MICROPHONE;
                 if (camera) types |= ServiceInfo.FOREGROUND_SERVICE_TYPE_CAMERA;

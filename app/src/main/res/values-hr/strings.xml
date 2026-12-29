@@ -204,4 +204,22 @@
     <string name="tips">Savjeti za korištenje</string>
     <string name="speaker_gemini">Model</string>
     <string name="duplex_shared">Koristi postavke modela Gemini 4 Live</string>
+    <string name="rayban_title">Ray-Ban Meta naočale</string>
+    <string name="rayban_instructions">Uparite svoje naočale u Meta AI. Povežite se ovdje i dopustite pristup kameri naočala. Tijekom video poziva, Proactiview se prebacuje na naočale kada je slika stabilna. Ako se slika izgubi, aplikacija se može vratiti na kameru telefona dok je u prvom planu ako ste dopustili pristup.</string>
+    <string name="rayban_connect">Povežite se s Metom</string>
+    <string name="rayban_disconnect">Prekini vezu s Metom</string>
+    <string name="rayban_allow">Dopustite pristup kameri naočala</string>
+    <string name="rayban_allowed">Pristup kameri za naočale odobren.</string>
+    <string name="rayban_disconnected">Nije povezan s Metom</string>
+    <string name="rayban_waiting">Povezan s Metom. Naočale nedostupne.</string>
+    <string name="rayban_ready">Dostupne naočale</string>
+    <string name="rayban_hint">Tijekom poziva odabrani AI model prima slike s vaših naočala. Ako izgubite vezu, aplikacija može koristiti kameru telefona.</string>
+    <string name="rayban_active">Kamera Ray-Ban naočale</string>
+    <string name="rayban_fallback">Video naočala izgubljen. Korištenje kamere telefona.</string>
+    <string name="rayban_connect_first">Prvo se povežite s Metom.</string>
+    <string name="rayban_denied">Meta AI nije odobrio pristup kameri naočala.</string>
+    <string name="rayban_retry">Dopustite pristup kameri naočala i pokušajte ponovno.</string>
+    <string name="rayban_failed">Nije moguće povezati se s naočalama. Provjerite Meta AI i pokušajte ponovno.</string>
+    <string name="rayban_unavailable">Nema videa s naočala ili kamere telefona.</string>
+    <string name="rayban_bluetooth">Dopustite pristup uređajima u blizini za povezivanje naočala.</string>
 </resources>

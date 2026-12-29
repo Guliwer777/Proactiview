@@ -204,4 +204,22 @@
     <string name="tips">Tips foar gebrûk</string>
     <string name="speaker_gemini">Model</string>
     <string name="duplex_shared">Brûk de ynstellingen fan Gemini 4 Live</string>
+    <string name="rayban_title">Ray-Ban Meta bril</string>
+    <string name="rayban_instructions">Koppelje jo bril yn Meta AI. Ferbine hjir en tastean tagong ta de bril kamera. Tidens in fideoprop skeakelt Proactiview oer nei de bril as de ôfbylding stabyl is. As de foto ferlern is, kin de app weromgean nei de tillefoankamera wylst jo op \'e foargrûn binne as jo tagong hawwe tastien.</string>
+    <string name="rayban_connect">Ferbine mei Meta</string>
+    <string name="rayban_disconnect">Ferbine mei Meta</string>
+    <string name="rayban_allow">Tastean tagong ta de bril kamera</string>
+    <string name="rayban_allowed">Tagong ta brilkamera ferliend.</string>
+    <string name="rayban_disconnected">Net ferbûn mei Meta</string>
+    <string name="rayban_waiting">Ferbûn mei Meta. Brillen net beskikber.</string>
+    <string name="rayban_ready">Bril beskikber</string>
+    <string name="rayban_hint">Tidens in oprop ûntfangt it selekteare AI-model ôfbyldings fan jo bril. As jo ​​​​de ferbining ferlieze, kin de app de tillefoankamera brûke.</string>
+    <string name="rayban_active">Ray-Ban bril kamera</string>
+    <string name="rayban_fallback">Bril fideo ferlern. Mei help fan de telefoan kamera.</string>
+    <string name="rayban_connect_first">Ferbine earst mei Meta.</string>
+    <string name="rayban_denied">Meta AI joech gjin tagong ta de brilkamera.</string>
+    <string name="rayban_retry">Tastean tagong ta de brilkamera en besykje it nochris.</string>
+    <string name="rayban_failed">Koe net ferbine mei de bril. Kontrolearje Meta AI en besykje it nochris.</string>
+    <string name="rayban_unavailable">Gjin fideo fan \'e bril of de tillefoankamera.</string>
+    <string name="rayban_bluetooth">Tastean tagong ta apparaten yn \'e buert om jo bril te ferbinen.</string>
 </resources>

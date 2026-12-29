@@ -204,4 +204,22 @@
     <string name="tips">वापर टिपा</string>
     <string name="speaker_gemini">मॉडेल</string>
     <string name="duplex_shared">Gemini 4 Live ची सेटिंग्ज वापरा</string>
+    <string name="rayban_title">रे-बॅन मेटा चष्मा</string>
+    <string name="rayban_instructions">Meta AI मध्ये तुमचा चष्मा जोडा. येथे कनेक्ट करा आणि चष्मा कॅमेऱ्यामध्ये प्रवेश करण्याची अनुमती द्या. व्हिडिओ कॉल दरम्यान, जेव्हा चित्र स्थिर असते तेव्हा Proactivew चष्मावर स्विच करते. चित्र हरवल्यास, आपण प्रवेशास अनुमती दिल्यास ॲप फोरग्राउंडमध्ये असताना फोन कॅमेऱ्यावर परत येऊ शकतो.</string>
+    <string name="rayban_connect">मेटाशी कनेक्ट करा</string>
+    <string name="rayban_disconnect">मेटा वरून डिस्कनेक्ट करा</string>
+    <string name="rayban_allow">चष्मा कॅमेऱ्यात प्रवेश करण्याची परवानगी द्या</string>
+    <string name="rayban_allowed">चष्मा कॅमेरा प्रवेश मंजूर.</string>
+    <string name="rayban_disconnected">मेटाशी कनेक्ट केलेले नाही</string>
+    <string name="rayban_waiting">मेटाशी कनेक्ट केले. चष्मा अनुपलब्ध.</string>
+    <string name="rayban_ready">चष्मा उपलब्ध</string>
+    <string name="rayban_hint">कॉल दरम्यान, निवडलेले AI मॉडेल तुमच्या चष्म्यातून प्रतिमा प्राप्त करते. तुम्ही कनेक्शन गमावल्यास, ॲप फोन कॅमेरा वापरू शकतो.</string>
+    <string name="rayban_active">रे-बॅन चष्मा कॅमेरा</string>
+    <string name="rayban_fallback">चष्मा व्हिडिओ हरवला. फोन कॅमेरा वापरणे.</string>
+    <string name="rayban_connect_first">प्रथम मेटाशी कनेक्ट करा.</string>
+    <string name="rayban_denied">Meta AI ने चष्मा कॅमेरा प्रवेश मंजूर केला नाही.</string>
+    <string name="rayban_retry">चष्मा कॅमेऱ्यामध्ये प्रवेश करण्याची अनुमती द्या आणि पुन्हा प्रयत्न करा.</string>
+    <string name="rayban_failed">चष्मा जोडू शकलो नाही. Meta AI तपासा आणि पुन्हा प्रयत्न करा.</string>
+    <string name="rayban_unavailable">चष्मा किंवा फोन कॅमेऱ्यातील कोणताही व्हिडिओ नाही.</string>
+    <string name="rayban_bluetooth">तुमचा चष्मा जोडण्यासाठी जवळपासच्या डिव्हाइसेसना प्रवेश द्या.</string>
 </resources>

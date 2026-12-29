@@ -4,3 +4,5 @@
 "NSScreenCaptureUsageDescription" = "Gipaambit sa Proactiview ang imong screen sa modelo aron ihulagway kung unsa ang makita.";
 "NSPhotoLibraryUsageDescription" = "Ablihi ang nakuha nga mga hulagway";
 "START_CONVERSATION" = "Sugdi ang panag-istoryahanay";
+"NSBluetoothAlwaysUsageDescription" = "Gigamit sa Proactiview ang Bluetooth aron makonektar sa mga baso sa Ray-Ban Meta.";
+"NSLocalNetworkUsageDescription" = "Ang Proactiview naggamit sa lokal nga network aron makadawat og video gikan sa Ray-Ban Meta glasses.";

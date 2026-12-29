@@ -52,6 +52,8 @@ jobs:
           PROACTIVIEW_UPLOAD_KEY_ALIAS: proactiview-upload
           PROACTIVIEW_UPLOAD_KEY_PASSWORD: ${{ secrets.ANDROID_UPLOAD_KEY_PASSWORD }}
           PROACTIVIEW_REPORT_ENDPOINT: ${{ vars.PROACTIVIEW_REPORT_ENDPOINT }}
+          META_APP_ID: ${{ secrets.META_APP_ID }}
+          META_CLIENT_TOKEN: ${{ secrets.META_CLIENT_TOKEN }}
         shell: bash
         run: |
           ./gradlew lintRelease bundleRelease \

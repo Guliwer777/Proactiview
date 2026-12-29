@@ -4,3 +4,5 @@
 "NSScreenCaptureUsageDescription" = "Proactiview-ը կիսում է ձեր էկրանը մոդելի հետ՝ նկարագրելու այն, ինչ տեսանելի է:";
 "NSPhotoLibraryUsageDescription" = "Բացեք նկարահանված պատկերները";
 "START_CONVERSATION" = "Սկսել խոսակցությունը";
+"NSBluetoothAlwaysUsageDescription" = "Proactiview-ն օգտագործում է Bluetooth՝ Ray-Ban Meta ակնոցներին միանալու համար:";
+"NSLocalNetworkUsageDescription" = "Proactiview-ն օգտագործում է տեղական ցանցը՝ Ray-Ban Meta ակնոցներից տեսանյութ ստանալու համար:";

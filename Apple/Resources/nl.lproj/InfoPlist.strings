@@ -4,3 +4,5 @@
 "NSScreenCaptureUsageDescription" = "Proactivie deelt jouw scherm met het model om te beschrijven wat zichtbaar is.";
 "NSPhotoLibraryUsageDescription" = "Open vastgelegde afbeeldingen";
 "START_CONVERSATION" = "Begin een gesprek";
+"NSBluetoothAlwaysUsageDescription" = "Proactiview maakt gebruik van Bluetooth om verbinding te maken met een Ray-Ban Meta-bril.";
+"NSLocalNetworkUsageDescription" = "Proactiview gebruikt het lokale netwerk om video van de Ray-Ban Meta-bril te ontvangen.";

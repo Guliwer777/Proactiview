@@ -204,4 +204,22 @@
     <string name="tips">İstifadə məsləhətləri</string>
     <string name="speaker_gemini">Model</string>
     <string name="duplex_shared">Gemini 4 Live ayarlarından istifadə et</string>
+    <string name="rayban_title">Ray-Ban Meta eynəkləri</string>
+    <string name="rayban_instructions">Eynəklərinizi Meta AI-də birləşdirin. Bura qoşulun və eynək kamerasına girişə icazə verin. Video zəng zamanı şəkil sabit olduqda Proactiview eynəklərə keçir. Şəkil itirilsə, girişə icazə versəniz, proqram ön planda olarkən telefon kamerasına qayıda bilər.</string>
+    <string name="rayban_connect">Meta ilə əlaqə saxlayın</string>
+    <string name="rayban_disconnect">Meta ilə əlaqəni kəsin</string>
+    <string name="rayban_allow">Eynək kamerasına girişə icazə verin</string>
+    <string name="rayban_allowed">Eynək kamerasına giriş icazəsi verildi.</string>
+    <string name="rayban_disconnected">Meta ilə bağlı deyil</string>
+    <string name="rayban_waiting">Meta ilə bağlıdır. Eynək mövcud deyil.</string>
+    <string name="rayban_ready">Eynək mövcuddur</string>
+    <string name="rayban_hint">Zəng zamanı seçilmiş AI modeli eynəklərinizdən şəkilləri qəbul edir. Bağlantını itirsəniz, proqram telefon kamerasından istifadə edə bilər.</string>
+    <string name="rayban_active">Ray-Ban eynək kamerası</string>
+    <string name="rayban_fallback">Eynək videosu itdi. Telefon kamerasından istifadə.</string>
+    <string name="rayban_connect_first">Əvvəlcə Meta-ya qoşulun.</string>
+    <string name="rayban_denied">Meta AI eynək kamerasına giriş icazəsi vermədi.</string>
+    <string name="rayban_retry">Eynək kamerasına girişə icazə verin və yenidən cəhd edin.</string>
+    <string name="rayban_failed">Eynəklərə qoşulmaq mümkün olmadı. Meta AI-ni yoxlayın və yenidən cəhd edin.</string>
+    <string name="rayban_unavailable">Eynəkdən və ya telefon kamerasından video yoxdur.</string>
+    <string name="rayban_bluetooth">Eynəklərinizi birləşdirmək üçün yaxınlıqdakı cihazlara girişə icazə verin.</string>
 </resources>

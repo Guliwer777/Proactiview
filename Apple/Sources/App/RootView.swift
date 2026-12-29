@@ -1126,7 +1126,7 @@ private struct SettingsView: View {
         Form {
             #if os(iOS)
             if RayBan.configured {
-                NavigationLink("Okulary Ray-Ban Meta") { RayBanSettings() }
+                NavigationLink(L("rayban.title")) { RayBanSettings() }
             }
             #endif
             NavigationLink(L("settings.model_configuration")) {

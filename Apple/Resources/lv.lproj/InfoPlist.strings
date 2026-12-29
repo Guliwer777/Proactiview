@@ -4,3 +4,5 @@
 "NSScreenCaptureUsageDescription" = "Proactiview kopīgo jūsu ekrānu ar modeli, lai aprakstītu redzamo.";
 "NSPhotoLibraryUsageDescription" = "Atveriet uzņemtos attēlus";
 "START_CONVERSATION" = "Sāciet sarunu";
+"NSBluetoothAlwaysUsageDescription" = "Proactiview izmanto Bluetooth, lai izveidotu savienojumu ar Ray-Ban Meta brillēm.";
+"NSLocalNetworkUsageDescription" = "Proactiview izmanto vietējo tīklu, lai saņemtu video no Ray-Ban Meta brillēm.";

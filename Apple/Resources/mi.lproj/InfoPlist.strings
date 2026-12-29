@@ -4,3 +4,5 @@
 "NSScreenCaptureUsageDescription" = "Ka tohatohahia e Proactiview to mata me te tauira hei whakaahua i nga mea e kitea ana.";
 "NSPhotoLibraryUsageDescription" = "Whakatuwherahia nga whakaahua kua mau";
 "START_CONVERSATION" = "Tīmatahia te korerorero";
+"NSBluetoothAlwaysUsageDescription" = "Ka whakamahi a Proactiview i te Nihokikorangi hei hono atu ki nga mohiti Meta Ray-Ban.";
+"NSLocalNetworkUsageDescription" = "Ka whakamahi a Proactiview i te whatunga rohe ki te tiki ataata mai i nga mohiti Ray-Ban Meta.";

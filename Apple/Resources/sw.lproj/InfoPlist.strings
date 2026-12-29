@@ -4,3 +4,5 @@
 "NSScreenCaptureUsageDescription" = "Proactiview inashiriki skrini yako na muundo ili kuelezea kinachoonekana.";
 "NSPhotoLibraryUsageDescription" = "Fungua picha zilizopigwa";
 "START_CONVERSATION" = "Anza mazungumzo";
+"NSBluetoothAlwaysUsageDescription" = "Proactiview hutumia Bluetooth kuunganisha kwenye miwani ya Ray-Ban Meta.";
+"NSLocalNetworkUsageDescription" = "Proactiview hutumia mtandao wa ndani kupokea video kutoka kwa miwani ya Ray-Ban Meta.";

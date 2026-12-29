@@ -4,3 +4,5 @@
 "NSScreenCaptureUsageDescription" = "Proactiview deler din skærm med modellen for at beskrive, hvad der er synligt.";
 "NSPhotoLibraryUsageDescription" = "Åbn optagne billeder";
 "START_CONVERSATION" = "Start samtale";
+"NSBluetoothAlwaysUsageDescription" = "Proactiview bruger Bluetooth til at oprette forbindelse til Ray-Ban Meta-briller.";
+"NSLocalNetworkUsageDescription" = "Proactiview bruger det lokale netværk til at modtage video fra Ray-Ban Meta-briller.";

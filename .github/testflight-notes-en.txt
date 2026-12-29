@@ -1,5 +1,8 @@
 Proactiview 5.3.4 for iPhone, iPad and Mac
 
+Thanks to Guliwer777 for implementing WebRTC for Gemini Live Duplex and support for Ray-Ban Meta glasses on iOS.
+On iPhone, try Gemini Live Duplex with the camera on and off. Check mute, reconnecting and resuming after a phone call. If you have a Meta beta invitation, pair the glasses in Meta AI, connect in Settings and allow the glasses camera. Check the switch to the glasses and the return to the phone camera when the stream stops.
+
 Start a conversation without saving
 On iPhone or iPad, touch and hold “Start conversation” and choose “Start a conversation without saving”. With VoiceOver, use the action on the same button. On Mac, open the button’s context menu. Switch models during the conversation, then disconnect. Check that the conversation stays out of your history and that the next conversation you start normally is saved. Check that the new conversation starts without the previous conversation or its search context.
 

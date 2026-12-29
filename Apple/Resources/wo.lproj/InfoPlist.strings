@@ -4,3 +4,5 @@
 "NSScreenCaptureUsageDescription" = "Proactiview dafay séddoo sa ekraŋ ak model bi ngir fësal li ñuy gis.";
 "NSPhotoLibraryUsageDescription" = "Ubbi nataal yiñ jàpp";
 "START_CONVERSATION" = "Tambalil waxtaan";
+"NSBluetoothAlwaysUsageDescription" = "Proactiview dafay jëfandikoo Bluetooth ngir boole ay lonet Ray-Ban Meta.";
+"NSLocalNetworkUsageDescription" = "Proactiview dafay jëfandikoo reso bi ngir jot wideo ci lonetu Ray-Ban Meta.";

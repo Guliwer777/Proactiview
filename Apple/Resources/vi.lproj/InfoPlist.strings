@@ -4,3 +4,5 @@
 "NSScreenCaptureUsageDescription" = "Proactivview chia sẻ màn hình của bạn với mô hình để mô tả những gì hiển thị.";
 "NSPhotoLibraryUsageDescription" = "Mở hình ảnh đã chụp";
 "START_CONVERSATION" = "Bắt đầu cuộc trò chuyện";
+"NSBluetoothAlwaysUsageDescription" = "Proactivview sử dụng Bluetooth để kết nối với kính Ray-Ban Meta.";
+"NSLocalNetworkUsageDescription" = "Proactiview sử dụng mạng cục bộ để nhận video từ kính Ray-Ban Meta.";

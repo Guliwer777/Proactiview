@@ -204,4 +204,22 @@
     <string name="tips">Inama zikoreshwa</string>
     <string name="speaker_gemini">Icyitegererezo</string>
     <string name="duplex_shared">Koresha igenamiterere rya Gemini 4 Live</string>
+    <string name="rayban_title">Ray-Ban Meta ibirahure</string>
+    <string name="rayban_instructions">Huza ibirahuri byawe muri Meta AI. Ihuze hano hanyuma wemerere kugera kuri kamera yikirahure. Mugihe cyo guhamagara kuri videwo, Proactiview ihindura ibirahuri iyo ishusho ihagaze. Niba ifoto yatakaye, porogaramu irashobora gusubira kuri kamera ya terefone mugihe uri imbere niba wemereye kwinjira.</string>
+    <string name="rayban_connect">Ihuze na Meta</string>
+    <string name="rayban_disconnect">Guhagarika Meta</string>
+    <string name="rayban_allow">Emera kugera kuri kamera yikirahure</string>
+    <string name="rayban_allowed">Ikirahure cya kamera kwinjira.</string>
+    <string name="rayban_disconnected">Ntabwo ihujwe na Meta</string>
+    <string name="rayban_waiting">Kwihuza na Meta. Ikirahure ntikiboneka.</string>
+    <string name="rayban_ready">Ikirahure kirahari</string>
+    <string name="rayban_hint">Mugihe cyo guhamagara, moderi ya AI yatoranijwe yakira amashusho mubirahuri byawe. Niba utakaje umurongo, porogaramu irashobora gukoresha kamera ya terefone.</string>
+    <string name="rayban_active">Ray-Ban ibirahure kamera</string>
+    <string name="rayban_fallback">Amadarubindi ya videwo yatakaye. Ukoresheje kamera ya terefone.</string>
+    <string name="rayban_connect_first">Banza uhuze na Meta.</string>
+    <string name="rayban_denied">Meta AI ntabwo yatanze uburenganzira bwo kubona kamera y\'ibirahure.</string>
+    <string name="rayban_retry">Emera kugera kuri kamera yikirahure hanyuma ugerageze.</string>
+    <string name="rayban_failed">Ntushobora guhuza ibirahure. Reba Meta AI hanyuma ugerageze.</string>
+    <string name="rayban_unavailable">Nta videwo yo mu kirahure cyangwa kamera ya terefone.</string>
+    <string name="rayban_bluetooth">Emera kugera kubikoresho byegeranye kugirango uhuze ibirahure byawe.</string>
 </resources>

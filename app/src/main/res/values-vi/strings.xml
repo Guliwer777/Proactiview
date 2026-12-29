@@ -204,4 +204,22 @@
     <string name="tips">Mẹo sử dụng</string>
     <string name="speaker_gemini">Người mẫu</string>
     <string name="duplex_shared">Dùng cài đặt của Gemini 4 Live</string>
+    <string name="rayban_title">Kính Ray-Ban Meta</string>
+    <string name="rayban_instructions">Ghép nối kính của bạn trong Meta AI. Kết nối tại đây và cho phép truy cập vào camera kính. Trong cuộc gọi điện video, Proactivview chuyển sang đeo kính khi hình ảnh ổn định. Nếu hình ảnh bị mất, ứng dụng có thể quay lại camera điện thoại khi ở nền trước nếu bạn cho phép truy cập.</string>
+    <string name="rayban_connect">Kết nối với Meta</string>
+    <string name="rayban_disconnect">Ngắt kết nối khỏi Meta</string>
+    <string name="rayban_allow">Cho phép truy cập vào máy ảnh kính</string>
+    <string name="rayban_allowed">Đã cấp quyền truy cập máy ảnh kính.</string>
+    <string name="rayban_disconnected">Không kết nối với Meta</string>
+    <string name="rayban_waiting">Đã kết nối với Meta. Kính không có sẵn.</string>
+    <string name="rayban_ready">Kính có sẵn</string>
+    <string name="rayban_hint">Trong cuộc gọi, mẫu AI đã chọn sẽ nhận được hình ảnh từ kính của bạn. Nếu bạn mất kết nối, ứng dụng có thể sử dụng camera điện thoại.</string>
+    <string name="rayban_active">Máy ảnh kính Ray-Ban</string>
+    <string name="rayban_fallback">Video kính bị mất. Sử dụng máy ảnh điện thoại.</string>
+    <string name="rayban_connect_first">Kết nối với Meta trước.</string>
+    <string name="rayban_denied">Meta AI không cấp quyền truy cập vào camera kính.</string>
+    <string name="rayban_retry">Cho phép truy cập vào máy ảnh của kính và thử lại.</string>
+    <string name="rayban_failed">Không thể kết nối với kính. Hãy kiểm tra Meta AI và thử lại.</string>
+    <string name="rayban_unavailable">Không có video từ kính hoặc camera điện thoại.</string>
+    <string name="rayban_bluetooth">Cho phép truy cập vào các thiết bị lân cận để kết nối kính của bạn.</string>
 </resources>

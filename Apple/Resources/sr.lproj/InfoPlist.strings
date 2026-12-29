@@ -4,3 +4,5 @@
 "NSScreenCaptureUsageDescription" = "Проацтивиев дели ваш екран са моделом да би описао шта је видљиво.";
 "NSPhotoLibraryUsageDescription" = "Отворите снимљене слике";
 "START_CONVERSATION" = "Започните разговор";
+"NSBluetoothAlwaysUsageDescription" = "Проацтивиев користи Блуетоотх за повезивање са Раи-Бан Мета наочарима.";
+"NSLocalNetworkUsageDescription" = "Проацтивиев користи локалну мрежу за пријем видео записа са Раи-Бан Мета наочара.";

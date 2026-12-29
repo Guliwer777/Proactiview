@@ -204,4 +204,22 @@
     <string name="tips">వినియోగ చిట్కాలు</string>
     <string name="speaker_gemini">మోడల్</string>
     <string name="duplex_shared">Gemini 4 Live సెట్టింగ్‌లను ఉపయోగించండి</string>
+    <string name="rayban_title">రే-బాన్ మెటా గ్లాసెస్</string>
+    <string name="rayban_instructions">Meta AIలో మీ అద్దాలను జత చేయండి. ఇక్కడ కనెక్ట్ చేసి, గ్లాసెస్ కెమెరాకు యాక్సెస్‌ను అనుమతించండి. వీడియో కాల్ సమయంలో, చిత్రం స్థిరంగా ఉన్నప్పుడు ప్రోయాక్టివ్యూ గ్లాసెస్‌కి మారుతుంది. చిత్రం పోయినట్లయితే, మీరు యాక్సెస్‌ని అనుమతించినట్లయితే, యాప్ ముందుభాగంలో ఉన్నప్పుడు ఫోన్ కెమెరాకు తిరిగి వస్తుంది.</string>
+    <string name="rayban_connect">మెటాకు కనెక్ట్ చేయండి</string>
+    <string name="rayban_disconnect">మెటా నుండి డిస్‌కనెక్ట్ చేయండి</string>
+    <string name="rayban_allow">గ్లాసెస్ కెమెరాకు ప్రాప్యతను అనుమతించండి</string>
+    <string name="rayban_allowed">గ్లాసెస్ కెమెరా యాక్సెస్ మంజూరు చేయబడింది.</string>
+    <string name="rayban_disconnected">మెటాకు కనెక్ట్ కాలేదు</string>
+    <string name="rayban_waiting">మెటాకు కనెక్ట్ చేయబడింది. అద్దాలు అందుబాటులో లేవు.</string>
+    <string name="rayban_ready">అద్దాలు అందుబాటులో ఉన్నాయి</string>
+    <string name="rayban_hint">కాల్ సమయంలో, ఎంచుకున్న AI మోడల్ మీ గ్లాసెస్ నుండి చిత్రాలను అందుకుంటుంది. మీరు కనెక్షన్‌ను కోల్పోతే, యాప్ ఫోన్ కెమెరాను ఉపయోగించవచ్చు.</string>
+    <string name="rayban_active">రే-బాన్ గ్లాసెస్ కెమెరా</string>
+    <string name="rayban_fallback">అద్దాల వీడియో పోయింది. ఫోన్ కెమెరాను ఉపయోగించడం.</string>
+    <string name="rayban_connect_first">ముందుగా Metaకి కనెక్ట్ చేయండి.</string>
+    <string name="rayban_denied">Meta AI గ్లాసెస్ కెమెరాకు యాక్సెస్‌ని మంజూరు చేయలేదు.</string>
+    <string name="rayban_retry">గ్లాసెస్ కెమెరాకు యాక్సెస్‌ని అనుమతించి, మళ్లీ ప్రయత్నించండి.</string>
+    <string name="rayban_failed">అద్దాలకు కనెక్ట్ చేయడం సాధ్యపడలేదు. Meta AIని తనిఖీ చేసి, మళ్లీ ప్రయత్నించండి.</string>
+    <string name="rayban_unavailable">అద్దాలు లేదా ఫోన్ కెమెరా నుండి వీడియో లేదు.</string>
+    <string name="rayban_bluetooth">మీ అద్దాలను కనెక్ట్ చేయడానికి సమీపంలోని పరికరాలకు ప్రాప్యతను అనుమతించండి.</string>
 </resources>

@@ -4,3 +4,5 @@
 "NSScreenCaptureUsageDescription" = "ਪ੍ਰੋਐਕਟੀਵਿਊ ਤੁਹਾਡੀ ਸਕ੍ਰੀਨ ਨੂੰ ਮਾਡਲ ਨਾਲ ਸਾਂਝਾ ਕਰਦਾ ਹੈ ਕਿ ਕੀ ਦਿਖਾਈ ਦੇ ਰਿਹਾ ਹੈ।";
 "NSPhotoLibraryUsageDescription" = "ਕੈਪਚਰ ਕੀਤੀਆਂ ਤਸਵੀਰਾਂ ਖੋਲ੍ਹੋ";
 "START_CONVERSATION" = "ਗੱਲਬਾਤ ਸ਼ੁਰੂ ਕਰੋ";
+"NSBluetoothAlwaysUsageDescription" = "Proactivew Ray-Ban ਮੈਟਾ ਗਲਾਸ ਨਾਲ ਜੁੜਨ ਲਈ ਬਲੂਟੁੱਥ ਦੀ ਵਰਤੋਂ ਕਰਦਾ ਹੈ।";
+"NSLocalNetworkUsageDescription" = "Proactivew ਰੇ-ਬੈਨ ਮੈਟਾ ਗਲਾਸ ਤੋਂ ਵੀਡੀਓ ਪ੍ਰਾਪਤ ਕਰਨ ਲਈ ਸਥਾਨਕ ਨੈੱਟਵਰਕ ਦੀ ਵਰਤੋਂ ਕਰਦਾ ਹੈ।";

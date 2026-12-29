@@ -4,3 +4,5 @@
 "NSScreenCaptureUsageDescription" = "Proactiview 与模型共享您的屏幕来描述可见内容。";
 "NSPhotoLibraryUsageDescription" = "打开已保存的图片";
 "START_CONVERSATION" = "开始对话";
+"NSBluetoothAlwaysUsageDescription" = "Proactiview 使用蓝牙连接雷朋 Meta 眼镜。";
+"NSLocalNetworkUsageDescription" = "Proactiview 使用本地网络接收来自 Ray-Ban Meta 眼镜的视频。";

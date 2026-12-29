@@ -4,3 +4,5 @@
 "NSScreenCaptureUsageDescription" = "Proactiview waan mul'atu ibsuuf iskiriinii kee moodeela waliin qooddata.";
 "NSPhotoLibraryUsageDescription" = "Fakkiiwwan qabaman banaa";
 "START_CONVERSATION" = "Haasaa jalqabi";
+"NSBluetoothAlwaysUsageDescription" = "Proactiview Bluetooth fayyadamuun Ray-Ban Meta glasses waliin wal qunnamsiisa.";
+"NSLocalNetworkUsageDescription" = "Proactiview networkii naannoo fayyadamuun viidiyoo Ray-Ban Meta glasses irraa fudhata.";

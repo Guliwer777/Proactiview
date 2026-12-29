@@ -204,4 +204,22 @@
     <string name="tips">გამოყენების რჩევები</string>
     <string name="speaker_gemini">მოდელი</string>
     <string name="duplex_shared">Gemini 4 Live-ის პარამეტრების გამოყენება</string>
+    <string name="rayban_title">Ray-Ban Meta სათვალე</string>
+    <string name="rayban_instructions">დააწყვილეთ სათვალე Meta AI-ში. დაუკავშირდით აქ და მიეცით წვდომა სათვალეების კამერაზე. ვიდეო ზარის დროს Proactiview გადადის სათვალეზე, როდესაც სურათი სტაბილურია. თუ სურათი დაიკარგება, აპს შეუძლია დაუბრუნდეს ტელეფონის კამერას წინა პლანზე ყოფნისას, თუ წვდომის უფლებას მისცემთ.</string>
+    <string name="rayban_connect">დაუკავშირდით Meta-ს</string>
+    <string name="rayban_disconnect">გათიშეთ Meta-დან</string>
+    <string name="rayban_allow">სათვალეების კამერაზე წვდომის დაშვება</string>
+    <string name="rayban_allowed">ნებადართულია სათვალეების კამერაზე წვდომა.</string>
+    <string name="rayban_disconnected">არ არის დაკავშირებული Meta-სთან</string>
+    <string name="rayban_waiting">დაკავშირებულია მეტასთან. სათვალე მიუწვდომელია.</string>
+    <string name="rayban_ready">სათვალე ხელმისაწვდომია</string>
+    <string name="rayban_hint">ზარის დროს შერჩეული AI მოდელი იღებს სურათებს თქვენი სათვალეებიდან. თუ კავშირი დაკარგეთ, აპს შეუძლია გამოიყენოს ტელეფონის კამერა.</string>
+    <string name="rayban_active">Ray-Ban სათვალე კამერა</string>
+    <string name="rayban_fallback">სათვალეების ვიდეო დაიკარგა. ტელეფონის კამერის გამოყენებით.</string>
+    <string name="rayban_connect_first">ჯერ დაუკავშირდით Meta-ს.</string>
+    <string name="rayban_denied">Meta AI-მ არ მისცა წვდომა სათვალეების კამერაზე.</string>
+    <string name="rayban_retry">დაუშვით წვდომა სათვალეების კამერაზე და სცადეთ ხელახლა.</string>
+    <string name="rayban_failed">სათვალეებთან დაკავშირება ვერ მოხერხდა. შეამოწმეთ Meta AI და სცადეთ ხელახლა.</string>
+    <string name="rayban_unavailable">არ არის ვიდეო სათვალეებიდან ან ტელეფონის კამერიდან.</string>
+    <string name="rayban_bluetooth">მიეცით წვდომა ახლომდებარე მოწყობილობებზე თქვენი სათვალეების დასაკავშირებლად.</string>
 </resources>

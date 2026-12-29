@@ -4,3 +4,5 @@
 "NSScreenCaptureUsageDescription" = "Proactiview dielt jo skerm mei it model om te beskriuwen wat sichtber is.";
 "NSPhotoLibraryUsageDescription" = "Iepenje opnommen ôfbyldings";
 "START_CONVERSATION" = "Begjin petear";
+"NSBluetoothAlwaysUsageDescription" = "Proactiview brûkt Bluetooth om te ferbinen mei Ray-Ban Meta bril.";
+"NSLocalNetworkUsageDescription" = "Proactiview brûkt it lokale netwurk om fideo te ûntfangen fan Ray-Ban Meta-bril.";

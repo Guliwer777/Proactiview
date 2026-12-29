@@ -4,3 +4,5 @@
 "NSScreenCaptureUsageDescription" = "Proactiview jaqsam l-iskrin tiegħek mal-mudell biex jiddeskrivi dak li huwa viżibbli.";
 "NSPhotoLibraryUsageDescription" = "Iftaħ immaġini maqbuda";
 "START_CONVERSATION" = "Ibda konversazzjoni";
+"NSBluetoothAlwaysUsageDescription" = "Proactiview juża Bluetooth biex jgħaqqad ma' nuċċalijiet Ray-Ban Meta.";
+"NSLocalNetworkUsageDescription" = "Proactiview juża n-netwerk lokali biex jirċievi vidjow minn nuċċalijiet Ray-Ban Meta.";

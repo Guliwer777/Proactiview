@@ -204,4 +204,22 @@
     <string name="tips">Қолдану бойынша кеңестер</string>
     <string name="speaker_gemini">Үлгі</string>
     <string name="duplex_shared">Gemini 4 Live параметрлерін пайдалану</string>
+    <string name="rayban_title">Ray-Ban Meta көзілдірігі</string>
+    <string name="rayban_instructions">Meta AI жүйесінде көзілдірікті жұптаңыз. Осы жерге қосылып, көзілдірік камерасына кіруге рұқсат беріңіз. Бейне қоңырау кезінде Proactiview сурет тұрақты болған кезде көзілдірікке ауысады. Егер сурет жоғалса, қол жеткізуге рұқсат етсеңіз, қолданба телефон камерасына алдыңғы планда тұрғанда оралуы мүмкін.</string>
+    <string name="rayban_connect">Метаға қосылыңыз</string>
+    <string name="rayban_disconnect">Метадан ажыратыңыз</string>
+    <string name="rayban_allow">Көзілдірік камерасына кіруге рұқсат беріңіз</string>
+    <string name="rayban_allowed">Көзілдірік камерасына рұқсат берілді.</string>
+    <string name="rayban_disconnected">Meta-ға қосылмаған</string>
+    <string name="rayban_waiting">Meta желісіне қосылған. Көзілдірік қолжетімсіз.</string>
+    <string name="rayban_ready">Көзілдірік қолжетімді</string>
+    <string name="rayban_hint">Қоңырау кезінде таңдалған AI моделі көзілдіріктен кескіндерді алады. Байланысты жоғалтсаңыз, қолданба телефон камерасын пайдалануы мүмкін.</string>
+    <string name="rayban_active">Рэй-Бан көзілдірік камерасы</string>
+    <string name="rayban_fallback">Көзілдірік бейне жоғалды. Телефон камерасын пайдалану.</string>
+    <string name="rayban_connect_first">Алдымен Метаға қосылыңыз.</string>
+    <string name="rayban_denied">Meta AI көзілдірік камерасына кіруге рұқсат бермеді.</string>
+    <string name="rayban_retry">Көзілдірік камерасына кіруге рұқсат беріп, әрекетті қайталаңыз.</string>
+    <string name="rayban_failed">Көзілдірікке қосылу мүмкін болмады. Meta AI тексеріп, әрекетті қайталаңыз.</string>
+    <string name="rayban_unavailable">Көзілдіріктен немесе телефон камерасынан бейне жоқ.</string>
+    <string name="rayban_bluetooth">Көзілдірікті қосу үшін жақын маңдағы құрылғыларға кіруге рұқсат беріңіз.</string>
 </resources>

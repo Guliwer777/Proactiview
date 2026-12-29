@@ -204,4 +204,22 @@
     <string name="tips">ব্যৱহাৰৰ টিপছ</string>
     <string name="speaker_gemini">মডেল</string>
     <string name="duplex_shared">Gemini 4 Live ৰ ছেটিংছ ব্যৱহাৰ কৰক</string>
+    <string name="rayban_title">ৰে-বেন মেটা চশমা</string>
+    <string name="rayban_instructions">আপোনাৰ চশমা মেটা এআইত যোৰ কৰক। ইয়াত সংযোগ কৰক আৰু চশমাৰ কেমেৰালৈ প্ৰৱেশৰ অনুমতি দিয়ক। ভিডিঅ’ কলৰ সময়ত ছবিখন সুস্থিৰ হ’লে প্ৰ’এক্টিভিয়ে চশমালৈ সলনি হয়। যদি ছবিখন হেৰাই যায়, তেন্তে আপুনি প্ৰৱেশৰ অনুমতি দিলে এপটোৱে অগ্ৰভূমিত থকাৰ সময়ত ফোনটোৰ কেমেৰালৈ উভতি যাব পাৰে।</string>
+    <string name="rayban_connect">মেটাৰ সৈতে সংযোগ কৰক</string>
+    <string name="rayban_disconnect">মেটাৰ পৰা সংযোগ বিচ্ছিন্ন কৰক</string>
+    <string name="rayban_allow">চশমাৰ কেমেৰাত প্ৰৱেশৰ অনুমতি দিয়ক</string>
+    <string name="rayban_allowed">চশমাৰ কেমেৰাৰ প্ৰৱেশ অনুমোদিত।</string>
+    <string name="rayban_disconnected">মেটাৰ সৈতে সংযুক্ত নহয়</string>
+    <string name="rayban_waiting">মেটাৰ সৈতে সংযুক্ত। চশমা উপলব্ধ নহয়।</string>
+    <string name="rayban_ready">চশমা উপলব্ধ</string>
+    <string name="rayban_hint">এটা কলৰ সময়ত, নিৰ্বাচিত AI মডেলে আপোনাৰ চশমাৰ পৰা ছবি গ্ৰহণ কৰে। যদি আপুনি সংযোগ হেৰুৱাই পেলায় তেন্তে এপটোৱে ফোনটোৰ কেমেৰা ব্যৱহাৰ কৰিব পাৰে।</string>
+    <string name="rayban_active">ৰে-বেন চশমাৰ কেমেৰা</string>
+    <string name="rayban_fallback">চশমাৰ ভিডিঅ\' হেৰাই গ\'ল। ফোন কেমেৰা ব্যৱহাৰ কৰি।</string>
+    <string name="rayban_connect_first">প্ৰথমে মেটাৰ সৈতে সংযোগ কৰক।</string>
+    <string name="rayban_denied">মেটা এআইয়ে চশমাৰ কেমেৰাত প্ৰৱেশৰ অনুমতি নিদিলে।</string>
+    <string name="rayban_retry">চশমাৰ কেমেৰালৈ প্ৰৱেশৰ অনুমতি দিয়ক আৰু পুনৰ চেষ্টা কৰক।</string>
+    <string name="rayban_failed">চশমাৰ সৈতে সংযোগ কৰিব পৰা নগ’ল। মেটা এআই পৰীক্ষা কৰক আৰু পুনৰ চেষ্টা কৰক।</string>
+    <string name="rayban_unavailable">চশমা বা ফোন কেমেৰাৰ পৰা কোনো ভিডিঅ’ নাই।</string>
+    <string name="rayban_bluetooth">আপোনাৰ চশমা সংযোগ কৰিবলৈ ওচৰৰ ডিভাইচসমূহলৈ অভিগমৰ অনুমতি দিয়ক।</string>
 </resources>

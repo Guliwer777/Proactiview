@@ -204,4 +204,22 @@
     <string name="tips">Съвети за употреба</string>
     <string name="speaker_gemini">Модел</string>
     <string name="duplex_shared">Използване на настройките на Gemini 4 Live</string>
+    <string name="rayban_title">Очила Ray-Ban Meta</string>
+    <string name="rayban_instructions">Сдвоете очилата си в Meta AI. Свържете се тук и разрешете достъп до камерата на очилата. По време на видео разговор Proactiview превключва към очилата, когато картината е стабилна. Ако снимката се загуби, приложението може да се върне към камерата на телефона, докато е на преден план, ако сте разрешили достъп.</string>
+    <string name="rayban_connect">Свържете се с Meta</string>
+    <string name="rayban_disconnect">Прекъснете връзката с Meta</string>
+    <string name="rayban_allow">Разрешете достъп до камерата на очилата</string>
+    <string name="rayban_allowed">Предоставен е достъп до камерата на очилата.</string>
+    <string name="rayban_disconnected">Не е свързан с Meta</string>
+    <string name="rayban_waiting">Свързан с Meta. Очилата не са налични.</string>
+    <string name="rayban_ready">Налични очила</string>
+    <string name="rayban_hint">По време на разговор избраният AI модел получава изображения от вашите очила. Ако загубите връзката, приложението може да използва камерата на телефона.</string>
+    <string name="rayban_active">Камера за очила Ray-Ban</string>
+    <string name="rayban_fallback">Изгубено видео с очила. Използване на камерата на телефона.</string>
+    <string name="rayban_connect_first">Първо се свържете с Meta.</string>
+    <string name="rayban_denied">Meta AI не даде достъп до камерата на очилата.</string>
+    <string name="rayban_retry">Разрешете достъп до камерата на очилата и опитайте отново.</string>
+    <string name="rayban_failed">Не можа да се свърже с очилата. Проверете Meta AI и опитайте отново.</string>
+    <string name="rayban_unavailable">Няма видео от очилата или камерата на телефона.</string>
+    <string name="rayban_bluetooth">Разрешете достъп до устройства наблизо, за да свържете очилата си.</string>
 </resources>

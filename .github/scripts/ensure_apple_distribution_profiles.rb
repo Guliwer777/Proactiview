@@ -72,6 +72,20 @@ end
 
 def ensure_profile(identifier:, profile_type:, label:, certificate:)
   bundle = bundle_resource(identifier)
+  if identifier == "pl.proactivelive.app" && profile_type == "IOS_APP_STORE"
+    bundle_id = bundle.fetch("id")
+    capabilities = collection("/v1/bundleIds/#{bundle_id}/bundleIdCapabilities")
+    unless capabilities.any? { |item| item.dig("attributes", "capabilityType") == "ASSOCIATED_DOMAINS" }
+      request(:post, "/v1/bundleIdCapabilities", {
+        data: {
+          type: "bundleIdCapabilities",
+          attributes: { capabilityType: "ASSOCIATED_DOMAINS" },
+          relationships: { bundleId: { data: { type: "bundleIds", id: bundle_id } } }
+        }
+      })
+    end
+    label = "#{label} Associated Domains"
+  end
   profiles = collection("/v1/bundleIds/#{bundle.fetch("id")}/profiles?limit=200")
   profile = profiles.find do |item|
     attributes = item.fetch("attributes")

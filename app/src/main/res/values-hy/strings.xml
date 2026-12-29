@@ -204,4 +204,22 @@
     <string name="tips">Օգտագործման խորհուրդներ</string>
     <string name="speaker_gemini">Մոդել</string>
     <string name="duplex_shared">Օգտագործել Gemini 4 Live-ի կարգավորումները</string>
+    <string name="rayban_title">Ray-Ban Meta ակնոցներ</string>
+    <string name="rayban_instructions">Միացրեք ձեր ակնոցները Meta AI-ում: Միացեք այստեղ և թույլ տվեք մուտք գործել ակնոցի տեսախցիկ: Տեսազանգի ժամանակ Proactiview-ն անցնում է ակնոցի, երբ նկարը կայուն է: Եթե ​​նկարը կորչում է, հավելվածը կարող է վերադառնալ հեռախոսի տեսախցիկ՝ առաջին պլանում լինելով, եթե թույլ եք տալիս մուտք գործել:</string>
+    <string name="rayban_connect">Միացեք Meta-ին</string>
+    <string name="rayban_disconnect">Անջատեք Meta-ից</string>
+    <string name="rayban_allow">Թույլատրել մուտքը ակնոցի տեսախցիկին</string>
+    <string name="rayban_allowed">Ապակիների տեսախցիկի հասանելիությունը տրված է:</string>
+    <string name="rayban_disconnected">Միացված չէ Meta-ին</string>
+    <string name="rayban_waiting">Միացված է Meta-ին: Ակնոցներն անհասանելի են։</string>
+    <string name="rayban_ready">Առկա ակնոցներ</string>
+    <string name="rayban_hint">Զանգի ժամանակ ընտրված AI մոդելը պատկերներ է ստանում ձեր ակնոցներից: Եթե ​​կորցնեք կապը, հավելվածը կարող է օգտագործել հեռախոսի տեսախցիկը:</string>
+    <string name="rayban_active">Ray-Ban ակնոցի տեսախցիկ</string>
+    <string name="rayban_fallback">Ակնոցների տեսանյութը կորել է. Օգտագործելով հեռախոսի տեսախցիկը:</string>
+    <string name="rayban_connect_first">Նախ միացեք Meta-ին:</string>
+    <string name="rayban_denied">Meta AI-ն թույլ չի տվել մուտք գործել ակնոցի տեսախցիկ:</string>
+    <string name="rayban_retry">Թույլ տվեք մուտք գործել ակնոցի տեսախցիկ և նորից փորձեք:</string>
+    <string name="rayban_failed">Չհաջողվեց միանալ ակնոցներին: Ստուգեք Meta AI-ն և նորից փորձեք:</string>
+    <string name="rayban_unavailable">Ակնոցներից կամ հեռախոսի տեսախցիկից տեսագրություն չկա:</string>
+    <string name="rayban_bluetooth">Թույլ տվեք մուտք գործել մոտակա սարքեր՝ ձեր ակնոցները միացնելու համար:</string>
 </resources>

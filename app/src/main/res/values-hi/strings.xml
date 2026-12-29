@@ -204,4 +204,22 @@
     <string name="tips">उपयोग युक्तियाँ</string>
     <string name="speaker_gemini">नमूना</string>
     <string name="duplex_shared">Gemini 4 Live की सेटिंग का इस्तेमाल करें</string>
+    <string name="rayban_title">रे-बैन मेटा चश्मा</string>
+    <string name="rayban_instructions">मेटा एआई में अपने चश्मे को जोड़ें। यहां कनेक्ट करें और चश्मे के कैमरे तक पहुंच की अनुमति दें। वीडियो कॉल के दौरान, तस्वीर स्थिर होने पर प्रोएक्टिवव्यू चश्मे पर स्विच हो जाता है। यदि चित्र खो जाता है, तो यदि आपने पहुंच की अनुमति दी है तो ऐप अग्रभूमि में रहते हुए फ़ोन कैमरे पर वापस आ सकता है।</string>
+    <string name="rayban_connect">मेटा से कनेक्ट करें</string>
+    <string name="rayban_disconnect">मेटा से डिस्कनेक्ट करें</string>
+    <string name="rayban_allow">चश्मे के कैमरे तक पहुंच की अनुमति दें</string>
+    <string name="rayban_allowed">चश्में कैमरे की पहुंच प्रदान की गई।</string>
+    <string name="rayban_disconnected">मेटा से कनेक्ट नहीं है</string>
+    <string name="rayban_waiting">मेटा से जुड़ा. चश्मा अनुपलब्ध.</string>
+    <string name="rayban_ready">चश्मा उपलब्ध है</string>
+    <string name="rayban_hint">कॉल के दौरान, चयनित AI मॉडल आपके चश्मे से छवियां प्राप्त करता है। यदि आप कनेक्शन खो देते हैं, तो ऐप फ़ोन कैमरे का उपयोग कर सकता है।</string>
+    <string name="rayban_active">रे-बैन चश्मा कैमरा</string>
+    <string name="rayban_fallback">चश्मे का वीडियो खो गया. फ़ोन कैमरे का उपयोग करना.</string>
+    <string name="rayban_connect_first">पहले मेटा से कनेक्ट करें.</string>
+    <string name="rayban_denied">मेटा एआई ने चश्मे के कैमरे तक पहुंच की अनुमति नहीं दी।</string>
+    <string name="rayban_retry">चश्मे के कैमरे तक पहुंच की अनुमति दें और पुनः प्रयास करें।</string>
+    <string name="rayban_failed">चश्मे से कनेक्ट नहीं हो सका. मेटा एआई की जाँच करें और पुनः प्रयास करें।</string>
+    <string name="rayban_unavailable">चश्मे या फ़ोन कैमरे से कोई वीडियो नहीं.</string>
+    <string name="rayban_bluetooth">अपने चश्मे को कनेक्ट करने के लिए आस-पास के उपकरणों तक पहुंच की अनुमति दें।</string>
 </resources>

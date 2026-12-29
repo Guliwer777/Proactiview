@@ -204,4 +204,22 @@
     <string name="tips">Anwendungstipps</string>
     <string name="speaker_gemini">Modell</string>
     <string name="duplex_shared">Einstellungen von Gemini 4 Live verwenden</string>
+    <string name="rayban_title">Ray-Ban Meta-Brille</string>
+    <string name="rayban_instructions">Koppeln Sie Ihre Brille in Meta AI. Hier verbinden und Zugriff auf die Brillenkamera erlauben. Während eines Videoanrufs schaltet Proactiview auf die Brille um, wenn das Bild stabil ist. Wenn das Bild verloren geht, kann die App im Vordergrund zur Telefonkamera zurückkehren, sofern Sie den Zugriff erlaubt haben.</string>
+    <string name="rayban_connect">Mit Meta verbinden</string>
+    <string name="rayban_disconnect">Trennen Sie die Verbindung zu Meta</string>
+    <string name="rayban_allow">Erlauben Sie den Zugriff auf die Brillenkamera</string>
+    <string name="rayban_allowed">Zugriff auf die Brillenkamera gewährt.</string>
+    <string name="rayban_disconnected">Nicht mit Meta verbunden</string>
+    <string name="rayban_waiting">Verbunden mit Meta. Brille nicht verfügbar.</string>
+    <string name="rayban_ready">Brille vorhanden</string>
+    <string name="rayban_hint">Während eines Anrufs empfängt das ausgewählte KI-Modell Bilder von Ihrer Brille. Wenn Sie die Verbindung verlieren, verwendet die App möglicherweise die Telefonkamera.</string>
+    <string name="rayban_active">Ray-Ban-Brillenkamera</string>
+    <string name="rayban_fallback">Brillenvideo verloren. Verwendung der Telefonkamera.</string>
+    <string name="rayban_connect_first">Stellen Sie zunächst eine Verbindung zu Meta her.</string>
+    <string name="rayban_denied">Meta AI gewährte keinen Zugriff auf die Brillenkamera.</string>
+    <string name="rayban_retry">Erlauben Sie den Zugriff auf die Brillenkamera und versuchen Sie es erneut.</string>
+    <string name="rayban_failed">Es konnte keine Verbindung zur Brille hergestellt werden. Überprüfen Sie Meta AI und versuchen Sie es erneut.</string>
+    <string name="rayban_unavailable">Kein Video von der Brille oder der Telefonkamera.</string>
+    <string name="rayban_bluetooth">Erlauben Sie den Zugriff auf Geräte in der Nähe, um Ihre Brille anzuschließen.</string>
 </resources>

@@ -4,3 +4,5 @@
 "NSScreenCaptureUsageDescription" = "„Proactiview“ bendrina ekraną su modeliu, kad apibūdintų, kas matoma.";
 "NSPhotoLibraryUsageDescription" = "Atidarykite užfiksuotus vaizdus";
 "START_CONVERSATION" = "Pradėkite pokalbį";
+"NSBluetoothAlwaysUsageDescription" = "„Proactiview“ naudoja „Bluetooth“, kad prisijungtų prie „Ray-Ban Meta“ akinių.";
+"NSLocalNetworkUsageDescription" = "„Proactiview“ naudoja vietinį tinklą, kad gautų vaizdo įrašus iš „Ray-Ban Meta“ akinių.";

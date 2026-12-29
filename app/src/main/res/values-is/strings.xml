@@ -204,4 +204,22 @@
     <string name="tips">Notkunarráð</string>
     <string name="speaker_gemini">Fyrirmynd</string>
     <string name="duplex_shared">Nota stillingar Gemini 4 Live</string>
+    <string name="rayban_title">Ray-Ban Meta gleraugu</string>
+    <string name="rayban_instructions">Paraðu gleraugun þín í Meta AI. Tengstu hér og leyfðu aðgang að gleraugnamyndavélinni. Meðan á myndsímtali stendur skiptir Proactiview yfir í gleraugun þegar myndin er stöðug. Ef myndin týnist getur appið farið aftur í myndavél símans á meðan það er í forgrunni ef þú leyfðir aðgang.</string>
+    <string name="rayban_connect">Tengstu Meta</string>
+    <string name="rayban_disconnect">Aftengjast Meta</string>
+    <string name="rayban_allow">Leyfðu aðgang að gleraugnamyndavélinni</string>
+    <string name="rayban_allowed">Aðgangur að gleraugu myndavél veittur.</string>
+    <string name="rayban_disconnected">Ekki tengdur við Meta</string>
+    <string name="rayban_waiting">Tengdur Meta. Glös ekki tiltæk.</string>
+    <string name="rayban_ready">Gleraugun fáanleg</string>
+    <string name="rayban_hint">Meðan á símtali stendur fær valin gervigreind líkan myndir af gleraugunum þínum. Ef þú missir sambandið gæti appið notað myndavél símans.</string>
+    <string name="rayban_active">Ray-Ban gleraugu myndavél</string>
+    <string name="rayban_fallback">Gleraugu myndband glatað. Að nota myndavél símans.</string>
+    <string name="rayban_connect_first">Tengstu við Meta fyrst.</string>
+    <string name="rayban_denied">Meta AI veitti ekki aðgang að gleraugnamyndavélinni.</string>
+    <string name="rayban_retry">Leyfðu aðgang að gleraugnamyndavélinni og reyndu aftur.</string>
+    <string name="rayban_failed">Gat ekki tengt við gleraugun. Athugaðu Meta AI og reyndu aftur.</string>
+    <string name="rayban_unavailable">Ekkert myndband frá gleraugunum eða myndavél símans.</string>
+    <string name="rayban_bluetooth">Leyfðu aðgangi að nálægum tækjum til að tengja gleraugun þín.</string>
 </resources>

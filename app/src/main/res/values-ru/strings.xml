@@ -204,4 +204,22 @@
     <string name="tips">Советы по использованию</string>
     <string name="speaker_gemini">Модель</string>
     <string name="duplex_shared">Использовать настройки Gemini 4 Live</string>
+    <string name="rayban_title">очки Ray-Ban Meta</string>
+    <string name="rayban_instructions">Соедините свои очки с помощью Meta AI. Подключитесь здесь и разрешите доступ к камере очков. Во время видеозвонка Proactiview переключается на очки, когда изображение становится стабильным. Если изображение потеряно, приложение может вернуться к камере телефона, находясь на переднем плане, если вы разрешили доступ.</string>
+    <string name="rayban_connect">Подключиться к Мете</string>
+    <string name="rayban_disconnect">Отключиться от Меты</string>
+    <string name="rayban_allow">Разрешить доступ к камере очков</string>
+    <string name="rayban_allowed">Доступ к камере в очках предоставлен.</string>
+    <string name="rayban_disconnected">Не подключен к Мете</string>
+    <string name="rayban_waiting">Подключен к Мете. Очки недоступны.</string>
+    <string name="rayban_ready">Доступны очки</string>
+    <string name="rayban_hint">Во время разговора выбранная модель искусственного интеллекта получает изображение с ваших очков. Если вы потеряете соединение, приложение может использовать камеру телефона.</string>
+    <string name="rayban_active">Камера для очков Ray-Ban</string>
+    <string name="rayban_fallback">Видео в очках потерялось. Использование камеры телефона.</string>
+    <string name="rayban_connect_first">Сначала подключитесь к Мете.</string>
+    <string name="rayban_denied">Meta AI не предоставил доступ к камере очков.</string>
+    <string name="rayban_retry">Разрешите доступ к камере очков и повторите попытку.</string>
+    <string name="rayban_failed">Не удалось подключиться к очкам. Проверьте Meta AI и повторите попытку.</string>
+    <string name="rayban_unavailable">Нет видео ни с очков, ни с камеры телефона.</string>
+    <string name="rayban_bluetooth">Разрешите доступ близлежащим устройствам для подключения очков.</string>
 </resources>

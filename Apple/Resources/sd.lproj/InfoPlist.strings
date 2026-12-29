@@ -4,3 +4,5 @@
 "NSScreenCaptureUsageDescription" = "Proactivew توهان جي اسڪرين کي ماڊل سان شيئر ڪري ٿو بيان ڪرڻ لاءِ جيڪو نظر اچي رهيو آهي.";
 "NSPhotoLibraryUsageDescription" = "قبضو ڪيل تصويرون کوليو";
 "START_CONVERSATION" = "گفتگو شروع ڪريو";
+"NSBluetoothAlwaysUsageDescription" = "Proactiview بلوٽوت استعمال ڪري ٿو Ray-Ban Meta گلاسز سان ڳنڍڻ لاءِ.";
+"NSLocalNetworkUsageDescription" = "Proactiview استعمال ڪري ٿو مقامي نيٽ ورڪ Ray-Ban Meta گلاسز کان وڊيو حاصل ڪرڻ لاءِ.";

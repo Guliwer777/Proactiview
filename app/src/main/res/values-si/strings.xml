@@ -204,4 +204,22 @@
     <string name="tips">භාවිත ඉඟි</string>
     <string name="speaker_gemini">ආකෘතිය</string>
     <string name="duplex_shared">Gemini 4 Live සැකසුම් භාවිත කරන්න</string>
+    <string name="rayban_title">රේ-බෑන් මෙටා වීදුරු</string>
+    <string name="rayban_instructions">Meta AI හි ඔබේ කණ්ණාඩි යුගල කරන්න. මෙහි සම්බන්ධ වී වීදුරු කැමරාවට ප්‍රවේශ වීමට ඉඩ දෙන්න. වීඩියෝ ඇමතුමක් අතරතුර, පින්තූරය ස්ථායී වූ විට Proactiview වීදුරු වෙත මාරු වේ. පින්තූරය නැති වුවහොත්, ඔබ ප්‍රවේශයට ඉඩ දුන්නේ නම්, යෙදුමට පෙරබිමේ සිටියදී දුරකථන කැමරාව වෙත ආපසු යා හැක.</string>
+    <string name="rayban_connect">Meta වෙත සම්බන්ධ කරන්න</string>
+    <string name="rayban_disconnect">Meta වෙතින් විසන්ධි කරන්න</string>
+    <string name="rayban_allow">වීදුරු කැමරාවට ප්‍රවේශ වීමට ඉඩ දෙන්න</string>
+    <string name="rayban_allowed">වීදුරු කැමරා ප්‍රවේශය ලබා දී ඇත.</string>
+    <string name="rayban_disconnected">Meta වෙත සම්බන්ධ නොවේ</string>
+    <string name="rayban_waiting">Meta වෙත සම්බන්ධ කර ඇත. කණ්නාඩි නොමැත.</string>
+    <string name="rayban_ready">කණ්නාඩි තිබේ</string>
+    <string name="rayban_hint">ඇමතුමක් අතරතුර, තෝරාගත් AI ආකෘතියට ඔබේ කණ්ණාඩියෙන් රූප ලැබේ. ඔබට සම්බන්ධතාවය නැති වුවහොත්, යෙදුම දුරකථන කැමරාව භාවිත කළ හැක.</string>
+    <string name="rayban_active">රේ-බෑන් වීදුරු කැමරාව</string>
+    <string name="rayban_fallback">කණ්නාඩි වීඩියෝව නැති විය. දුරකථන කැමරාව භාවිතා කිරීම.</string>
+    <string name="rayban_connect_first">පළමුව Meta වෙත සම්බන්ධ වන්න.</string>
+    <string name="rayban_denied">Meta AI වීදුරු කැමරාවට ප්‍රවේශය ලබා දුන්නේ නැත.</string>
+    <string name="rayban_retry">වීදුරු කැමරාවට ප්‍රවේශ වීමට ඉඩ දී නැවත උත්සාහ කරන්න.</string>
+    <string name="rayban_failed">වීදුරුවලට සම්බන්ධ වීමට නොහැකි විය. Meta AI පරීක්ෂා කර නැවත උත්සාහ කරන්න.</string>
+    <string name="rayban_unavailable">වීදුරුවලින් හෝ දුරකථන කැමරාවෙන් වීඩියෝ නොමැත.</string>
+    <string name="rayban_bluetooth">ඔබගේ වීදුරු සම්බන්ධ කිරීමට අවට උපාංග වෙත ප්‍රවේශ වීමට ඉඩ දෙන්න.</string>
 </resources>

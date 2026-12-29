@@ -203,4 +203,22 @@
     <string name="switch_to_back">Switch to the rear camera</string>
     <string name="tips">Usage tips</string>
     <string name="duplex_shared">Use Gemini 4 Live settings</string>
+    <string name="rayban_title">Ray-Ban Meta glasses</string>
+    <string name="rayban_instructions">Pair your glasses in Meta AI. Connect here and allow access to the glasses camera. During a video call, Proactiview switches to the glasses when the picture is stable. If the picture is lost, the app can return to the phone camera while in the foreground if you allowed access.</string>
+    <string name="rayban_connect">Connect to Meta</string>
+    <string name="rayban_disconnect">Disconnect from Meta</string>
+    <string name="rayban_allow">Allow access to the glasses camera</string>
+    <string name="rayban_allowed">Glasses camera access granted.</string>
+    <string name="rayban_disconnected">Not connected to Meta</string>
+    <string name="rayban_waiting">Connected to Meta. Glasses unavailable.</string>
+    <string name="rayban_ready">Glasses available</string>
+    <string name="rayban_hint">During a call, the selected AI model receives images from your glasses. If you lose the connection, the app may use the phone camera.</string>
+    <string name="rayban_active">Ray-Ban glasses camera</string>
+    <string name="rayban_fallback">Glasses video lost. Using the phone camera.</string>
+    <string name="rayban_connect_first">Connect to Meta first.</string>
+    <string name="rayban_denied">Meta AI did not grant access to the glasses camera.</string>
+    <string name="rayban_retry">Allow access to the glasses camera and try again.</string>
+    <string name="rayban_failed">Could not connect to the glasses. Check Meta AI and try again.</string>
+    <string name="rayban_unavailable">No video from the glasses or the phone camera.</string>
+    <string name="rayban_bluetooth">Allow access to nearby devices to connect your glasses.</string>
 </resources>

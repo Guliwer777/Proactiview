@@ -204,4 +204,22 @@
     <string name="tips">Uso nisqamanta yuyaychaykuna</string>
     <string name="speaker_gemini">Qatina</string>
     <string name="duplex_shared">Gemini 4 Live nisqapa churanankunata llamk’achiy</string>
+    <string name="rayban_title">Ray-Ban Meta lentes</string>
+    <string name="rayban_instructions">Lentesniykikunata Meta AI nisqapi tupachiy. Kaypi tinkiy hinaspa lentes cámaraman yaykuyta saqiy. Video llamada kachkaptin, Proactiview lentesman tikran mayk\'aq siq\'i mana kuyusqachu. Sichus siq’i chinkapun chayqa, chay app kutiyta atinman telefono cámaraman ñawpaqpi kachkaspa sichus yaykuyta saqirqanki.</string>
+    <string name="rayban_connect">Meta nisqawan tinkiy</string>
+    <string name="rayban_disconnect">Meta nisqamanta t’aqanakuy</string>
+    <string name="rayban_allow">Lentes camaraman yaykuyta saqiy</string>
+    <string name="rayban_allowed">Lentes cámaraman yaykuy qusqa.</string>
+    <string name="rayban_disconnected">Mana Meta nisqawan tinkisqachu</string>
+    <string name="rayban_waiting">Meta nisqawan tinkisqa. Lentes mana tarikuq.</string>
+    <string name="rayban_ready">Lenteskuna kan</string>
+    <string name="rayban_hint">Huk waqyay pachapi, akllasqa AI modeloqa lentesniykimanta siq\'ikunata chaskikun. Sichus tinkiyta chinkachinki, chay app telefono cámarata llamk\'achinman.</string>
+    <string name="rayban_active">Ray-Ban lentes cámara</string>
+    <string name="rayban_fallback">Lentes video chinkasqa. Telefonopa cámara nisqawan yanapachikuspa.</string>
+    <string name="rayban_connect_first">Ñawpaqtaqa Meta nisqawan tinkuchiy.</string>
+    <string name="rayban_denied">Meta AI mana lentes cámaraman yaykuyta qurqanchu.</string>
+    <string name="rayban_retry">Lentes cámaraman yaykuyta saqiy chaymanta wakmanta kallpachakuy.</string>
+    <string name="rayban_failed">Mana lenteswan tinkiyta atirqanchu. Meta AI nisqapi qhaway hinaspa hukmanta kallpachakuy.</string>
+    <string name="rayban_unavailable">Mana video lentesmanta nitaq telefono cámaramanta.</string>
+    <string name="rayban_bluetooth">Saqiy qaylla dispositivokunaman yaykuyta lentesniyki tinkinapaq.</string>
 </resources>

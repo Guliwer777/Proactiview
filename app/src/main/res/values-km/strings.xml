@@ -204,4 +204,22 @@
     <string name="tips">ការណែនាំអំពីការប្រើប្រាស់</string>
     <string name="speaker_gemini">គំរូ</string>
     <string name="duplex_shared">ប្រើការកំណត់របស់ Gemini 4 Live</string>
+    <string name="rayban_title">វ៉ែនតា Ray-Ban Meta</string>
+    <string name="rayban_instructions">ផ្គូផ្គងវ៉ែនតារបស់អ្នកនៅក្នុង Meta AI ។ ភ្ជាប់នៅទីនេះ ហើយអនុញ្ញាតឱ្យចូលប្រើកាមេរ៉ាវ៉ែនតា។ កំឡុងពេលហៅជាវីដេអូ Proactiview ប្តូរទៅវ៉ែនតា នៅពេលដែលរូបភាពមានស្ថេរភាព។ ប្រសិនបើរូបភាពត្រូវបានបាត់បង់ កម្មវិធីអាចត្រឡប់ទៅកាមេរ៉ាទូរសព្ទវិញ ខណៈពេលដែលនៅផ្ទៃខាងមុខ ប្រសិនបើអ្នកបានអនុញ្ញាតឱ្យចូលប្រើ។</string>
+    <string name="rayban_connect">ភ្ជាប់ទៅមេតា</string>
+    <string name="rayban_disconnect">ផ្តាច់ចេញពីមេតា</string>
+    <string name="rayban_allow">អនុញ្ញាតឱ្យចូលប្រើកាមេរ៉ាវ៉ែនតា</string>
+    <string name="rayban_allowed">ការចូលប្រើកាមេរ៉ាវ៉ែនតាត្រូវបានអនុញ្ញាត។</string>
+    <string name="rayban_disconnected">មិនបានភ្ជាប់ទៅមេតាទេ។</string>
+    <string name="rayban_waiting">បានភ្ជាប់ទៅមេតា។ វ៉ែនតាមិនអាចប្រើបាន។</string>
+    <string name="rayban_ready">វ៉ែនតាដែលអាចប្រើបាន</string>
+    <string name="rayban_hint">ក្នុងអំឡុងពេលហៅទូរសព្ទ ម៉ូដែល AI ដែលបានជ្រើសរើសនឹងទទួលបានរូបភាពពីវ៉ែនតារបស់អ្នក។ ប្រសិនបើអ្នកបាត់បង់ការតភ្ជាប់ កម្មវិធីអាចនឹងប្រើកាមេរ៉ាទូរសព្ទ។</string>
+    <string name="rayban_active">កាមេរ៉ាវ៉ែនតា Ray-Ban</string>
+    <string name="rayban_fallback">វីដេអូបាត់វ៉ែនតា។ ដោយប្រើកាមេរ៉ាទូរស័ព្ទ។</string>
+    <string name="rayban_connect_first">ភ្ជាប់ទៅ Meta ជាមុនសិន។</string>
+    <string name="rayban_denied">Meta AI មិនបានផ្តល់សិទ្ធិចូលប្រើកាមេរ៉ាវ៉ែនតាទេ។</string>
+    <string name="rayban_retry">អនុញ្ញាតឱ្យចូលប្រើកាមេរ៉ាវ៉ែនតា ហើយព្យាយាមម្តងទៀត។</string>
+    <string name="rayban_failed">មិនអាចភ្ជាប់ទៅវ៉ែនតាបានទេ។ ពិនិត្យ Meta AI ហើយព្យាយាមម្តងទៀត។</string>
+    <string name="rayban_unavailable">គ្មានវីដេអូពីវ៉ែនតា ឬកាមេរ៉ាទូរសព្ទទេ។</string>
+    <string name="rayban_bluetooth">អនុញ្ញាតឱ្យចូលប្រើឧបករណ៍នៅក្បែរនោះ ដើម្បីភ្ជាប់វ៉ែនតារបស់អ្នក។</string>
 </resources>

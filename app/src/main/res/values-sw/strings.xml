@@ -204,4 +204,22 @@
     <string name="tips">Vidokezo vya matumizi</string>
     <string name="speaker_gemini">Mfano</string>
     <string name="duplex_shared">Tumia mipangilio ya Gemini 4 Live</string>
+    <string name="rayban_title">Ray-Ban glasi za Meta</string>
+    <string name="rayban_instructions">Oanisha miwani yako katika Meta AI. Unganisha hapa na uruhusu ufikiaji wa kamera ya miwani. Wakati wa simu ya video, Proactiview hubadilisha hadi miwani wakati picha ni thabiti. Ikiwa picha itapotea, programu inaweza kurudi kwenye kamera ya simu ikiwa iko mbele ikiwa umeruhusu ufikiaji.</string>
+    <string name="rayban_connect">Unganisha kwa Meta</string>
+    <string name="rayban_disconnect">Tenganisha kutoka kwa Meta</string>
+    <string name="rayban_allow">Ruhusu ufikiaji wa kamera ya miwani</string>
+    <string name="rayban_allowed">Ufikiaji wa kamera ya miwani umetolewa.</string>
+    <string name="rayban_disconnected">Haijaunganishwa kwenye Meta</string>
+    <string name="rayban_waiting">Imeunganishwa na Meta. Miwani haipatikani.</string>
+    <string name="rayban_ready">Miwani inapatikana</string>
+    <string name="rayban_hint">Wakati wa simu, mtindo uliochaguliwa wa AI hupokea picha kutoka kwa miwani yako. Ukipoteza muunganisho, programu inaweza kutumia kamera ya simu.</string>
+    <string name="rayban_active">Kamera ya miwani ya Ray-Ban</string>
+    <string name="rayban_fallback">Video ya glasi imepotea. Kwa kutumia kamera ya simu.</string>
+    <string name="rayban_connect_first">Unganisha kwenye Meta kwanza.</string>
+    <string name="rayban_denied">Meta AI haikutoa ufikiaji wa kamera ya miwani.</string>
+    <string name="rayban_retry">Ruhusu ufikiaji wa kamera ya miwani na ujaribu tena.</string>
+    <string name="rayban_failed">Haikuweza kuunganisha kwenye miwani. Angalia Meta AI na ujaribu tena.</string>
+    <string name="rayban_unavailable">Hakuna video kutoka kwa glasi au kamera ya simu.</string>
+    <string name="rayban_bluetooth">Ruhusu ufikiaji wa vifaa vilivyo karibu ili kuunganisha miwani yako.</string>
 </resources>

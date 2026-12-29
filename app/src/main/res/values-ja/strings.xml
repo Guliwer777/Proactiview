@@ -204,4 +204,22 @@
     <string name="tips">使い方のヒント</string>
     <string name="speaker_gemini">モデル</string>
     <string name="duplex_shared">Gemini 4 Live の設定を使用する</string>
+    <string name="rayban_title">レイバン メタ メガネ</string>
+    <string name="rayban_instructions">Meta AI でメガネをペアリングします。ここに接続し、メガネ型カメラへのアクセスを許可します。ビデオ通話中、画像が安定すると Proactiview はメガネに切り替わります。写真が失われた場合、アクセスを許可していれば、アプリはフォアグラウンドで携帯電話のカメラに戻ることができます。</string>
+    <string name="rayban_connect">メタに接続する</string>
+    <string name="rayban_disconnect">メタから切断する</string>
+    <string name="rayban_allow">メガネ型カメラへのアクセスを許可する</string>
+    <string name="rayban_allowed">メガネカメラへのアクセスが許可されました。</string>
+    <string name="rayban_disconnected">メタに接続されていません</string>
+    <string name="rayban_waiting">メタに接続されています。メガネはご利用いただけません。</string>
+    <string name="rayban_ready">メガネもご利用いただけます</string>
+    <string name="rayban_hint">通話中に、選択した AI モデルがメガネから画像を受信します。接続が失われた場合、アプリは携帯電話のカメラを使用する可能性があります。</string>
+    <string name="rayban_active">レイバンのメガネ型カメラ</string>
+    <string name="rayban_fallback">メガネのビデオが紛失しました。携帯電話のカメラを使用する。</string>
+    <string name="rayban_connect_first">まずメタに接続します。</string>
+    <string name="rayban_denied">メタ AI はメガネ型カメラへのアクセスを許可しませんでした。</string>
+    <string name="rayban_retry">メガネ型カメラへのアクセスを許可して、もう一度お試しください。</string>
+    <string name="rayban_failed">メガネに接続できませんでした。メタ AI を確認して再試行してください。</string>
+    <string name="rayban_unavailable">メガネや携帯電話のカメラからの映像はありません。</string>
+    <string name="rayban_bluetooth">メガネを接続するために近くのデバイスへのアクセスを許可します。</string>
 </resources>

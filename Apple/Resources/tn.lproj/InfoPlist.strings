@@ -4,3 +4,5 @@
 "NSScreenCaptureUsageDescription" = "Proactiview e abelana sekerini sa gago le sekao go tlhalosa se se bonalang.";
 "NSPhotoLibraryUsageDescription" = "Bula ditshwantsho tse di tserweng";
 "START_CONVERSATION" = "Simolola motlotlo";
+"NSBluetoothAlwaysUsageDescription" = "Proactiview e dirisa Bluetooth go golagana le digalase tsa Ray-Ban Meta.";
+"NSLocalNetworkUsageDescription" = "Proactiview e dirisa mafaratlhatlha a selegae go amogela bidio go tswa mo digalaseng tsa Ray-Ban Meta.";

@@ -204,4 +204,22 @@
     <string name="tips">Mga tip sa paggamit</string>
     <string name="speaker_gemini">Modelo</string>
     <string name="duplex_shared">Gamitin ang mga setting ng Gemini 4 Live</string>
+    <string name="rayban_title">Salamin ng Ray-Ban Meta</string>
+    <string name="rayban_instructions">Ipares ang iyong salamin sa Meta AI. Kumonekta dito at payagan ang access sa camera ng salamin. Sa isang video call, lilipat ang Proactiview sa mga salamin kapag ang larawan ay stable. Kung nawala ang larawan, maaaring bumalik ang app sa camera ng telepono habang nasa foreground kung pinapayagan mo ang pag-access.</string>
+    <string name="rayban_connect">Kumonekta sa Meta</string>
+    <string name="rayban_disconnect">Idiskonekta mula sa Meta</string>
+    <string name="rayban_allow">Payagan ang access sa camera ng salamin</string>
+    <string name="rayban_allowed">Ibinigay ang access sa camera ng salamin.</string>
+    <string name="rayban_disconnected">Hindi konektado sa Meta</string>
+    <string name="rayban_waiting">Nakakonekta sa Meta. Hindi available ang mga salamin.</string>
+    <string name="rayban_ready">Available ang mga salamin</string>
+    <string name="rayban_hint">Sa panahon ng isang tawag, ang napiling modelo ng AI ay tumatanggap ng mga larawan mula sa iyong salamin. Kung mawalan ka ng koneksyon, maaaring gamitin ng app ang camera ng telepono.</string>
+    <string name="rayban_active">Camera ng salamin ng Ray-Ban</string>
+    <string name="rayban_fallback">Nawala ang video sa salamin. Gamit ang camera ng telepono.</string>
+    <string name="rayban_connect_first">Kumonekta muna sa Meta.</string>
+    <string name="rayban_denied">Hindi nagbigay ng access ang Meta AI sa glasses camera.</string>
+    <string name="rayban_retry">Payagan ang access sa camera ng salamin at subukang muli.</string>
+    <string name="rayban_failed">Hindi makakonekta sa salamin. Suriin ang Meta AI at subukang muli.</string>
+    <string name="rayban_unavailable">Walang video mula sa salamin o camera ng telepono.</string>
+    <string name="rayban_bluetooth">Payagan ang access sa mga kalapit na device para ikonekta ang iyong salamin.</string>
 </resources>

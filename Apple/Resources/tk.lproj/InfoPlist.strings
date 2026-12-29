@@ -4,3 +4,5 @@
 "NSScreenCaptureUsageDescription" = "“Proactiview” görünýän zady suratlandyrmak üçin ekranyňyzy model bilen paýlaşýar.";
 "NSPhotoLibraryUsageDescription" = "Surata alnan suratlary açyň";
 "START_CONVERSATION" = "Söhbetdeşlige başlaň";
+"NSBluetoothAlwaysUsageDescription" = "“Proactiview” “Ray-Ban Meta” äýnegine birikmek üçin “Bluetooth” ulanýar.";
+"NSLocalNetworkUsageDescription" = "“Proactiview” “Ray-Ban Meta” äýneginden wideo almak üçin ýerli tory ulanýar.";

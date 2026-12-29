@@ -4,3 +4,5 @@
 "NSScreenCaptureUsageDescription" = "प्रोएक्टिभ्युले देख्न सक्ने कुराको वर्णन गर्न मोडेलसँग तपाईंको स्क्रिन साझेदारी गर्दछ।";
 "NSPhotoLibraryUsageDescription" = "खिचिएका तस्बिरहरू खोल्नुहोस्";
 "START_CONVERSATION" = "कुराकानी सुरु गर्नुहोस्";
+"NSBluetoothAlwaysUsageDescription" = "Proactiveew ले रे-ब्यान मेटा चश्मा जडान गर्न ब्लुटुथ प्रयोग गर्दछ।";
+"NSLocalNetworkUsageDescription" = "Proactiview ले रे-बान मेटा चश्माबाट भिडियो प्राप्त गर्न स्थानीय नेटवर्क प्रयोग गर्दछ।";

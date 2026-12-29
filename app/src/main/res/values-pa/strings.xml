@@ -204,4 +204,22 @@
     <string name="tips">ਵਰਤੋਂ ਦੇ ਸੁਝਾਅ</string>
     <string name="speaker_gemini">ਮਾਡਲ</string>
     <string name="duplex_shared">Gemini 4 Live ਦੀਆਂ ਸੈਟਿੰਗਾਂ ਵਰਤੋ</string>
+    <string name="rayban_title">ਰੇ-ਬੈਨ ਮੈਟਾ ਗਲਾਸ</string>
+    <string name="rayban_instructions">Meta AI ਵਿੱਚ ਆਪਣੇ ਐਨਕਾਂ ਨੂੰ ਜੋੜੋ। ਇੱਥੇ ਕਨੈਕਟ ਕਰੋ ਅਤੇ ਐਨਕਾਂ ਵਾਲੇ ਕੈਮਰੇ ਤੱਕ ਪਹੁੰਚ ਦੀ ਇਜਾਜ਼ਤ ਦਿਓ। ਵੀਡੀਓ ਕਾਲ ਦੇ ਦੌਰਾਨ, ਜਦੋਂ ਤਸਵੀਰ ਸਥਿਰ ਹੁੰਦੀ ਹੈ ਤਾਂ ਪ੍ਰੋਐਕਟਿਵਿਊ ਐਨਕਾਂ \'ਤੇ ਸਵਿਚ ਕਰਦਾ ਹੈ। ਜੇਕਰ ਤਸਵੀਰ ਗੁੰਮ ਹੋ ਜਾਂਦੀ ਹੈ, ਜੇਕਰ ਤੁਸੀਂ ਐਕਸੈਸ ਦੀ ਇਜਾਜ਼ਤ ਦਿੰਦੇ ਹੋ, ਤਾਂ ਐਪ ਫੋਰਗਰਾਉਂਡ ਵਿੱਚ ਹੁੰਦੇ ਹੋਏ ਫ਼ੋਨ ਕੈਮਰੇ \'ਤੇ ਵਾਪਸ ਆ ਸਕਦੀ ਹੈ।</string>
+    <string name="rayban_connect">ਮੈਟਾ ਨਾਲ ਕਨੈਕਟ ਕਰੋ</string>
+    <string name="rayban_disconnect">ਮੈਟਾ ਤੋਂ ਡਿਸਕਨੈਕਟ ਕਰੋ</string>
+    <string name="rayban_allow">ਐਨਕਾਂ ਵਾਲੇ ਕੈਮਰੇ ਤੱਕ ਪਹੁੰਚ ਕਰਨ ਦਿਓ</string>
+    <string name="rayban_allowed">ਗਲਾਸ ਕੈਮਰੇ ਦੀ ਪਹੁੰਚ ਦਿੱਤੀ ਗਈ।</string>
+    <string name="rayban_disconnected">ਮੈਟਾ ਨਾਲ ਕਨੈਕਟ ਨਹੀਂ ਹੈ</string>
+    <string name="rayban_waiting">ਮੈਟਾ ਨਾਲ ਕਨੈਕਟ ਕੀਤਾ ਗਿਆ। ਐਨਕਾਂ ਉਪਲਬਧ ਨਹੀਂ ਹਨ।</string>
+    <string name="rayban_ready">ਐਨਕਾਂ ਉਪਲਬਧ ਹਨ</string>
+    <string name="rayban_hint">ਇੱਕ ਕਾਲ ਦੇ ਦੌਰਾਨ, ਚੁਣਿਆ ਗਿਆ AI ਮਾਡਲ ਤੁਹਾਡੇ ਐਨਕਾਂ ਤੋਂ ਚਿੱਤਰ ਪ੍ਰਾਪਤ ਕਰਦਾ ਹੈ। ਜੇਕਰ ਤੁਸੀਂ ਕਨੈਕਸ਼ਨ ਗੁਆ ​​ਦਿੰਦੇ ਹੋ, ਤਾਂ ਐਪ ਫ਼ੋਨ ਕੈਮਰੇ ਦੀ ਵਰਤੋਂ ਕਰ ਸਕਦੀ ਹੈ।</string>
+    <string name="rayban_active">ਰੇ-ਬੈਨ ਗਲਾਸ ਕੈਮਰਾ</string>
+    <string name="rayban_fallback">ਐਨਕਾਂ ਦੀ ਵੀਡੀਓ ਗੁੰਮ ਹੋ ਗਈ। ਫ਼ੋਨ ਕੈਮਰੇ ਦੀ ਵਰਤੋਂ ਕਰਦੇ ਹੋਏ।</string>
+    <string name="rayban_connect_first">ਪਹਿਲਾਂ ਮੈਟਾ ਨਾਲ ਜੁੜੋ।</string>
+    <string name="rayban_denied">Meta AI ਨੇ ਗਲਾਸ ਕੈਮਰੇ ਤੱਕ ਪਹੁੰਚ ਨਹੀਂ ਦਿੱਤੀ।</string>
+    <string name="rayban_retry">ਐਨਕਾਂ ਵਾਲੇ ਕੈਮਰੇ ਤੱਕ ਪਹੁੰਚ ਕਰਨ ਦਿਓ ਅਤੇ ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ।</string>
+    <string name="rayban_failed">ਐਨਕਾਂ ਨਾਲ ਕਨੈਕਟ ਨਹੀਂ ਕੀਤਾ ਜਾ ਸਕਿਆ। Meta AI ਦੀ ਜਾਂਚ ਕਰੋ ਅਤੇ ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ।</string>
+    <string name="rayban_unavailable">ਐਨਕਾਂ ਜਾਂ ਫ਼ੋਨ ਕੈਮਰੇ ਤੋਂ ਕੋਈ ਵੀਡੀਓ ਨਹੀਂ।</string>
+    <string name="rayban_bluetooth">ਆਪਣੇ ਐਨਕਾਂ ਨੂੰ ਕਨੈਕਟ ਕਰਨ ਲਈ ਨੇੜਲੇ ਡਿਵਾਈਸਾਂ ਤੱਕ ਪਹੁੰਚ ਦੀ ਆਗਿਆ ਦਿਓ।</string>
 </resources>

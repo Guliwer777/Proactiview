@@ -204,4 +204,22 @@
     <string name="tips">Совети за употреба</string>
     <string name="speaker_gemini">Модел</string>
     <string name="duplex_shared">Користи ги поставките на Gemini 4 Live</string>
+    <string name="rayban_title">Ray-Ban Мета очила</string>
+    <string name="rayban_instructions">Спарете ги очилата во Meta AI. Поврзете се овде и овозможете пристап до камерата на очилата. За време на видео повик, Proactiview се префрла на очилата кога сликата е стабилна. Ако сликата се изгуби, апликацијата може да се врати на камерата на телефонот додека е во преден план, доколку дозволите пристап.</string>
+    <string name="rayban_connect">Поврзете се со Мета</string>
+    <string name="rayban_disconnect">Исклучете се од Мета</string>
+    <string name="rayban_allow">Дозволете пристап до камерата на очилата</string>
+    <string name="rayban_allowed">Доделен е пристап до камерата за очила.</string>
+    <string name="rayban_disconnected">Не е поврзан со Мета</string>
+    <string name="rayban_waiting">Поврзан со Мета. Очилата се недостапни.</string>
+    <string name="rayban_ready">Достапни чаши</string>
+    <string name="rayban_hint">За време на повик, избраниот модел со вештачка интелигенција добива слики од вашите очила. Ако ја изгубите врската, апликацијата може да ја користи камерата на телефонот.</string>
+    <string name="rayban_active">Реј-бан камера за очила</string>
+    <string name="rayban_fallback">Изгубено видео за очила. Користење на камерата на телефонот.</string>
+    <string name="rayban_connect_first">Прво поврзете се со Мета.</string>
+    <string name="rayban_denied">Мета вештачката интелигенција не дозволи пристап до камерата на очилата.</string>
+    <string name="rayban_retry">Дозволете пристап до камерата на очилата и обидете се повторно.</string>
+    <string name="rayban_failed">Не можеше да се поврзе со очилата. Проверете ја Meta AI и обидете се повторно.</string>
+    <string name="rayban_unavailable">Нема видео од очилата или камерата на телефонот.</string>
+    <string name="rayban_bluetooth">Дозволете пристап до уредите во близина за да ги поврзете вашите очила.</string>
 </resources>

@@ -204,4 +204,22 @@
     <string name="tips">เคล็ดลับการใช้งาน</string>
     <string name="speaker_gemini">แบบอย่าง</string>
     <string name="duplex_shared">ใช้การตั้งค่าของ Gemini 4 Live</string>
+    <string name="rayban_title">แว่น Ray Ban Meta</string>
+    <string name="rayban_instructions">จับคู่แว่นตาของคุณใน Meta AI เชื่อมต่อที่นี่และอนุญาตให้เข้าถึงกล้องแว่นตา ในระหว่างการโทรวิดีโอ Proactiview จะสลับไปที่แว่นตาเมื่อภาพมีเสถียรภาพ หากรูปภาพหายไป แอปสามารถกลับไปที่กล้องของโทรศัพท์ได้ในขณะที่อยู่เบื้องหน้าหากคุณอนุญาตให้เข้าถึงได้</string>
+    <string name="rayban_connect">เชื่อมต่อกับเมตา</string>
+    <string name="rayban_disconnect">ตัดการเชื่อมต่อจาก Meta</string>
+    <string name="rayban_allow">อนุญาตให้เข้าถึงกล้องแว่นตา</string>
+    <string name="rayban_allowed">อนุญาตให้เข้าถึงกล้องแว่นตาแล้ว</string>
+    <string name="rayban_disconnected">ไม่ได้เชื่อมต่อกับ Meta</string>
+    <string name="rayban_waiting">เชื่อมต่อกับเมตา แว่นตาไม่พร้อมใช้งาน</string>
+    <string name="rayban_ready">แว่นใช้ได้</string>
+    <string name="rayban_hint">ในระหว่างการโทร โมเดล AI ที่เลือกจะรับภาพจากแว่นตาของคุณ หากคุณขาดการเชื่อมต่อ แอปอาจใช้กล้องในโทรศัพท์</string>
+    <string name="rayban_active">กล้องแว่นเรย์แบน</string>
+    <string name="rayban_fallback">วิดีโอแว่นตาหายไป การใช้กล้องโทรศัพท์</string>
+    <string name="rayban_connect_first">เชื่อมต่อกับ Meta ก่อน</string>
+    <string name="rayban_denied">Meta AI ไม่อนุญาตให้เข้าถึงกล้องแว่นตา</string>
+    <string name="rayban_retry">อนุญาตให้เข้าถึงกล้องแว่นตาแล้วลองอีกครั้ง</string>
+    <string name="rayban_failed">ไม่สามารถเชื่อมต่อกับแว่นตาได้ ตรวจสอบ Meta AI แล้วลองอีกครั้ง</string>
+    <string name="rayban_unavailable">ไม่มีวิดีโอจากแว่นตาหรือกล้องโทรศัพท์</string>
+    <string name="rayban_bluetooth">อนุญาตให้เข้าถึงอุปกรณ์ใกล้เคียงเพื่อเชื่อมต่อแว่นตาของคุณ</string>
 </resources>

@@ -225,7 +225,17 @@ jobs:
           APP_STORE_CONNECT_KEY_ID: ${{ secrets.APP_STORE_CONNECT_KEY_ID }}
           APP_STORE_CONNECT_ISSUER_ID: ${{ secrets.APP_STORE_CONNECT_ISSUER_ID }}
           VALIDATE_ONLY: ${{ inputs.validate_only }}
+          META_APP_ID: ${{ secrets.META_APP_ID }}
+          META_CLIENT_TOKEN: ${{ secrets.META_CLIENT_TOKEN }}
         run: |
+          if [[ -n "$META_APP_ID" && -n "$META_CLIENT_TOKEN" ]]; then
+            [[ "$META_APP_ID" =~ ^[0-9]+$ && "$META_CLIENT_TOKEN" =~ ^[a-zA-Z0-9._|+=-]+$ ]]
+            umask 077
+            config=Supporting/Meta.local.xcconfig
+            test ! -e "$config"
+            trap 'rm -f -- "$config"' EXIT
+            printf 'META_APP_ID = %s\nMETA_CLIENT_TOKEN = %s\n' "$META_APP_ID" "$META_CLIENT_TOKEN" > "$config"
+          fi
           KEY_PATH="$RUNNER_TEMP/appstoreconnect/private_keys/AuthKey_${APP_STORE_CONNECT_KEY_ID}.p8"
           xcodebuild -project Proactiview.xcodeproj \
             -scheme Proactiview-iOS \

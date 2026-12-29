@@ -74,6 +74,10 @@ actor GeminiLiveTransport {
     private var continuation: AsyncThrowingStream<Event, Error>.Continuation?
     private var streamID: UUID?
     private var openAi: OpenAiLiveTransport?
+#if os(iOS)
+    private var duplexRTC: DuplexRTC?
+    func setDuplexMicrophone(_ enabled: Bool) async { await duplexRTC?.microphone(enabled) }
+#endif
     private var configuration: GeminiLiveConfiguration?
     private var apiKey: String?
     private var resumptionHandle: String?
@@ -124,7 +128,19 @@ actor GeminiLiveTransport {
         duplexID = nil
         duplexTranscripts.removeAll()
         if configuration.useDuplex {
+#if os(iOS)
+            guard let output = continuation, let id = streamID,
+                  var payload = try JSONSerialization.jsonObject(with: DuplexProtocol.setup(configuration)) as? [String: Any]
+            else { throw GeminiLiveError.invalidResponse }
+            payload.removeValue(forKey: "event_type")
+            let body = try JSONSerialization.data(withJSONObject: payload)
+            let rtc = await DuplexRTC(key: normalizedKey, creation: body, output: output)
+            guard !closed, streamID == id else { await rtc.close(); throw CancellationError() }
+            duplexRTC = rtc
+            try await rtc.start()
+#else
             try await openDuplexSocket(key: normalizedKey, configuration: configuration)
+#endif
             return
         }
         if configuration.useOpenAi {
@@ -151,6 +167,9 @@ actor GeminiLiveTransport {
     }
 
     func sendAudio(_ pcm: Data) async {
+#if os(iOS)
+        if duplexRTC != nil { return }
+#endif
         if let openAi { await openAi.sendAudio(pcm); return }
         do {
             enqueueMedia(
@@ -165,12 +184,18 @@ actor GeminiLiveTransport {
     }
 
     func finishAudioStream() async throws {
+#if os(iOS)
+        if let duplexRTC { await duplexRTC.microphone(false); return }
+#endif
         if let openAi { await openAi.mute(); return }
         if configuration?.useDuplex == true { return }
         try await send(GeminiLiveConfiguration.audioStreamEndMessage())
     }
 
     func suspendForSystemInterruption() async throws {
+#if os(iOS)
+        if let duplexRTC { await duplexRTC.suspend(true); return }
+#endif
         if let openAi {
             await openAi.suspendForSystemInterruption()
             return
@@ -180,6 +205,9 @@ actor GeminiLiveTransport {
     }
 
     func resumeAfterSystemInterruption() async {
+#if os(iOS)
+        if let duplexRTC { await duplexRTC.suspend(false); return }
+#endif
         if let openAi { await openAi.unmute() }
     }
 
@@ -191,6 +219,9 @@ actor GeminiLiveTransport {
     }
 
     func sendVideo(_ jpeg: Data) async {
+#if os(iOS)
+        if let duplexRTC { await duplexRTC.video(jpeg); return }
+#endif
         if let openAi { await openAi.sendVideo(jpeg); return }
         do {
             if configuration?.useDuplex == true {
@@ -211,6 +242,9 @@ actor GeminiLiveTransport {
     }
 
     func stopVideo() async {
+#if os(iOS)
+        if let duplexRTC { await duplexRTC.stopVideo(); return }
+#endif
         if let openAi { await openAi.stopVideo() }
     }
 
@@ -220,9 +254,15 @@ actor GeminiLiveTransport {
             return
         }
         if configuration?.useDuplex == true {
-            try await send(DuplexProtocol.message("function_result", fields: [
+            let result = try DuplexProtocol.message("function_result", fields: [
                 "call_id": id, "name": name, "result": response, "is_error": response["error"] != nil
-            ]))
+            ])
+#if os(iOS)
+            guard let duplexRTC else { throw GeminiLiveError.disconnected }
+            try await duplexRTC.send(result)
+#else
+            try await send(result)
+#endif
             return
         }
         try await send(GeminiLiveConfiguration.toolResponseMessage(id: id, name: name, response: response))
@@ -233,9 +273,14 @@ actor GeminiLiveTransport {
         closed = true
         ready = false
         clearMediaQueue()
+#if os(iOS)
+        let previousRTC = duplexRTC
+        duplexRTC = nil
+#else
         if configuration?.useDuplex == true {
             try? await send(DuplexProtocol.message("interaction.complete"))
         }
+#endif
         let previousOpenAi = openAi
         openAi = nil
         closeSocketOnly()
@@ -246,6 +291,9 @@ actor GeminiLiveTransport {
         configuration = nil
         duplexTranscripts.removeAll()
         resumptionHandle = nil
+#if os(iOS)
+        if let previousRTC { await previousRTC.close() }
+#endif
         if let previousOpenAi { await previousOpenAi.close() }
     }
 

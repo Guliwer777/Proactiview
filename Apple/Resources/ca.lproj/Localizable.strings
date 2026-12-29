@@ -184,7 +184,7 @@
 "openai_api_key" = "Clau de l'API";
 "welcome_start" = "Comencem";
 "call.options" = "Més controls de conversa";
-"release_notes" = "Ara trobaràs la versió i els autors de l’aplicació a Ajuda i contacte.";
+"release_notes" = "Pots iniciar una conversa sense desar-la a l’historial, fins i tot si canvies de model. El nom del model actiu apareix primer. Al mòbil, un sol botó canvia la càmera.\n\nInforma d’un problema per correu. Al mòbil pots ometre els registres i la configuració. Els registres locals mostren la protecció contra l’eco i l’hora en segons, fins a 24 hores i 1 MB.\n\nAndroid té una pestanya d’historial. Windows detecta compilacions més noves de la mateixa versió.\n\nAra trobaràs la versió i els autors de l’aplicació a Ajuda i contacte.";
 "welcome.description" = "Parla en directe amb un assistent i escolta la descripció del que veu la càmera. Depenent del model, també podeu escoltar canvis importants sense demanar-los.";
 "call.toggle_microphone" = "Silencia el micròfon / Activa el micròfon";
 "call.toggle_camera" = "Enceneu la càmera / Apagueu la càmera";
@@ -195,7 +195,6 @@
 "settings.call_shortcut_one" = "Drecera de conversa 1";
 "settings.call_shortcut_two" = "Drecera de conversa 2";
 "settings.run_call_shortcut" = "Drecera de conversa";
-"release_notes_ios" = "Inicieu una conversa directament des de l'aplicació Dreceres. Més controls de conversa obre un menú independent amb un botó Enrere.";
 "settings.model_configuration" = "Models i configuració de claus API";
 "settings.default_model" = "Model d'ordre";
 "settings.additional_model_options" = "Configuracions addicionals";

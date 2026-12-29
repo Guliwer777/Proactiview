@@ -184,7 +184,7 @@
 "openai_api_key" = "Senotlolo sa API";
 "welcome_start" = "A re simololeng";
 "call.options" = "Ditaolo tse dingwe tsa motlotlo";
-"release_notes" = "Mofuta wa app le badiri ba yone jaanong ba mo karolong ya Thuso le kgolagano.";
+"release_notes" = "O ka simolola puisano ntle le go e boloka mo hisetoring. Leina la mmotlolo o o dirisiwang le tlhagelela pele. Mo founong konopo e le nngwe e fetola khamera.\n\nBega bothata ka imeile. Mo founong o ka tlogela direkoto le dithulaganyo. Direkoto tsa sedirisiwa di bontsha nako go fitlha ka motsotswana, go fitlha go diura di le 24 le 1 MB.\n\nAndroid e na le tsebe ya hisetori. Windows e lemoga dikago tse disha tsa mofuta o le mongwe.\n\nMofuta wa app le badiri ba yone jaanong ba mo karolong ya Thuso le kgolagano.";
 "welcome.description" = "Bua ka tlhamalalo le mothusi mme o reetse tlhaloso ya se khamera e se bonang. Go ikaegile ka sekao, o ka utlwa gape ka diphetogo tsa botlhokwa ntle le go botsa.";
 "call.toggle_microphone" = "Didimatsa maekerofouno / Busetsa modumo wa maekerofouno";
 "call.toggle_camera" = "Tobetsa khamera / Tima khamera";
@@ -195,7 +195,6 @@
 "settings.call_shortcut_one" = "Tsela e khutshwane ya motlotlo 1";
 "settings.call_shortcut_two" = "Tsela e khutshwane ya motlotlo 2";
 "settings.run_call_shortcut" = "Tsela e khutshwane ya motlotlo";
-"release_notes_ios" = "Simolola motlotlo ka tlhamalalo go tswa mo tirisong ya Dikgaoganyo. Ditaolo tse dingwe tsa motlotlo di bula menyu o o farologaneng ka konopo ya Boela morago.";
 "settings.model_configuration" = "Dimotlolo le thulaganyo ya senotlolo sa API";
 "settings.default_model" = "Otara ya sekao";
 "settings.additional_model_options" = "Diseting tsa tlaleletso";

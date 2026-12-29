@@ -166,7 +166,7 @@
     <string name="whats_new">Hvað er nýtt</string>
     <string name="whats_new_version">Hvað er nýtt í {0}</string>
     <string name="help_voice_examples">"Ljúktu þessu símtali."&#10;"Taktu mynd núna."&#10;"Taktu mynd þegar allt andlit mitt er í rammanum."&#10;"Taktu skjáskot."&#10;"Segðu mér þegar skjárinn kviknar."&#10;"Leitaðu á vefnum að því hvar ég get keypt eitthvað eins og þetta."</string>
-    <string name="release_notes">Útgáfa forritsins og höfundar þess eru nú undir Hjálp og samband.</string>
+    <string name="release_notes">Hægt er að hefja samtal án þess að vista það í ferlinum. Heiti virka líkansins birtist fyrst. Einn hnappur skiptir um myndavél í símanum.&#10;&#10;Tilkynntu vandamál með tölvupósti. Í símanum má sleppa skrám og stillingum. Staðbundnar skrár sýna bergmálsvörn og tíma upp á sekúndu, að hámarki 24 klukkustundir og 1 MB.&#10;&#10;Android er með sérstakan flipa fyrir feril. Windows finnur einnig nýrri smíðar af sömu útgáfu.&#10;&#10;Útgáfa forritsins og höfundar þess eru nú undir Hjálp og samband.</string>
     <string name="call_message">Skilaboð til fyrirsætunnar</string>
     <string name="call_message_send">Senda</string>
     <string name="call_message_error">Ekki tókst að senda skilaboðin.</string>

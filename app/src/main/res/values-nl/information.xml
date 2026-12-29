@@ -11,7 +11,7 @@
     <string name="help_voice">Spraakopdrachten tijdens een gesprek</string>
     <string name="help_voice_examples">“Beëindig dit gesprek.”\n“Maak nu een foto.”\n“Maak een foto zodra mijn hele gezicht in beeld is.”\n“Maak een schermafbeelding.”\n“Laat het me weten als het scherm oplicht.”\n“Zoek op internet waar ik zoiets kan kopen.”</string>
     <string name="help_voice_light">‘Doe de zaklamp aan.’\n‘Doe de zaklamp uit.’</string>
-    <string name="release_notes">Je vindt de appversie en de makers nu onder Help en contact.</string>
+    <string name="release_notes">Je kunt een gesprek beginnen zonder het in de geschiedenis op te slaan, ook als je van model wisselt. De naam van het actieve model staat vooraan. Op je telefoon wissel je met één knop van camera.\n\nMeld problemen per e-mail. Op je telefoon kun je de logboeken en instellingen weglaten. De lokale logboeken tonen de echobeveiliging en de tijd tot op de seconde, maximaal 24 uur en 1 MB.\n\nAndroid heeft een eigen tabblad voor de geschiedenis. De navigatie met VoiceOver is verbeterd op Apple apparaten. Windows herkent ook nieuwere builds van dezelfde versie.\n\nJe vindt de appversie en de makers nu onder Help en contact.</string>
     <string name="call_message_open">Schrijf een bericht</string>
     <string name="call_message">Bericht aan het model</string>
     <string name="call_message_send">Versturen</string>

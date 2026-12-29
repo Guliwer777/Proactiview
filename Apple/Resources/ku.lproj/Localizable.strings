@@ -184,7 +184,7 @@
 "openai_api_key" = "Mifteya API";
 "welcome_start" = "Dest pê bikin";
 "call.options" = "Zêdetir kontrolên danûstendinê";
-"release_notes" = "Guherto û nivîskarên sepanê niha di beşa Alîkarî û têkilî de ne.";
+"release_notes" = "Tu dikarî axaftinê bêyî tomarkirina di dîrokê de dest pê bikî. Navê modela çalak pêşî tê. Li ser telefonê bi bişkokekê kamerayê biguherîne.\n\nPirsgirêkê bi e-nameyê ragihîne. Li ser telefonê tu dikarî tomar û mîhengan venekî. Tomarên herêmî demê bi çirkeyan nîşan didin, herî zêde 24 saet û 1 MB.\n\nDi Android de dîrok di hilpekîna xwe de ye. Windows avakirina nûtir a heman guhertoyê jî dibîne.\n\nGuherto û nivîskarên sepanê niha di beşa Alîkarî û têkilî de ne.";
 "welcome.description" = "Bi alîkarekî re zindî biaxive û guhdarî ravekirina tiştên ku kamera dibîne bike. Bi modelê ve girêdayî, hûn dikarin bêyî pirsê li ser guhertinên girîng jî bibihîzin.";
 "call.toggle_microphone" = "Mîkrofonê qut bike / Mîkrofonê vekin";
 "call.toggle_camera" = "Kamera veke / Kamera vemirînin";
@@ -195,7 +195,6 @@
 "settings.call_shortcut_one" = "Kurterêya axaftinê 1";
 "settings.call_shortcut_two" = "Kurterêya axaftinê 2";
 "settings.run_call_shortcut" = "Kurterêya axaftinê";
-"release_notes_ios" = "Axaftinek rasterast ji sepana Shortcuts dest pê bikin. Zêdetir kontrolên danûstendinê bi bişkojka Vegerê menuyek cihê vedike.";
 "settings.model_configuration" = "Model û veavakirina mifteya API";
 "settings.default_model" = "Emrê modelê";
 "settings.additional_model_options" = "Mîhengên Additional";

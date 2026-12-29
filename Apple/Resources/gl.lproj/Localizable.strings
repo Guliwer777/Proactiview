@@ -184,7 +184,7 @@
 "openai_api_key" = "Chave API";
 "welcome_start" = "Comezamos";
 "call.options" = "Máis controis de conversa";
-"release_notes" = "Agora podes consultar a versión e os autores da aplicación en Axuda e contacto.";
+"release_notes" = "Podes iniciar unha conversa sen gardala no historial, mesmo se cambias de modelo. O nome do modelo activo aparece primeiro. No móbil un único botón cambia a cámara.\n\nInforma dun problema por correo. No móbil podes omitir os rexistros e a configuración. Os rexistros locais amosan a protección contra o eco e a hora en segundos, ata 24 horas e 1 MB.\n\nAndroid ten unha lapela de historial. Windows detecta compilacións máis novas da mesma versión.\n\nAgora podes consultar a versión e os autores da aplicación en Axuda e contacto.";
 "welcome.description" = "Fala en directo cun asistente e escoita descricións do que ve a cámara. Segundo o modelo, tamén podes escoitar sobre cambios importantes sen preguntar.";
 "call.toggle_microphone" = "Silenciar o micrófono / Activar o micrófono";
 "call.toggle_camera" = "Acende a cámara / Apague a cámara";
@@ -195,7 +195,6 @@
 "settings.call_shortcut_one" = "Atallo de conversa 1";
 "settings.call_shortcut_two" = "Atallo de conversa 2";
 "settings.run_call_shortcut" = "Atallo de conversa";
-"release_notes_ios" = "Inicia unha conversa directamente desde a aplicación Atallos. Máis controis de conversa abre un menú separado cun botón Atrás.";
 "settings.model_configuration" = "Modelos e configuración da clave API";
 "settings.default_model" = "Orde do modelo";
 "settings.additional_model_options" = "Axustes adicionais";

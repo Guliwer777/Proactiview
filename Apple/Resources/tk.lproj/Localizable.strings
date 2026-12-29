@@ -184,7 +184,7 @@
 "openai_api_key" = "API açary";
 "welcome_start" = "Başlalyň";
 "call.options" = "Has köp gepleşik dolandyryşlary";
-"release_notes" = "Programma wersiýasy we awtorlary indi Kömek we aragatnaşyk bölüminde görkezilýär.";
+"release_notes" = "Söhbeti taryha ýazdyrman başlap bilersiňiz. Işjeň modeliň ady ilki görkezilýär. Telefonda bir düwme bilen kamerany çalşyň.\n\nMesele barada e-poçta arkaly habar beriň. Telefonda ýazgylary we sazlamalary goşman bilersiňiz. Ýerli ýazgylar ýaňdan goragy we wagty sekunda çenli görkezýär. Çägi 24 sagat we 1 MB.\n\nAndroid-de taryh üçin aýratyn goýma bar. Windows şol bir wersiýanyň täze gurluşlaryny hem tapýar.\n\nProgramma wersiýasy we awtorlary indi Kömek we aragatnaşyk bölüminde görkezilýär.";
 "welcome.description" = "Kömekçi bilen göni gürleşiň we kameranyň görýän zatlarynyň düşündirişini diňläň. Modeliň görnüşine baglylykda, möhüm üýtgeşmeler hakda soraman hem eşidip bilersiňiz.";
 "call.toggle_microphone" = "Mikrofony öçüriň / Mikrofony täzeden açyň";
 "call.toggle_camera" = "Kamerany açyň / Kamerany öçüriň";
@@ -195,7 +195,6 @@
 "settings.call_shortcut_one" = "Söhbetdeşlik gysga ýoly 1";
 "settings.call_shortcut_two" = "Söhbetdeşlik gysga ýoly 2";
 "settings.run_call_shortcut" = "Söhbetdeşlik gysga ýoly";
-"release_notes_ios" = "Gepleşigi gysga ýollar programmasyndan başlaň. Has köp gepleşik dolandyryşlary Yzyna düwmesi bilen aýratyn menýu açýar.";
 "settings.model_configuration" = "Modeller we API açar konfigurasiýasy";
 "settings.default_model" = "Model tertibi";
 "settings.additional_model_options" = "Goşmaça sazlamalar";

@@ -872,7 +872,11 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
         automaticReleaseNotes = automatic;
         screen(Screen.WHATS_NEW, R.string.whats_new, true);
         add(content, heading(getString(R.string.whats_new_version, installedVersion), 24), 0);
-        add(content, label(R.string.release_notes, 16), 4);
+        for (String paragraph : getString(R.string.release_notes).split("\n\n")) {
+            TextView note = label(0, 16);
+            note.setText(paragraph);
+            add(content, note, 4);
+        }
     }
 
     private void leaveWhatsNew() {

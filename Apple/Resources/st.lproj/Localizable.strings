@@ -184,7 +184,7 @@
 "openai_api_key" = "Senotlolo sa API";
 "welcome_start" = "Ha re qaleng";
 "call.options" = "Litaolo tse ling tsa moqoqo";
-"release_notes" = "Mofuta oa app le baetsi ba eona ba se ba le karolong ea Thuso le ho ikopanya.";
+"release_notes" = "U ka qala moqoqo ntle le ho o boloka nalaneng. Lebitso la mofuta o sebetsang le hlaha pele. Fonong konopo e le ’ngoe e fetola khamera.\n\nTlaleha bothata ka imeile. Fonong u ka siea lirekoto le litlhophiso. Lirekoto tsa sesebelisoa li bontša nako ho isa motsotsoaneng, ho fihlela lihora tse 24 le 1 MB.\n\nAndroid e na le leqephe la nalane. Windows e fumana le likaho tse ncha tsa mofuta o tšoanang.\n\nMofuta oa app le baetsi ba eona ba se ba le karolong ea Thuso le ho ikopanya.";
 "welcome.description" = "Buisana ka kotloloho le mothusi, ebe u mamela tlhaloso ea seo khamera e se bonang. Ho itšetlehile ka mohlala, u ka boela ua utloa ka liphetoho tsa bohlokoa ntle le ho botsa.";
 "call.toggle_microphone" = "Tlosa microphone / Bulela maekrofono hape";
 "call.toggle_camera" = "Bulela khamera / Tima khamera";
@@ -195,7 +195,6 @@
 "settings.call_shortcut_one" = "Sekhaoletsi sa moqoqo 1";
 "settings.call_shortcut_two" = "Sekhaoletsi sa moqoqo 2";
 "settings.run_call_shortcut" = "Sekhaoletsi sa moqoqo";
-"release_notes_ios" = "Qala moqoqo ka kotloloho ho sesebelisoa sa Shortcuts. Litaolo tse ling tsa moqoqo li bula lethathamo le arohaneng le konopo ea Morao.";
 "settings.model_configuration" = "Mefuta le tlhophiso ea senotlolo sa API";
 "settings.default_model" = "Taelo ea mohlala";
 "settings.additional_model_options" = "Litlhophiso tse ling";

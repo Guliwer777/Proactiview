@@ -166,7 +166,7 @@
     <string name="whats_new">ምን አዲስ ነገር አለ</string>
     <string name="whats_new_version">በ{0} ውስጥ ምን አዲስ ነገር አለ?</string>
     <string name="help_voice_examples">"ይህን ጥሪ ጨርስ።"&#10;"አሁን ፎቶ አንሳ"&#10;"ፊቴ በሙሉ ፍሬም ውስጥ ሲሆን ፎቶ አንሳ።"&#10;"ቅጽበታዊ ገጽ እይታ ያንሱ።"&#10;"ስክሪኑ ሲበራ ንገረኝ"&#10;"እንዲህ ያለ ነገር የት እንደምገዛ ድሩን ፈልግ።"</string>
-    <string name="release_notes">የመተግበሪያውን ስሪትና ፈጣሪዎች በእገዛ እና እውቂያ ክፍል ውስጥ ያገኛሉ።</string>
+    <string name="release_notes">ውይይትን በታሪክ ውስጥ ሳያስቀምጡ መጀመር ይችላሉ። የአሁኑ ሞዴል ስም መጀመሪያ ይታያል። በስልክ ላይ ካሜራዎችን በአንድ አዝራር ይቀይሩ።&#10;&#10;ችግርን በኢሜይል ያሳውቁ። በስልክ ላይ መዝገቦቹን እና ቅንብሮቹን ሳያካትቱ መላክ ይችላሉ። መዝገቦቹ በመሣሪያው ላይ እስከ 24 ሰዓት እና 1 MB ይቆያሉ።&#10;&#10;Android ለታሪክ የተለየ ትር አለው። Windows የተመሳሳዩን ስሪት አዲስ ግንባታ ያገኛል።&#10;&#10;የመተግበሪያውን ስሪትና ፈጣሪዎች በእገዛ እና እውቂያ ክፍል ውስጥ ያገኛሉ።</string>
     <string name="call_message">ለአምሳያው መልእክት</string>
     <string name="call_message_send">ላክ</string>
     <string name="call_message_error">መልእክቱ መላክ አልተቻለም።</string>

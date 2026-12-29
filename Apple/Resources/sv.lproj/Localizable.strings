@@ -184,7 +184,7 @@
 "openai_api_key" = "API-nyckel";
 "welcome_start" = "Kom igång";
 "call.options" = "Fler konversationskontroller";
-"release_notes" = "Du hittar nu appversionen och upphovspersonerna under Hjälp och kontakt.";
+"release_notes" = "Starta ett samtal utan att spara det i historiken, även om du byter modell. Namnet på den aktiva modellen står först. På mobilen växlar en enda knapp kamera.\n\nRapportera problem via e-post. På mobilen kan du utelämna loggar och inställningar. Lokala loggar visar hur ekoskyddet fungerar och tiden i hela sekunder, högst 24 timmar och 1 MB.\n\nAndroid har en egen historikflik. Windows hittar också nyare byggen av samma version.\n\nDu hittar nu appversionen och upphovspersonerna under Hjälp och kontakt.";
 "welcome.description" = "Prata i realtid med en assistent och hör beskrivningar av vad kameran ser. Beroende på modell kan du också höra om viktiga förändringar utan att fråga.";
 "call.toggle_microphone" = "Stäng av mikrofonen / Slå på mikrofonen";
 "call.toggle_camera" = "Slå på kameran / Stäng av kameran";
@@ -195,7 +195,6 @@
 "settings.call_shortcut_one" = "Samtalsgenväg 1";
 "settings.call_shortcut_two" = "Samtalsgenväg 2";
 "settings.run_call_shortcut" = "Samtalsgenväg";
-"release_notes_ios" = "Starta en konversation direkt från appen Genvägar. Fler konversationskontroller öppnar en separat meny med en bakåtknapp.";
 "settings.model_configuration" = "Modeller och API-nyckelkonfiguration";
 "settings.default_model" = "Modellbeställning";
 "settings.additional_model_options" = "Ytterligare inställningar";

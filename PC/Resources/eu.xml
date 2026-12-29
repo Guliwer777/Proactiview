@@ -166,7 +166,7 @@
     <string name="whats_new">Zer berri</string>
     <string name="whats_new_version">Zer berri dago {0}-n</string>
     <string name="help_voice_examples">"Amaitu dei hau".&#10;"Atera argazki bat orain".&#10;"Atera argazki bat nire aurpegi osoa markoan dagoenean".&#10;"Hartu pantaila-argazkia".&#10;"Esadazu pantaila noiz pizten den".&#10;"Bilatu sarean non erosi dezakedan horrelako zerbait".</string>
-    <string name="release_notes">Aplikazioaren bertsioa eta egileak Laguntza eta kontaktua atalean daude orain.</string>
+    <string name="release_notes">Elkarrizketa historian gorde gabe has dezakezu, baita eredua aldatuta ere. Eredu aktiboaren izena agertzen da lehenik. Mugikorrean botoi bakarrak aldatzen du kamera.&#10;&#10;Jakinarazi arazoak posta elektronikoz. Mugikorrean erregistroak eta ezarpenak bazter ditzakezu. Tokiko erregistroek oihartzunaren aurkako babesaren jarduera eta ordua segundotan erakusten dituzte, gehienez 24 ordu eta 1 MB.&#10;&#10;Androiden historiak bere fitxa du. Windowsek bertsio beraren konpilazio berriagoak ere aurkitzen ditu.&#10;&#10;Aplikazioaren bertsioa eta egileak Laguntza eta kontaktua atalean daude orain.</string>
     <string name="call_message">Mezua ereduari</string>
     <string name="call_message_send">Bidali</string>
     <string name="call_message_error">Ezin izan da mezua bidali.</string>

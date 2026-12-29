@@ -184,7 +184,7 @@
 "openai_api_key" = "API 키";
 "welcome_start" = "시작하기";
 "call.options" = "더 많은 대화 제어 기능";
-"release_notes" = "앱 버전, 빌드 번호와 제작자 정보가 도움말 및 연락처로 이동했습니다. Android에서는 대화 기록이 별도 탭에 표시됩니다. Windows에서는 같은 버전의 새 빌드도 감지합니다.";
+"release_notes" = "시작 버튼을 길게 누르거나 상황에 맞는 메뉴 또는 화면 읽기 프로그램의 동작을 사용해 기록을 남기지 않고 대화를 시작할 수 있습니다. 모델을 바꾸거나 다시 연결해도 유지되며 다음 일반 대화는 저장됩니다.\n\n대화 화면 맨 앞에 현재 모델 이름이 표시됩니다. Android, iPhone, iPad에서는 버튼 하나로 카메라를 전환하며 버튼에 전환할 카메라가 표시됩니다.\n\n도움말에서 문제를 신고할 수 있습니다. 모바일에서는 설명을 입력하고 로그와 설정을 포함할지 선택합니다. 컴퓨터에서는 텍스트 파일이 첨부된 이메일 초안이 열립니다. 내용을 확인한 뒤 직접 전송하세요.\n\n기기에 저장되는 로그는 최대 24시간, 1 MB이며 에코 방지 기능의 작동 상태가 표시됩니다. 날짜는 UTC 기준으로 하루에 한 번, 시간은 초 단위로 표시됩니다. API 키, 대화 내용, 녹음은 포함되지 않습니다.\n\nApple 기기에서 VoiceOver 탐색, 탭 이름 표시, Duplex 사용 후 대화 이름 변경을 개선했습니다. Mac에서 앱을 다시 열면 창이 복원됩니다.\n\n앱 버전, 빌드 번호와 제작자 정보가 도움말 및 연락처로 이동했습니다. Android에서는 대화 기록이 별도 탭에 표시됩니다. Windows에서는 같은 버전의 새 빌드도 감지합니다.";
 "welcome.description" = "도우미와 실시간으로 대화하고 카메라에 보이는 장면에 대한 설명을 들어 보세요. 모델에 따라 중요한 변경 사항을 묻지 않고도 들을 수도 있습니다.";
 "call.toggle_microphone" = "마이크 음소거 / 마이크 음소거 해제";
 "call.toggle_camera" = "카메라 켜기 / 카메라 끄기";
@@ -195,7 +195,6 @@
 "settings.call_shortcut_one" = "통화 단축 동작 1";
 "settings.call_shortcut_two" = "통화 단축 동작 2";
 "settings.run_call_shortcut" = "통화 단축 동작";
-"release_notes_ios" = "바로가기 앱에서 직접 대화를 시작하세요. 추가 대화 컨트롤은 뒤로 버튼이 있는 별도의 메뉴를 엽니다.";
 "settings.model_configuration" = "모델 및 API 키 구성";
 "settings.default_model" = "모델 주문";
 "settings.additional_model_options" = "추가 설정";

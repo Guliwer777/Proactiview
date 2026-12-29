@@ -166,7 +166,7 @@
     <string name="whats_new">Ano ang bago</string>
     <string name="whats_new_version">Ano ang bago sa {0}</string>
     <string name="help_voice_examples">"Tapusin mo ang tawag na ito."&#10;"Kumuha ng litrato ngayon."&#10;"Kumuha ng larawan kapag ang buong mukha ko ay nasa frame."&#10;"Kumuha ng screenshot."&#10;"Sabihin mo sa akin kapag umilaw ang screen."&#10;"Hanapin sa web kung saan ako makakabili ng ganito."</string>
-    <string name="release_notes">Makikita na ang bersyon at mga gumawa ng app sa Tulong at pakikipag-ugnayan.</string>
+    <string name="release_notes">Maaari kang magsimula ng usapan nang hindi ito sine-save sa kasaysayan, kahit magpalit ng modelo. Unang makikita ang pangalan ng aktibong modelo. Iisang button ang nagpapalit ng camera sa telepono.&#10;&#10;Mag-ulat ng problema sa email. Sa telepono, puwedeng hindi isama ang mga log at setting. Ipinapakita ng lokal na log ang proteksiyon sa alingawngaw at oras hanggang segundo. Hanggang 24 na oras at 1 MB lang ito.&#10;&#10;May sariling tab ang kasaysayan sa Android. Nakikita rin ng Windows ang mas bagong build ng parehong bersiyon.&#10;&#10;Makikita na ang bersyon at mga gumawa ng app sa Tulong at pakikipag-ugnayan.</string>
     <string name="call_message">Mensahe sa modelo</string>
     <string name="call_message_send">Ipadala</string>
     <string name="call_message_error">Hindi maipadala ang mensahe.</string>

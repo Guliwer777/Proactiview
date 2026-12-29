@@ -184,7 +184,7 @@
 "openai_api_key" = "API ključ";
 "welcome_start" = "Začnimo";
 "call.options" = "Več kontrolnikov za pogovor";
-"release_notes" = "Različico in avtorje aplikacije najdete v razdelku Pomoč in stik.";
+"release_notes" = "Pogovor lahko začnete brez shranjevanja v zgodovino, tudi če zamenjate model. Ime dejavnega modela je na prvem mestu. Na telefonu kamero preklopite z enim gumbom.\n\nTežavo prijavite po e-pošti. Na telefonu lahko izpustite dnevnike in nastavitve. Krajevni dnevniki prikazujejo zaščito pred odmevom in čas na sekundo natančno, do 24 ur in 1 MB.\n\nAndroid ima ločen zavihek za zgodovino. Windows zazna tudi novejše graditve iste različice.\n\nRazličico in avtorje aplikacije najdete v razdelku Pomoč in stik.";
 "welcome.description" = "Pogovarjajte se v živo s pomočnikom in poslušajte opise tega, kar vidi kamera. Odvisno od modela lahko o pomembnih spremembah slišite tudi brez vprašanja.";
 "call.toggle_microphone" = "Izklopi mikrofon / Vklopi mikrofon";
 "call.toggle_camera" = "Vklopi kamero / Izklopi fotoaparat";
@@ -195,7 +195,6 @@
 "settings.call_shortcut_one" = "Bližnjica za pogovor 1";
 "settings.call_shortcut_two" = "Bližnjica za pogovor 2";
 "settings.run_call_shortcut" = "Bližnjica za pogovor";
-"release_notes_ios" = "Začnite pogovor neposredno iz aplikacije Bližnjice. Več kontrolnikov za pogovor odpre ločen meni z gumbom Nazaj.";
 "settings.model_configuration" = "Modeli in konfiguracija ključa API";
 "settings.default_model" = "Model naročila";
 "settings.additional_model_options" = "Dodatne nastavitve";

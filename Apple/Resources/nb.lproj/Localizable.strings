@@ -184,7 +184,7 @@
 "openai_api_key" = "API-nøkkel";
 "welcome_start" = "La oss komme i gang";
 "call.options" = "Flere samtalekontroller";
-"release_notes" = "Du finner nå appversjonen og utviklerne under Hjelp og kontakt.";
+"release_notes" = "Start en samtale uten å lagre den i historikken, selv om du bytter modell. Navnet på den aktive modellen står først. På mobilen bytter én knapp kamera.\n\nMeld fra om problemer på e-post. På mobilen kan du utelate logger og innstillinger. Lokale logger viser ekkobeskyttelse og tid i hele sekunder, opptil 24 timer og 1 MB.\n\nAndroid har en egen historikkfane. Windows finner også nyere bygg av samme versjon.\n\nDu finner nå appversjonen og utviklerne under Hjelp og kontakt.";
 "welcome.description" = "Snakk direkte med en assistent, og hør beskrivelser av det kameraet ser. Avhengig av modell kan du også høre om viktige endringer uten å spørre.";
 "call.toggle_microphone" = "Demp mikrofonen / Slå på mikrofonen";
 "call.toggle_camera" = "Slå på kameraet / Slå av kameraet";
@@ -195,7 +195,6 @@
 "settings.call_shortcut_one" = "Samtalesnarvei 1";
 "settings.call_shortcut_two" = "Samtalesnarvei 2";
 "settings.run_call_shortcut" = "Samtalesnarvei";
-"release_notes_ios" = "Start en samtale direkte fra Snarveier-appen. Flere samtalekontroller åpner en egen meny med en Tilbake-knapp.";
 "settings.model_configuration" = "Modeller og API-nøkkelkonfigurasjon";
 "settings.default_model" = "Modellbestilling";
 "settings.additional_model_options" = "Ytterligere innstillinger";

@@ -203,7 +203,7 @@
 "openai_api_key" = "clave API";
 "welcome_start" = "Empecemos";
 "call.options" = "Más controles de conversación";
-"release_notes" = "Ayuda y contacto muestra ahora la versión, el número de compilación y los autores. En Android, el historial tiene su propia pestaña. Windows detecta nuevas compilaciones de la misma versión.";
+"release_notes" = "Desde el botón de inicio puedes conversar sin guardar el historial, incluso al cambiar de modelo o volver a conectar. Usa una pulsación larga, el menú contextual o la acción del lector de pantalla. La siguiente conversación normal se guardará.\n\nEl nombre del modelo activo aparece primero. En Android, iPhone y iPad, un solo botón indica a qué cámara vas a cambiar.\n\nEn Ayuda y contacto puedes informar de un problema. En el móvil, escribe la descripción y elige si quieres adjuntar los registros y ajustes. En el ordenador se abre un borrador con un archivo de texto. Tú decides si lo envías.\n\nLos registros locales cubren hasta 24 horas y ocupan como máximo 1 MB. Muestran el funcionamiento de la protección contra el eco, una fecha por día UTC y la hora en segundos. No contienen claves de API, conversaciones ni grabaciones.\n\nEn dispositivos Apple mejoramos VoiceOver, las etiquetas de las pestañas y el cambio de nombre tras usar Duplex. En el Mac se recupera la ventana al abrir la aplicación.\n\nAyuda y contacto muestra ahora la versión, el número de compilación y los autores. En Android, el historial tiene su propia pestaña. Windows detecta nuevas compilaciones de la misma versión.";
 "welcome.description" = "Habla en directo con un asistente y escucha descripciones de lo que ve la cámara. El asistente puede describir cambios importantes en la imagen sin que tengas que preguntar.";
 "call.toggle_microphone" = "Silenciar micrófono / Activar micrófono";
 "call.toggle_camera" = "Activar cámara / Desactivar cámara";
@@ -214,7 +214,6 @@
 "settings.call_shortcut_one" = "Atajo de conversación 1";
 "settings.call_shortcut_two" = "Atajo de conversación 2";
 "settings.run_call_shortcut" = "Atajo de conversación";
-"release_notes_ios" = "Inicie una conversación directamente desde la aplicación Atajos. Más controles de conversación abren un menú separado con un botón Atrás.";
 "settings.model_configuration" = "Modelos y configuración de claves API.";
 "settings.default_model" = "Orden del modelo";
 "settings.additional_model_options" = "Configuraciones adicionales";

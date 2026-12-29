@@ -184,7 +184,7 @@
 "openai_api_key" = "Eochair API";
 "welcome_start" = "Tosaímis";
 "call.options" = "Tuilleadh rialuithe comhrá";
-"release_notes" = "Tá leagan an aip agus ainmneacha na n-údar ar fáil anois faoi Chabhair agus teagmháil.";
+"release_notes" = "Is féidir comhrá a thosú gan é a shábháil sa stair. Tagann ainm na samhla gníomhaí ar dtús. Athraíonn cnaipe amháin an ceamara ar an bhfón.\n\nTuairiscigh fadhb trí ríomhphost. Ar an bhfón is féidir na logaí agus na socruithe a fhágáil ar lár. Taispeánann logaí áitiúla cosaint ar mhacalla agus an t-am go dtí an soicind, suas le 24 uair agus 1 MB.\n\nTá cluaisín staire ar leith in Android. Aimsíonn Windows tógálacha níos nuaí den leagan céanna.\n\nTá leagan an aip agus ainmneacha na n-údar ar fáil anois faoi Chabhair agus teagmháil.";
 "welcome.description" = "Labhair beo le cúntóir agus éist le cur síos ar a bhfeiceann an ceamara. Ag brath ar an tsamhail, is féidir leat a chloisteáil freisin faoi athruithe tábhachtacha gan iarraidh.";
 "call.toggle_microphone" = "Balbhaigh micreafón / Díbhalbhaigh micreafón";
 "call.toggle_camera" = "Cuir an ceamara ar siúl / Múch an ceamara";
@@ -195,7 +195,6 @@
 "settings.call_shortcut_one" = "Aicearra comhrá 1";
 "settings.call_shortcut_two" = "Aicearra comhrá 2";
 "settings.run_call_shortcut" = "Aicearra comhrá";
-"release_notes_ios" = "Cuir tús le comhrá go díreach ón aip Aicearraí. Osclaíonn tuilleadh rialuithe comhrá roghchlár ar leith le cnaipe Ar Ais.";
 "settings.model_configuration" = "Múnlaí agus cumraíocht eochair API";
 "settings.default_model" = "Ordú múnla";
 "settings.additional_model_options" = "Socruithe breise";

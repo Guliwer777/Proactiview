@@ -184,7 +184,7 @@
 "openai_api_key" = "API atslēga";
 "welcome_start" = "Sāksim";
 "call.options" = "Vairāk sarunu vadīklu";
-"release_notes" = "Lietotnes versija un autori tagad ir norādīti sadaļā Palīdzība un kontakti.";
+"release_notes" = "Sarunu var sākt, nesaglabājot to vēsturē, arī mainot modeli. Vispirms redzams aktīvā modeļa nosaukums. Tālrunī kameras pārslēdz ar vienu pogu.\n\nZiņojiet par problēmu e-pastā. Tālrunī varat nepievienot žurnālus un iestatījumus. Vietējie žurnāli rāda atbalss aizsardzības darbību un laiku līdz sekundei. Ierobežojums ir 24 stundas un 1 MB.\n\nAndroid ierīcēs vēsturei ir sava cilne. Windows atrod arī jaunākus tās pašas versijas būvējumus.\n\nLietotnes versija un autori tagad ir norādīti sadaļā Palīdzība un kontakti.";
 "welcome.description" = "Runā tiešraidē ar asistentu un klausies aprakstus par to, ko redz kamera. Atkarībā no modeļa par svarīgām izmaiņām varat dzirdēt arī bez prasīšanas.";
 "call.toggle_microphone" = "Izslēgt mikrofonu / Ieslēgt mikrofona skaņu";
 "call.toggle_camera" = "Ieslēdziet kameru / Izslēdziet kameru";
@@ -195,7 +195,6 @@
 "settings.call_shortcut_one" = "Sarunas saīsne 1";
 "settings.call_shortcut_two" = "Sarunas saīsne 2";
 "settings.run_call_shortcut" = "Sarunas saīsne";
-"release_notes_ios" = "Sāciet sarunu tieši no lietotnes Īsceļi. Vairāk sarunu vadīklu atver atsevišķu izvēlni ar pogu Atpakaļ.";
 "settings.model_configuration" = "Modeļi un API atslēgas konfigurācija";
 "settings.default_model" = "Modeļa pasūtījums";
 "settings.additional_model_options" = "Papildu iestatījumi";

@@ -184,7 +184,7 @@
 "openai_api_key" = "API kulcs";
 "welcome_start" = "Kezdjük";
 "call.options" = "További beszélgetésvezérlők";
-"release_notes" = "Az alkalmazás verziója és készítői mostantól a Súgó és kapcsolat részben találhatók.";
+"release_notes" = "A beszélgetés az előzményekbe mentés nélkül is indítható. Ez modellváltáskor is érvényes. Az aktív modell neve az első elem. Telefonon egy gomb vált kamerát.\n\nA problémákat e-mailben jelezheti. Telefonon a napló és a beállítások kihagyhatók. A helyi napló mutatja a visszhangvédelem működését és az időt másodperc pontossággal. Legfeljebb 24 órát és 1 MB-ot tárol.\n\nAndroidon külön lapot kaptak az előzmények. A Windows az azonos verzió újabb buildjeit is felismeri.\n\nAz alkalmazás verziója és készítői mostantól a Súgó és kapcsolat részben találhatók.";
 "welcome.description" = "Beszélgess élőben egy asszisztenssel, és hallgasd meg, mit lát a kamera. Modelltől függően kérés nélkül is hallhat fontos változásokról.";
 "call.toggle_microphone" = "Mikrofon némítása / Mikrofon némításának feloldása";
 "call.toggle_camera" = "Kapcsolja be a kamerát / Kapcsolja ki a kamerát";
@@ -195,7 +195,6 @@
 "settings.call_shortcut_one" = "Beszélgetési parancs 1";
 "settings.call_shortcut_two" = "Beszélgetési parancs 2";
 "settings.run_call_shortcut" = "Beszélgetési parancs";
-"release_notes_ios" = "Indítson beszélgetést közvetlenül a Parancsikonok alkalmazásból. További beszélgetésvezérlők külön menüt nyitnak meg a Vissza gombbal.";
 "settings.model_configuration" = "Modellek és API-kulcs-konfiguráció";
 "settings.default_model" = "Modellrendelés";
 "settings.additional_model_options" = "További beállítások";

@@ -11,7 +11,7 @@
     <string name="help_voice">Häälkäsklused kõne ajal</string>
     <string name="help_voice_examples">„Lõpeta kõne.“\n„Tee kohe foto.“\n„Tee foto, kui kogu mu nägu on kaadris.“\n„Tee ekraanipilt.“\n„Anna teada, kui ekraan süttib.“\n„Otsi veebist, kust ma saaksin midagi sarnast osta.“</string>
     <string name="help_voice_light">\"Turn the taskulamp sisse.\"\n\"Turn the taskulamp välja.\"</string>
-    <string name="release_notes">Rakenduse versioon ja autorid on nüüd jaotises Abi ja kontakt.</string>
+    <string name="release_notes">Vestlust saab alustada seda ajalukku salvestamata, ka mudeli vahetamisel. Aktiivse mudeli nimi on esimene. Telefonis vahetab kaamerat üks nupp.\n\nTeata probleemist e-postiga. Telefonis võid logid ja seaded välja jätta. Kohalikud logid näitavad kajakaitse tööd ja kellaaega sekundilise täpsusega. Piirang on 24 tundi ja 1 MB.\n\nAndroidis on ajalool oma vahekaart. Windows leiab ka sama versiooni uuemad järgud.\n\nRakenduse versioon ja autorid on nüüd jaotises Abi ja kontakt.</string>
     <string name="call_message_open">Kirjutage sõnum</string>
     <string name="call_message">Sõnum modellile</string>
     <string name="call_message_send">Saada</string>

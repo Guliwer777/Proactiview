@@ -11,7 +11,7 @@
     <string name="help_voice">Stim kommando\'s tidens in oprop</string>
     <string name="help_voice_examples">\"Beëinigje dizze oprop.\"\n\"Nim in foto no.\"\n\"Nim in foto as myn hiele gesicht yn it frame is.\"\n\"Nim in skermôfbylding.\"\n\"Fertel my as it skerm opljochtet.\"\n\"Sykje op it web wêr\'t ik sa\'n ding kin keapje.\"</string>
     <string name="help_voice_light">\"Doch de zaklamp oan.\"\n\"Set de zaklamp út.\"</string>
-    <string name="release_notes">De ferzje en de makkers fan de app steane no ûnder Help en kontakt.</string>
+    <string name="release_notes">Begjin in petear sûnder it yn de skiednis te bewarjen. De namme fan it aktive model stiet foaroan. Op de telefoan wikselest mei ien knop fan kamera.\n\nMeld in probleem fia e-mail. Op de telefoan kinst logboeken en ynstellingen weilitte. Lokale logboeken litte de tiid yn sekonden en de wurking fan de echobeskerming sjen, maksimaal 24 oeren en 1 MB.\n\nAndroid hat in apart ljepblêd foar de skiednis. Windows fynt nijere builds fan deselde ferzje.\n\nDe ferzje en de makkers fan de app steane no ûnder Help en kontakt.</string>
     <string name="call_message_open">Skriuw in berjocht</string>
     <string name="call_message">Berjocht oan it model</string>
     <string name="call_message_send">Stjoere</string>

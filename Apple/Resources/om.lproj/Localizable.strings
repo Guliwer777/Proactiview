@@ -184,7 +184,7 @@
 "openai_api_key" = "Furtuu API";
 "welcome_start" = "Haa jalqabnu";
 "call.options" = "To’annoo haasawa dabalataa";
-"release_notes" = "Fooyyaʼi appii fi maqaan namoota isa hojjetanii amma kutaa Gargaarsaa fi quunnamtii keessatti argamu.";
+"release_notes" = "Seenaa keessatti osoo hin kuusin haasawa jalqabuu dandeessa. Maqaan moodeela amma fayyadamtu jalqaba mul’ata. Bilbila irratti qabduu tokkoon kaameraa jijjiiri.\n\nRakkoo imeeliidhaan gabaasi. Bilbila irratti galmeewwanii fi qindaa’inoota dhiisuu dandeessa. Galmeen meeshaa irratti hanga sa’aatii 24 fi 1 MB tura, yeroo hanga sekondiitti agarsiisa.\n\nAndroid fuula seenaa addaa qaba. Windows ijaarsa haaraa kan fooyya’iinsa walfakkaatu ni argata.\n\nFooyyaʼi appii fi maqaan namoota isa hojjetanii amma kutaa Gargaarsaa fi quunnamtii keessatti argamu.";
 "welcome.description" = "gargaaraa waliin kallattiin haasa’i, ibsa waan kaameraan argus dhaggeeffadhu. Moodeela irratti hundaa’uun jijjiirama barbaachisaa ta’es osoo hin gaafatin dhaga’uu dandeessu.";
 "call.toggle_microphone" = "Sagalee maaykiroofoonii cufi / Sagalee maaykiroofoonii deebisii bani";
 "call.toggle_camera" = "Kaameeraa ibsi / Kaameeraa cufaa";
@@ -195,7 +195,6 @@
 "settings.call_shortcut_one" = "Karaa gabaabaa marii 1";
 "settings.call_shortcut_two" = "Karaa gabaabaa marii 2";
 "settings.run_call_shortcut" = "Karaa gabaabaa marii";
-"release_notes_ios" = "Haasawa kallattiin appii Shortcuts irraa jalqabi. To'annoon haasawa dabalataa menu addaa kan qaree Duubatti bana.";
 "settings.model_configuration" = "Moodeelotaa fi qindeessaa furtuu API";
 "settings.default_model" = "Tartiiba moodeela";
 "settings.additional_model_options" = "Sajoo dabalataa";

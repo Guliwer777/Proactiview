@@ -184,7 +184,7 @@
 "openai_api_key" = "API võti";
 "welcome_start" = "Alustame";
 "call.options" = "Rohkem vestluse juhtelemente";
-"release_notes" = "Rakenduse versioon ja autorid on nüüd jaotises Abi ja kontakt.";
+"release_notes" = "Vestlust saab alustada seda ajalukku salvestamata, ka mudeli vahetamisel. Aktiivse mudeli nimi on esimene. Telefonis vahetab kaamerat üks nupp.\n\nTeata probleemist e-postiga. Telefonis võid logid ja seaded välja jätta. Kohalikud logid näitavad kajakaitse tööd ja kellaaega sekundilise täpsusega. Piirang on 24 tundi ja 1 MB.\n\nAndroidis on ajalool oma vahekaart. Windows leiab ka sama versiooni uuemad järgud.\n\nRakenduse versioon ja autorid on nüüd jaotises Abi ja kontakt.";
 "welcome.description" = "Vestle reaalajas abilisega ja kuula, mida kaamera näeb. Olenevalt mudelist saad olulistest muudatustest kuulda ka küsimata.";
 "call.toggle_microphone" = "Mikrofoni vaigistamine / Tühista mikrofoni vaigistus";
 "call.toggle_camera" = "Lülitage kaamera sisse / Lülitage kaamera välja";
@@ -195,7 +195,6 @@
 "settings.call_shortcut_one" = "Vestluse otsetee 1";
 "settings.call_shortcut_two" = "Vestluse otsetee 2";
 "settings.run_call_shortcut" = "Vestluse otsetee";
-"release_notes_ios" = "Alustage vestlust otse otseteede rakendusest. Rohkem vestluse juhtelemente avab eraldi menüü koos nupuga Tagasi.";
 "settings.model_configuration" = "Mudelid ja API võtme konfiguratsioon";
 "settings.default_model" = "Mudeli tellimus";
 "settings.additional_model_options" = "Lisaseaded";

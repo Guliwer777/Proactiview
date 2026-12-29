@@ -184,7 +184,7 @@
 "openai_api_key" = "yawe sa API";
 "welcome_start" = "Magsugod ta";
 "call.options" = "Dugang nga kontrol sa panag-istoryahanay";
-"release_notes" = "Makita na ang bersyon ug mga naghimo sa app sa Tabang ug kontak.";
+"release_notes" = "Makasugod ka og panag-istorya nga dili itipig sa kasaysayan. Una ang ngalan sa gigamit nga modelo. Usa ra ka buton ang mag-ilis sa kamera sa telepono.\n\nItaho ang problema pinaagi sa email. Sa telepono, puwede nimong dili iapil ang mga tala ug setting. Ang lokal nga mga tala kutob sa 24 ka oras ug 1 MB. Ang oras makita hangtod sa segundo.\n\nAdunay kaugalingong tab ang kasaysayan sa Android. Makamatikod ang Windows og bag-ong build sa samang bersiyon.\n\nMakita na ang bersyon ug mga naghimo sa app sa Tabang ug kontak.";
 "welcome.description" = "Pakigsulti sa usa ka katabang sa aktuwal nga oras ug paminawa ang paghulagway sa makita sa kamera. Depende sa modelo, makadungog ka usab bahin sa hinungdanon nga mga pagbag-o nga wala’y pangutana.";
 "call.toggle_microphone" = "Ihilum ang mikropono / I-unmute ang mikropono";
 "call.toggle_camera" = "I-on ang camera / I-off ang camera";
@@ -195,7 +195,6 @@
 "settings.call_shortcut_one" = "Shortcut sa tawag 1";
 "settings.call_shortcut_two" = "Shortcut sa tawag 2";
 "settings.run_call_shortcut" = "Shortcut sa tawag";
-"release_notes_ios" = "Pagsugod ug panag-istoryahanay direkta gikan sa Shortcuts app. Dugang nga mga kontrol sa panag-istoryahanay nagbukas sa usa ka bulag nga menu nga adunay usa ka Back button.";
 "settings.model_configuration" = "Mga modelo ug pag-configure sa yawe sa API";
 "settings.default_model" = "Pag-order sa modelo";
 "settings.additional_model_options" = "Dugang nga mga setting";

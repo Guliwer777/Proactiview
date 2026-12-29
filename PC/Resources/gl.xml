@@ -166,7 +166,7 @@
     <string name="whats_new">O que hai de novo</string>
     <string name="whats_new_version">Novidades en {0}</string>
     <string name="help_voice_examples">"Finalizar esta chamada".&#10;"Saca unha foto agora".&#10;"Sacar unha foto cando todo o meu rostro estea no marco".&#10;"Fai unha captura de pantalla".&#10;"Dime cando se ilumine a pantalla".&#10;"Busca na web onde podo mercar algo así".</string>
-    <string name="release_notes">Agora podes consultar a versión e os autores da aplicación en Axuda e contacto.</string>
+    <string name="release_notes">Podes iniciar unha conversa sen gardala no historial, mesmo se cambias de modelo. O nome do modelo activo aparece primeiro. No móbil un único botón cambia a cámara.&#10;&#10;Informa dun problema por correo. No móbil podes omitir os rexistros e a configuración. Os rexistros locais amosan a protección contra o eco e a hora en segundos, ata 24 horas e 1 MB.&#10;&#10;Android ten unha lapela de historial. Windows detecta compilacións máis novas da mesma versión.&#10;&#10;Agora podes consultar a versión e os autores da aplicación en Axuda e contacto.</string>
     <string name="call_message">Mensaxe ao modelo</string>
     <string name="call_message_send">Enviar</string>
     <string name="call_message_error">Non se puido enviar a mensaxe.</string>

@@ -166,7 +166,7 @@
     <string name="whats_new">Co je nového</string>
     <string name="whats_new_version">Co je nového v {0}</string>
     <string name="help_voice_examples">„Ukonči hovor.“&#10;„Vyfoť to teď.“&#10;„Pořiď fotku, až bude celý můj obličej v záběru.“&#10;„Pořiď snímek obrazovky.“&#10;„Dej mi vědět, až se rozsvítí obrazovka.“&#10;„Najdi na internetu, kde se dá koupit něco podobného.“</string>
-    <string name="release_notes">Verzi aplikace a její autory nyní najdete v části Nápověda a kontakt.</string>
+    <string name="release_notes">Rozhovor můžete spustit bez uložení do historie i při změně modelu nebo opětovném připojení. Název aktivního modelu je na prvním místě. Na telefonu přepíná fotoaparát jediné tlačítko.&#10;&#10;Problém můžete nahlásit e-mailem. Na telefonu lze vynechat protokoly i nastavení. Místní protokol ukazuje činnost ochrany proti ozvěně a čas na sekundy. Uchovává až 24 hodin a nejvýše 1 MB dat.&#10;&#10;Android má samostatnou kartu historie. Zařízení Apple mají přehlednější navigaci s VoiceOver. Windows rozpozná i novější sestavení téže verze.&#10;&#10;Verzi aplikace a její autory nyní najdete v části Nápověda a kontakt.</string>
     <string name="call_message">Zpráva pro modelku</string>
     <string name="call_message_send">Poslat</string>
     <string name="call_message_error">Zprávu nebylo možné odeslat.</string>

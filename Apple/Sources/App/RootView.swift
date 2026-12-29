@@ -405,9 +405,6 @@ private struct WhatsNewView: View {
                 ForEach(L("release_notes").components(separatedBy: "\n\n"), id: \.self) { paragraph in
                     Text(paragraph)
                 }
-                #if os(iOS)
-                Text(L("release_notes_ios"))
-                #endif
             }
         }
         .navigationTitle(L("home.whats_new"))

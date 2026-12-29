@@ -184,7 +184,7 @@
 "openai_api_key" = "Kī API";
 "welcome_start" = "Kia tīmata tātou";
 "call.options" = "He maha atu nga mana whakahaere korero";
-"release_notes" = "Kei te wāhanga Āwhina me te whakapā te putanga o te taupānga me ngā ingoa o ngā kaihanga.";
+"release_notes" = "Ka taea te tīmata kōrero me te kore e tiaki ki te hītori. Ka puta tuatahi te ingoa o te tauira hohe. Kotahi te pātene hei whakawhiti kāmera i te waea.\n\nTukuna he pūrongo raru mā te īmēra. I te waea ka taea te waiho i ngā rangitaki me ngā tautuhinga. Ka whakaatu ngā rangitaki paetata i te wā ki te hēkona, tae atu ki te 24 hāora me te 1 MB.\n\nHe ripa hītori tō Android. Ka kitea e Windows ngā hanga hou o taua putanga.\n\nKei te wāhanga Āwhina me te whakapā te putanga o te taupānga me ngā ingoa o ngā kaihanga.";
 "welcome.description" = "Kōrero mataora ki tētahi kaiāwhina, ka whakarongo ki ngā whakamārama o tā te kāmera e kite ana. I runga i te tauira, ka rongo ano koe mo nga huringa nui me te kore patai.";
 "call.toggle_microphone" = "Wahangu hopuoro / Whakakā anō i te hopuoro";
 "call.toggle_camera" = "Whakakāhia te kāmera / Whakawetohia te kamera";
@@ -195,7 +195,6 @@
 "settings.call_shortcut_one" = "Pokatata kōrerorero 1";
 "settings.call_shortcut_two" = "Pokatata kōrerorero 2";
 "settings.run_call_shortcut" = "Pokatata kōrerorero";
-"release_notes_ios" = "Tīmatahia he korerorero mai i te taupānga Pokatata. He maha ake nga mana korero ka whakatuwhera i tetahi tahua motuhake me te paatene Hoki.";
 "settings.model_configuration" = "Tauira me te whirihoranga matua API";
 "settings.default_model" = "Tauira tauira";
 "settings.additional_model_options" = "Tautuhinga taapiri";

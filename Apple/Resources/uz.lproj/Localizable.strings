@@ -184,7 +184,7 @@
 "openai_api_key" = "API kaliti";
 "welcome_start" = "Boshlaymiz";
 "call.options" = "Koʻproq suhbat boshqaruvlari";
-"release_notes" = "Ilova versiyasi va mualliflari endi Yordam va aloqa bo‘limida ko‘rsatiladi.";
+"release_notes" = "Suhbatni tarixga saqlamasdan boshlashingiz mumkin, hatto modelni almashtirsangiz ham. Faol model nomi birinchi ko‘rinadi. Telefonda kamerani bitta tugma bilan almashtiring.\n\nMuammo haqida elektron pochta orqali xabar bering. Telefonda jurnal va sozlamalarni qo‘shmaslik mumkin. Mahalliy jurnalda aks sadodan himoya va vaqt soniyagacha ko‘rsatiladi. Chegara 24 soat va 1 MB.\n\nAndroid tizimida tarix uchun alohida varaq bor. Windows bir xil versiyaning yangi tuzilmalarini ham topadi.\n\nIlova versiyasi va mualliflari endi Yordam va aloqa bo‘limida ko‘rsatiladi.";
 "welcome.description" = "Yordamchi bilan jonli suhbatlashing va kamera koʻrayotgan narsalar tavsifini tinglang. Modelga qarab, muhim o'zgarishlar haqida so'ramasdan ham eshitishingiz mumkin.";
 "call.toggle_microphone" = "Mikrofon ovozini o'chirish / Mikrofon ovozini yoqish";
 "call.toggle_camera" = "Kamerani yoqing / Kamerani o'chiring";
@@ -195,7 +195,6 @@
 "settings.call_shortcut_one" = "Suhbat yorligʻi 1";
 "settings.call_shortcut_two" = "Suhbat yorligʻi 2";
 "settings.run_call_shortcut" = "Suhbat yorligʻi";
-"release_notes_ios" = "Suhbatni to'g'ridan-to'g'ri Yorliqlar ilovasidan boshlang. Ko'proq suhbat boshqaruvlari Orqaga tugmasi bilan alohida menyuni ochadi.";
 "settings.model_configuration" = "Modellar va API kalit konfiguratsiyasi";
 "settings.default_model" = "Model tartibi";
 "settings.additional_model_options" = "Qo'shimcha sozlamalar";

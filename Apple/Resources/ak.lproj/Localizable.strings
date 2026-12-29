@@ -184,7 +184,7 @@
 "openai_api_key" = "API safoa no";
 "welcome_start" = "Yɛnhyɛ ase";
 "call.options" = "Nkɔmmɔbɔ so tumidi pii";
-"release_notes" = "Wubehu app no nkyerɛase ne wɔn a wɔyɛe no wɔ Mmoa ne nkitahodi mu.";
+"release_notes" = "Wubetumi ne model no akasa a worenkora nkɔmmɔ no wɔ abakɔsɛm mu. Model a worede adi dwuma no din na edi kan. Bɔtn baako sesa fon no kamera.\n\nFa email bɔ ɔhaw ho amanneɛ. Wɔ fon so no, wubetumi ayi mfiri ho nsɛm ne nhyehyɛe afi mu. Wɔkora nsɛm no wɔ wo mfiri so nnɔnhwerew 24 anaa 1 MB pɛ.\n\nAndroid wɔ kratafa soronko ma nkɔmmɔ a atwam. Windows hu bere a wɔayɛ nkyerɛase koro no ara foforo.\n\nWubehu app no nkyerɛase ne wɔn a wɔyɛe no wɔ Mmoa ne nkitahodi mu.";
 "welcome.description" = "Wo ne ɔboafo nkasa tẽẽ na tie nea mfoninitwa mfiri no hu ho nkyerɛkyerɛmu. Ɛdenam nhwɛso no so no, wubetumi ate nsakrae a ɛho hia nso ho asɛm a wummisa.";
 "call.toggle_microphone" = "Fa afiri a wɔde kasa no yɛ mum / Sɔ afiri a wɔde kasa no bio";
 "call.toggle_camera" = "Dane mfoninitwa afiri no / Dum mfoninitwa afiri no";
@@ -195,7 +195,6 @@
 "settings.call_shortcut_one" = "Nkɔmmɔ kwan tiaa 1";
 "settings.call_shortcut_two" = "Nkɔmmɔ kwan tiaa 2";
 "settings.run_call_shortcut" = "Nkɔmmɔ kwan tiaa";
-"release_notes_ios" = "Fi ase bɔ nkɔmmɔ tẽẽ fi Shortcuts app no ​​so. Nkɔmmɔbɔ sohwɛ pii bue menu a ɛyɛ soronko a ɛwɔ Back button.";
 "settings.model_configuration" = "Models ne API safoa nhyehyɛe";
 "settings.default_model" = "Model nhyehyɛe";
 "settings.additional_model_options" = "Nsiesiei afoforo";

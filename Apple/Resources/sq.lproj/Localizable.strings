@@ -184,7 +184,7 @@
 "openai_api_key" = "Tasti API";
 "welcome_start" = "Le të fillojmë";
 "call.options" = "Më shumë kontrolle bisedash";
-"release_notes" = "Versionin dhe autorët e aplikacionit tani i gjeni te Ndihma dhe kontakti.";
+"release_notes" = "Mund të fillosh bisedën pa e ruajtur në historik, edhe kur ndërron modelin. Emri i modelit aktiv shfaqet i pari. Në telefon një buton ndërron kamerën.\n\nRaporto problemin me email. Në telefon mund të mos përfshish regjistrat dhe cilësimet. Regjistrat vendorë tregojnë mbrojtjen nga jehona dhe kohën deri në sekondë, deri në 24 orë dhe 1 MB.\n\nAndroid ka skedë më vete për historikun. Windows zbulon edhe ndërtimet më të reja të të njëjtit version.\n\nVersionin dhe autorët e aplikacionit tani i gjeni te Ndihma dhe kontakti.";
 "welcome.description" = "Bisedo në kohë reale me një asistent dhe dëgjo përshkrime të asaj që sheh kamera. Në varësi të modelit, mund të dëgjoni edhe për ndryshime të rëndësishme pa pyetur.";
 "call.toggle_microphone" = "Çaktivizo mikrofonin / Riaktivizo mikrofonin";
 "call.toggle_camera" = "Aktivizo kamerën / Fike kamerën";
@@ -195,7 +195,6 @@
 "settings.call_shortcut_one" = "Shkurtore bisede 1";
 "settings.call_shortcut_two" = "Shkurtore bisede 2";
 "settings.run_call_shortcut" = "Shkurtore bisede";
-"release_notes_ios" = "Filloni një bisedë direkt nga aplikacioni Shortcuts. Më shumë kontrolle të bisedës hap një meny të veçantë me një buton Prapa.";
 "settings.model_configuration" = "Modelet dhe konfigurimi i çelësit API";
 "settings.default_model" = "Rendi model";
 "settings.additional_model_options" = "Cilësimet shtesë";

@@ -203,7 +203,7 @@
 "openai_api_key" = "API-Schlüssel";
 "welcome_start" = "Los geht’s";
 "call.options" = "Weitere Gesprächsaktionen";
-"release_notes" = "Die App-Version und die Namen der Entwickler stehen jetzt unter Hilfe und Kontakt. Unter Android hat der Gesprächsverlauf einen eigenen Tab. Windows erkennt auch neue Builds derselben Version.";
+"release_notes" = "Über das Menü oder die Bedienungshilfen der Starttaste kannst du ein Gespräch ohne Verlauf beginnen. Das gilt auch bei einem Modellwechsel oder einer erneuten Verbindung. Das nächste reguläre Gespräch wird wieder gespeichert.\n\nAn erster Stelle steht der Name des aktiven Modells. Auf Android, iPhone und iPad zeigt eine einzige Taste an, zu welcher Kamera du wechselst.\n\nUnter Hilfe und Kontakt kannst du ein Problem melden. Auf Mobilgeräten kannst du nach Eingabe der Beschreibung die technischen Protokolle samt Einstellungen abwählen. Auf dem Computer öffnet sich ein E-Mail-Entwurf mit Textanhang. Du entscheidest, ob du ihn sendest.\n\nLokale Protokolle umfassen höchstens 24 Stunden und 1 MB. Sie zeigen die Wirkung des Echoschutzes, ein Datum pro UTC-Tag und Uhrzeiten in ganzen Sekunden. Sie enthalten weder API-Schlüssel noch Gesprächsinhalte oder Aufnahmen.\n\nAuf Apple-Geräten wurden VoiceOver, die Tab-Beschriftungen und das Umbenennen nach Duplex verbessert. Auf dem Mac lässt sich das Fenster wieder öffnen.\n\nDie App-Version und die Namen der Entwickler stehen jetzt unter Hilfe und Kontakt. Unter Android hat der Gesprächsverlauf einen eigenen Tab. Windows erkennt auch neue Builds derselben Version.";
 "welcome.description" = "Sprich in Echtzeit mit einem Assistenten und lass dir beschreiben, was die Kamera sieht. Der Assistent kann wichtige Veränderungen im Bild auch von sich aus beschreiben.";
 "call.toggle_microphone" = "Mikrofon stummschalten / Mikrofon einschalten";
 "call.toggle_camera" = "Kamera einschalten / Kamera ausschalten";
@@ -214,7 +214,6 @@
 "settings.call_shortcut_one" = "Gesprächskurzbefehl 1";
 "settings.call_shortcut_two" = "Gesprächskurzbefehl 2";
 "settings.run_call_shortcut" = "Gesprächskurzbefehl";
-"release_notes_ios" = "Starten Sie eine Unterhaltung direkt über die Shortcuts-App. Weitere Konversationssteuerelemente öffnen ein separates Menü mit einer Zurück-Schaltfläche.";
 "settings.model_configuration" = "Modelle und API-Schlüsselkonfiguration";
 "settings.default_model" = "Musterbestellung";
 "settings.additional_model_options" = "Zusätzliche Einstellungen";

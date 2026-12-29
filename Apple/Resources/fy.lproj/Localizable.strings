@@ -184,7 +184,7 @@
 "openai_api_key" = "API kaai";
 "welcome_start" = "Litte wy begjinne";
 "call.options" = "Mear konversaasjekontrôles";
-"release_notes" = "De ferzje en de makkers fan de app steane no ûnder Help en kontakt.";
+"release_notes" = "Begjin in petear sûnder it yn de skiednis te bewarjen. De namme fan it aktive model stiet foaroan. Op de telefoan wikselest mei ien knop fan kamera.\n\nMeld in probleem fia e-mail. Op de telefoan kinst logboeken en ynstellingen weilitte. Lokale logboeken litte de tiid yn sekonden en de wurking fan de echobeskerming sjen, maksimaal 24 oeren en 1 MB.\n\nAndroid hat in apart ljepblêd foar de skiednis. Windows fynt nijere builds fan deselde ferzje.\n\nDe ferzje en de makkers fan de app steane no ûnder Help en kontakt.";
 "welcome.description" = "Petearje live mei in assistint en harkje nei beskriuwingen fan wat de kamera sjocht. Ofhinklik fan it model kinne jo ek hearre oer wichtige feroarings sûnder te freegjen.";
 "call.toggle_microphone" = "Dempe mikrofoan / Skeakelje de mikrofoan wer yn";
 "call.toggle_camera" = "Kamera oansette / Kamera útsette";
@@ -195,7 +195,6 @@
 "settings.call_shortcut_one" = "Fluchtoets foar petear 1";
 "settings.call_shortcut_two" = "Fluchtoets foar petear 2";
 "settings.run_call_shortcut" = "Fluchtoets foar petear";
-"release_notes_ios" = "Begjin in konversaasje direkt fanút de fluchtoets-app. Mear konversaasjekontrôles iepent in apart menu mei in knop Werom.";
 "settings.model_configuration" = "Modellen en API kaai konfiguraasje";
 "settings.default_model" = "Model oarder";
 "settings.additional_model_options" = "Oanfoljende ynstellings";

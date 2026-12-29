@@ -184,7 +184,7 @@
 "openai_api_key" = "API klíč";
 "welcome_start" = "Začínáme";
 "call.options" = "Více ovládacích prvků konverzace";
-"release_notes" = "Verzi aplikace a její autory nyní najdete v části Nápověda a kontakt.";
+"release_notes" = "Rozhovor můžete spustit bez uložení do historie i při změně modelu nebo opětovném připojení. Název aktivního modelu je na prvním místě. Na telefonu přepíná fotoaparát jediné tlačítko.\n\nProblém můžete nahlásit e-mailem. Na telefonu lze vynechat protokoly i nastavení. Místní protokol ukazuje činnost ochrany proti ozvěně a čas na sekundy. Uchovává až 24 hodin a nejvýše 1 MB dat.\n\nAndroid má samostatnou kartu historie. Zařízení Apple mají přehlednější navigaci s VoiceOver. Windows rozpozná i novější sestavení téže verze.\n\nVerzi aplikace a její autory nyní najdete v části Nápověda a kontakt.";
 "welcome.description" = "Mluvte živě s asistentem a poslechněte si popis toho, co vidí kamera. V závislosti na modelu můžete také bez ptaní slyšet o důležitých změnách.";
 "call.toggle_microphone" = "Ztlumit mikrofon / Zapnout mikrofon";
 "call.toggle_camera" = "Zapněte fotoaparát / Vypněte fotoaparát";
@@ -195,7 +195,6 @@
 "settings.call_shortcut_one" = "Zkratka pro hovor 1";
 "settings.call_shortcut_two" = "Zkratka pro hovor 2";
 "settings.run_call_shortcut" = "Zkratka pro hovor";
-"release_notes_ios" = "Zahajte konverzaci přímo z aplikace Zkratky. Další ovládací prvky konverzace otevře samostatnou nabídku s tlačítkem Zpět.";
 "settings.model_configuration" = "Modely a konfigurace klíče API";
 "settings.default_model" = "Objednávka modelu";
 "settings.additional_model_options" = "Další nastavení";

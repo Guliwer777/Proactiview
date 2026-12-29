@@ -166,7 +166,7 @@
     <string name="whats_new">Täzelik</string>
     <string name="whats_new_version">{0}-de täzelik</string>
     <string name="help_voice_examples">"Bu jaňy bes ediň."&#10;"Indi surata düşüň"&#10;"Faceüzüm çarçuwada bolanda surata düşüň."&#10;"Skrinshot alyň."&#10;"Ekranyň ýakylanda aýdyň."&#10;"Şuňa meňzeş zady satyn alyp boljak ýerimi internetden gözläň."</string>
-    <string name="release_notes">Programma wersiýasy we awtorlary indi Kömek we aragatnaşyk bölüminde görkezilýär.</string>
+    <string name="release_notes">Söhbeti taryha ýazdyrman başlap bilersiňiz. Işjeň modeliň ady ilki görkezilýär. Telefonda bir düwme bilen kamerany çalşyň.&#10;&#10;Mesele barada e-poçta arkaly habar beriň. Telefonda ýazgylary we sazlamalary goşman bilersiňiz. Ýerli ýazgylar ýaňdan goragy we wagty sekunda çenli görkezýär. Çägi 24 sagat we 1 MB.&#10;&#10;Android-de taryh üçin aýratyn goýma bar. Windows şol bir wersiýanyň täze gurluşlaryny hem tapýar.&#10;&#10;Programma wersiýasy we awtorlary indi Kömek we aragatnaşyk bölüminde görkezilýär.</string>
     <string name="call_message">Modeliň habary</string>
     <string name="call_message_send">Iber</string>
     <string name="call_message_error">Habar iberilip bilinmedi</string>

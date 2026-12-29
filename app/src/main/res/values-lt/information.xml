@@ -11,7 +11,7 @@
     <string name="help_voice">Balso komandos pokalbio metu</string>
     <string name="help_voice_examples">„Baik skambutį.“\n„Nufotografuok dabar.“\n„Nufotografuok, kai kadre bus visas mano veidas.“\n„Padaryk ekrano nuotrauką.“\n„Pranešk, kai ekranas įsijungs.“\n„Paieškok internete, kur galėčiau nusipirkti ką nors panašaus.“</string>
     <string name="help_voice_light">„Įjunk žibintuvėlį.“\n„Išjunk žibintuvėlį.“</string>
-    <string name="release_notes">Programos versiją ir autorius dabar rasite skiltyje „Pagalba ir kontaktai“.</string>
+    <string name="release_notes">Pokalbį galite pradėti neįrašydami jo į istoriją, net jei pakeisite modelį. Pirmiausia rodomas aktyvaus modelio pavadinimas. Telefone kameros perjungiamos vienu mygtuku.\n\nPraneškite apie problemą el. paštu. Telefone galite nepridėti žurnalų ir nustatymų. Vietiniai žurnalai rodo apsaugos nuo aido veikimą ir laiką sekundžių tikslumu. Ribos – 24 valandos ir 1 MB.\n\n„Android“ turi atskirą istorijos kortelę. „Windows“ randa ir naujesnes tos pačios versijos komponuotes.\n\nProgramos versiją ir autorius dabar rasite skiltyje „Pagalba ir kontaktai“.</string>
     <string name="call_message_open">Parašyk žinutę</string>
     <string name="call_message">Žinutė modeliui</string>
     <string name="call_message_send">Siųsti</string>

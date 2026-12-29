@@ -11,7 +11,7 @@
     <string name="help_voice">Talskipanir undir samrøðu</string>
     <string name="help_voice_examples">„Enda hetta samrøðuna.“\n„Tak eina mynd nú.“\n“Tak eina mynd, tá alt andlitið hjá mær er í rammuni.”\n„Tak eina skermmynd.“\n„Sig mær, tá skermurin tendrar.“\n“Leita á netinum eftir, hvar eg kann keypa okkurt sovorðið.”</string>
     <string name="help_voice_light">„Tendra vasaljósina.“\n„Sløkk vasaljósina.“</string>
-    <string name="release_notes">Útgávan og høvundarnir eru nú undir Hjálp og samband.</string>
+    <string name="release_notes">Tú kanst byrja eina samrøðu uttan at goyma hana í søguni. Navnið á virkna modellinum stendur fyrst. Á telefonini skiftir ein knappur myndatól.\n\nBoða frá trupulleikum við telduposti. Á telefonini kanst tú sleppa loggum og stillingum undan. Lokalu loggarnir vísa tíðina í sekundum og fevna í mesta lagi um 24 tímar og 1 MB.\n\nAndroid hevur ein serligan teig til søguna. Windows finnur eisini nýggjari byggingar av somu útgávu.\n\nÚtgávan og høvundarnir eru nú undir Hjálp og samband.</string>
     <string name="call_message_open">Skriva eini boð</string>
     <string name="call_message">Boð til fyrimyndina</string>
     <string name="call_message_send">Senda</string>

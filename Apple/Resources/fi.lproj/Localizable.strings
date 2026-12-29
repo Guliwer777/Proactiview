@@ -184,7 +184,7 @@
 "openai_api_key" = "API-avain";
 "welcome_start" = "Aloitetaan";
 "call.options" = "Lisää keskustelun ohjausta";
-"release_notes" = "Sovelluksen versio ja tekijät näkyvät nyt Ohje ja yhteystiedot -osiossa.";
+"release_notes" = "Voit aloittaa keskustelun tallentamatta sitä historiaan, vaikka vaihtaisit mallia. Käytössä olevan mallin nimi näkyy ensin. Puhelimessa kameraa vaihdetaan yhdellä painikkeella.\n\nIlmoita ongelmasta sähköpostilla. Puhelimessa voit jättää lokit ja asetukset pois. Paikallinen loki näyttää kaiuneston toiminnan ja ajan sekunnin tarkkuudella. Rajat ovat 24 tuntia ja 1 Mt.\n\nAndroidissa historialla on oma välilehti. Windows löytää myös saman version uudemmat koontiversiot.\n\nSovelluksen versio ja tekijät näkyvät nyt Ohje ja yhteystiedot -osiossa.";
 "welcome.description" = "Keskustele reaaliajassa avustajan kanssa ja kuuntele kuvauksia siitä, mitä kamera näkee. Mallista riippuen voit kuulla tärkeistä muutoksista myös kysymättä.";
 "call.toggle_microphone" = "Mykistä mikrofoni / Poista mikrofonin mykistys";
 "call.toggle_camera" = "Kytke kamera päälle / Sammuta kamera";
@@ -195,7 +195,6 @@
 "settings.call_shortcut_one" = "Puhelun pikakomento 1";
 "settings.call_shortcut_two" = "Puhelun pikakomento 2";
 "settings.run_call_shortcut" = "Puhelun pikakomento";
-"release_notes_ios" = "Aloita keskustelu suoraan Pikakuvakkeet-sovelluksesta. Lisää keskustelun ohjausobjekteja avaa erillisen valikon, jossa on Takaisin-painike.";
 "settings.model_configuration" = "Mallit ja API-avaimen kokoonpano";
 "settings.default_model" = "Mallin tilaus";
 "settings.additional_model_options" = "Lisäasetukset";

@@ -203,7 +203,7 @@
 "openai_api_key" = "Clé API";
 "welcome_start" = "Commençons";
 "call.options" = "Autres commandes de conversation";
-"release_notes" = "La rubrique Aide et contact indique désormais la version, le numéro de build et les auteurs. Sur Android, l’historique a son propre onglet. Windows détecte les nouvelles compilations d’une même version.";
+"release_notes" = "Le bouton de démarrage permet de discuter sans enregistrer la conversation dans l’historique, même après un changement de modèle ou une reconnexion. Utilisez un appui long, le menu contextuel ou l’action du lecteur d’écran. La conversation normale suivante sera enregistrée.\n\nLe nom du modèle actif apparaît en premier. Sur Android, iPhone et iPad, un seul bouton indique la caméra vers laquelle vous allez basculer.\n\nDans Aide et contact, vous pouvez signaler un problème. Sur mobile, saisissez la description et choisissez de joindre ou non les journaux et les réglages. Sur ordinateur, un brouillon s’ouvre avec un fichier texte. Vous décidez de l’envoyer.\n\nLes journaux locaux couvrent au maximum 24 heures et 1 Mo. Ils indiquent le fonctionnement de la protection contre l’écho, une date par jour UTC et les heures à la seconde. Ils excluent clés API, conversations et enregistrements.\n\nSur les appareils Apple, nous avons amélioré VoiceOver, les libellés des onglets et le renommage après Duplex. Sur Mac, la fenêtre réapparaît à la réouverture de l’app.\n\nLa rubrique Aide et contact indique désormais la version, le numéro de build et les auteurs. Sur Android, l’historique a son propre onglet. Windows détecte les nouvelles compilations d’une même version.";
 "welcome.description" = "Discutez en direct avec un assistant et écoutez la description de ce que voit la caméra. L’assistant peut décrire les changements importants dans l’image sans que vous ayez à poser de question.";
 "call.toggle_microphone" = "Couper le microphone / Réactiver le microphone";
 "call.toggle_camera" = "Activer la caméra / Désactiver la caméra";
@@ -214,7 +214,6 @@
 "settings.call_shortcut_one" = "Raccourci de conversation 1";
 "settings.call_shortcut_two" = "Raccourci de conversation 2";
 "settings.run_call_shortcut" = "Raccourci de conversation";
-"release_notes_ios" = "Démarrez une conversation directement depuis l'application Raccourcis. Plus de contrôles de conversation ouvrent un menu séparé avec un bouton Retour.";
 "settings.model_configuration" = "Modèles et configuration des clés API";
 "settings.default_model" = "Commande modèle";
 "settings.additional_model_options" = "Paramètres supplémentaires";

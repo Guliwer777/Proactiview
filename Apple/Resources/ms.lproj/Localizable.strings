@@ -184,7 +184,7 @@
 "openai_api_key" = "kunci API";
 "welcome_start" = "Mari mula";
 "call.options" = "Lebih banyak kawalan perbualan";
-"release_notes" = "Versi dan pencipta apl kini disenaraikan dalam bahagian Bantuan dan hubungan.";
+"release_notes" = "Mulakan perbualan tanpa menyimpannya dalam sejarah, walaupun anda menukar model. Nama model aktif dipaparkan dahulu. Satu butang menukar kamera telefon.\n\nLaporkan masalah melalui e-mel. Pada telefon anda boleh mengecualikan log dan tetapan. Log setempat menunjukkan perlindungan gema dan masa hingga saat, maksimum 24 jam dan 1 MB.\n\nAndroid mempunyai tab sejarah tersendiri. Windows juga mengesan binaan lebih baharu bagi versi yang sama.\n\nVersi dan pencipta apl kini disenaraikan dalam bahagian Bantuan dan hubungan.";
 "welcome.description" = "Berbual secara langsung dengan pembantu dan dengar penerangan tentang apa yang dilihat kamera. Bergantung pada model, anda juga boleh mendengar tentang perubahan penting tanpa bertanya.";
 "call.toggle_microphone" = "Redam mikrofon / Nyahredam mikrofon";
 "call.toggle_camera" = "Hidupkan kamera / Matikan kamera";
@@ -195,7 +195,6 @@
 "settings.call_shortcut_one" = "Pintasan perbualan 1";
 "settings.call_shortcut_two" = "Pintasan perbualan 2";
 "settings.run_call_shortcut" = "Pintasan perbualan";
-"release_notes_ios" = "Mulakan perbualan terus daripada apl Pintasan. Lebih banyak kawalan perbualan membuka menu berasingan dengan butang Kembali.";
 "settings.model_configuration" = "Model dan konfigurasi kunci API";
 "settings.default_model" = "Pesanan model";
 "settings.additional_model_options" = "Tetapan tambahan";

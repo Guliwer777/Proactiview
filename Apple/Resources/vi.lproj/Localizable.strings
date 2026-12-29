@@ -184,7 +184,7 @@
 "openai_api_key" = "Khóa API";
 "welcome_start" = "Bắt đầu";
 "call.options" = "Nhiều điều khiển cuộc trò chuyện hơn";
-"release_notes" = "Phiên bản và tên các tác giả của ứng dụng hiện có trong mục Trợ giúp và liên hệ.";
+"release_notes" = "Bạn có thể bắt đầu trò chuyện mà không lưu vào lịch sử, kể cả khi đổi mô hình. Tên mô hình đang dùng xuất hiện đầu tiên. Trên điện thoại, chỉ cần một nút để chuyển camera.\n\nBáo sự cố qua email. Trên điện thoại, bạn có thể bỏ qua nhật ký và cài đặt. Nhật ký trên thiết bị hiển thị hoạt động chống vọng và thời gian đến từng giây, tối đa 24 giờ và 1 MB.\n\nAndroid có thẻ lịch sử riêng. Windows cũng nhận ra bản dựng mới hơn của cùng phiên bản.\n\nPhiên bản và tên các tác giả của ứng dụng hiện có trong mục Trợ giúp và liên hệ.";
 "welcome.description" = "Trò chuyện trực tiếp với trợ lý và nghe mô tả những gì camera nhìn thấy. Tùy thuộc vào kiểu máy, bạn cũng có thể nghe về những thay đổi quan trọng mà không cần hỏi.";
 "call.toggle_microphone" = "Tắt tiếng micrô / Bật tiếng micrô";
 "call.toggle_camera" = "Bật máy ảnh / Tắt máy ảnh";
@@ -195,7 +195,6 @@
 "settings.call_shortcut_one" = "Phím tắt cuộc trò chuyện 1";
 "settings.call_shortcut_two" = "Phím tắt cuộc trò chuyện 2";
 "settings.run_call_shortcut" = "Phím tắt cuộc trò chuyện";
-"release_notes_ios" = "Bắt đầu cuộc trò chuyện trực tiếp từ ứng dụng Phím tắt. Các điều khiển cuộc trò chuyện khác sẽ mở ra một menu riêng biệt bằng nút Quay lại.";
 "settings.model_configuration" = "Cấu hình mô hình và khóa API";
 "settings.default_model" = "Thứ tự mẫu";
 "settings.additional_model_options" = "Cài đặt bổ sung";

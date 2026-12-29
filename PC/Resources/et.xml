@@ -166,7 +166,7 @@
     <string name="whats_new">Mis on uut</string>
     <string name="whats_new_version">Mis on {0} uut?</string>
     <string name="help_voice_examples">„Lõpeta kõne.“&#10;„Tee kohe foto.“&#10;„Tee foto, kui kogu mu nägu on kaadris.“&#10;„Tee ekraanipilt.“&#10;„Anna teada, kui ekraan süttib.“&#10;„Otsi veebist, kust ma saaksin midagi sarnast osta.“</string>
-    <string name="release_notes">Rakenduse versioon ja autorid on nüüd jaotises Abi ja kontakt.</string>
+    <string name="release_notes">Vestlust saab alustada seda ajalukku salvestamata, ka mudeli vahetamisel. Aktiivse mudeli nimi on esimene. Telefonis vahetab kaamerat üks nupp.&#10;&#10;Teata probleemist e-postiga. Telefonis võid logid ja seaded välja jätta. Kohalikud logid näitavad kajakaitse tööd ja kellaaega sekundilise täpsusega. Piirang on 24 tundi ja 1 MB.&#10;&#10;Androidis on ajalool oma vahekaart. Windows leiab ka sama versiooni uuemad järgud.&#10;&#10;Rakenduse versioon ja autorid on nüüd jaotises Abi ja kontakt.</string>
     <string name="call_message">Sõnum modellile</string>
     <string name="call_message_send">Saada</string>
     <string name="call_message_error">Sõnumit ei saanud saata.</string>

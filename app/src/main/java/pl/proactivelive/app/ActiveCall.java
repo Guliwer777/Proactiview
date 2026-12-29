@@ -141,7 +141,7 @@ final class ActiveCall implements GeminiLive.Listener {
     private LiveSession transport() {
         return switch (model.id) {
             case "openai" -> new OpenAiLive(context, model.instruction, model.voice, transcript, model.webSearch, this);
-            case "duplex" -> new DuplexLive(model, transcript, this);
+            case "duplex" -> new DuplexLive(context, model, transcript, this);
             default -> new GeminiLive(model.instruction, model.voice, transcript, model.webSearch, this);
         };
     }
@@ -309,6 +309,7 @@ final class ActiveCall implements GeminiLive.Listener {
             speaker.pause();
             speaker.interrupt();
         }
+        if (gemini instanceof DuplexLive duplex) duplex.pausePlaybackImmediately();
         if (!isMediaPaused()) {
             phoneInterruptionPausedMedia = true;
             toggleMediaPause();
@@ -320,6 +321,7 @@ final class ActiveCall implements GeminiLive.Listener {
         phoneInterruptionPaused = false;
         app.record(Event.PHONE_RESUME);
         if (speaker != null) speaker.resume();
+        if (gemini instanceof DuplexLive duplex) duplex.endPhoneInterruption();
         if (phoneInterruptionPausedMedia && isMediaPaused()) resumeInputs();
         phoneInterruptionPausedMedia = false;
     }
@@ -329,6 +331,7 @@ final class ActiveCall implements GeminiLive.Listener {
         MediaBeforePause previous = paused;
         paused = null;
         responsePause.resume();
+        if (gemini instanceof DuplexLive duplex) duplex.resumePlayback();
         microphoneState = previous.microphone() ? MediaState.STARTING : MediaState.OFF;
         cameraState = previous.camera() ? MediaState.STARTING : MediaState.OFF;
         restoreFlashlight = previous.flashlight();
@@ -602,6 +605,18 @@ final class ActiveCall implements GeminiLive.Listener {
 
     private void startMicrophone() {
         LiveSession session = gemini;
+        if (session instanceof DuplexLive duplex) {
+            microphoneToken = duplex.replaceMicrophone();
+            duplex.setMic(true);
+            microphoneState = MediaState.ON;
+            microphoneStreaming = true;
+            playbackReady = true;
+            if (microphoneEnableCue) sounds.play(CallSounds.Cue.ENABLE);
+            microphoneEnableCue = false;
+            playConnectionCueWhenReady();
+            listener.onStateChanged();
+            return;
+        }
         int token = microphoneToken = session.replaceMicrophone();
         CallAudio.Speaker playback = speaker;
         var monitor = new DiagnosticLog.EchoMonitor(app::record);
@@ -640,6 +655,7 @@ final class ActiveCall implements GeminiLive.Listener {
     }
 
     private void releaseMicrophone() {
+        if (gemini instanceof DuplexLive duplex) duplex.setMic(false);
         microphoneStreaming = false;
         if (microphone != null) {
             microphone.close();
@@ -651,7 +667,7 @@ final class ActiveCall implements GeminiLive.Listener {
         if (composingMessage) return;
         if (Build.VERSION.SDK_INT >= 29 && RayBan.enabled(context)) {
             LiveSession session = gemini;
-            glasses = new GlassesFeed(model.id.equals("openai") ? 7 : 2, jpeg -> {
+            glasses = new GlassesFeed(jpeg -> {
                 if (closed || session != gemini || !connected || glasses == null || !wantsCamera()) return;
                 if (!usingGlasses) {
                     if (camera != null) {
@@ -922,6 +938,11 @@ final class ActiveCall implements GeminiLive.Listener {
         boolean failed = status == R.string.call_api_error || status == R.string.call_timeout
                 || status == R.string.call_network_error || status == R.string.call_closed
                 || status == R.string.call_quota_error;
+        if (failed && !sessionReady && modelIndex == 0 && usesDuplex()) {
+            listener.onCallEnded(status == R.string.call_quota_error
+                    ? R.string.duplex_start_quota : R.string.duplex_start_error);
+            return;
+        }
         if (failed && (!sessionReady || status == R.string.call_quota_error) && attempts < models.size()) {
             attempts++;
             switchModel(status);

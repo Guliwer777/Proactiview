@@ -444,6 +444,7 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
 
     @Override
     protected void onStop() {
+        stopGlassesTest();
         main.removeCallbacks(refreshGlassesStatus);
         ((ProactiviewApp) getApplication()).record(DiagnosticLog.Event.BACKGROUND);
         visible = false;
@@ -1036,6 +1037,7 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
     }
 
     private TextView glassesStatus;
+    private GlassesFeed glassesTest;
     private Button glassesConnection;
     private Button glassesPermission;
     private final Runnable refreshGlassesStatus = this::refreshGlasses;
@@ -1054,8 +1056,32 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
             }
         });
         add(content, glassesPermission, 4);
+        add(content, button(R.string.rayban_test, ButtonStyle.SECONDARY, this::testGlasses), 4);
         add(content, label(R.string.rayban_hint, 15), 4);
         refreshGlasses();
+    }
+
+    private void stopGlassesTest() {
+        if (Build.VERSION.SDK_INT >= 29 && glassesTest != null) glassesTest.close();
+        glassesTest = null;
+    }
+
+    private void testGlasses() {
+        if (Build.VERSION.SDK_INT < 29 || call != null) return;
+        stopGlassesTest();
+        if (!RayBan.enabled(this) || !RayBan.registered()) {
+            setNotice(R.string.rayban_connect_first);
+            return;
+        }
+        setNotice(R.string.rayban_test_waiting);
+        glassesTest = new GlassesFeed(jpeg -> {
+            stopGlassesTest();
+            setNotice(R.string.rayban_test_ok);
+        }, () -> {
+            stopGlassesTest();
+            setNotice(R.string.rayban_test_failed);
+        });
+        glassesTest.start();
     }
 
     private void refreshGlasses() {
@@ -1894,16 +1920,21 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
             return;
         }
         HistoryStore.Conversation conversation = pendingConversation;
+        List<String> order = modelOrder();
+        boolean duplexFirst = !order.isEmpty() && "duplex".equals(order.get(0));
         load(() -> {
             List<ActiveCall.Model> models = new ArrayList<>();
             String prompt = getString(R.string.assistant_instruction);
-            for (String id : modelOrder()) {
+            for (String id : order) {
                 String key = switch (id) {
                     case "openai" -> openAiKeys.read();
                     case "duplex" -> preferences.getBoolean(SHARED, true) ? keys.read() : duplexKeys.read();
                     default -> keys.read();
                 };
-                if (key == null || key.isEmpty()) continue;
+                if (key == null || key.isBlank()) {
+                    if (duplexFirst && models.isEmpty()) break;
+                    continue;
+                }
                 boolean custom = id.equals("duplex") && !preferences.getBoolean(SHARED, true);
                 models.add(switch (id) {
                     case "openai" -> new ActiveCall.Model(id, key, preferences.getString(OPEN_AI_VOICE, "marin"),
@@ -1918,7 +1949,7 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
             if (!visible || !starting) return;
             if (models.isEmpty()) {
                 starting = false;
-                showSettings(true, R.string.key_missing);
+                showSettings(true, duplexFirst ? R.string.duplex_key_missing : R.string.key_missing);
             } else if (conversation == null) {
                 startCall(models, null, Collections.emptyList());
             } else {
@@ -2969,6 +3000,7 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
     }
 
     private void screen(Screen destination, int title, boolean back) {
+        stopGlassesTest();
         if (reportEditor != null) reportEditor.dismiss();
         if (voicePicker != null) voicePicker.dismiss();
         delayedKeySaves.values().forEach(main::removeCallbacks);

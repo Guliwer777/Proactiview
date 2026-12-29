@@ -222,4 +222,11 @@
     <string name="rayban_bluetooth">Zezwól na dostęp do urządzeń w pobliżu, aby połączyć okulary.</string>
     <string name="call_switch_camera">Zmień aparat</string>
     <string name="call_toggle_transcript">Pokaż lub ukryj transkrypcję na żywo</string>
+    <string name="duplex_key_missing">Gemini Live Duplex jest pierwszy na liście, ale nie ma klucza API. Sprawdź wspólny klucz Gemini albo osobny klucz Duplex w konfiguracji modeli.</string>
+    <string name="duplex_start_error">Gemini Live Duplex nie połączył się. Sprawdź klucz Gemini i połączenie z siecią. Nie uruchomiono innego modelu.</string>
+    <string name="duplex_start_quota">Gemini Live Duplex nie połączył się z powodu limitu lub rozliczeń Google. Nie uruchomiono innego modelu.</string>
+    <string name="rayban_test">Sprawdź kamerę okularów bez rozmowy</string>
+    <string name="rayban_test_waiting">Czekam na obraz z okularów. Nic nie jest wysyłane do AI.</string>
+    <string name="rayban_test_ok">Odebrano obraz z okularów.</string>
+    <string name="rayban_test_failed">Brak obrazu z okularów. Sprawdź połączenie z Meta i zgodę na kamerę.</string>
 </resources>

@@ -59,6 +59,13 @@ final class AppModel: ObservableObject {
     private var sentAudio = false
     private var droppedMedia = Set<String>()
     var usesDuplex: Bool { activeProvider == "duplex" }
+    private var usesWebRTCAudio: Bool {
+#if os(iOS)
+        usesOpenAi || usesDuplex
+#else
+        usesOpenAi
+#endif
+    }
     private var attempts = 1
     private var sessionReady = false
     private var availableProviders: [String] = []
@@ -160,6 +167,7 @@ final class AppModel: ObservableObject {
         guard isCallActive else { return }
         log.record(.phoneResume)
         try? await Task.sleep(for: .milliseconds(500))
+        if usesDuplex { await transport.resumeAfterSystemInterruption() }
         if restore.microphone && isMicrophoneEnabled {
             if usesOpenAi { await transport.resumeAfterSystemInterruption() }
             else { updateAudioCapture() }
@@ -668,7 +676,17 @@ final class AppModel: ObservableObject {
         isMicrophoneEnabled.toggle()
         log.record(isMicrophoneEnabled ? .microphoneOn : .microphoneOff)
         updateAudioCapture()
+#if os(iOS)
+        if usesDuplex {
+            let id = callID
+            Task { [weak self] in
+                guard let self, self.callID == id else { return }
+                await self.transport.setDuplexMicrophone(self.isMicrophoneEnabled)
+            }
+        } else if !isMicrophoneEnabled { Task { try? await transport.finishAudioStream() } }
+#else
         if !isMicrophoneEnabled { Task { try? await transport.finishAudioStream() } }
+#endif
         if playSound { callSounds.play(isMicrophoneEnabled ? .enable : .disable) }
     }
 
@@ -1003,7 +1021,10 @@ final class AppModel: ObservableObject {
             microphoneTechnicalState = "Uruchamianie mikrofonu"
             do {
                 #if os(iOS)
-                if usesOpenAi {
+                if usesDuplex {
+                    await transport.setDuplexMicrophone(isMicrophoneEnabled)
+                    microphoneTechnicalState = "WebRTC – Gemini Duplex"
+                } else if usesOpenAi {
                     // Mikrofon i głośnik GPT Live obsługuje jeden tor WebRTC w WebKit.
                     // Zapobiega to konfliktowi sesji audio z AVAudioEngine.
                     await transport.sendAudio(Data([0]))
@@ -1015,12 +1036,11 @@ final class AppModel: ObservableObject {
                 try startAudioCapture()
                 updateAudioCapture()
                 #endif
-                if usesOpenAi {
+                if usesWebRTCAudio {
                     callState = .connected
                     connectionCuePlayed = true
                     #if os(iOS)
-                    // Tor OpenAI na iOS należy wyłącznie do WebRTC, dlatego sygnału
-                    // nie wolno kolejkować w nieuruchomionym AVAudioPlayerNode.
+                    // WebRTC odtwarza dźwięk bez natywnego AVAudioPlayerNode.
                     callSounds.play(.connect)
                     #else
                     do { try audio.enqueueBundledSound(named: "connect") }

@@ -97,10 +97,10 @@
     <string name="flashlight_enable">فلش لائټ چالان کړئ</string>
     <string name="flashlight_disable">فلش لائټ بند کړئ</string>
     <string name="light_unavailable">رڼا شتون نلري یا کارول کیږي.</string>
-    <string name="call_media_paused">مایکروفون، کیمره او څراغونه بند دي.</string>
+    <string name="call_media_paused">مایکروفون، ویډیو او څراغونه بند دي. معاون به خپل اوسنی ځواب پای ته ورسوي، بیا به چپ پاتې شي.</string>
     <string name="call_media_resumed">بیا پیل کول.</string>
     <string name="call_pause_light_error">مایکروفون او کیمره بنده ده. د فلش څراغ بند نشو.</string>
-    <string name="call_shake_hint">د مایکروفون، کیمرې او څراغونو د بندولو لپاره شیک کړئ. د دوی د بیرته راګرځولو لپاره یو ځل بیا وخورئ.</string>
+    <string name="call_shake_hint">د وقفې لپاره وخورئ. مرستیال خپل اوسنی ځواب پای ته رسوي، بیا چپ پاتې کیږي. د بیا پیلولو لپاره یو ځل بیا وخورئ.</string>
     <string name="voice_catalog_loading">ستاسو د ژبې لپاره غږونه پورته کول.</string>
     <string name="voice_catalog_empty">کټالوګ ستاسو د ژبې لپاره هیڅ غږ نه لري. معیاري غږونه شتون لري.</string>
     <string name="voice_catalog_error">د غږ کتلاګ پورته نشو کړای. معیاري غږونه شتون لري.</string>
@@ -222,4 +222,6 @@
     <string name="rayban_failed">شیشې سره وصل نشو. میټا AI وګورئ او بیا هڅه وکړئ.</string>
     <string name="rayban_unavailable">د شیشې یا د تلیفون کیمرې څخه هیڅ ویډیو نشته.</string>
     <string name="rayban_bluetooth">ستاسو د شیشې سره نښلولو لپاره نږدې وسایلو ته د لاسرسي اجازه ورکړئ.</string>
+    <string name="call_switch_camera">کیمره بدل کړئ</string>
+    <string name="call_toggle_transcript">ژوندی لیږد بدل کړئ</string>
 </resources>

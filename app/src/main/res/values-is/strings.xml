@@ -97,10 +97,10 @@
     <string name="flashlight_enable">Kveiktu á vasaljósi</string>
     <string name="flashlight_disable">Slökktu á vasaljósinu</string>
     <string name="light_unavailable">Ljósið er ekki til eða í notkun.</string>
-    <string name="call_media_paused">Hljóðnemi, myndavél og ljós slökkt.</string>
+    <string name="call_media_paused">Hljóðnemi, myndband og ljós slökkt. Aðstoðarmaðurinn mun klára núverandi svar sitt og halda síðan hljóði.</string>
     <string name="call_media_resumed">Hefst aftur.</string>
     <string name="call_pause_light_error">Slökkt á hljóðnema og myndavél. Ekki tókst að slökkva á vasaljósinu.</string>
-    <string name="call_shake_hint">Hristu til að slökkva á hljóðnema, myndavél og ljósum. Hristið aftur til að endurheimta þær.</string>
+    <string name="call_shake_hint">Hristið til að gera hlé. Aðstoðarmaðurinn lýkur núverandi svari sínu og þegir síðan. Hristið aftur til að halda áfram.</string>
     <string name="voice_catalog_loading">Hleður raddir fyrir tungumálið þitt.</string>
     <string name="voice_catalog_empty">Í vörulistanum eru engar raddir merktar fyrir tungumálið þitt. Staðlaðar raddir eru í boði.</string>
     <string name="voice_catalog_error">Gat ekki hlaðið raddskrá. Staðlaðar raddir eru í boði.</string>
@@ -222,4 +222,6 @@
     <string name="rayban_failed">Gat ekki tengt við gleraugun. Athugaðu Meta AI og reyndu aftur.</string>
     <string name="rayban_unavailable">Ekkert myndband frá gleraugunum eða myndavél símans.</string>
     <string name="rayban_bluetooth">Leyfðu aðgangi að nálægum tækjum til að tengja gleraugun þín.</string>
+    <string name="call_switch_camera">Skiptu um myndavél</string>
+    <string name="call_toggle_transcript">Skiptu um lifandi afrit</string>
 </resources>

@@ -97,10 +97,10 @@
     <string name="flashlight_enable">손전등 켜기</string>
     <string name="flashlight_disable">손전등 끄기</string>
     <string name="light_unavailable">조명을 사용할 수 없거나 사용 중입니다.</string>
-    <string name="call_media_paused">마이크, 카메라, 조명이 꺼졌습니다.</string>
+    <string name="call_media_paused">마이크, 비디오, 조명이 꺼졌습니다. 어시스턴트가 현재 응답을 마친 다음 조용히 있습니다.</string>
     <string name="call_media_resumed">재개합니다.</string>
     <string name="call_pause_light_error">마이크와 카메라가 꺼져 있습니다. 손전등을 끌 수 없습니다.</string>
-    <string name="call_shake_hint">흔들어서 마이크, 카메라, 조명을 끄세요. 복원하려면 다시 흔들어주세요.</string>
+    <string name="call_shake_hint">일시중지하려면 흔들어주세요. 어시스턴트는 현재 응답을 마친 다음 조용합니다. 재개하려면 다시 흔들어주세요.</string>
     <string name="voice_catalog_loading">귀하의 언어에 대한 음성을 로드 중입니다.</string>
     <string name="voice_catalog_empty">카탈로그에 귀하의 언어로 태그된 음성이 없습니다. 표준 음성을 사용할 수 있습니다.</string>
     <string name="voice_catalog_error">음성 카탈로그를 로드할 수 없습니다. 표준 음성을 사용할 수 있습니다.</string>
@@ -222,4 +222,6 @@
     <string name="rayban_failed">안경에 연결할 수 없습니다. Meta AI를 확인하고 다시 시도해 보세요.</string>
     <string name="rayban_unavailable">안경이나 휴대폰 카메라에서 영상이 나오지 않습니다.</string>
     <string name="rayban_bluetooth">안경을 연결하려면 근처 기기에 대한 액세스를 허용하세요.</string>
+    <string name="call_switch_camera">카메라 전환</string>
+    <string name="call_toggle_transcript">실시간 스크립트 전환</string>
 </resources>

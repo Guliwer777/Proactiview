@@ -140,7 +140,7 @@
 "call.state_ended" = "Samtalet avslutades.";
 "call.microphone_permission_error" = "Tillåt mikrofonåtkomst i Inställningar för att starta en konversation.";
 "call.media_resumed" = "Återupptar.";
-"call.media_paused" = "Mikrofon, kamera och lampor släckta.";
+"call.media_paused" = "Mikrofon, video och lampor släckta. Assistenten avslutar sitt nuvarande svar och håller sedan tyst.";
 "call.default_name" = "Konversation";
 "call.state_failed" = "Fel: %@";
 "call.screen_start" = "Dela primär skärm";
@@ -184,7 +184,7 @@
 "openai_api_key" = "API-nyckel";
 "welcome_start" = "Kom igång";
 "call.options" = "Fler konversationskontroller";
-"release_notes" = "På iPhone använder Gemini Live Duplex nu WebRTC för att minska ljudfördröjningen. På iOS och Android kan du ansluta Ray-Ban Meta-glasögon i Inställningar och använda deras kamera under ett samtal. Åtkomst kräver en inbjudan till Meta-betan. Tack till Guliwer777 för implementering av WebRTC för Gemini Live Duplex och stöd för Ray-Ban Meta-glasögon på iOS.\n\nStarta ett samtal utan att spara det i historiken, även om du byter modell. Namnet på den aktiva modellen står först. På mobilen växlar en enda knapp kamera.\n\nRapportera problem via e-post. Du kan utelämna loggar och inställningar. Lokala loggar visar hur ekoskyddet fungerar och tiden i hela sekunder, högst 24 timmar och 1 MB.\n\nAndroid har en egen historikflik. Windows hittar också nyare byggen av samma version.\n\nDu hittar nu appversionen och upphovspersonerna under Hjälp och kontakt.";
+"release_notes" = "Gemini Live Duplex hanterar nu talade kommandon mer tillförlitligt. Prova att säga \"Avsluta konversation\" eller \"Ta ett foto\". På Android och iOS kan du också säga \"Slå på ficklampan\" eller \"Stäng av ficklampan\".\n\nPå Android, iPhone och iPad har kontrollerna för direktavskrift och Fler konversationer bytt plats. I Inställningar kan du lägga till mikrofon, kamera, kameraväxling, direktavskrift och avsluta konversation till menyn och skärmläsaråtgärderna. Dina befintliga val förblir på plats.\n\nSkaka för att pausa konversationen. Assistenten avslutar sitt nuvarande svar och är tyst tills du skakar igen.\n\nPå iPhone använder Gemini Live Duplex nu WebRTC för att minska ljudfördröjningen. På iOS och Android kan du ansluta Ray-Ban Meta-glasögon i Inställningar och använda deras kamera under ett samtal. Åtkomst kräver en inbjudan till Meta-betan. Tack till Guliwer777 för implementering av WebRTC för Gemini Live Duplex och stöd för Ray-Ban Meta-glasögon på iOS.\n\nStarta ett samtal utan att spara det i historiken, även om du byter modell. Namnet på den aktiva modellen står först. På mobilen växlar en enda knapp kamera.\n\nRapportera problem via e-post. Du kan utelämna loggar och inställningar. Lokala loggar visar hur ekoskyddet fungerar och tiden i hela sekunder, högst 24 timmar och 1 MB.\n\nAndroid har en egen historikflik. Windows hittar också nyare byggen av samma version.\n\nDu hittar nu appversionen och upphovspersonerna under Hjälp och kontakt.";
 "welcome.description" = "Prata i realtid med en assistent och hör beskrivningar av vad kameran ser. Beroende på modell kan du också höra om viktiga förändringar utan att fråga.";
 "call.toggle_microphone" = "Stäng av mikrofonen / Slå på mikrofonen";
 "call.toggle_camera" = "Slå på kameran / Stäng av kameran";

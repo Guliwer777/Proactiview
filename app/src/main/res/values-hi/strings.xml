@@ -97,10 +97,10 @@
     <string name="flashlight_enable">टॉर्च चालू करें</string>
     <string name="flashlight_disable">टॉर्च बंद करें</string>
     <string name="light_unavailable">लाइट उपलब्ध नहीं है या इस्तेमाल में है।</string>
-    <string name="call_media_paused">माइक्रोफ़ोन, कैमरा और लाइट बंद हैं।</string>
+    <string name="call_media_paused">माइक्रोफोन, वीडियो और लाइटें बंद। सहायक अपना वर्तमान उत्तर समाप्त कर देगा, फिर चुप रहेगा।</string>
     <string name="call_media_resumed">फिर से शुरू हो रहा है।</string>
     <string name="call_pause_light_error">माइक्रोफ़ोन और कैमरा बंद हैं। टॉर्च बंद नहीं हो सकी।</string>
-    <string name="call_shake_hint">माइक्रोफ़ोन, कैमरा और लाइट बंद करने के लिए फ़ोन हिलाएँ। वापस चालू करने के लिए फिर हिलाएँ।</string>
+    <string name="call_shake_hint">रोकने के लिए हिलाएँ। सहायक अपना वर्तमान उत्तर समाप्त करता है, फिर चुप रहता है। फिर से शुरू करने के लिए फिर से हिलाएँ।</string>
     <string name="voice_catalog_loading">आपकी भाषा की आवाज़ें लोड हो रही हैं।</string>
     <string name="voice_catalog_empty">कैटलॉग में आपकी भाषा के लिए लेबल की गई कोई आवाज़ नहीं है। मानक आवाज़ें उपलब्ध हैं।</string>
     <string name="voice_catalog_error">आवाज़ों का कैटलॉग लोड नहीं हो सका। मानक आवाज़ें उपलब्ध हैं।</string>
@@ -222,4 +222,6 @@
     <string name="rayban_failed">चश्मे से कनेक्ट नहीं हो सका. मेटा एआई की जाँच करें और पुनः प्रयास करें।</string>
     <string name="rayban_unavailable">चश्मे या फ़ोन कैमरे से कोई वीडियो नहीं.</string>
     <string name="rayban_bluetooth">अपने चश्मे को कनेक्ट करने के लिए आस-पास के उपकरणों तक पहुंच की अनुमति दें।</string>
+    <string name="call_switch_camera">कैमरा स्विच करें</string>
+    <string name="call_toggle_transcript">लाइव ट्रांस्क्रिप्ट टॉगल करें</string>
 </resources>

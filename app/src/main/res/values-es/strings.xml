@@ -97,10 +97,10 @@
     <string name="flashlight_enable">Encender la linterna</string>
     <string name="flashlight_disable">Apagar la linterna</string>
     <string name="light_unavailable">La luz no está disponible o está en uso.</string>
-    <string name="call_media_paused">Micrófono, cámara y luces apagados.</string>
+    <string name="call_media_paused">Micrófono, vídeo y luces apagadas. El asistente finalizará su respuesta actual y luego permanecerá en silencio.</string>
     <string name="call_media_resumed">Reanudando.</string>
     <string name="call_pause_light_error">Micrófono y cámara apagados. No se pudo apagar la linterna.</string>
-    <string name="call_shake_hint">Agita el teléfono para apagar el micrófono, la cámara y las luces. Agítalo de nuevo para restaurarlos.</string>
+    <string name="call_shake_hint">Agite para hacer una pausa. El asistente finaliza su respuesta actual y luego se queda en silencio. Agite nuevamente para continuar.</string>
     <string name="voice_catalog_loading">Cargando voces para tu idioma.</string>
     <string name="voice_catalog_empty">El catálogo no tiene voces etiquetadas para tu idioma. Puedes elegir una voz estándar.</string>
     <string name="voice_catalog_error">No se pudo cargar el catálogo. Puedes elegir una voz estándar.</string>
@@ -222,4 +222,6 @@
     <string name="rayban_failed">No se pudo conectar a las gafas. Verifique Meta AI y vuelva a intentarlo.</string>
     <string name="rayban_unavailable">No hay vídeo de las gafas ni de la cámara del teléfono.</string>
     <string name="rayban_bluetooth">Permita el acceso a dispositivos cercanos para conectar sus gafas.</string>
+    <string name="call_switch_camera">Cambiar cámara</string>
+    <string name="call_toggle_transcript">Alternar transcripción en vivo</string>
 </resources>

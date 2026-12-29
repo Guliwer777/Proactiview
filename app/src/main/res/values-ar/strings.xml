@@ -97,10 +97,10 @@
     <string name="flashlight_enable">تشغيل المصباح</string>
     <string name="flashlight_disable">إطفاء المصباح</string>
     <string name="light_unavailable">الضوء غير متاح أو قيد الاستخدام.</string>
-    <string name="call_media_paused">الميكروفون والكاميرا والإضاءة متوقفة.</string>
+    <string name="call_media_paused">الميكروفون والفيديو والأضواء مطفأة. سينهي المساعد رده الحالي، ثم يظل هادئًا.</string>
     <string name="call_media_resumed">جارٍ الاستئناف.</string>
     <string name="call_pause_light_error">تم إيقاف الميكروفون والكاميرا. تعذر إطفاء المصباح.</string>
-    <string name="call_shake_hint">هز الهاتف لإيقاف الميكروفون والكاميرا والإضاءة. هزه مرة أخرى لاستعادتها.</string>
+    <string name="call_shake_hint">هز للتوقف. ينهي المساعد رده الحالي، ثم يبقى هادئًا. يهز مرة أخرى لاستئناف.</string>
     <string name="voice_catalog_loading">جارٍ تحميل الأصوات بلغتك.</string>
     <string name="voice_catalog_empty">لا توجد أصوات مصنفة بلغتك في الكتالوج. الأصوات القياسية متاحة.</string>
     <string name="voice_catalog_error">تعذر تحميل كتالوج الأصوات. الأصوات القياسية متاحة.</string>
@@ -222,4 +222,6 @@
     <string name="rayban_failed">لا يمكن الاتصال بالنظارات. تحقق من Meta AI وحاول مرة أخرى.</string>
     <string name="rayban_unavailable">لا يوجد فيديو من النظارة أو كاميرا الهاتف.</string>
     <string name="rayban_bluetooth">السماح بالوصول إلى الأجهزة القريبة لتوصيل نظارتك.</string>
+    <string name="call_switch_camera">تبديل الكاميرا</string>
+    <string name="call_toggle_transcript">تبديل النص المباشر</string>
 </resources>

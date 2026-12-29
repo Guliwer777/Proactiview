@@ -97,10 +97,10 @@
     <string name="flashlight_enable">打開手電筒</string>
     <string name="flashlight_disable">關閉手電筒</string>
     <string name="light_unavailable">燈不可用或正在使用。</string>
-    <string name="call_media_paused">麥克風、攝影機和燈均關閉。</string>
+    <string name="call_media_paused">麦克风、视频和灯关闭。助理將完成當前的回复，然後保持安靜。</string>
     <string name="call_media_resumed">繼續。</string>
     <string name="call_pause_light_error">麥克風和相機關閉。無法關閉手電筒。</string>
-    <string name="call_shake_hint">搖動即可關閉麥克風、攝影機和燈光。再次搖動以恢復它們。</string>
+    <string name="call_shake_hint">搖晃即可暫停。助理完成當前的回复，然後保持沉默。再次摇动即可恢复。</string>
     <string name="voice_catalog_loading">載入您的語言的語音。</string>
     <string name="voice_catalog_empty">該目錄沒有為您的語言標記的語音。提供標準語音。</string>
     <string name="voice_catalog_error">無法載入語音目錄。提供標準語音。</string>
@@ -222,4 +222,6 @@
     <string name="rayban_failed">無法連接到眼鏡。檢查 Meta AI 並重試。</string>
     <string name="rayban_unavailable">眼鏡或手機相機沒有視訊。</string>
     <string name="rayban_bluetooth">允許存取附近的設備以連接您的眼鏡。</string>
+    <string name="call_switch_camera">切換相機</string>
+    <string name="call_toggle_transcript">切換即時轉錄</string>
 </resources>

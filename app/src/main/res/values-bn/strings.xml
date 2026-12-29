@@ -97,10 +97,10 @@
     <string name="flashlight_enable">টর্চ চালু করুন</string>
     <string name="flashlight_disable">টর্চ বন্ধ করুন</string>
     <string name="light_unavailable">আলো উপলভ্য নেই বা ব্যবহৃত হচ্ছে।</string>
-    <string name="call_media_paused">মাইক্রোফোন, ক্যামেরা ও আলো বন্ধ।</string>
+    <string name="call_media_paused">মাইক্রোফোন, ভিডিও এবং লাইট বন্ধ। সহকারী তার বর্তমান উত্তর শেষ করবে, তারপর চুপ থাকবে।</string>
     <string name="call_media_resumed">আগের অবস্থায় ফেরা হচ্ছে।</string>
     <string name="call_pause_light_error">মাইক্রোফোন ও ক্যামেরা বন্ধ। টর্চ বন্ধ করা যায়নি।</string>
-    <string name="call_shake_hint">মাইক্রোফোন, ক্যামেরা ও আলো বন্ধ করতে ফোন ঝাঁকান। আগের অবস্থায় ফেরাতে আবার ঝাঁকান।</string>
+    <string name="call_shake_hint">বিরতি দিতে ঝাঁকান। সহকারী তার বর্তমান উত্তর শেষ করে, তারপর চুপ করে থাকে। পুনরায় শুরু করতে আবার ঝাঁকান।</string>
     <string name="voice_catalog_loading">আপনার ভাষার কণ্ঠ লোড হচ্ছে।</string>
     <string name="voice_catalog_empty">ক্যাটালগে আপনার ভাষার ট্যাগ দেওয়া কোনো কণ্ঠ নেই। সাধারণ কণ্ঠগুলি উপলভ্য।</string>
     <string name="voice_catalog_error">কণ্ঠের ক্যাটালগ লোড করা যায়নি। সাধারণ কণ্ঠগুলি উপলভ্য।</string>
@@ -222,4 +222,6 @@
     <string name="rayban_failed">চশমার সাথে সংযোগ করা যায়নি। মেটা এআই পরীক্ষা করে আবার চেষ্টা করুন।</string>
     <string name="rayban_unavailable">চশমা বা ফোন ক্যামেরা থেকে কোনো ভিডিও নেই।</string>
     <string name="rayban_bluetooth">আপনার চশমা সংযোগ করার জন্য কাছাকাছি ডিভাইসগুলিতে অ্যাক্সেসের অনুমতি দিন।</string>
+    <string name="call_switch_camera">ক্যামেরা পাল্টান</string>
+    <string name="call_toggle_transcript">লাইভ ট্রান্সক্রিপ্ট টগল করুন</string>
 </resources>

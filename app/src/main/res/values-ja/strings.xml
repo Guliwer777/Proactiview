@@ -97,10 +97,10 @@
     <string name="flashlight_enable">懐中電灯をオンにする</string>
     <string name="flashlight_disable">懐中電灯をオフにする</string>
     <string name="light_unavailable">ライトは利用できないか、使用中です。</string>
-    <string name="call_media_paused">マイク、カメラ、ライトをオフにしました。</string>
+    <string name="call_media_paused">マイク、ビデオ、照明がオフになります。アシスタントは現在の応答を終了し、沈黙を保ちます。</string>
     <string name="call_media_resumed">再開します。</string>
     <string name="call_pause_light_error">マイクとカメラはオフです。懐中電灯をオフにできませんでした。</string>
-    <string name="call_shake_hint">スマートフォンを振るとマイク、カメラ、ライトがオフになります。もう一度振ると元に戻ります。</string>
+    <string name="call_shake_hint">振って一時停止します。アシスタントは現在の応答を終えて、沈黙を保ちます。再開するにはもう一度振ってください。</string>
     <string name="voice_catalog_loading">お使いの言語の音声を読み込んでいます。</string>
     <string name="voice_catalog_empty">カタログにはお使いの言語の音声がありません。標準の音声を選択できます。</string>
     <string name="voice_catalog_error">音声カタログを読み込めませんでした。標準の音声を選択できます。</string>
@@ -222,4 +222,6 @@
     <string name="rayban_failed">メガネに接続できませんでした。メタ AI を確認して再試行してください。</string>
     <string name="rayban_unavailable">メガネや携帯電話のカメラからの映像はありません。</string>
     <string name="rayban_bluetooth">メガネを接続するために近くのデバイスへのアクセスを許可します。</string>
+    <string name="call_switch_camera">カメラを切り替える</string>
+    <string name="call_toggle_transcript">ライブトランスクリプトの切り替え</string>
 </resources>

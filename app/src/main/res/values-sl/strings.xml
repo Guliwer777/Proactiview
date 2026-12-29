@@ -97,10 +97,10 @@
     <string name="flashlight_enable">Prižgi svetilko</string>
     <string name="flashlight_disable">Ugasni svetilko</string>
     <string name="light_unavailable">Lučka ni na voljo ali je v uporabi.</string>
-    <string name="call_media_paused">Mikrofon, kamera in luči ugasnjeni.</string>
+    <string name="call_media_paused">Mikrofon, video in luči ugasnjeni. Pomočnik bo končal svoj trenutni odgovor, nato pa bo tiho.</string>
     <string name="call_media_resumed">Nadaljevanje.</string>
     <string name="call_pause_light_error">Mikrofon in kamera izklopljena. Svetilke ni bilo mogoče izklopiti.</string>
-    <string name="call_shake_hint">Stresite, da izklopite mikrofon, kamero in luči. Ponovno pretresite, da jih obnovite.</string>
+    <string name="call_shake_hint">Stresite za premor. Pomočnik konča svoj trenutni odgovor, nato pa ostane tiho. Ponovno pretresite, da nadaljujete.</string>
     <string name="voice_catalog_loading">Nalaganje glasov za vaš jezik.</string>
     <string name="voice_catalog_empty">V katalogu ni nobenih glasov, označenih za vaš jezik. Na voljo so standardni glasovi.</string>
     <string name="voice_catalog_error">Glasovnega kataloga ni bilo mogoče naložiti. Na voljo so standardni glasovi.</string>
@@ -222,4 +222,6 @@
     <string name="rayban_failed">Ni bilo mogoče vzpostaviti povezave z očali. Preverite Meta AI in poskusite znova.</string>
     <string name="rayban_unavailable">Ni videa iz očal ali kamere telefona.</string>
     <string name="rayban_bluetooth">Dovolite dostop napravam v bližini, da povežete svoja očala.</string>
+    <string name="call_switch_camera">Preklopi kamero</string>
+    <string name="call_toggle_transcript">Preklopi prepis v živo</string>
 </resources>

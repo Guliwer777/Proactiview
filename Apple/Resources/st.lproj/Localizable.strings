@@ -140,7 +140,7 @@
 "call.state_ended" = "Moqoqo o felile.";
 "call.microphone_permission_error" = "Dumella maekrofounu ho kena ho Litlhophiso ho qala moqoqo.";
 "call.media_resumed" = "Ho qala hape.";
-"call.media_paused" = "Maekerofounu, khamera le mabone a tima.";
+"call.media_paused" = "Maekerofounu, video le mabone a tima. Mothusi o tla qeta karabo ea hae ea hajoale, ebe o khutsa.";
 "call.default_name" = "Moqoqo";
 "call.state_failed" = "Phoso: %@";
 "call.screen_start" = "Arolelana skrineng sa mantlha";
@@ -184,7 +184,7 @@
 "openai_api_key" = "Senotlolo sa API";
 "welcome_start" = "Ha re qaleng";
 "call.options" = "Litaolo tse ling tsa moqoqo";
-"release_notes" = "Ho iPhone, Gemini Live Duplex joale e sebelisa WebRTC ho fokotsa tieho ea molumo. Ho iOS le Android, o ka hokela likhalase tsa Ray-Ban Meta ho Litlhophiso le ho sebelisa kh'amera ea bona nakong ea mohala. Ho kena ho hloka memo ho Meta beta. Ke leboha Guliwer777 bakeng sa ho kenya tšebetsong WebRTC bakeng sa Gemini Live Duplex le tšehetso bakeng sa likhalase tsa Ray-Ban Meta ho iOS.\n\nU ka qala moqoqo ntle le ho o boloka nalaneng. Lebitso la mofuta o sebetsang le hlaha pele. Fonong konopo e le ’ngoe e fetola khamera.\n\nTlaleha bothata ka imeile. U ka siea lirekoto le litlhophiso. Lirekoto tsa sesebelisoa li bontša nako ho isa motsotsoaneng, ho fihlela lihora tse 24 le 1 MB.\n\nAndroid e na le leqephe la nalane. Windows e fumana le likaho tse ncha tsa mofuta o tšoanang.\n\nMofuta oa app le baetsi ba eona ba se ba le karolong ea Thuso le ho ikopanya.";
+"release_notes" = "Gemini Live Duplex joale e sebetsana le litaelo tse buuoang ka botšepehi haholoanyane. Leka ho re \"Fedisa moqoqo\" kapa \"Nka senepe\". Ho Android le iOS, u ka boela ua re \"Bulela toche\" kapa \"Tima toche\".\n\nHo Android, iPhone le iPad, mongolo o phethiloeng le Litaolo tse ling tsa moqoqo li fetotse libaka. Ho Litlhophiso, o ka eketsa maekrofounu, kh'amera, ho chencha khamera, mongolo o phethiloeng le ho emisa moqoqo ho menu le liketsong tsa sebali sa skrine. Likhetho tsa hau tse teng li lula li le teng.\n\nShake ho emisa moqoqo. Mothusi o qeta karabo ea hae hona joale 'me o khutsa ho fihlela o sisinyeha hape.\n\nHo iPhone, Gemini Live Duplex joale e sebelisa WebRTC ho fokotsa tieho ea molumo. Ho iOS le Android, o ka hokela likhalase tsa Ray-Ban Meta ho Litlhophiso le ho sebelisa kh'amera ea bona nakong ea mohala. Ho kena ho hloka memo ho Meta beta. Ke leboha Guliwer777 bakeng sa ho kenya tšebetsong WebRTC bakeng sa Gemini Live Duplex le tšehetso bakeng sa likhalase tsa Ray-Ban Meta ho iOS.\n\nU ka qala moqoqo ntle le ho o boloka nalaneng. Lebitso la mofuta o sebetsang le hlaha pele. Fonong konopo e le ’ngoe e fetola khamera.\n\nTlaleha bothata ka imeile. U ka siea lirekoto le litlhophiso. Lirekoto tsa sesebelisoa li bontša nako ho isa motsotsoaneng, ho fihlela lihora tse 24 le 1 MB.\n\nAndroid e na le leqephe la nalane. Windows e fumana le likaho tse ncha tsa mofuta o tšoanang.\n\nMofuta oa app le baetsi ba eona ba se ba le karolong ea Thuso le ho ikopanya.";
 "welcome.description" = "Buisana ka kotloloho le mothusi, ebe u mamela tlhaloso ea seo khamera e se bonang. Ho itšetlehile ka mohlala, u ka boela ua utloa ka liphetoho tsa bohlokoa ntle le ho botsa.";
 "call.toggle_microphone" = "Tlosa microphone / Bulela maekrofono hape";
 "call.toggle_camera" = "Bulela khamera / Tima khamera";

@@ -98,10 +98,10 @@
     <string name="flashlight_enable">Turn on flashlight</string>
     <string name="flashlight_disable">Turn off flashlight</string>
     <string name="light_unavailable">The light is unavailable or in use.</string>
-    <string name="call_media_paused">Microphone, camera and lights off.</string>
+    <string name="call_media_paused">Microphone, video and lights off. The assistant will finish its current reply, then stay quiet.</string>
     <string name="call_media_resumed">Resuming.</string>
     <string name="call_pause_light_error">Microphone and camera off. Could not turn off the flashlight.</string>
-    <string name="call_shake_hint">Shake to turn off the microphone, camera and lights. Shake again to restore them.</string>
+    <string name="call_shake_hint">Shake to pause. The assistant finishes its current reply, then stays quiet. Shake again to resume.</string>
     <string name="voice_catalog_loading">Loading voices for your language.</string>
     <string name="voice_catalog_empty">The catalog has no voices tagged for your language. Standard voices are available.</string>
     <string name="voice_catalog_error">Could not load the voice catalog. Standard voices are available.</string>
@@ -221,4 +221,6 @@
     <string name="rayban_failed">Could not connect to the glasses. Check Meta AI and try again.</string>
     <string name="rayban_unavailable">No video from the glasses or the phone camera.</string>
     <string name="rayban_bluetooth">Allow access to nearby devices to connect your glasses.</string>
+    <string name="call_switch_camera">Switch camera</string>
+    <string name="call_toggle_transcript">Toggle live transcript</string>
 </resources>

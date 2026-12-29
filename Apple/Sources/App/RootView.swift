@@ -591,6 +591,7 @@ private struct CallView: View {
         VStack(spacing: 8) {
             primaryControls
             moreControlsDisclosure
+            primaryControl(.transcript)
         }
         .buttonStyle(.bordered)
     }
@@ -631,6 +632,9 @@ private struct CallView: View {
     @ViewBuilder
     private func accessibilityAction(_ command: CallControlCommand) -> some View {
         switch command {
+        case .microphone, .camera, .lens, .transcript, .end:
+            Button(primaryTitle(command)) { performPrimary(command) }
+                .disabled(!primaryAvailable(command))
         case .photo:
             Button(L("call.photo")) {
             if model.isCameraEnabled && !model.isSavingPhoto {
@@ -650,13 +654,13 @@ private struct CallView: View {
             }
 #endif
         case .message:
-            Button(L("call.message_open")) { showsMessageComposer = true }.disabled(model.usesDuplex)
+            Button(L("call.message_open")) { showsMessageComposer = true }.disabled(model.usesDuplex || model.isShakePaused)
         case .preparedMessage:
             Button(L("call.prepared_message_send")) {
                 let message = model.settings.callControlPreparedMessage.trimmingCharacters(in: .whitespacesAndNewlines)
                 guard !message.isEmpty else { return }
                 Task { _ = await model.sendTextMessage(message) }
-            }.disabled(model.usesDuplex)
+            }.disabled(model.usesDuplex || model.isShakePaused)
         case .model:
             if model.canSwitchModel {
             Button(L("switch_model")) { Task { await model.switchModel() } }
@@ -676,78 +680,84 @@ private struct CallView: View {
 
     private var primaryControls: some View {
         LazyVGrid(columns: [GridItem(.adaptive(minimum: 135), spacing: 8)], spacing: 8) {
-            Button {
-                model.toggleMicrophone()
-            } label: {
-                Label(
-                    model.isMicrophoneEnabled
-                        ? L("call.microphone_mute")
-                        : L("call.microphone_enable"),
-                    systemImage: model.isMicrophoneEnabled ? "mic.fill" : "mic.slash.fill"
-                )
-                .frame(maxWidth: .infinity, minHeight: 44)
-            }
-            .accessibilityLabel(L("call.microphone"))
-            .accessibilityValue(model.isMicrophoneEnabled
-                ? L("common.enabled")
-                : L("common.disabled"))
-            .accessibilityHint(model.isMicrophoneEnabled
-                ? L("call.microphone_disable_hint")
-                : L("call.microphone_enable_hint"))
+            primaryControl(.microphone)
+            primaryControl(.camera)
+            primaryControl(.lens)
+        }
+    }
 
-            Button {
-                model.toggleCamera()
-            } label: {
-                Label(
-                    model.isCameraEnabled
-                        ? L("call.camera_disable")
-                        : L("call.camera_enable"),
-                    systemImage: model.isCameraEnabled ? "video.fill" : "video.slash.fill"
-                )
-                .frame(maxWidth: .infinity, minHeight: 44)
-            }
-            .accessibilityLabel(L("call.camera"))
-            .accessibilityValue(model.isCameraRequestedEnabled
-                ? L("common.enabled_feminine")
-                : L("common.disabled_feminine"))
-            .accessibilityHint(model.isCameraRequestedEnabled
-                ? L("call.camera_disable_hint")
-                : L("call.camera_enable_hint"))
+    private func primaryAvailable(_ command: CallControlCommand) -> Bool {
+        if command == .lens { return model.isCameraEnabled && !model.usingRayBan }
+        if command == .microphone || command == .camera { return !model.isShakePaused }
+        return true
+    }
 
-#if os(iOS)
+    private func primaryTitle(_ command: CallControlCommand) -> String {
+        switch command {
+        case .microphone: L(model.isMicrophoneEnabled ? "call.microphone_mute" : "call.microphone_enable")
+        case .camera: L(model.isCameraRequestedEnabled ? "call.camera_disable" : "call.camera_enable")
+        case .lens: L(model.isUsingFrontCamera ? "switch_to_back" : "switch_to_front")
+        case .transcript: L(model.isTranscriptVisible ? "call.transcript_hide" : "call.transcript_show")
+        case .end: L("call.end")
+        default: command.title
+        }
+    }
+
+    private func performPrimary(_ command: CallControlCommand) {
+        guard primaryAvailable(command) else { return }
+        switch command {
+        case .microphone: model.toggleMicrophone()
+        case .camera: model.toggleCamera()
+        case .lens: Task { await model.switchCamera() }
+        case .transcript: model.isTranscriptVisible.toggle()
+        case .end: Task { await model.endConversation() }
+        default: break
+        }
+    }
+
+    @ViewBuilder
+    private func primaryControl(_ command: CallControlCommand) -> some View {
+        if command == .lens {
+            #if os(iOS)
             Toggle(isOn: Binding(
                 get: { model.isUsingFrontCamera },
                 set: { front in
-                    guard front != model.isUsingFrontCamera else { return }
-                    Task { await model.switchCamera() }
+                    if front != model.isUsingFrontCamera { performPrimary(.lens) }
                 }
             )) {
-                Text(L(model.isUsingFrontCamera ? "switch_to_back" : "switch_to_front"))
-                    .fixedSize(horizontal: false, vertical: true)
+                Text(primaryTitle(.lens)).fixedSize(horizontal: false, vertical: true)
             }
             .toggleStyle(.switch)
-            .disabled(!model.isCameraEnabled || model.usingRayBan)
+            .disabled(!primaryAvailable(.lens))
             .frame(minHeight: 44)
-#else
-            Button {
-                Task { await model.switchCamera() }
-            } label: {
+            #else
+            Button { performPrimary(.lens) } label: {
                 Label(L("call.camera_switch"), systemImage: "camera.rotate")
                     .frame(maxWidth: .infinity, minHeight: 44)
             }
-            .disabled(!model.isCameraEnabled || model.usingRayBan)
-            .accessibilityValue(model.usingRayBan ? "Ray-Ban Meta" : model.isUsingFrontCamera
-                ? L("call.camera_front")
-                : L("call.camera_back"))
-#endif
-
-            Button {
-                model.isTranscriptVisible.toggle()
+            .disabled(!primaryAvailable(.lens))
+            .accessibilityValue(L(model.isUsingFrontCamera ? "call.camera_front" : "call.camera_back"))
+            #endif
+        } else {
+            let microphone = command == .microphone
+            let camera = command == .camera
+            let enabled = microphone ? model.isMicrophoneEnabled : model.isCameraRequestedEnabled
+            let symbol = microphone ? (enabled ? "mic.fill" : "mic.slash.fill")
+                : camera ? (enabled ? "video.fill" : "video.slash.fill")
+                : command == .end ? "phone.down" : "captions.bubble"
+            Button(role: command == .end ? .destructive : nil) {
+                performPrimary(command)
             } label: {
-                Label(model.isTranscriptVisible ? L("call.transcript_hide") : L("call.transcript_show"),
-                      systemImage: "captions.bubble")
+                Label(primaryTitle(command), systemImage: symbol)
                     .frame(maxWidth: .infinity, minHeight: 44)
             }
+            .disabled(!primaryAvailable(command))
+            .accessibilityLabel(microphone ? L("call.microphone") : camera ? L("call.camera") : primaryTitle(command))
+            .accessibilityValue(microphone || camera ? L(enabled
+                ? (camera ? "common.enabled_feminine" : "common.enabled")
+                : (camera ? "common.disabled_feminine" : "common.disabled")) : "")
+            .accessibilityHint(microphone ? L(enabled ? "call.microphone_disable_hint" : "call.microphone_enable_hint")
+                : camera ? L(enabled ? "call.camera_disable_hint" : "call.camera_enable_hint") : "")
         }
     }
 
@@ -762,6 +772,8 @@ private struct CallView: View {
     @ViewBuilder
     private func moreControl(_ command: CallControlCommand) -> some View {
         switch command {
+        case .microphone, .camera, .lens, .transcript, .end:
+            primaryControl(command)
         case .photo:
             Button {
                 Task { await model.takePhoto() }
@@ -805,7 +817,7 @@ private struct CallView: View {
             } label: {
                 Label(L("call.message_open"), systemImage: "keyboard")
                     .frame(maxWidth: .infinity, minHeight: 44)
-            }.disabled(model.usesDuplex)
+            }.disabled(model.usesDuplex || model.isShakePaused)
         case .preparedMessage:
             Button {
                 let message = model.settings.callControlPreparedMessage.trimmingCharacters(in: .whitespacesAndNewlines)
@@ -815,7 +827,7 @@ private struct CallView: View {
                 Label(L("call.prepared_message_send"), systemImage: "text.bubble")
                     .frame(maxWidth: .infinity, minHeight: 44)
             }
-            .disabled(model.usesDuplex || model.settings.callControlPreparedMessage.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty)
+            .disabled(model.isShakePaused || model.usesDuplex || model.settings.callControlPreparedMessage.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty)
         case .model:
             if model.canSwitchModel {
                 Button {
@@ -1505,6 +1517,11 @@ private struct CallControlCommandsEditor: View {
 private extension CallControlCommand {
     var title: String {
         switch self {
+        case .microphone: L("call.toggle_microphone")
+        case .camera: L("call.toggle_camera")
+        case .lens: L("call.camera_switch")
+        case .transcript: L("call.transcript_show")
+        case .end: L("call.end")
         case .photo: L("call.photo")
         case .flashlight: L("call.toggle_light")
         case .screen: L("call.screen_toggle")

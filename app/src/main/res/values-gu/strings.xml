@@ -97,10 +97,10 @@
     <string name="flashlight_enable">ફ્લેશલાઇટ ચાલુ કરો</string>
     <string name="flashlight_disable">ફ્લેશલાઇટ બંધ કરો</string>
     <string name="light_unavailable">પ્રકાશ અનુપલબ્ધ છે અથવા ઉપયોગમાં છે.</string>
-    <string name="call_media_paused">માઇક્રોફોન, કેમેરા અને લાઇટ બંધ.</string>
+    <string name="call_media_paused">માઇક્રોફોન, વિડિયો અને લાઇટ બંધ. સહાયક તેનો વર્તમાન જવાબ પૂરો કરશે, પછી શાંત રહો.</string>
     <string name="call_media_resumed">ફરી શરૂ કરી રહ્યા છીએ.</string>
     <string name="call_pause_light_error">માઇક્રોફોન અને કેમેરા બંધ. ફ્લેશલાઇટ બંધ કરી શકાઈ નથી.</string>
-    <string name="call_shake_hint">માઇક્રોફોન, કેમેરા અને લાઇટ બંધ કરવા માટે હલાવો. તેમને પુનઃસ્થાપિત કરવા માટે ફરીથી હલાવો.</string>
+    <string name="call_shake_hint">વિરામ માટે હલાવો. સહાયક તેનો વર્તમાન જવાબ પૂરો કરે છે, પછી શાંત રહે છે. ફરી શરૂ કરવા માટે ફરીથી હલાવો.</string>
     <string name="voice_catalog_loading">તમારી ભાષા માટે અવાજો લોડ કરી રહ્યાં છીએ.</string>
     <string name="voice_catalog_empty">કૅટેલોગમાં તમારી ભાષા માટે કોઈ વૉઇસ ટૅગ કરેલ નથી. માનક અવાજો ઉપલબ્ધ છે.</string>
     <string name="voice_catalog_error">વૉઇસ કૅટેલોગ લોડ કરી શકાયું નથી. માનક અવાજો ઉપલબ્ધ છે.</string>
@@ -222,4 +222,6 @@
     <string name="rayban_failed">ચશ્મા સાથે કનેક્ટ કરી શકાયું નથી. Meta AI તપાસો અને ફરી પ્રયાસ કરો.</string>
     <string name="rayban_unavailable">ચશ્મા અથવા ફોન કેમેરામાંથી કોઈ વિડિયો નથી.</string>
     <string name="rayban_bluetooth">તમારા ચશ્માને કનેક્ટ કરવા માટે નજીકના ઉપકરણોને ઍક્સેસ કરવાની મંજૂરી આપો.</string>
+    <string name="call_switch_camera">કેમેરા સ્વિચ કરો</string>
+    <string name="call_toggle_transcript">લાઇવ ટ્રાન્સક્રિપ્ટ ટૉગલ કરો</string>
 </resources>

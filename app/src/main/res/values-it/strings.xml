@@ -97,10 +97,10 @@
     <string name="flashlight_enable">Accendi la torcia</string>
     <string name="flashlight_disable">Spegni la torcia</string>
     <string name="light_unavailable">La luce non è disponibile o è in uso.</string>
-    <string name="call_media_paused">Microfono, telecamera e luci spente.</string>
+    <string name="call_media_paused">Microfono, video e luci spente. L\'assistente finirà la risposta corrente e poi resterà in silenzio.</string>
     <string name="call_media_resumed">Riprendendo.</string>
     <string name="call_pause_light_error">Microfono e fotocamera spenti. Impossibile spegnere la torcia.</string>
-    <string name="call_shake_hint">Agitare per spegnere il microfono, la fotocamera e le luci. Agitare nuovamente per ripristinarli.</string>
+    <string name="call_shake_hint">Agitare per mettere in pausa. L\'assistente termina la sua risposta attuale, poi rimane in silenzio. Agitare nuovamente per riprendere.</string>
     <string name="voice_catalog_loading">Caricamento delle voci per la tua lingua.</string>
     <string name="voice_catalog_empty">Il catalogo non ha voci taggate per la tua lingua. Sono disponibili voci standard.</string>
     <string name="voice_catalog_error">Impossibile caricare il catalogo vocale. Sono disponibili voci standard.</string>
@@ -222,4 +222,6 @@
     <string name="rayban_failed">Impossibile connettersi agli occhiali. Controlla Meta AI e riprova.</string>
     <string name="rayban_unavailable">Nessun video dagli occhiali o dalla fotocamera del telefono.</string>
     <string name="rayban_bluetooth">Consenti l\'accesso ai dispositivi vicini per connettere i tuoi occhiali.</string>
+    <string name="call_switch_camera">Cambia fotocamera</string>
+    <string name="call_toggle_transcript">Attiva/disattiva la trascrizione live</string>
 </resources>

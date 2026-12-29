@@ -105,7 +105,11 @@ internal sealed class LiveCall
         {
             live = new DuplexLive(apiKey, instruction, transcript,
                 settings.DuplexUseGemini ? settings.AllowGoogleSearch : settings.AllowDuplexSearch,
-                settings.DuplexUseGemini ? settings.Voice : settings.DuplexVoice);
+                settings.DuplexUseGemini ? settings.Voice : settings.DuplexVoice)
+            {
+                EndCommand = strings["call_end"],
+                PhotoCommand = strings["call_photo"]
+            };
         }
         else if (settings.UsesOpenAi)
         {

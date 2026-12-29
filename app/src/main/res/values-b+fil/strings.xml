@@ -97,10 +97,10 @@
     <string name="flashlight_enable">I-on ang flashlight</string>
     <string name="flashlight_disable">Patayin ang flashlight</string>
     <string name="light_unavailable">Ang ilaw ay hindi magagamit o ginagamit.</string>
-    <string name="call_media_paused">Nakapatay ang mikropono, camera at ilaw.</string>
+    <string name="call_media_paused">Nakapatay ang mikropono, video at ilaw. Tatapusin ng assistant ang kasalukuyang tugon nito, pagkatapos ay manatiling tahimik.</string>
     <string name="call_media_resumed">Ipinagpapatuloy.</string>
     <string name="call_pause_light_error">Naka-off ang mikropono at camera. Hindi mapatay ang flashlight.</string>
-    <string name="call_shake_hint">Iling para patayin ang mikropono, camera at mga ilaw. Iling muli upang maibalik ang mga ito.</string>
+    <string name="call_shake_hint">Iling para i-pause. Tinatapos ng assistant ang kasalukuyang tugon nito, pagkatapos ay mananatiling tahimik. Umiling muli upang ipagpatuloy.</string>
     <string name="voice_catalog_loading">Naglo-load ng mga boses para sa iyong wika.</string>
     <string name="voice_catalog_empty">Ang catalog ay walang mga boses na naka-tag para sa iyong wika. Available ang mga karaniwang boses.</string>
     <string name="voice_catalog_error">Hindi ma-load ang voice catalog. Available ang mga karaniwang boses.</string>
@@ -222,4 +222,6 @@
     <string name="rayban_failed">Hindi makakonekta sa salamin. Suriin ang Meta AI at subukang muli.</string>
     <string name="rayban_unavailable">Walang video mula sa salamin o camera ng telepono.</string>
     <string name="rayban_bluetooth">Payagan ang access sa mga kalapit na device para ikonekta ang iyong salamin.</string>
+    <string name="call_switch_camera">Lumipat ng camera</string>
+    <string name="call_toggle_transcript">I-toggle ang live na transcript</string>
 </resources>

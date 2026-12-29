@@ -87,6 +87,12 @@ final class AppModel: ObservableObject {
     private var echoMonitor = EchoMonitor()
     private var voicePreviewPlayer: AVAudioPlayer?
     private var voicePreviewGeneration = UUID()
+    @Published private(set) var isShakePaused = false
+    private var drainingReply = false
+    private var duplexToolIDs = Set<String>()
+    private var lastDuplexAction: (name: String, tool: Bool, time: TimeInterval)?
+    private var lastSpeechEnd: TimeInterval = 0
+    private var audioEnd: TimeInterval = 0
     private var shakeRestoreState: (microphone: Bool, camera: Bool, screen: Bool, light: Bool)?
     private var textEntryVideoRestoreState: (camera: Bool, screen: Bool)?
     #if os(iOS)
@@ -466,6 +472,9 @@ final class AppModel: ObservableObject {
             attempts = 1
             switchingModel = false
             restoringModelAfterFailedSwitch = false
+            resetShake()
+            duplexToolIDs.removeAll()
+            lastDuplexAction = nil
             isMicrophoneEnabled = true
             callEchoProtection = settings.echoProtection
             log.record(callEchoProtection ? .echoSettingOn : .echoSettingOff)
@@ -589,7 +598,7 @@ final class AppModel: ObservableObject {
     }
 
     func switchModel(automatic: Bool = false) async {
-        guard canSwitchModel, !switchingModel, let index = availableProviders.firstIndex(of: activeProvider) else { return }
+        guard (!isShakePaused || automatic), canSwitchModel, !switchingModel, let index = availableProviders.firstIndex(of: activeProvider) else { return }
         log.record(automatic ? .automaticSwitch : .switchModel)
         switchingModel = true
         attempts = automatic ? attempts + 1 : 1
@@ -653,6 +662,7 @@ final class AppModel: ObservableObject {
 
     func endConversation() async {
         log.record(.callEnd)
+        resetShake()
         callID = UUID()
         restoreScreenOnConnect = false
         let wasConnected = callState == .connected || callState == .reconnecting
@@ -680,6 +690,7 @@ final class AppModel: ObservableObject {
     }
 
     func toggleMicrophone(playSound: Bool = true) {
+        guard !isShakePaused || !playSound else { return }
         isMicrophoneEnabled.toggle()
         log.record(isMicrophoneEnabled ? .microphoneOn : .microphoneOff)
         updateAudioCapture()
@@ -770,7 +781,7 @@ final class AppModel: ObservableObject {
 
     func sendTextMessage(_ text: String) async -> Bool {
         let normalized = text.trimmingCharacters(in: .whitespacesAndNewlines)
-        guard !usesDuplex, !normalized.isEmpty,
+        guard !isShakePaused, !usesDuplex, !normalized.isEmpty,
               callState == .connected || callState == .reconnecting else { return false }
         do {
             try await transport.sendText(normalized)
@@ -785,7 +796,8 @@ final class AppModel: ObservableObject {
     func handleShakeGesture() async {
         guard callState == .connecting || callState == .connected || callState == .reconnecting else { return }
         if let restore = shakeRestoreState {
-            shakeRestoreState = nil
+            resetShake()
+            await transport.setReplyPaused(false)
             if restore.microphone != isMicrophoneEnabled { toggleMicrophone(playSound: false) }
             if restore.camera, !isCameraEnabled { await applyCameraState(enabled: true, playSound: false) }
             #if os(macOS) || os(iOS)
@@ -797,9 +809,12 @@ final class AppModel: ObservableObject {
             return
         }
 
+        isShakePaused = true
+        drainingReply = lastSpeechEnd > 0 && ProcessInfo.processInfo.systemUptime < lastSpeechEnd + 0.55
         shakeRestoreState = (isMicrophoneEnabled, isCameraEnabled, isScreenSharing, isLightEnabled)
+        await transport.setReplyPaused(true)
         if isMicrophoneEnabled { toggleMicrophone(playSound: false) }
-        if isCameraEnabled {
+        if isCameraEnabled || isCameraRequestedEnabled {
             stopVideoSources()
             isCameraEnabled = false
             isCameraRequestedEnabled = false
@@ -839,6 +854,7 @@ final class AppModel: ObservableObject {
     }
 
     func toggleCamera() {
+        guard !isShakePaused else { return }
         #if os(macOS) || os(iOS)
         if isScreenSharing {
             Task {
@@ -856,6 +872,7 @@ final class AppModel: ObservableObject {
 
     #if os(macOS) || os(iOS)
     func toggleScreenSharing(playSound: Bool = true) async {
+        guard !isShakePaused else { return }
         if isScreenSharing {
             log.record(.screenOff)
             await screenCapture.stop()
@@ -899,6 +916,7 @@ final class AppModel: ObservableObject {
             return
         }
         let cameraAuthorized = await LiveCameraController.requestPermission()
+        guard !isShakePaused else { return }
         #if os(iOS)
         let canUseGlasses = RayBan.shared.enabled
         #else
@@ -1154,6 +1172,7 @@ final class AppModel: ObservableObject {
     private func handle(_ event: GeminiLiveTransport.Event) async {
         switch event {
         case .connected:
+            if isShakePaused { await transport.setReplyPaused(true) }
             if usesDuplex && sessionReady && callState == .reconnecting {
                 callState = .connected
                 return
@@ -1184,7 +1203,7 @@ final class AppModel: ObservableObject {
                 } else if usesOpenAi {
                     // Mikrofon i głośnik GPT Live obsługuje jeden tor WebRTC w WebKit.
                     // Zapobiega to konfliktowi sesji audio z AVAudioEngine.
-                    await transport.sendAudio(Data([0]))
+                    if isMicrophoneEnabled { await transport.sendAudio(Data([0])) }
                 } else {
                     try startAudioCapture()
                     updateAudioCapture()
@@ -1215,28 +1234,35 @@ final class AppModel: ObservableObject {
                 await finishWithError(error)
                 return
             }
-            if shouldStartCameraForSession {
+            if shouldStartCameraForSession && !isShakePaused {
                 Task { [weak self] in await self?.startDefaultCamera() }
             }
 #if os(macOS) || os(iOS)
-            if restoreScreenOnConnect {
+            if restoreScreenOnConnect && !isShakePaused {
                 restoreScreenOnConnect = false
                 await toggleScreenSharing()
             }
 #endif
         case .reconnecting:
+            endReply()
             log.record(.reconnecting)
             connectionStart = ProcessInfo.processInfo.systemUptime
             diagnostic("ponowne łączenie")
             callState = .reconnecting
         case let .inputTranscript(text):
+            guard !isShakePaused else { return }
             diagnostic("transkrypcja wejścia znaki=\(text.count)")
             webSearch.hear(text)
             appendTranscript(gemini: false, text: text)
+            if usesDuplex && isMicrophoneEnabled && connectionCuePlayed {
+                await handleSpokenCommand(text)
+            }
         case let .outputTranscript(text):
+            guard !isShakePaused || drainingReply || usesWebRTCAudio else { return }
             diagnostic("transkrypcja wyjścia znaki=\(text.count)")
             appendTranscript(gemini: true, text: text)
         case let .audio(data):
+            guard acceptsAudio(data) else { return }
             if let start = firstResponseStart, !data.isEmpty {
                 log.record(.firstAudioAfterConnectMs, elapsed: ProcessInfo.processInfo.systemUptime - start)
                 firstResponseStart = nil
@@ -1252,12 +1278,16 @@ final class AppModel: ObservableObject {
             }
             await playResponseAudio(data)
         case .interrupted:
+            endReply()
             log.record(.interrupted)
             diagnostic("PRZERWANIE OD MODELU")
             audio.interruptPlayback()
             preConnectionResponseAudio.removeAll(keepingCapacity: true)
             activeTranscriptSpeaker = nil
+        case .replyFinished:
+            endReply()
         case .turnComplete:
+            if !usesDuplex { endReply() }
             diagnostic("koniec tury")
             activeTranscriptSpeaker = nil
         case let .mediaDropped(kind, count):
@@ -1288,6 +1318,11 @@ final class AppModel: ObservableObject {
         case let .mediaMetrics(message):
             diagnostic(message)
         case let .toolRequested(call):
+            if usesDuplex && !duplexToolIDs.insert(call.id).inserted { return }
+            if isShakePaused || (usesDuplex && !isMicrophoneEnabled) {
+                try? await transport.sendToolResponse(id: call.id, name: call.name, response: ["error": "Call paused"])
+                return
+            }
             if call.name == WebSearchService.toolName {
                 guard settings.allowGoogleSearch,
                       isMicrophoneEnabled,
@@ -1337,6 +1372,10 @@ final class AppModel: ObservableObject {
                     )
                     return
                 }
+                if usesDuplex && duplicateDuplexAction("take_photo", tool: true) {
+                    try? await transport.sendToolResponse(id: call.id, name: call.name, response: ["handled": true])
+                    return
+                }
                 if let result = await takePhoto(announceFailure: false) {
                     try? await transport.sendToolResponse(
                         id: call.id,
@@ -1383,7 +1422,8 @@ final class AppModel: ObservableObject {
                 #else
                 let alreadyEnabled = enabled && isLightEnabled
                 #endif
-                if !alreadyEnabled {
+                let repeated = usesDuplex && duplicateDuplexAction(enabled ? "light_on" : "light_off", tool: true)
+                if !alreadyEnabled && !repeated {
                     try await setLight(enabled: enabled)
                 }
                 try await transport.sendToolResponse(
@@ -1417,7 +1457,7 @@ final class AppModel: ObservableObject {
             await transport.close()
             callState = .ended
             homeNotice = L("call.connection_lost_notice")
-            shakeRestoreState = nil
+            resetShake()
             isCameraEnabled = false
             isCameraRequestedEnabled = false
             isLightEnabled = false
@@ -1488,6 +1528,7 @@ final class AppModel: ObservableObject {
         preConnectionResponseAudio.removeAll(keepingCapacity: true)
         await transport.close()
         callState = .failed(error.localizedDescription)
+        resetShake()
         isCameraEnabled = false
         isCameraRequestedEnabled = false
         isLightEnabled = false
@@ -1551,13 +1592,76 @@ final class AppModel: ObservableObject {
         }
     }
 
+    private func duplicateDuplexAction(_ name: String, tool: Bool) -> Bool {
+        let now = ProcessInfo.processInfo.systemUptime
+        if let last = lastDuplexAction, last.name == name, last.tool != tool, now - last.time < 4 {
+            lastDuplexAction = nil
+            return true
+        }
+        lastDuplexAction = (name, tool, now)
+        return false
+    }
+
+    private func handleSpokenCommand(_ text: String) async {
+        func normalized(_ value: String) -> String {
+            value.lowercased().trimmingCharacters(in: .whitespacesAndNewlines.union(CharacterSet(charactersIn: ".?!…")))
+        }
+        let spoken = normalized(text)
+        guard !spoken.isEmpty else { return }
+        if [normalized(L("call.end")), "rozłącz się", "zakończ połączenie", "hang up", "end the call"].contains(spoken) {
+            await endConversation()
+        } else if [normalized(L("call.light_enable")), "turn on the flashlight"].contains(spoken) {
+            if !duplicateDuplexAction("light_on", tool: false) && !isLightEnabled { try? await setLight(enabled: true) }
+        } else if [normalized(L("call.light_disable")), "turn off the flashlight"].contains(spoken) {
+            if !duplicateDuplexAction("light_off", tool: false) && isLightEnabled { try? await setLight(enabled: false) }
+        } else if spoken == normalized(L("call.photo")) && !duplicateDuplexAction("take_photo", tool: false) {
+            _ = await takePhoto(announceFailure: false)
+        }
+    }
+
+    private func resetShake() {
+        shakeRestoreState = nil
+        isShakePaused = false
+        endReply()
+    }
+
+    private func endReply() {
+        drainingReply = false
+        lastSpeechEnd = 0
+        audioEnd = 0
+    }
+
+    private func acceptsAudio(_ data: Data) -> Bool {
+        let now = ProcessInfo.processInfo.systemUptime
+        if isShakePaused && (!drainingReply || now >= lastSpeechEnd + 0.55) {
+            endReply()
+            return false
+        }
+        let start = max(audioEnd, now)
+        audioEnd = start + Double(data.count) / 48_000
+        // Duplex can deliver continuous silent PCM between spoken replies.
+        let lastVoice = data.withUnsafeBytes { bytes -> Int? in
+            for index in stride(from: bytes.count - 2, through: 0, by: -2) {
+                let sample = Int16(littleEndian: bytes.loadUnaligned(fromByteOffset: index, as: Int16.self))
+                if abs(Int(sample)) > 160 { return index }
+            }
+            return nil
+        }
+        if let lastVoice {
+            lastSpeechEnd = start + Double(lastVoice + 2) / 48_000
+        } else if audioEnd >= lastSpeechEnd + 0.55 {
+            endReply()
+        }
+        return !isShakePaused || drainingReply
+    }
+
     private func playResponseAudio(_ data: Data) async {
         do { try audio.enqueuePlayback(data) }
         catch { log.record(.audioError); await finishWithError(error) }
     }
 
     private func startDefaultCamera() async {
-        guard !isCameraEnabled else { return }
+        guard !isCameraEnabled, !isShakePaused else { return }
         let position: LiveCameraController.CameraPosition = isUsingFrontCamera || !camera.hasBackCamera ? .front : .back
         do {
             try await startCameraVideo(position: position)

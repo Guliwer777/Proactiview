@@ -97,10 +97,10 @@
     <string name="flashlight_enable">Вклучете фенерче</string>
     <string name="flashlight_disable">Исклучете го фенерчето</string>
     <string name="light_unavailable">Светлото е недостапно или во употреба.</string>
-    <string name="call_media_paused">Микрофон, камера и светла исклучени.</string>
+    <string name="call_media_paused">Микрофон, видео и светла исклучени. Помошникот ќе го заврши својот тековен одговор, а потоа ќе остане тивок.</string>
     <string name="call_media_resumed">Продолжување.</string>
     <string name="call_pause_light_error">Микрофонот и камерата се исклучени. Не можеше да се исклучи фенерчето.</string>
-    <string name="call_shake_hint">Протресете за да ги исклучите микрофонот, камерата и светлата. Протресете повторно за да ги вратите.</string>
+    <string name="call_shake_hint">Протресете за да паузирате. Асистентот го завршува својот тековен одговор, а потоа останува тивок. Протресете повторно за да продолжите.</string>
     <string name="voice_catalog_loading">Се вчитуваат гласови за вашиот јазик.</string>
     <string name="voice_catalog_empty">Каталогот нема гласови означени за вашиот јазик. Достапни се стандардни гласови.</string>
     <string name="voice_catalog_error">Не може да се вчита гласовниот каталог. Достапни се стандардни гласови.</string>
@@ -222,4 +222,6 @@
     <string name="rayban_failed">Не можеше да се поврзе со очилата. Проверете ја Meta AI и обидете се повторно.</string>
     <string name="rayban_unavailable">Нема видео од очилата или камерата на телефонот.</string>
     <string name="rayban_bluetooth">Дозволете пристап до уредите во близина за да ги поврзете вашите очила.</string>
+    <string name="call_switch_camera">Префрли ја камерата</string>
+    <string name="call_toggle_transcript">Вклучете го транскриптот во живо</string>
 </resources>

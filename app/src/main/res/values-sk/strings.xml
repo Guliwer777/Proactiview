@@ -97,10 +97,10 @@
     <string name="flashlight_enable">Zapnite baterku</string>
     <string name="flashlight_disable">Vypnite baterku</string>
     <string name="light_unavailable">Svetlo je nedostupné alebo sa používa.</string>
-    <string name="call_media_paused">Mikrofón, kamera a svetlá sú vypnuté.</string>
+    <string name="call_media_paused">Mikrofón, video a svetlá sú vypnuté. Asistent dokončí aktuálnu odpoveď a potom zostane ticho.</string>
     <string name="call_media_resumed">Obnovuje sa.</string>
     <string name="call_pause_light_error">Mikrofón a kamera sú vypnuté. Nepodarilo sa vypnúť baterku.</string>
-    <string name="call_shake_hint">Zatrasením vypnete mikrofón, kameru a svetlá. Opätovným pretrepaním ich obnovíte.</string>
+    <string name="call_shake_hint">Zatrasením zastavíte. Asistent dokončí aktuálnu odpoveď a potom zostane ticho. Opätovným potrasením obnovíte.</string>
     <string name="voice_catalog_loading">Načítavajú sa hlasy pre váš jazyk.</string>
     <string name="voice_catalog_empty">Katalóg neobsahuje žiadne hlasy označené pre váš jazyk. K dispozícii sú štandardné hlasy.</string>
     <string name="voice_catalog_error">Nepodarilo sa načítať hlasový katalóg. K dispozícii sú štandardné hlasy.</string>
@@ -222,4 +222,6 @@
     <string name="rayban_failed">Nepodarilo sa pripojiť k okuliarom. Skontrolujte Meta AI a skúste to znova.</string>
     <string name="rayban_unavailable">Žiadne video z okuliarov ani z fotoaparátu telefónu.</string>
     <string name="rayban_bluetooth">Na pripojenie okuliarov povoľte prístup zariadeniam v okolí.</string>
+    <string name="call_switch_camera">Prepnúť fotoaparát</string>
+    <string name="call_toggle_transcript">Prepnúť živý prepis</string>
 </resources>

@@ -140,7 +140,7 @@
 "call.state_ended" = "Mazungumzo yameisha.";
 "call.microphone_permission_error" = "Ruhusu ufikiaji wa maikrofoni katika Mipangilio ili kuanzisha mazungumzo.";
 "call.media_resumed" = "Inaanza tena.";
-"call.media_paused" = "Maikrofoni, kamera na taa zimezimwa.";
+"call.media_paused" = "Maikrofoni, video na taa zimezimwa. Mratibu atamaliza jibu lake la sasa, kisha akae kimya.";
 "call.default_name" = "Mazungumzo";
 "call.state_failed" = "Hitilafu: %@";
 "call.screen_start" = "Shiriki skrini msingi";
@@ -184,7 +184,7 @@
 "openai_api_key" = "Kitufe cha API";
 "welcome_start" = "Tuanze";
 "call.options" = "Vidhibiti zaidi vya mazungumzo";
-"release_notes" = "Kwenye iPhone, Gemini Live Duplex sasa inatumia WebRTC ili kupunguza ucheleweshaji wa sauti. Kwenye iOS na Android, unaweza kuunganisha miwani ya Ray-Ban Meta katika Mipangilio na utumie kamera yake wakati wa simu. Ufikiaji unahitaji mwaliko wa Meta beta. Asante kwa Guliwer777 kwa kutekeleza WebRTC kwa Gemini Live Duplex na usaidizi wa miwani ya Ray-Ban Meta kwenye iOS.\n\nUnaweza kuanza mazungumzo bila kuyahifadhi kwenye historia, hata ukibadili modeli. Jina la modeli inayotumika huonekana kwanza. Kitufe kimoja hubadili kamera kwenye simu.\n\nRipoti tatizo kwa barua pepe. Unaweza kuacha kumbukumbu na mipangilio. Kumbukumbu za kifaa zinaonyesha ulinzi dhidi ya mwangwi na muda hadi sekunde, hadi saa 24 na MB 1.\n\nAndroid ina kichupo cha historia. Windows hutambua pia miundo mipya ya toleo lilelile.\n\nToleo la programu na majina ya watengenezaji sasa yanapatikana katika sehemu ya Usaidizi na mawasiliano.";
+"release_notes" = "Gemini Live Duplex sasa inashughulikia amri zinazosemwa kwa uhakika zaidi. Jaribu kusema \"Maliza mazungumzo\" au \"Piga picha\". Kwenye Android na iOS, unaweza pia kusema \"Washa tochi\" au \"Zima tochi\".\n\nKwenye Android, iPhone na iPad, manukuu ya moja kwa moja na Vidhibiti vya mazungumzo Zaidi vimebadilishana maeneo. Katika Mipangilio, unaweza kuongeza maikrofoni, kamera, kubadili kamera, manukuu ya moja kwa moja na kumaliza mazungumzo kwenye menyu na vitendo vya kisomaji skrini. Chaguzi zako zilizopo zibaki mahali pake.\n\nTikisa ili kusitisha mazungumzo. Mratibu anamaliza jibu lake la sasa na kukaa kimya hadi utikisike tena.\n\nKwenye iPhone, Gemini Live Duplex sasa inatumia WebRTC ili kupunguza ucheleweshaji wa sauti. Kwenye iOS na Android, unaweza kuunganisha miwani ya Ray-Ban Meta katika Mipangilio na utumie kamera yake wakati wa simu. Ufikiaji unahitaji mwaliko wa Meta beta. Asante kwa Guliwer777 kwa kutekeleza WebRTC kwa Gemini Live Duplex na usaidizi wa miwani ya Ray-Ban Meta kwenye iOS.\n\nUnaweza kuanza mazungumzo bila kuyahifadhi kwenye historia, hata ukibadili modeli. Jina la modeli inayotumika huonekana kwanza. Kitufe kimoja hubadili kamera kwenye simu.\n\nRipoti tatizo kwa barua pepe. Unaweza kuacha kumbukumbu na mipangilio. Kumbukumbu za kifaa zinaonyesha ulinzi dhidi ya mwangwi na muda hadi sekunde, hadi saa 24 na MB 1.\n\nAndroid ina kichupo cha historia. Windows hutambua pia miundo mipya ya toleo lilelile.\n\nToleo la programu na majina ya watengenezaji sasa yanapatikana katika sehemu ya Usaidizi na mawasiliano.";
 "welcome.description" = "Zungumza moja kwa moja na msaidizi na usikilize maelezo ya kile kamera inachoona. Kulingana na mfano, unaweza pia kusikia kuhusu mabadiliko muhimu bila kuuliza.";
 "call.toggle_microphone" = "Zima maikrofoni / Washa maikrofoni";
 "call.toggle_camera" = "Washa kamera / Zima kamera";

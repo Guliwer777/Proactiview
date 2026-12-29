@@ -97,10 +97,10 @@
     <string name="flashlight_enable">הדלק את הפנס</string>
     <string name="flashlight_disable">כבה את הפנס</string>
     <string name="light_unavailable">האור אינו זמין או בשימוש.</string>
-    <string name="call_media_paused">מיקרופון, מצלמה ואורות כבויים.</string>
+    <string name="call_media_paused">מיקרופון, וידאו ואורות כבויים. העוזר יסיים את תשובתו הנוכחית, ואז יישאר בשקט.</string>
     <string name="call_media_resumed">מתחדש.</string>
     <string name="call_pause_light_error">מיקרופון ומצלמה כבויים. לא ניתן היה לכבות את הפנס.</string>
-    <string name="call_shake_hint">נער כדי לכבות את המיקרופון, המצלמה והאורות. לנער שוב כדי לשחזר אותם.</string>
+    <string name="call_shake_hint">לנער כדי להשהות. העוזר מסיים את תשובתו הנוכחית, ואז נשאר בשקט. לנער שוב כדי להמשיך.</string>
     <string name="voice_catalog_loading">טוען קולות עבור השפה שלך.</string>
     <string name="voice_catalog_empty">לקטלוג אין קולות מתויגים עבור השפה שלך. קולות סטנדרטיים זמינים.</string>
     <string name="voice_catalog_error">לא ניתן לטעון את הקטלוג הקולי. קולות סטנדרטיים זמינים.</string>
@@ -222,4 +222,6 @@
     <string name="rayban_failed">לא ניתן להתחבר למשקפיים. בדוק את Meta AI ונסה שוב.</string>
     <string name="rayban_unavailable">אין וידאו מהמשקפיים או מצלמת הטלפון.</string>
     <string name="rayban_bluetooth">אפשר גישה למכשירים קרובים כדי לחבר את המשקפיים שלך.</string>
+    <string name="call_switch_camera">החלף מצלמה</string>
+    <string name="call_toggle_transcript">החלף את תמלול חי</string>
 </resources>

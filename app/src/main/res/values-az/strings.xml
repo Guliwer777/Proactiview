@@ -97,10 +97,10 @@
     <string name="flashlight_enable">Fənəri yandırın</string>
     <string name="flashlight_disable">Fənəri söndürün</string>
     <string name="light_unavailable">İşıq mövcud deyil və ya istifadədədir.</string>
-    <string name="call_media_paused">Mikrofon, kamera və işıqlar sönür.</string>
+    <string name="call_media_paused">Mikrofon, video və işıqlar sönür. Köməkçi cari cavabını bitirəcək, sonra susacaq.</string>
     <string name="call_media_resumed">Davam edilir.</string>
     <string name="call_pause_light_error">Mikrofon və kamera söndürülüb. Fənəri söndürmək mümkün olmadı.</string>
-    <string name="call_shake_hint">Mikrofonu, kameranı və işıqları söndürmək üçün silkələyin. Onları bərpa etmək üçün yenidən silkələyin.</string>
+    <string name="call_shake_hint">Fasilə vermək üçün silkələyin. Köməkçi cari cavabını bitirir, sonra susur. Davam etmək üçün yenidən silkələyin.</string>
     <string name="voice_catalog_loading">Diliniz üçün səslər yüklənir.</string>
     <string name="voice_catalog_empty">Kataloqda diliniz üçün işarələnmiş səs yoxdur. Standart səslər mövcuddur.</string>
     <string name="voice_catalog_error">Səs kataloqunu yükləmək mümkün olmadı. Standart səslər mövcuddur.</string>
@@ -222,4 +222,6 @@
     <string name="rayban_failed">Eynəklərə qoşulmaq mümkün olmadı. Meta AI-ni yoxlayın və yenidən cəhd edin.</string>
     <string name="rayban_unavailable">Eynəkdən və ya telefon kamerasından video yoxdur.</string>
     <string name="rayban_bluetooth">Eynəklərinizi birləşdirmək üçün yaxınlıqdakı cihazlara girişə icazə verin.</string>
+    <string name="call_switch_camera">Kameranı dəyişdirin</string>
+    <string name="call_toggle_transcript">Canlı transkripti dəyişin</string>
 </resources>

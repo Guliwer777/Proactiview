@@ -97,10 +97,10 @@
     <string name="flashlight_enable">টৰ্চ অন কৰক</string>
     <string name="flashlight_disable">টৰ্চটো বন্ধ কৰক</string>
     <string name="light_unavailable">লাইটটো উপলব্ধ নহয় বা ব্যৱহাৰ হৈ আছে।</string>
-    <string name="call_media_paused">মাইক্ৰ’ফোন, কেমেৰা আৰু লাইট বন্ধ।</string>
+    <string name="call_media_paused">মাইক্ৰ’ফোন, ভিডিঅ’ আৰু লাইট বন্ধ। সহায়কজনে ইয়াৰ বৰ্তমানৰ উত্তৰটো শেষ কৰিব, তাৰ পিছত মনে মনে থাকিব।</string>
     <string name="call_media_resumed">পুনৰ আৰম্ভ কৰা হৈছে।</string>
     <string name="call_pause_light_error">মাইক্ৰ’ফোন আৰু কেমেৰা বন্ধ। টৰ্চটো বন্ধ কৰিব পৰা নগ’ল।</string>
-    <string name="call_shake_hint">মাইক্ৰ’ফোন, কেমেৰা আৰু লাইট বন্ধ কৰিবলৈ জোকাৰিব। পুনৰ জোকাৰি লওক যাতে সেইবোৰ পুনৰ ঘূৰাই পোৱা যায়।</string>
+    <string name="call_shake_hint">থমকি ৰ’বলৈ জোকাৰি লওক। সহায়কজনে নিজৰ বৰ্তমানৰ উত্তৰটো শেষ কৰে, তাৰ পিছত মনে মনে থাকে। পুনৰ আৰম্ভ কৰিবলৈ আকৌ জোকাৰি দিব।</string>
     <string name="voice_catalog_loading">আপোনাৰ ভাষাৰ বাবে কণ্ঠ লোড কৰা হৈছে।</string>
     <string name="voice_catalog_empty">কেটেলগত আপোনাৰ ভাষাৰ বাবে কোনো কণ্ঠ টেগ কৰা হোৱা নাই। ষ্টেণ্ডাৰ্ড কণ্ঠ উপলব্ধ।</string>
     <string name="voice_catalog_error">ভইচ কেটেলগ লোড কৰিব পৰা নগ\'ল। ষ্টেণ্ডাৰ্ড কণ্ঠ উপলব্ধ।</string>
@@ -222,4 +222,6 @@
     <string name="rayban_failed">চশমাৰ সৈতে সংযোগ কৰিব পৰা নগ’ল। মেটা এআই পৰীক্ষা কৰক আৰু পুনৰ চেষ্টা কৰক।</string>
     <string name="rayban_unavailable">চশমা বা ফোন কেমেৰাৰ পৰা কোনো ভিডিঅ’ নাই।</string>
     <string name="rayban_bluetooth">আপোনাৰ চশমা সংযোগ কৰিবলৈ ওচৰৰ ডিভাইচসমূহলৈ অভিগমৰ অনুমতি দিয়ক।</string>
+    <string name="call_switch_camera">কেমেৰা চুইচ কৰক</string>
+    <string name="call_toggle_transcript">লাইভ ট্ৰান্সক্ৰিপ্ট টগল কৰক</string>
 </resources>

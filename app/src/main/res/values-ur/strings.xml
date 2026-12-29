@@ -97,10 +97,10 @@
     <string name="flashlight_enable">ٹارچ آن کریں</string>
     <string name="flashlight_disable">ٹارچ بند کریں</string>
     <string name="light_unavailable">لائٹ دستیاب نہیں ہے یا استعمال میں ہے۔</string>
-    <string name="call_media_paused">مائیکروفون، کیمرہ اور لائٹس بند ہیں۔</string>
+    <string name="call_media_paused">مائیکروفون، ویڈیو اور لائٹس بند۔ اسسٹنٹ اپنا موجودہ جواب ختم کرے گا، پھر خاموش رہے گا۔</string>
     <string name="call_media_resumed">دوبارہ شروع ہو رہا ہے۔</string>
     <string name="call_pause_light_error">مائیکروفون اور کیمرہ بند ہیں۔ ٹارچ بند نہیں ہو سکی۔</string>
-    <string name="call_shake_hint">مائیکروفون، کیمرہ اور لائٹس بند کرنے کے لیے فون ہلائیں۔ بحال کرنے کے لیے دوبارہ ہلائیں۔</string>
+    <string name="call_shake_hint">توقف کے لیے ہلائیں۔ اسسٹنٹ اپنا موجودہ جواب ختم کرتا ہے، پھر خاموش رہتا ہے۔ دوبارہ شروع کرنے کے لیے دوبارہ ہلائیں۔</string>
     <string name="voice_catalog_loading">آپ کی زبان کی آوازیں لوڈ ہو رہی ہیں۔</string>
     <string name="voice_catalog_empty">کیٹلاگ میں آپ کی زبان کے لیبل والی آوازیں نہیں ہیں۔ عام آوازیں دستیاب ہیں۔</string>
     <string name="voice_catalog_error">آوازوں کا کیٹلاگ لوڈ نہیں ہو سکا۔ عام آوازیں دستیاب ہیں۔</string>
@@ -222,4 +222,6 @@
     <string name="rayban_failed">شیشے سے رابطہ نہیں ہو سکا۔ Meta AI چیک کریں اور دوبارہ کوشش کریں۔</string>
     <string name="rayban_unavailable">شیشے یا فون کے کیمرے سے کوئی ویڈیو نہیں ہے۔</string>
     <string name="rayban_bluetooth">اپنے شیشے کو جوڑنے کے لیے قریبی آلات تک رسائی کی اجازت دیں۔</string>
+    <string name="call_switch_camera">کیمرہ سوئچ کریں۔</string>
+    <string name="call_toggle_transcript">لائیو ٹرانسکرپٹ ٹوگل کریں۔</string>
 </resources>

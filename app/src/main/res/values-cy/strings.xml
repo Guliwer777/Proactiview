@@ -97,10 +97,10 @@
     <string name="flashlight_enable">Trowch y flashlight ymlaen</string>
     <string name="flashlight_disable">Diffoddwch y fflachlamp</string>
     <string name="light_unavailable">Nid yw\'r golau ar gael nac yn cael ei ddefnyddio.</string>
-    <string name="call_media_paused">Meicroffon, camera a goleuadau i ffwrdd.</string>
+    <string name="call_media_paused">Meicroffon, fideo a goleuadau i ffwrdd. Bydd y cynorthwyydd yn gorffen ei ateb presennol, yna aros yn dawel.</string>
     <string name="call_media_resumed">Ailddechrau.</string>
     <string name="call_pause_light_error">Meicroffon a chamera i ffwrdd. Methu diffodd y flashlight.</string>
-    <string name="call_shake_hint">Ysgwydwch i ddiffodd y meicroffon, camera a goleuadau. Ysgwyd eto i\'w hadfer.</string>
+    <string name="call_shake_hint">Ysgwyd i oedi. Mae\'r cynorthwyydd yn gorffen ei ateb presennol, yna\'n aros yn dawel. Ysgwyd eto i ailddechrau.</string>
     <string name="voice_catalog_loading">Llwytho lleisiau ar gyfer eich iaith.</string>
     <string name="voice_catalog_empty">Nid oes gan y catalog leisiau wedi\'u tagio ar gyfer eich iaith. Mae lleisiau safonol ar gael.</string>
     <string name="voice_catalog_error">Methu llwytho\'r catalog llais. Mae lleisiau safonol ar gael.</string>
@@ -222,4 +222,6 @@
     <string name="rayban_failed">Methu cysylltu â\'r sbectol. Gwiriwch Meta AI a rhowch gynnig arall arni.</string>
     <string name="rayban_unavailable">Dim fideo o\'r sbectol na\'r camera ffôn.</string>
     <string name="rayban_bluetooth">Caniatáu mynediad i ddyfeisiau cyfagos i gysylltu eich sbectol.</string>
+    <string name="call_switch_camera">Newid camera</string>
+    <string name="call_toggle_transcript">Toglo trawsgrifiad byw</string>
 </resources>

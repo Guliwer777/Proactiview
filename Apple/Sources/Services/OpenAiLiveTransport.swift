@@ -67,6 +67,7 @@ final class OpenAiLiveTransport: NSObject, WKScriptMessageHandler, WKNavigationD
         config.allowsInlineMediaPlayback = true
 #endif
         config.userContentController.add(self, name: "liveMedia")
+        try Self.installReplyPause(on: config)
         let view = WKWebView(frame: CGRect(x: 0, y: 0, width: 1, height: 1), configuration: config)
         view.navigationDelegate = self
         view.uiDelegate = self
@@ -91,6 +92,15 @@ final class OpenAiLiveTransport: NSObject, WKScriptMessageHandler, WKNavigationD
         decisionHandler(type == .microphone || type == .cameraAndMicrophone ? .grant : .deny)
     }
 #endif
+
+    static func installReplyPause(on config: WKWebViewConfiguration) throws {
+        guard let url = Bundle.main.url(forResource: "ReplyPause", withExtension: "js") else {
+            throw GeminiLiveError.invalidResponse
+        }
+        let script = try String(contentsOf: url, encoding: .utf8)
+        config.userContentController.addUserScript(WKUserScript(
+            source: script, injectionTime: .atDocumentStart, forMainFrameOnly: true))
+    }
 
     static func attachMediaView(_ view: WKWebView) {
 #if os(iOS)
@@ -153,6 +163,8 @@ final class OpenAiLiveTransport: NSObject, WKScriptMessageHandler, WKNavigationD
             if ready { events(.success(.mediaMetrics(kind))) }
         case "playback-ready":
             if ready { events(.success(.mediaSent("playback", 1))) }
+        case "reply-muted":
+            events(.success(.replyFinished))
         case "event":
             if let event = value["event"] as? [String: Any] { handle(event) }
         case "failed":
@@ -298,6 +310,10 @@ final class OpenAiLiveTransport: NSObject, WKScriptMessageHandler, WKNavigationD
         post(["kind": "video", "token": videoToken, "data": data.base64EncodedString()]) { [weak self] in
             self?.videoPending = false
         }
+    }
+
+    func setReplyPaused(_ paused: Bool) {
+        if ready { post(["kind": "reply-pause", "paused": paused]) }
     }
 
     func mute() {

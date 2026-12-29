@@ -96,10 +96,10 @@
     <string name="flashlight_enable">Włącz latarkę</string>
     <string name="flashlight_disable">Wyłącz latarkę</string>
     <string name="light_unavailable">Światło jest niedostępne lub zajęte.</string>
-    <string name="call_media_paused">Mikrofon, kamera i światło wyłączone.</string>
+    <string name="call_media_paused">Mikrofon, obraz i światło wyłączone. Asystent dokończy wypowiedź i zamilknie.</string>
     <string name="call_media_resumed">Koniec pauzy.</string>
     <string name="call_pause_light_error">Mikrofon i aparat wyłączone. Nie udało się wyłączyć latarki.</string>
-    <string name="call_shake_hint">Potrząśnij, by wyłączyć mikrofon, kamerę i światło. Potrząśnij znów, by przywrócić poprzedni stan.</string>
+    <string name="call_shake_hint">Potrząśnij, aby wstrzymać rozmowę. Asystent dokończy wypowiedź i zamilknie. Potrząśnij ponownie, aby wznowić rozmowę.</string>
     <string name="voice_catalog_loading">Wczytywanie głosów w Twoim języku.</string>
     <string name="voice_catalog_empty">W katalogu nie ma głosów oznaczonych Twoim językiem. Dostępne są głosy standardowe.</string>
     <string name="voice_catalog_error">Nie udało się wczytać katalogu głosów. Dostępne są głosy standardowe.</string>
@@ -220,4 +220,6 @@
     <string name="rayban_failed">Nie udało się połączyć z okularami. Sprawdź Meta AI i spróbuj ponownie.</string>
     <string name="rayban_unavailable">Brak obrazu z okularów i aparatu telefonu.</string>
     <string name="rayban_bluetooth">Zezwól na dostęp do urządzeń w pobliżu, aby połączyć okulary.</string>
+    <string name="call_switch_camera">Zmień aparat</string>
+    <string name="call_toggle_transcript">Pokaż lub ukryj transkrypcję na żywo</string>
 </resources>

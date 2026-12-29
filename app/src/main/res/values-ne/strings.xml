@@ -97,10 +97,10 @@
     <string name="flashlight_enable">फ्ल्यासलाइट खोल्नुहोस्</string>
     <string name="flashlight_disable">फ्ल्यासलाइट बन्द गर्नुहोस्</string>
     <string name="light_unavailable">प्रकाश उपलब्ध छैन वा प्रयोगमा छ।</string>
-    <string name="call_media_paused">माइक्रोफोन, क्यामेरा र बत्तीहरू बन्द।</string>
+    <string name="call_media_paused">माइक्रोफोन, भिडियो र बत्तीहरू बन्द। सहायकले आफ्नो हालको जवाफ पूरा गर्नेछ, त्यसपछि चुप लागेर बस्नेछ।</string>
     <string name="call_media_resumed">पुन: सुरु गर्दै।</string>
     <string name="call_pause_light_error">माइक्रोफोन र क्यामेरा बन्द। फ्ल्यासलाइट बन्द गर्न सकिएन।</string>
-    <string name="call_shake_hint">माइक्रोफोन, क्यामेरा र बत्तीहरू बन्द गर्न हल्लाउनुहोस्। तिनीहरूलाई पुनर्स्थापित गर्न फेरि हल्लाउनुहोस्।</string>
+    <string name="call_shake_hint">पज गर्न हल्लाउनुहोस्। सहायकले आफ्नो हालको जवाफ समाप्त गर्छ, त्यसपछि चुप रहन्छ। पुन: सुरु गर्न फेरि हल्लाउनुहोस्।</string>
     <string name="voice_catalog_loading">तपाईंको भाषाको लागि आवाजहरू लोड गर्दै।</string>
     <string name="voice_catalog_empty">क्याटलगमा तपाईंको भाषाको लागि ट्याग गरिएको कुनै आवाज छैन। मानक आवाजहरू उपलब्ध छन्।</string>
     <string name="voice_catalog_error">भ्वाइस क्याटलग लोड गर्न सकिएन। मानक आवाजहरू उपलब्ध छन्।</string>
@@ -222,4 +222,6 @@
     <string name="rayban_failed">चश्मा जडान गर्न सकिएन। Meta AI जाँच गर्नुहोस् र फेरि प्रयास गर्नुहोस्।</string>
     <string name="rayban_unavailable">चश्मा वा फोन क्यामेराबाट कुनै भिडियो छैन।</string>
     <string name="rayban_bluetooth">आफ्नो चश्मा जडान गर्न नजिकैका उपकरणहरूमा पहुँच अनुमति दिनुहोस्।</string>
+    <string name="call_switch_camera">क्यामेरा स्विच गर्नुहोस्</string>
+    <string name="call_toggle_transcript">लाइभ ट्रान्सक्रिप्ट टगल गर्नुहोस्</string>
 </resources>

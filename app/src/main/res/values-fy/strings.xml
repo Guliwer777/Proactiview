@@ -97,10 +97,10 @@
     <string name="flashlight_enable">Skeakelje de zaklamp oan</string>
     <string name="flashlight_disable">Útsette zaklamp</string>
     <string name="light_unavailable">It ljocht is net beskikber of yn gebrûk.</string>
-    <string name="call_media_paused">Mikrofoan, kamera en ljochten út.</string>
+    <string name="call_media_paused">Mikrofoan, fideo en ljochten út. De assistint sil syn hjoeddeistige antwurd ôfmeitsje en dan stil bliuwe.</string>
     <string name="call_media_resumed">Trochgean.</string>
     <string name="call_pause_light_error">Mikrofoan en kamera út. Koe de zaklamp net útsette.</string>
-    <string name="call_shake_hint">Shake om de mikrofoan, kamera en ljochten út te skeakeljen. Shake wer om se te herstellen.</string>
+    <string name="call_shake_hint">Shake om te stopjen. De assistint makket syn hjoeddeistige antwurd ôf en bliuwt dan stil. Nochris skodzje om troch te gean.</string>
     <string name="voice_catalog_loading">Stimmen laden foar jo taal.</string>
     <string name="voice_catalog_empty">De katalogus hat gjin stimmen tagged foar jo taal. Standert stimmen binne beskikber.</string>
     <string name="voice_catalog_error">Koe de stimkatalogus net lade. Standert stimmen binne beskikber.</string>
@@ -222,4 +222,6 @@
     <string name="rayban_failed">Koe net ferbine mei de bril. Kontrolearje Meta AI en besykje it nochris.</string>
     <string name="rayban_unavailable">Gjin fideo fan \'e bril of de tillefoankamera.</string>
     <string name="rayban_bluetooth">Tastean tagong ta apparaten yn \'e buert om jo bril te ferbinen.</string>
+    <string name="call_switch_camera">Kamera feroarje</string>
+    <string name="call_toggle_transcript">Skeakelje live transkripsje</string>
 </resources>

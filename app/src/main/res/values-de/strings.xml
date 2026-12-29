@@ -97,10 +97,10 @@
     <string name="flashlight_enable">Taschenlampe einschalten</string>
     <string name="flashlight_disable">Taschenlampe ausschalten</string>
     <string name="light_unavailable">Das Licht ist nicht verfügbar oder wird bereits verwendet.</string>
-    <string name="call_media_paused">Mikrofon, Kamera und Licht aus.</string>
+    <string name="call_media_paused">Mikrofon, Video und Licht aus. Der Assistent beendet seine aktuelle Antwort und bleibt dann still.</string>
     <string name="call_media_resumed">Wird fortgesetzt.</string>
     <string name="call_pause_light_error">Mikrofon und Kamera sind aus. Die Taschenlampe konnte nicht ausgeschaltet werden.</string>
-    <string name="call_shake_hint">Schütteln schaltet Mikrofon, Kamera und Licht aus. Erneut schütteln stellt sie wieder her.</string>
+    <string name="call_shake_hint">Zum Anhalten schütteln. Der Assistent beendet seine aktuelle Antwort und bleibt dann stumm. Zum Fortfahren erneut schütteln.</string>
     <string name="voice_catalog_loading">Stimmen für Ihre Sprache werden geladen.</string>
     <string name="voice_catalog_empty">Der Katalog enthält keine Stimmen mit Ihrer Sprache. Standardstimmen sind verfügbar.</string>
     <string name="voice_catalog_error">Der Stimmenkatalog konnte nicht geladen werden. Standardstimmen sind verfügbar.</string>
@@ -222,4 +222,6 @@
     <string name="rayban_failed">Es konnte keine Verbindung zur Brille hergestellt werden. Überprüfen Sie Meta AI und versuchen Sie es erneut.</string>
     <string name="rayban_unavailable">Kein Video von der Brille oder der Telefonkamera.</string>
     <string name="rayban_bluetooth">Erlauben Sie den Zugriff auf Geräte in der Nähe, um Ihre Brille anzuschließen.</string>
+    <string name="call_switch_camera">Kamera wechseln</string>
+    <string name="call_toggle_transcript">Live-Transkript umschalten</string>
 </resources>

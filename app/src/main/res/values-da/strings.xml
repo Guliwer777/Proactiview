@@ -97,10 +97,10 @@
     <string name="flashlight_enable">Tænd lommelygten</string>
     <string name="flashlight_disable">Sluk lommelygten</string>
     <string name="light_unavailable">Lyset er ikke tilgængeligt eller i brug.</string>
-    <string name="call_media_paused">Mikrofon, kamera og lys slukket.</string>
+    <string name="call_media_paused">Mikrofon, video og lys slukket. Assistenten afslutter sit nuværende svar og forbliver stille.</string>
     <string name="call_media_resumed">Genoptager.</string>
     <string name="call_pause_light_error">Mikrofon og kamera slukket. Lommelygten kunne ikke slukkes.</string>
-    <string name="call_shake_hint">Ryst for at slukke mikrofonen, kameraet og lyset. Ryst igen for at genoprette dem.</string>
+    <string name="call_shake_hint">Ryst for at holde pause. Assistenten afslutter sit nuværende svar og bliver derefter stille. Ryst igen for at genoptage.</string>
     <string name="voice_catalog_loading">Indlæser stemmer til dit sprog.</string>
     <string name="voice_catalog_empty">Kataloget har ingen stemmer tagget for dit sprog. Standardstemmer er tilgængelige.</string>
     <string name="voice_catalog_error">Kunne ikke indlæse stemmekataloget. Standardstemmer er tilgængelige.</string>
@@ -222,4 +222,6 @@
     <string name="rayban_failed">Kunne ikke oprette forbindelse til brillerne. Tjek Meta AI og prøv igen.</string>
     <string name="rayban_unavailable">Ingen video fra brillerne eller telefonkameraet.</string>
     <string name="rayban_bluetooth">Tillad adgang til enheder i nærheden for at forbinde dine briller.</string>
+    <string name="call_switch_camera">Skift kamera</string>
+    <string name="call_toggle_transcript">Skift direkte transskription</string>
 </resources>

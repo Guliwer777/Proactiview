@@ -97,10 +97,10 @@
     <string name="flashlight_enable">Tendra snarljósið</string>
     <string name="flashlight_disable">Sløkk vasaljósið</string>
     <string name="light_unavailable">Ljósið er ikki tøkt ella í nýtslu.</string>
-    <string name="call_media_paused">Mikrofon, myndatól og ljós sløkt.</string>
+    <string name="call_media_paused">Mikrofon, video og ljós sløkt. Hjálparfólkið fer at klára sítt núverandi svar, og tiga síðani.</string>
     <string name="call_media_resumed">At taka uppaftur.</string>
     <string name="call_pause_light_error">Mikrofon og myndatól sløkt. Kundi ikki sløkkja vasaljósið.</string>
-    <string name="call_shake_hint">Rista fyri at sløkkja mikrofonina, myndatólið og ljósini. Rist aftur fyri at fáa tey aftur.</string>
+    <string name="call_shake_hint">Rist fyri at steðga á. Hjálparfólkið klárar sítt núverandi svar, og tigast síðani. Rist aftur fyri at taka uppaftur.</string>
     <string name="voice_catalog_loading">Heinta røddir til títt mál.</string>
     <string name="voice_catalog_empty">Skráin hevur ongar røddir merktar til títt mál. Standardrøddir eru tøkar.</string>
     <string name="voice_catalog_error">Kundi ikki heinta røddarkatalogin. Standardrøddir eru tøkar.</string>
@@ -222,4 +222,6 @@
     <string name="rayban_failed">Kundi ikki seta samband við brillurnar. Kanna Meta AI og royn aftur.</string>
     <string name="rayban_unavailable">Einki video frá brillunum ella telefonmyndatólinum.</string>
     <string name="rayban_bluetooth">Loyv atgongd til nærliggjandi tól til at seta brillurnar saman.</string>
+    <string name="call_switch_camera">Skift myndatól</string>
+    <string name="call_toggle_transcript">Skift beinleiðis upprit</string>
 </resources>

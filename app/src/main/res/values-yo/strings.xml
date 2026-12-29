@@ -97,10 +97,10 @@
     <string name="flashlight_enable">Tan ina filaṣi</string>
     <string name="flashlight_disable">Pa a filaṣi</string>
     <string name="light_unavailable">Ina ko si tabi ni lilo.</string>
-    <string name="call_media_paused">Gbohungbohun, kamẹra ati awọn ina ni pipa.</string>
+    <string name="call_media_paused">Gbohungbohun, fidio ati ina si pa. Oluranlọwọ yoo pari esi lọwọlọwọ, lẹhinna dakẹ.</string>
     <string name="call_media_resumed">Ibẹrẹ bẹrẹ.</string>
     <string name="call_pause_light_error">Gbohungbo ati kamẹra pa. Ko le paa ina filaṣi.</string>
-    <string name="call_shake_hint">Gbọn lati paa gbohungbohun, kamẹra ati awọn ina. Gbọn lẹẹkansi lati mu pada wọn.</string>
+    <string name="call_shake_hint">Gbọn lati da duro. Oluranlọwọ pari esi lọwọlọwọ, lẹhinna dakẹ. Gbọn lẹẹkansi lati bẹrẹ pada.</string>
     <string name="voice_catalog_loading">Nkojọpọ awọn ohun fun ede rẹ.</string>
     <string name="voice_catalog_empty">Katalogi naa ko ni awọn ohun ti a samisi fun ede rẹ. Awọn ohun boṣewa wa.</string>
     <string name="voice_catalog_error">Ko le gbe katalogi ohun silẹ. Awọn ohun boṣewa wa.</string>
@@ -222,4 +222,6 @@
     <string name="rayban_failed">Ko le sopọ si awọn gilaasi. Ṣayẹwo Meta AI ki o tun gbiyanju lẹẹkansi.</string>
     <string name="rayban_unavailable">Ko si fidio lati awọn gilaasi tabi kamẹra foonu.</string>
     <string name="rayban_bluetooth">Gba wiwọle si awọn ẹrọ nitosi lati so awọn gilaasi rẹ pọ.</string>
+    <string name="call_switch_camera">Yipada kamẹra</string>
+    <string name="call_toggle_transcript">Yipada ifiweransikiripiti</string>
 </resources>

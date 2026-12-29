@@ -1,4 +1,13 @@
-## Proactiview 5.3.4 build 6
+## Proactiview 5.3.4 build 7
+
+### Conversation controls
+
+- Improved spoken commands in Gemini Live Duplex. Say “End conversation” or “Take a photo”. On Android and iOS, you can also say “Turn on the flashlight” or “Turn off the flashlight”.
+- On Android, the live transcript button now comes before More conversation controls. In Settings, you can add microphone, camera, camera switching, live transcript and end conversation to the menu and screen reader actions. Existing choices stay in place.
+- Shake to pause. The assistant finishes its current reply, then stays quiet until you shake again. The microphone, camera, screen sharing and lights pause immediately.
+- Improved camera frame timing for Gemini Live Duplex on Android.
+
+### Earlier changes in 5.3.4
 
 ### WebRTC and Ray-Ban Meta glasses
 

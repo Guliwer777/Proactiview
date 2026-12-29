@@ -97,10 +97,10 @@
     <string name="flashlight_enable">Allumer la lampe torche</string>
     <string name="flashlight_disable">Éteindre la lampe torche</string>
     <string name="light_unavailable">La lampe est indisponible ou déjà utilisée.</string>
-    <string name="call_media_paused">Micro, caméra et lumières désactivés.</string>
+    <string name="call_media_paused">Microphone, vidéo et lumières éteints. L\'assistant terminera sa réponse en cours, puis restera silencieux.</string>
     <string name="call_media_resumed">Reprise.</string>
     <string name="call_pause_light_error">Le micro et la caméra sont désactivés. Impossible d’éteindre la lampe torche.</string>
-    <string name="call_shake_hint">Secouez le téléphone pour couper le micro, la caméra et les lumières. Secouez-le de nouveau pour les rétablir.</string>
+    <string name="call_shake_hint">Secouez pour faire une pause. L\'assistant termine sa réponse en cours, puis reste silencieux. Secouez à nouveau pour reprendre.</string>
     <string name="voice_catalog_loading">Chargement des voix dans votre langue.</string>
     <string name="voice_catalog_empty">Le catalogue ne contient aucune voix dans votre langue. Les voix standard sont disponibles.</string>
     <string name="voice_catalog_error">Impossible de charger le catalogue. Les voix standard sont disponibles.</string>
@@ -222,4 +222,6 @@
     <string name="rayban_failed">Impossible de se connecter aux lunettes. Vérifiez Meta AI et réessayez.</string>
     <string name="rayban_unavailable">Aucune vidéo des lunettes ou de la caméra du téléphone.</string>
     <string name="rayban_bluetooth">Autorisez l\'accès aux appareils à proximité pour connecter vos lunettes.</string>
+    <string name="call_switch_camera">Changer de caméra</string>
+    <string name="call_toggle_transcript">Activer la transcription en direct</string>
 </resources>

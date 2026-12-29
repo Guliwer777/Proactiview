@@ -97,10 +97,10 @@
     <string name="flashlight_enable">Porniți lanterna</string>
     <string name="flashlight_disable">Oprește lanterna</string>
     <string name="light_unavailable">Lumina nu este disponibilă sau este în uz.</string>
-    <string name="call_media_paused">Microfon, cameră și lumini stinse.</string>
+    <string name="call_media_paused">Microfon, video și lumini stinse. Asistentul își va termina răspunsul curent, apoi va rămâne tăcut.</string>
     <string name="call_media_resumed">Reluarea.</string>
     <string name="call_pause_light_error">Microfonul și camera oprite. Nu s-a putut stinge lanterna.</string>
-    <string name="call_shake_hint">Agitați pentru a opri microfonul, camera și luminile. Agitați din nou pentru a le restabili.</string>
+    <string name="call_shake_hint">Agitați pentru a face pauză. Asistentul își încheie răspunsul curent, apoi rămâne tăcut. Agitați din nou pentru a relua.</string>
     <string name="voice_catalog_loading">Se încarcă voci pentru limba dvs.</string>
     <string name="voice_catalog_empty">Catalogul nu are voci etichetate pentru limba dvs. Sunt disponibile voci standard.</string>
     <string name="voice_catalog_error">Nu s-a putut încărca catalogul vocal. Sunt disponibile voci standard.</string>
@@ -222,4 +222,6 @@
     <string name="rayban_failed">Nu s-a putut conecta la ochelari. Verificați Meta AI și încercați din nou.</string>
     <string name="rayban_unavailable">Niciun videoclip de la ochelari sau de la camera telefonului.</string>
     <string name="rayban_bluetooth">Permiteți accesul la dispozitivele din apropiere pentru a vă conecta ochelarii.</string>
+    <string name="call_switch_camera">Comutați camera</string>
+    <string name="call_toggle_transcript">Comutați transcrierea live</string>
 </resources>

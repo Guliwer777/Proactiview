@@ -97,10 +97,10 @@
     <string name="flashlight_enable">Lülitage taskulamp sisse</string>
     <string name="flashlight_disable">Lülitage taskulamp välja</string>
     <string name="light_unavailable">Tuli pole saadaval või on kasutusel.</string>
-    <string name="call_media_paused">Mikrofon, kaamera ja tuled väljas.</string>
+    <string name="call_media_paused">Mikrofon, video ja tuled väljas. Assistent lõpetab oma praeguse vastuse ja jääb seejärel vaikseks.</string>
     <string name="call_media_resumed">Jätkatakse.</string>
     <string name="call_pause_light_error">Mikrofon ja kaamera väljas. Taskulampi ei saanud välja lülitada.</string>
-    <string name="call_shake_hint">Mikrofoni, kaamera ja tulede väljalülitamiseks raputage. Nende taastamiseks raputage uuesti.</string>
+    <string name="call_shake_hint">Peatamiseks raputage. Assistent lõpetab praeguse vastuse ja jääb seejärel vaikseks. Jätkamiseks raputage uuesti.</string>
     <string name="voice_catalog_loading">Teie keele häälte laadimine.</string>
     <string name="voice_catalog_empty">Kataloogis pole teie keele jaoks märgistatud hääli. Saadaval on standardhääled.</string>
     <string name="voice_catalog_error">Häälkataloogi ei saanud laadida. Saadaval on standardhääled.</string>
@@ -222,4 +222,6 @@
     <string name="rayban_failed">Prillidega ei saanud ühendust. Kontrollige Meta AI-d ja proovige uuesti.</string>
     <string name="rayban_unavailable">Ei prillidest ega telefonikaamerast videot.</string>
     <string name="rayban_bluetooth">Lubage prillide ühendamiseks juurdepääs lähedal asuvatele seadmetele.</string>
+    <string name="call_switch_camera">Vaheta kaamerat</string>
+    <string name="call_toggle_transcript">Lülitage reaalajas transkriptsioon sisse/välja</string>
 </resources>

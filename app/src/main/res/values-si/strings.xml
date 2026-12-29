@@ -97,10 +97,10 @@
     <string name="flashlight_enable">ෆ්ලෑෂ් ලයිට් සක්රිය කරන්න</string>
     <string name="flashlight_disable">ෆ්ලෑෂ් ලයිට් අක්රිය කරන්න</string>
     <string name="light_unavailable">ආලෝකය ලබා ගත නොහැක හෝ භාවිතයේ පවතී.</string>
-    <string name="call_media_paused">මයික්‍රෆෝනය, කැමරාව සහ ලයිට් අක්‍රියයි.</string>
+    <string name="call_media_paused">මයික්‍රෆෝනය, වීඩියෝ සහ ලයිට් අක්‍රියයි. සහායක එහි වත්මන් පිළිතුර අවසන් කරනු ඇත, පසුව නිහඬව සිටින්න.</string>
     <string name="call_media_resumed">නැවත ආරම්භ කිරීම.</string>
     <string name="call_pause_light_error">මයික්‍රෆෝනය සහ කැමරාව ක්‍රියාවිරහිතයි. විදුලි පන්දම නිවා දැමීමට නොහැකි විය.</string>
-    <string name="call_shake_hint">මයික්‍රෆෝනය, කැමරාව සහ ලයිට් ක්‍රියා විරහිත කිරීමට සොලවන්න. ඒවා යථා තත්ත්වයට පත් කිරීම සඳහා නැවත සොලවන්න.</string>
+    <string name="call_shake_hint">නවත්වන්න සොලවන්න. සහකරු එහි වත්මන් පිළිතුර අවසන් කර, පසුව නිහඬව සිටියි. නැවත ආරම්භ කිරීමට නැවත සොලවන්න.</string>
     <string name="voice_catalog_loading">ඔබේ භාෂාව සඳහා හඬ පූරණය කරමින්.</string>
     <string name="voice_catalog_empty">නාමාවලියෙහි ඔබේ භාෂාව සඳහා ටැග් කර ඇති හඬක් නොමැත. සම්මත හඬවල් තිබේ.</string>
     <string name="voice_catalog_error">හඬ නාමාවලිය පූරණය කළ නොහැකි විය. සම්මත හඬවල් තිබේ.</string>
@@ -222,4 +222,6 @@
     <string name="rayban_failed">වීදුරුවලට සම්බන්ධ වීමට නොහැකි විය. Meta AI පරීක්ෂා කර නැවත උත්සාහ කරන්න.</string>
     <string name="rayban_unavailable">වීදුරුවලින් හෝ දුරකථන කැමරාවෙන් වීඩියෝ නොමැත.</string>
     <string name="rayban_bluetooth">ඔබගේ වීදුරු සම්බන්ධ කිරීමට අවට උපාංග වෙත ප්‍රවේශ වීමට ඉඩ දෙන්න.</string>
+    <string name="call_switch_camera">කැමරාව මාරු කරන්න</string>
+    <string name="call_toggle_transcript">සජීවී පිටපත ටොගල් කරන්න</string>
 </resources>

@@ -97,10 +97,10 @@
     <string name="flashlight_enable">ଫ୍ଲାସ୍ ଲାଇଟ୍ ଟର୍ନ୍ ଅନ୍ କରନ୍ତୁ |</string>
     <string name="flashlight_disable">ଫ୍ଲାସ୍ ଲାଇଟ୍ ବନ୍ଦ କରନ୍ତୁ |</string>
     <string name="light_unavailable">ଆଲୋକ ଉପଲବ୍ଧ ନାହିଁ କିମ୍ବା ବ୍ୟବହାରରେ ନାହିଁ |</string>
-    <string name="call_media_paused">ମାଇକ୍ରୋଫୋନ୍, କ୍ୟାମେରା ଏବଂ ଲାଇଟ୍ ବନ୍ଦ |</string>
+    <string name="call_media_paused">ମାଇକ୍ରୋଫୋନ୍, ଭିଡିଓ ଏବଂ ଲାଇଟ୍ ବନ୍ଦ | ସହାୟକ ଏହାର ସାମ୍ପ୍ରତିକ ଉତ୍ତର ସମାପ୍ତ କରିବ, ତାପରେ ଚୁପ୍ ରୁହ |</string>
     <string name="call_media_resumed">ପୁନ um କାର୍ଯ୍ୟ ଆରମ୍ଭ</string>
     <string name="call_pause_light_error">ମାଇକ୍ରୋଫୋନ୍ ଏବଂ କ୍ୟାମେରା ବନ୍ଦ | ଫ୍ଲାସ୍ ଲାଇଟ୍ ବନ୍ଦ କରି ପାରିଲା ନାହିଁ |</string>
-    <string name="call_shake_hint">ମାଇକ୍ରୋଫୋନ୍, କ୍ୟାମେରା ଏବଂ ଲାଇଟ୍ ବନ୍ଦ କରିବାକୁ ହଲାନ୍ତୁ | ସେମାନଙ୍କୁ ପୁନ restore ସ୍ଥାପନ କରିବାକୁ ପୁନର୍ବାର ହଲାନ୍ତୁ |</string>
+    <string name="call_shake_hint">ବିରାମ କରିବାକୁ ହଲାନ୍ତୁ | ସହାୟକ ଏହାର ସାମ୍ପ୍ରତିକ ଉତ୍ତର ସମାପ୍ତ କରେ, ତାପରେ ଚୁପ୍ ରହେ | ପୁନ ume ଆରମ୍ଭ କରିବାକୁ ପୁଣି ଥରେ ହଲାନ୍ତୁ |</string>
     <string name="voice_catalog_loading">ଆପଣଙ୍କ ଭାଷା ପାଇଁ ସ୍ୱର ଲୋଡ୍ କରୁଛି |</string>
     <string name="voice_catalog_empty">କାଟାଲଗ୍ ରେ ଆପଣଙ୍କର ଭାଷା ପାଇଁ ଟ୍ୟାଗ୍ ହୋଇଥିବା କ vo ଣସି ସ୍ୱର ନାହିଁ | ମାନକ ସ୍ୱର ଉପଲବ୍ଧ |</string>
     <string name="voice_catalog_error">ଭଏସ୍ କାଟାଲଗ୍ ଲୋଡ୍ ହୋଇପାରିଲା ନାହିଁ | ମାନକ ସ୍ୱର ଉପଲବ୍ଧ |</string>
@@ -222,4 +222,6 @@
     <string name="rayban_failed">ଚଷମା ସହିତ ସଂଯୋଗ ହୋଇପାରିଲା ନାହିଁ | ମେଟା AI ଯାଞ୍ଚ କରନ୍ତୁ ଏବଂ ପୁନର୍ବାର ଚେଷ୍ଟା କରନ୍ତୁ |</string>
     <string name="rayban_unavailable">ଚଷମା କିମ୍ବା ଫୋନ୍ କ୍ୟାମେରାରୁ କ video ଣସି ଭିଡିଓ ନାହିଁ |</string>
     <string name="rayban_bluetooth">ଆପଣଙ୍କ ଚଷମାକୁ ସଂଯୋଗ କରିବା ପାଇଁ ନିକଟସ୍ଥ ଉପକରଣଗୁଡ଼ିକୁ ପ୍ରବେଶ ଅନୁମତି ଦିଅନ୍ତୁ |</string>
+    <string name="call_switch_camera">କ୍ୟାମେରା ସୁଇଚ୍ କରନ୍ତୁ |</string>
+    <string name="call_toggle_transcript">ଲାଇଭ୍ ଟ୍ରାନ୍ସକ୍ରିପ୍ଟ ଟୋଗଲ୍ କରନ୍ତୁ |</string>
 </resources>

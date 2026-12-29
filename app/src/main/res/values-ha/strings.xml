@@ -97,10 +97,10 @@
     <string name="flashlight_enable">Kunna walƙiya</string>
     <string name="flashlight_disable">Kashe fitilar tocila</string>
     <string name="light_unavailable">Babu hasken wuta ko amfani.</string>
-    <string name="call_media_paused">Makirifo, kamara da hasken wuta.</string>
+    <string name="call_media_paused">Makirifo, bidiyo da hasken wuta. Mataimakin zai gama amsarsa na yanzu, sannan yayi shiru.</string>
     <string name="call_media_resumed">Ci gaba</string>
     <string name="call_pause_light_error">Makirifo da kamara a kashe. An kasa kashe fitilar.</string>
-    <string name="call_shake_hint">Girgizawa don kashe makirufo, kamara da fitilu. Ka sake girgiza su don mayar da su.</string>
+    <string name="call_shake_hint">Girgizawa don tsayawa Mataimakin ya gama amsar sa na yanzu, sannan ya yi shiru. Sake girgiza don ci gaba.</string>
     <string name="voice_catalog_loading">Ana loda muryoyin don yaren ku.</string>
     <string name="voice_catalog_empty">Katalogin ba shi da muryoyin da aka yiwa alamar harshen ku. Ana samun daidaitattun muryoyin.</string>
     <string name="voice_catalog_error">An kasa loda kundin kundin muryar. Ana samun daidaitattun muryoyin.</string>
@@ -222,4 +222,6 @@
     <string name="rayban_failed">An kasa haɗawa da tabarau. Duba Meta AI kuma sake gwadawa.</string>
     <string name="rayban_unavailable">Babu bidiyo daga gilashin ko kyamarar wayar.</string>
     <string name="rayban_bluetooth">Bada damar zuwa na\'urorin da ke kusa don haɗa gilashin ku.</string>
+    <string name="call_switch_camera">Canja kamara</string>
+    <string name="call_toggle_transcript">Canja rubutun kai tsaye</string>
 </resources>

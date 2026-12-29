@@ -97,10 +97,10 @@
     <string name="flashlight_enable">Zapněte baterku</string>
     <string name="flashlight_disable">Vypněte baterku</string>
     <string name="light_unavailable">Světlo je nedostupné nebo se používá.</string>
-    <string name="call_media_paused">Mikrofon, kamera a světla vypnutá.</string>
+    <string name="call_media_paused">Mikrofon, video a světla vypnutá. Asistent dokončí svou aktuální odpověď a poté zůstane zticha.</string>
     <string name="call_media_resumed">Obnovování.</string>
     <string name="call_pause_light_error">Mikrofon a kamera jsou vypnuté. Nešlo vypnout baterku.</string>
-    <string name="call_shake_hint">Zatřesením vypnete mikrofon, kameru a světla. Znovu je protřepejte, abyste je obnovili.</string>
+    <string name="call_shake_hint">Zatřesením se pozastavíte. Asistent dokončí aktuální odpověď a poté zůstane zticha. Pro pokračování znovu zatřeste.</string>
     <string name="voice_catalog_loading">Načítání hlasů pro váš jazyk.</string>
     <string name="voice_catalog_empty">Katalog neobsahuje žádné hlasy označené pro váš jazyk. K dispozici jsou standardní hlasy.</string>
     <string name="voice_catalog_error">Hlasový katalog nelze načíst. K dispozici jsou standardní hlasy.</string>
@@ -222,4 +222,6 @@
     <string name="rayban_failed">Nelze se připojit k brýlím. Zkontrolujte Meta AI a zkuste to znovu.</string>
     <string name="rayban_unavailable">Žádné video z brýlí ani z fotoaparátu telefonu.</string>
     <string name="rayban_bluetooth">Povolte přístup k blízkým zařízením pro připojení vašich brýlí.</string>
+    <string name="call_switch_camera">Přepnout fotoaparát</string>
+    <string name="call_toggle_transcript">Přepnout živý přepis</string>
 </resources>

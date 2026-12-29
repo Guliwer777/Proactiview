@@ -97,10 +97,10 @@
     <string name="flashlight_enable">ఫ్లాష్‌లైట్‌ని ఆన్ చేయండి</string>
     <string name="flashlight_disable">ఫ్లాష్‌లైట్‌ని ఆఫ్ చేయండి</string>
     <string name="light_unavailable">కాంతి అందుబాటులో లేదు లేదా ఉపయోగంలో ఉంది.</string>
-    <string name="call_media_paused">మైక్రోఫోన్, కెమెరా మరియు లైట్లు ఆఫ్ చేయబడ్డాయి.</string>
+    <string name="call_media_paused">మైక్రోఫోన్, వీడియో మరియు లైట్లు ఆఫ్. సహాయకుడు దాని ప్రస్తుత ప్రత్యుత్తరాన్ని పూర్తి చేస్తాడు, ఆపై నిశ్శబ్దంగా ఉండండి.</string>
     <string name="call_media_resumed">పునఃప్రారంభిస్తోంది.</string>
     <string name="call_pause_light_error">మైక్రోఫోన్ మరియు కెమెరా ఆఫ్. ఫ్లాష్‌లైట్‌ని ఆఫ్ చేయడం సాధ్యపడలేదు.</string>
-    <string name="call_shake_hint">మైక్రోఫోన్, కెమెరా మరియు లైట్లను ఆఫ్ చేయడానికి షేక్ చేయండి. వాటిని పునరుద్ధరించడానికి మళ్లీ షేక్ చేయండి.</string>
+    <string name="call_shake_hint">పాజ్ చేయడానికి షేక్ చేయండి. అసిస్టెంట్ తన ప్రస్తుత ప్రత్యుత్తరాన్ని పూర్తి చేసి, ఆపై నిశ్శబ్దంగా ఉంటాడు. పునఃప్రారంభించడానికి మళ్లీ షేక్ చేయండి.</string>
     <string name="voice_catalog_loading">మీ భాష కోసం వాయిస్‌లను లోడ్ చేస్తోంది.</string>
     <string name="voice_catalog_empty">కేటలాగ్‌లో మీ భాష కోసం ట్యాగ్ చేయబడిన వాయిస్‌లు లేవు. ప్రామాణిక స్వరాలు అందుబాటులో ఉన్నాయి.</string>
     <string name="voice_catalog_error">వాయిస్ కేటలాగ్‌ను లోడ్ చేయడం సాధ్యపడలేదు. ప్రామాణిక స్వరాలు అందుబాటులో ఉన్నాయి.</string>
@@ -222,4 +222,6 @@
     <string name="rayban_failed">అద్దాలకు కనెక్ట్ చేయడం సాధ్యపడలేదు. Meta AIని తనిఖీ చేసి, మళ్లీ ప్రయత్నించండి.</string>
     <string name="rayban_unavailable">అద్దాలు లేదా ఫోన్ కెమెరా నుండి వీడియో లేదు.</string>
     <string name="rayban_bluetooth">మీ అద్దాలను కనెక్ట్ చేయడానికి సమీపంలోని పరికరాలకు ప్రాప్యతను అనుమతించండి.</string>
+    <string name="call_switch_camera">కెమెరాను మార్చండి</string>
+    <string name="call_toggle_transcript">ప్రత్యక్ష లిప్యంతరీకరణను టోగుల్ చేయండి</string>
 </resources>

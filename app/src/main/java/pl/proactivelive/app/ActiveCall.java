@@ -87,6 +87,7 @@ final class ActiveCall implements GeminiLive.Listener {
     private boolean closed;
     private boolean playbackReady;
     private boolean microphoneStreaming;
+    private final ResponsePause responsePause = new ResponsePause();
     private boolean connectionCuePlayed;
     private boolean microphoneEnableCue;
     private boolean cameraEnableCue;
@@ -179,7 +180,7 @@ final class ActiveCall implements GeminiLive.Listener {
     void switchModel() { switchModel(0); }
 
     private void switchModel(int cause) {
-        if (closed || !canSwitchModel()) return;
+        if (closed || !canSwitchModel() || (cause == 0 && isMediaPaused())) return;
         app.record(Event.SWITCH_MODEL);
         onReconnecting();
         restoreFlashlight |= flashlightOn();
@@ -264,7 +265,7 @@ final class ActiveCall implements GeminiLive.Listener {
     }
 
     boolean sendText(String message) {
-        if (closed || !connected || !gemini.sendText(message)) return false;
+        if (closed || !connected || isMediaPaused() || !gemini.sendText(message)) return false;
         userText.setLength(0);
         userPosition = -1;
         onTranscript(false, message);
@@ -280,6 +281,7 @@ final class ActiveCall implements GeminiLive.Listener {
             return;
         }
         paused = new MediaBeforePause(wantsMicrophone(), wantsCamera(), flashlightOn() || restoreFlashlight);
+        responsePause.pause(SystemClock.elapsedRealtime());
         app.record(Event.MEDIA_PAUSE);
         cancelScreenshot("The call inputs were paused");
         restoreFlashlight = false;
@@ -326,6 +328,7 @@ final class ActiveCall implements GeminiLive.Listener {
         app.record(Event.MEDIA_RESUME);
         MediaBeforePause previous = paused;
         paused = null;
+        responsePause.resume();
         microphoneState = previous.microphone() ? MediaState.STARTING : MediaState.OFF;
         cameraState = previous.camera() ? MediaState.STARTING : MediaState.OFF;
         restoreFlashlight = previous.flashlight();
@@ -806,6 +809,7 @@ final class ActiveCall implements GeminiLive.Listener {
 
     @Override
     public void onReconnecting() {
+        responsePause.endReply();
         connectionStart = SystemClock.elapsedRealtime();
         awaitingFirstAudio = -1;
         app.record(Event.RECONNECTING);
@@ -820,6 +824,7 @@ final class ActiveCall implements GeminiLive.Listener {
 
     @Override
     public void onAudio(byte[] pcm) {
+        if (phoneInterruptionPaused || !responsePause.accept(pcm, SystemClock.elapsedRealtime())) return;
         if (awaitingFirstAudio != -1 && pcm.length > 0) {
             app.record(Event.FIRST_AUDIO_AFTER_CONNECT_MS, SystemClock.elapsedRealtime() - awaitingFirstAudio);
             awaitingFirstAudio = -1;
@@ -833,11 +838,31 @@ final class ActiveCall implements GeminiLive.Listener {
 
     @Override
     public boolean canEndByVoice() {
-        return connected && microphoneStreaming && !closed;
+        return connected && microphoneStreaming && !closed && !isMediaPaused();
+    }
+
+    @Override
+    public String duplexCommand(String text) {
+        String spoken = normalizeCommand(text);
+        if (spoken.isEmpty()) return null;
+        if (spoken.equals(normalizeCommand(context.getString(R.string.call_end)))
+                || spoken.equals("rozłącz się") || spoken.equals("zakończ połączenie")
+                || spoken.equals("hang up") || spoken.equals("end the call")) return "end_call";
+        if (spoken.equals(normalizeCommand(context.getString(R.string.flashlight_enable)))
+                || spoken.equals("turn on the flashlight")) return "light_on";
+        if (spoken.equals(normalizeCommand(context.getString(R.string.flashlight_disable)))
+                || spoken.equals("turn off the flashlight")) return "light_off";
+        if (spoken.equals(normalizeCommand(context.getString(R.string.call_photo)))) return "take_photo";
+        return null;
+    }
+
+    private static String normalizeCommand(String text) {
+        return text.trim().toLowerCase(java.util.Locale.ROOT).replaceAll("[.!?…]+$", "").trim();
     }
 
     @Override
     public void onInterrupted() {
+        responsePause.endReply();
         app.record(Event.INTERRUPTED);
         if (speaker != null) speaker.interrupt();
         onTurnComplete();
@@ -845,6 +870,7 @@ final class ActiveCall implements GeminiLive.Listener {
 
     @Override
     public void onTranscript(boolean fromGemini, String text) {
+        if (isMediaPaused() && (!fromGemini || !responsePause.acceptsReply())) return;
         StringBuilder builder = fromGemini ? geminiText : userText;
         builder.append(text);
         String body = builder.toString().trim();
@@ -873,11 +899,17 @@ final class ActiveCall implements GeminiLive.Listener {
 
     @Override
     public void onTurnComplete() {
+        if (!usesDuplex()) responsePause.endReply();
         lastInputTranscript = -1;
         userText.setLength(0);
         geminiText.setLength(0);
         userPosition = -1;
         geminiPosition = -1;
+    }
+
+    @Override
+    public void onReplyFinished() {
+        responsePause.endReply();
     }
 
     @Override

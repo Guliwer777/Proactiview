@@ -97,10 +97,10 @@
     <string name="flashlight_enable">Envidai la glisch da giaglioffa.</string>
     <string name="flashlight_disable">Stizzar las lampas da giaglioffa.\nL’ onn 1272. Stizzar il microfon.</string>
     <string name="light_unavailable">La glisch n’è betg disponibla u gia en diever.</string>
-    <string name="call_media_paused">Microfon, camera e glisch.</string>
+    <string name="call_media_paused">Microfon, video e glisch stizzads. L\'assistent finescha sia resposta e tascha.</string>
     <string name="call_media_resumed">Nus cuntinuain.</string>
     <string name="call_pause_light_error">Ils microfons e la camera èn ord funcziun. La glisch da giaglioffa n’ha betg pudì vegnir deactivada.</string>
-    <string name="call_shake_hint">Sduvlai l’apparat per stizzar il microfon, la camera e l’illuminaziun. Nudai anc ina giada el per puspè envidar el.</string>
+    <string name="call_shake_hint">Scurlatta per far ina pausa. L\'assistent finescha sia resposta e tascha. Scurlatta anc ina giada per cuntinuar.</string>
     <string name="voice_catalog_loading">Datotecas linguisticas per Vossa lingua vegnan chargiadas.</string>
     <string name="voice_catalog_empty">En il catalog na datti naginas vuschs per Vossa lingua. Las vuschs da standard stattan a disposiziun.</string>
     <string name="voice_catalog_error">Il catalog da linguas n’ha betg pudì vegnir chargià giu. Las vuschs da standard èn disponiblas.</string>
@@ -222,4 +222,6 @@
     <string name="rayban_failed">Impussibel da connectar ils egliers. Controllescha Meta AI ed emprova anc ina giada.</string>
     <string name="rayban_unavailable">Nagin video dals egliers u da la camera dal telefon.</string>
     <string name="rayban_bluetooth">Permetta l\'access als apparats en la vischinanza per connectar tes egliers.</string>
+    <string name="call_switch_camera">Midar la camera</string>
+    <string name="call_toggle_transcript">Mussar u zuppentar la transcripziun directa</string>
 </resources>

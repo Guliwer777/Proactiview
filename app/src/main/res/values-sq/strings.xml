@@ -97,10 +97,10 @@
     <string name="flashlight_enable">Ndiz elektrik dore</string>
     <string name="flashlight_disable">Fik elektrik dore</string>
     <string name="light_unavailable">Drita është e padisponueshme ose në përdorim.</string>
-    <string name="call_media_paused">Mikrofoni, kamera dhe dritat e fikur.</string>
+    <string name="call_media_paused">Mikrofoni, video dhe dritat e fikur. Asistenti do të përfundojë përgjigjen e tij aktuale, më pas do të qëndrojë i heshtur.</string>
     <string name="call_media_resumed">Rifillimi.</string>
     <string name="call_pause_light_error">Mikrofoni dhe kamera janë të fikur. Elektrik dore nuk mund të fiket.</string>
-    <string name="call_shake_hint">Shkundni për të fikur mikrofonin, kamerën dhe dritat. Shkundni përsëri për t\'i rivendosur ato.</string>
+    <string name="call_shake_hint">Shkundni në pauzë. Asistenti përfundon përgjigjen e tij aktuale dhe më pas qëndron i heshtur. Shkundni sërish për të rifilluar.</string>
     <string name="voice_catalog_loading">Po ngarkohen zërat për gjuhën tuaj.</string>
     <string name="voice_catalog_empty">Katalogu nuk ka zëra të etiketuar për gjuhën tuaj. Zërat standardë janë të disponueshëm.</string>
     <string name="voice_catalog_error">Katalogu i zërit nuk mund të ngarkohej. Zërat standardë janë të disponueshëm.</string>
@@ -222,4 +222,6 @@
     <string name="rayban_failed">Nuk mund të lidhej me syzet. Kontrolloni Meta AI dhe provoni përsëri.</string>
     <string name="rayban_unavailable">Asnjë video nga syzet apo kamera e telefonit.</string>
     <string name="rayban_bluetooth">Lejo qasjen në pajisjet në afërsi për të lidhur syzet.</string>
+    <string name="call_switch_camera">Ndërro kamerën</string>
+    <string name="call_toggle_transcript">Ndrysho transkriptin e drejtpërdrejtë</string>
 </resources>

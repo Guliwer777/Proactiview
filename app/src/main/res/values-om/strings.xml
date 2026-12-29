@@ -97,10 +97,10 @@
     <string name="flashlight_enable">Ifa harkaa qabsiisi</string>
     <string name="flashlight_disable">Ifa harkaa dhaamsaa</string>
     <string name="light_unavailable">Ifni kun hin argamu ykn itti fayyadama irra jira.</string>
-    <string name="call_media_paused">Maaykiroofoonii, kaameraa fi ibsaa dhaamsa.</string>
+    <string name="call_media_paused">Maaykiroofoonii, viidiyoo fi ibsaa dhaamsa. Gargaaraan deebii amma kenne ni xumura, sana booda callisa.</string>
     <string name="call_media_resumed">Irra deebiin jalqabuu.</string>
     <string name="call_pause_light_error">Maaykiroofoonii fi kaameraa cufame. Ifa harkaa dhaamsuu hin dandeenye.</string>
-    <string name="call_shake_hint">Maaykiroofoonii, kaameraa fi ibsaa dhaamsuuf raasaa. Isaan deebisuuf ammas raasaa.</string>
+    <string name="call_shake_hint">Yeroo muraasaaf raasaa. Gargaaraan deebii amma kenne xumura, achiis callisee taa\'a. Itti deebi\'uuf ammas raasaa.</string>
     <string name="voice_catalog_loading">Sagalee afaan keessaniif fe\'aa jira.</string>
     <string name="voice_catalog_empty">Kaataloogichi sagalee afaan keessaniif mallatteeffame hin qabu. Sagaleewwan sadarkaa isaanii eeggatan ni argamu.</string>
     <string name="voice_catalog_error">Kataloogii sagalee fe\'uu hin dandeenye. Sagaleewwan sadarkaa isaanii eeggatan ni argamu.</string>
@@ -222,4 +222,6 @@
     <string name="rayban_failed">Glasses waliin walqabsiisuu hin dandeenye. Meta AI ilaaliitii irra deebi\'ii yaali.</string>
     <string name="rayban_unavailable">Viidiyoon koobilii ykn kaameraa bilbilaa irraa hin jiru.</string>
     <string name="rayban_bluetooth">Meeshaalee dhiyoo jiran akka argattan hayyamaa, kunis koobilii keessan walitti hidhu.</string>
+    <string name="call_switch_camera">Kaameeraa jijjiirraa</string>
+    <string name="call_toggle_transcript">Tiraanskriiptii kallattiin jijjiiruu</string>
 </resources>

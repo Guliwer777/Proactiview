@@ -1,1 +1,3 @@
-Connect Ray-Ban Meta glasses in Settings and use their camera during a call. You need Android 10 or later and a Meta beta invitation. Thanks to Guliwer777 for implementing glasses support and WebRTC for Gemini Live Duplex on iOS. See “What’s new” for the full list.
+Gemini Live Duplex now handles spoken commands more reliably. Try saying “End conversation” or “Take a photo”. On Android and iOS, you can also say “Turn on the flashlight” or “Turn off the flashlight”.
+Shake to pause the conversation. The assistant finishes its current reply and stays quiet until you shake again.
+Add microphone, camera, camera switching, live transcript and end conversation to the menu and screen reader actions in Settings.

@@ -97,10 +97,10 @@
     <string name="flashlight_enable">បើកពិល</string>
     <string name="flashlight_disable">បិទពិល</string>
     <string name="light_unavailable">ពន្លឺមិនអាចប្រើបាន ឬកំពុងប្រើប្រាស់។</string>
-    <string name="call_media_paused">មីក្រូហ្វូន កាមេរ៉ា និងភ្លើងបិទ។</string>
+    <string name="call_media_paused">មីក្រូហ្វូន វីដេអូ និងភ្លើងបិទ។ ជំនួយការនឹងបញ្ចប់ការឆ្លើយតបបច្ចុប្បន្នរបស់វា បន្ទាប់មកនៅស្ងៀម។</string>
     <string name="call_media_resumed">កំពុងបន្ត។</string>
     <string name="call_pause_light_error">មីក្រូហ្វូន និងកាមេរ៉ាបិទ។ មិនអាចបិទពិលបានទេ។</string>
-    <string name="call_shake_hint">អ្រងួនដើម្បីបិទមីក្រូហ្វូន កាមេរ៉ា និងភ្លើង។ អ្រងួនម្តងទៀតដើម្បីស្តារពួកវាឡើងវិញ។</string>
+    <string name="call_shake_hint">អ្រងួនដើម្បីផ្អាក។ ជំនួយការបញ្ចប់ការឆ្លើយតបបច្ចុប្បន្នរបស់វា បន្ទាប់មកនៅស្ងៀម។ អ្រងួនម្តងទៀតដើម្បីបន្ត។</string>
     <string name="voice_catalog_loading">កំពុងផ្ទុកសំឡេងសម្រាប់ភាសារបស់អ្នក។</string>
     <string name="voice_catalog_empty">កាតាឡុកមិនមានស្លាកសំឡេងសម្រាប់ភាសារបស់អ្នកទេ។ សំឡេងស្តង់ដារអាចរកបាន។</string>
     <string name="voice_catalog_error">មិនអាចផ្ទុកកាតាឡុកសំឡេងបានទេ។ សំឡេងស្តង់ដារអាចរកបាន។</string>
@@ -222,4 +222,6 @@
     <string name="rayban_failed">មិនអាចភ្ជាប់ទៅវ៉ែនតាបានទេ។ ពិនិត្យ Meta AI ហើយព្យាយាមម្តងទៀត។</string>
     <string name="rayban_unavailable">គ្មានវីដេអូពីវ៉ែនតា ឬកាមេរ៉ាទូរសព្ទទេ។</string>
     <string name="rayban_bluetooth">អនុញ្ញាតឱ្យចូលប្រើឧបករណ៍នៅក្បែរនោះ ដើម្បីភ្ជាប់វ៉ែនតារបស់អ្នក។</string>
+    <string name="call_switch_camera">ប្តូរកាមេរ៉ា</string>
+    <string name="call_toggle_transcript">បិទ/បើក ប្រតិចារិកបន្តផ្ទាល់</string>
 </resources>

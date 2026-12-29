@@ -97,10 +97,10 @@
     <string name="flashlight_enable">Ligar a lanterna</string>
     <string name="flashlight_disable">Desligar a lanterna</string>
     <string name="light_unavailable">A luz está indisponível ou em uso.</string>
-    <string name="call_media_paused">Microfone, câmera e luzes desligados.</string>
+    <string name="call_media_paused">Microfone, vídeo e luzes apagadas. O assistente terminará a resposta atual e ficará quieto.</string>
     <string name="call_media_resumed">Retomando.</string>
     <string name="call_pause_light_error">Microfone e câmera desligados. Não foi possível desligar a lanterna.</string>
-    <string name="call_shake_hint">Agite para desligar o microfone, a câmera e as luzes. Agite novamente para restaurá-los.</string>
+    <string name="call_shake_hint">Agite para fazer uma pausa. O assistente termina a resposta atual e fica quieto. Agite novamente para retomar.</string>
     <string name="voice_catalog_loading">Carregando vozes para o seu idioma.</string>
     <string name="voice_catalog_empty">O catálogo não tem vozes identificadas para o seu idioma. As vozes padrão estão disponíveis.</string>
     <string name="voice_catalog_error">Não foi possível carregar o catálogo. As vozes padrão estão disponíveis.</string>
@@ -222,4 +222,6 @@
     <string name="rayban_failed">Não foi possível conectar aos óculos. Verifique Meta AI e tente novamente.</string>
     <string name="rayban_unavailable">Nenhum vídeo dos óculos ou da câmera do telefone.</string>
     <string name="rayban_bluetooth">Permita o acesso a dispositivos próximos para conectar seus óculos.</string>
+    <string name="call_switch_camera">Trocar câmera</string>
+    <string name="call_toggle_transcript">Alternar transcrição ao vivo</string>
 </resources>

@@ -97,10 +97,10 @@
     <string name="flashlight_enable">چراغ قوه را روشن کنید</string>
     <string name="flashlight_disable">چراغ قوه را خاموش کنید</string>
     <string name="light_unavailable">چراغ در دسترس نیست یا در حال استفاده است.</string>
-    <string name="call_media_paused">میکروفون، دوربین و چراغ خاموش.</string>
+    <string name="call_media_paused">میکروفون، ویدئو و چراغ ها خاموش است. دستیار پاسخ فعلی خود را تمام می کند، سپس ساکت می ماند.</string>
     <string name="call_media_resumed">از سرگیری.</string>
     <string name="call_pause_light_error">میکروفون و دوربین خاموش. نمی توان چراغ قوه را خاموش کرد.</string>
-    <string name="call_shake_hint">تکان دهید تا میکروفون، دوربین و چراغ ها خاموش شود. دوباره تکان دهید تا آنها را بازیابی کنید.</string>
+    <string name="call_shake_hint">برای مکث تکان دهید. دستیار پاسخ فعلی خود را تمام می کند، سپس ساکت می ماند. دوباره تکان دهید تا از سر گرفته شود.</string>
     <string name="voice_catalog_loading">بارگیری صداها برای زبان شما.</string>
     <string name="voice_catalog_empty">کاتالوگ هیچ صدایی برای زبان شما برچسب گذاری نشده است. صداهای استاندارد در دسترس هستند.</string>
     <string name="voice_catalog_error">کاتالوگ صوتی بارگیری نشد. صداهای استاندارد در دسترس هستند.</string>
@@ -222,4 +222,6 @@
     <string name="rayban_failed">امکان اتصال به عینک وجود ندارد. متا AI را بررسی کنید و دوباره امتحان کنید.</string>
     <string name="rayban_unavailable">بدون فیلمبرداری از عینک یا دوربین گوشی.</string>
     <string name="rayban_bluetooth">برای اتصال عینک خود به دستگاه های اطراف اجازه دسترسی داشته باشید.</string>
+    <string name="call_switch_camera">دوربین را تغییر دهید</string>
+    <string name="call_toggle_transcript">رونوشت زنده را تغییر دهید</string>
 </resources>

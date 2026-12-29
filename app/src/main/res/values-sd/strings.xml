@@ -97,10 +97,10 @@
     <string name="flashlight_enable">ٽارچ آن ڪريو</string>
     <string name="flashlight_disable">ٽارچ بند ڪريو</string>
     <string name="light_unavailable">روشني دستياب ناهي يا استعمال ۾ آهي.</string>
-    <string name="call_media_paused">مائڪروفون، ڪئميرا ۽ بتيون بند.</string>
+    <string name="call_media_paused">مائڪروفون، وڊيو ۽ بتيون بند. اسسٽنٽ پنهنجو موجوده جواب ختم ڪندو، پوءِ خاموش رهو.</string>
     <string name="call_media_resumed">ٻيهر شروع ڪرڻ.</string>
     <string name="call_pause_light_error">مائڪروفون ۽ ڪئميرا بند. ٽارچ بند نه ڪري سگهيو.</string>
-    <string name="call_shake_hint">مائڪروفون، ڪئميرا ۽ بتيون بند ڪرڻ لاءِ شيڪ ڪريو. ان کي بحال ڪرڻ لاء ٻيهر ڇڪيو.</string>
+    <string name="call_shake_hint">روڪڻ لاءِ ڇڪيو. اسسٽنٽ پنهنجو موجوده جواب ختم ڪري، پوءِ خاموش رهي. ٻيهر شروع ڪرڻ لاء ٻيهر ڇڪيو.</string>
     <string name="voice_catalog_loading">توهان جي ٻولي لاء آواز لوڊ ڪندي.</string>
     <string name="voice_catalog_empty">ڪيٽلاگ ۾ توهان جي ٻولي لاءِ ڪي به آواز ٽيگ ٿيل نه آهن. معياري آواز موجود آهن.</string>
     <string name="voice_catalog_error">آواز جي فهرست لوڊ نه ٿي سگھي. معياري آواز موجود آهن.</string>
@@ -222,4 +222,6 @@
     <string name="rayban_failed">چشمي سان ڳنڍي نه سگهيو. چيڪ ڪريو Meta AI ۽ ٻيهر ڪوشش ڪريو.</string>
     <string name="rayban_unavailable">شيشي يا فون جي ڪئميرا مان ڪابه وڊيو ناهي.</string>
     <string name="rayban_bluetooth">توهان جي شيشي کي ڳنڍڻ لاء ويجهي ڊوائيسز تائين رسائي جي اجازت ڏيو.</string>
+    <string name="call_switch_camera">ڪئميرا تبديل ڪريو</string>
+    <string name="call_toggle_transcript">لائيو ٽرانسڪرپٽ ٽوگل ڪريو</string>
 </resources>

@@ -1,1 +1,3 @@
-W ustawieniach możesz połączyć okulary Ray-Ban Meta i użyć ich kamery podczas rozmowy. Wymagany jest Android 10 lub nowszy i zaproszenie do testów beta Meta. Dziękujemy Guliwer777 za przygotowanie obsługi okularów i WebRTC dla Gemini Live Duplex na iOS. Pełny opis znajdziesz w „Co nowego”.
+Gemini Live Duplex lepiej obsługuje polecenia głosowe. Powiedz „Zakończ rozmowę” lub „Zrób zdjęcie”. Na Androidzie oraz iOS możesz też powiedzieć „Włącz latarkę” lub „Wyłącz latarkę”.
+Potrząśnij telefonem, aby wstrzymać rozmowę. Asystent dokończy wypowiedź i zamilknie do kolejnego potrząśnięcia.
+W ustawieniach możesz dodać do menu i działań czytnika ekranu mikrofon, kamerę, zmianę aparatu, transkrypcję i zakończenie rozmowy.

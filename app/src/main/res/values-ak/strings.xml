@@ -97,10 +97,10 @@
     <string name="flashlight_enable">Dane kanea a wɔde tow tow</string>
     <string name="flashlight_disable">Dum kanea a wɔde tow tow</string>
     <string name="light_unavailable">Kanea no nni hɔ anaasɛ wɔde redi dwuma.</string>
-    <string name="call_media_paused">Microphone, camera ne akanea adum.</string>
+    <string name="call_media_paused">Microphone, video ne akanea adum. Ɔboafo no bewie ne mprempren mmuae no, afei wayɛ komm.</string>
     <string name="call_media_resumed">Wɔresan afi ase.</string>
     <string name="call_pause_light_error">Microphone ne mfoninitwa afiri adum. Antumi anum kanea a wɔde tow tow no.</string>
-    <string name="call_shake_hint">Wosow na dum afiri a wɔde kasa, mfoninitwa afiri ne akanea. Wosow bio na ama woasan de wɔn aba.</string>
+    <string name="call_shake_hint">Wosow na woagyina kakra. Ɔboafo no wie ne mprempren mmuae no, afei ɔyɛ komm. Wosow bio na woasan afi ase bio.</string>
     <string name="voice_catalog_loading">Nne ahorow a wode bɛhyɛ wo kasa mu.</string>
     <string name="voice_catalog_empty">Katalog no nni nne biara a wɔde ahyɛ wo kasa no agyirae. Nne ahorow a wɔahyɛ da ayɛ no wɔ hɔ.</string>
     <string name="voice_catalog_error">Entumi mfa nne katalog no nhyɛ mu. Nne ahorow a wɔahyɛ da ayɛ no wɔ hɔ.</string>
@@ -222,4 +222,6 @@
     <string name="rayban_failed">Antumi ankɔka ahwehwɛ no ho. Hwɛ Meta AI na sɔ hwɛ bio.</string>
     <string name="rayban_unavailable">Video biara nni hɔ a efi ahwehwɛ anaa telefon so mfoninitwa afiri no mu.</string>
     <string name="rayban_bluetooth">Ma kwan ma wokɔ mfiri a ɛbɛn wo so na fa w’aniwa ahwehwɛ no nkɔ.</string>
+    <string name="call_switch_camera">Sesa mfoninitwa afiri</string>
+    <string name="call_toggle_transcript">Toggle live transcript no mu</string>
 </resources>

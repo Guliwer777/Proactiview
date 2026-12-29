@@ -14,5 +14,10 @@
     <item type="id" name="call_option_prepared_message" />
     <item type="id" name="call_option_model" />
     <item type="id" name="call_option_echo_protection" />
+    <item type="id" name="call_option_microphone" />
+    <item type="id" name="call_option_camera" />
+    <item type="id" name="call_option_lens" />
+    <item type="id" name="call_option_transcript" />
+    <item type="id" name="call_option_end" />
     <item type="id" name="report_response" />
 </resources>

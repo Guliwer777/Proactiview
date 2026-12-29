@@ -97,10 +97,10 @@
     <string name="flashlight_enable">Whakakāhia te rama rama</string>
     <string name="flashlight_disable">Whakawetohia te rama rama</string>
     <string name="light_unavailable">Karekau te rama e waatea ana, kei te whakamahia ranei.</string>
-    <string name="call_media_paused">Ko te hopuoro, te kamera me nga rama ka weto.</string>
+    <string name="call_media_paused">Ko te hopuoro, te ataata me nga rama ka weto. Ka whakaoti te kaiawhina i tana whakautu o naianei, ka noho puku.</string>
     <string name="call_media_resumed">Te whakaara ano.</string>
     <string name="call_pause_light_error">Ka weto te hopuoro me te kamera. Kaore i taea te whakaweto te rama.</string>
-    <string name="call_shake_hint">Ruperupea kia whakawetohia te hopuoro, te kamera me nga rama. Ruperupea ano hei whakahoki mai.</string>
+    <string name="call_shake_hint">Ruia kia okioki. Ka mutu te whakautu a te kaiawhina, ka noho puku. Ruperupea ano kia hoki ano.</string>
     <string name="voice_catalog_loading">E utaina ana nga reo mo to reo.</string>
     <string name="voice_catalog_empty">Karekau he reo kua tohua mo to reo. E waatea ana nga reo paerewa.</string>
     <string name="voice_catalog_error">Kāore i taea te uta te putumōhio reo. E waatea ana nga reo paerewa.</string>
@@ -222,4 +222,6 @@
     <string name="rayban_failed">Kāore i taea te hono atu ki ngā mōhiti. Tirohia te Meta AI ka ngana ano.</string>
     <string name="rayban_unavailable">Kaore he ataata mai i nga karaihe, i te kamera waea ranei.</string>
     <string name="rayban_bluetooth">Whakaaetia te uru ki nga taputapu tata ki te hono i o mohiti.</string>
+    <string name="call_switch_camera">Whakawhiti kamera</string>
+    <string name="call_toggle_transcript">Takahurihia te tuhinga ora</string>
 </resources>

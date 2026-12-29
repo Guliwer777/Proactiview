@@ -97,10 +97,10 @@
     <string name="flashlight_enable">El fenerini aç</string>
     <string name="flashlight_disable">El fenerini kapat</string>
     <string name="light_unavailable">Işık kullanılamıyor veya kullanımda.</string>
-    <string name="call_media_paused">Mikrofon, kamera ve ışıklar kapalı.</string>
+    <string name="call_media_paused">Mikrofon, video ve ışıklar kapalı. Asistan mevcut cevabını bitirecek ve sessiz kalacaktır.</string>
     <string name="call_media_resumed">Devam ediliyor.</string>
     <string name="call_pause_light_error">Mikrofon ve kamera kapalı. El feneri kapatılamadı.</string>
-    <string name="call_shake_hint">Mikrofonu, kamerayı ve ışıkları kapatmak için sallayın. Onları geri yüklemek için tekrar sallayın.</string>
+    <string name="call_shake_hint">Duraklatmak için sallayın. Asistan mevcut cevabını bitirip sessiz kalıyor. Devam etmek için tekrar sallayın.</string>
     <string name="voice_catalog_loading">Diliniz için sesler yükleniyor.</string>
     <string name="voice_catalog_empty">Katalogda diliniz için etiketlenmiş ses yok. Standart sesler mevcuttur.</string>
     <string name="voice_catalog_error">Ses kataloğu yüklenemedi. Standart sesler mevcuttur.</string>
@@ -222,4 +222,6 @@
     <string name="rayban_failed">Gözlüklere bağlanılamadı. Meta AI\'yi kontrol edin ve tekrar deneyin.</string>
     <string name="rayban_unavailable">Gözlüklerden veya telefon kamerasından görüntü gelmiyor.</string>
     <string name="rayban_bluetooth">Gözlüklerinizi bağlamak için yakındaki cihazlara erişime izin verin.</string>
+    <string name="call_switch_camera">Kamerayı değiştir</string>
+    <string name="call_toggle_transcript">Canlı transkripti değiştir</string>
 </resources>

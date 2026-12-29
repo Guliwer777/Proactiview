@@ -97,10 +97,10 @@
     <string name="flashlight_enable">Ieslēdziet lukturīti</string>
     <string name="flashlight_disable">Izslēdziet lukturīti</string>
     <string name="light_unavailable">Gaisma nav pieejama vai tiek izmantota.</string>
-    <string name="call_media_paused">Mikrofons, kamera un gaismas izslēgtas.</string>
+    <string name="call_media_paused">Mikrofons, video un gaismas izslēgtas. Asistents pabeigs savu pašreizējo atbildi un pēc tam klusēs.</string>
     <string name="call_media_resumed">Atsākšana.</string>
     <string name="call_pause_light_error">Mikrofons un kamera izslēgta. Nevarēja izslēgt lukturīti.</string>
-    <string name="call_shake_hint">Kratīt, lai izslēgtu mikrofonu, kameru un gaismas. Vēlreiz sakratiet, lai tos atjaunotu.</string>
+    <string name="call_shake_hint">Kratiet, lai apturētu. Asistents pabeidz pašreizējo atbildi, pēc tam klusē. Vēlreiz sakratiet, lai atsāktu.</string>
     <string name="voice_catalog_loading">Notiek balsu ielāde jūsu valodai.</string>
     <string name="voice_catalog_empty">Katalogā nav nevienas balss, kas atzīmēta jūsu valodai. Ir pieejamas standarta balsis.</string>
     <string name="voice_catalog_error">Nevarēja ielādēt balss katalogu. Ir pieejamas standarta balsis.</string>
@@ -222,4 +222,6 @@
     <string name="rayban_failed">Nevarēja izveidot savienojumu ar brillēm. Pārbaudiet Meta AI un mēģiniet vēlreiz.</string>
     <string name="rayban_unavailable">Nav video no brillēm vai tālruņa kameras.</string>
     <string name="rayban_bluetooth">Atļaujiet piekļuvi tuvumā esošām ierīcēm, lai savienotu brilles.</string>
+    <string name="call_switch_camera">Pārslēgt kameru</string>
+    <string name="call_toggle_transcript">Pārslēgt reāllaika atšifrējumu</string>
 </resources>

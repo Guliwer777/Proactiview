@@ -97,10 +97,10 @@
     <string name="flashlight_enable">Çirakê vekin</string>
     <string name="flashlight_disable">Fenerê vemirînin</string>
     <string name="light_unavailable">Ronahî tune ye an tê bikar anîn.</string>
-    <string name="call_media_paused">Mîkrofon, kamera û ronî vedimirin.</string>
+    <string name="call_media_paused">Mîkrofon, vîdeo û ronî vedimirin. Alîkar dê bersiva xwe ya heyî biqedîne, paşê bêdeng bimîne.</string>
     <string name="call_media_resumed">Resuming.</string>
     <string name="call_pause_light_error">Mîkrofon û kamera jêbirin. Nekarî çirayê vemirîne.</string>
-    <string name="call_shake_hint">Bihejînin da ku mîkrofon, kamera û ronahiyê vemirînin. Dîsa bihejînin da ku wan sererast bikin.</string>
+    <string name="call_shake_hint">Ji bo sekinandinê bihejînin. Alîkar bersiva xwe ya niha diqedîne, paşê bêdeng dimîne. Dîsa bihejînin da ku ji nû ve dest pê bikin.</string>
     <string name="voice_catalog_loading">Barkirina dengan ji bo zimanê we.</string>
     <string name="voice_catalog_empty">Di katalogê de dengên ku ji bo zimanê we hatine nîşankirin tune. Dengên standard hene.</string>
     <string name="voice_catalog_error">Nekarî kataloga deng bar bike. Dengên standard hene.</string>
@@ -222,4 +222,6 @@
     <string name="rayban_failed">Nekarî bi qedehan ve were girêdan. Meta AI-ê kontrol bikin û dîsa biceribînin.</string>
     <string name="rayban_unavailable">Vîdyoyek ji qedehan an kameraya têlefonê tune.</string>
     <string name="rayban_bluetooth">Destûrê bide gihîştina cîhazên nêzîk da ku qedehên we girêdin.</string>
+    <string name="call_switch_camera">Kamera biguherîne</string>
+    <string name="call_toggle_transcript">Veguhertina zindî biguherîne</string>
 </resources>

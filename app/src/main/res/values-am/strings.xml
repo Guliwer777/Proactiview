@@ -97,10 +97,10 @@
     <string name="flashlight_enable">የባትሪ ብርሃን አብራ</string>
     <string name="flashlight_disable">የእጅ ባትሪ ያጥፉ</string>
     <string name="light_unavailable">መብራቱ አይገኝም ወይም በአገልግሎት ላይ ነው።</string>
-    <string name="call_media_paused">ማይክሮፎን፣ ካሜራ እና መብራቶች ጠፍተዋል።</string>
+    <string name="call_media_paused">ማይክሮፎን፣ ቪዲዮ እና መብራቶች ጠፍተዋል። ረዳቱ የአሁኑን ምላሽ ይጨርሳል፣ ከዚያ ዝም ይበሉ።</string>
     <string name="call_media_resumed">ከቀጠለ።</string>
     <string name="call_pause_light_error">ማይክሮፎን እና ካሜራ ጠፍቷል። የእጅ ባትሪውን ማጥፋት አልተቻለም።</string>
-    <string name="call_shake_hint">ማይክሮፎኑን፣ ካሜራውን እና መብራቶችን ለማጥፋት ይንቀጠቀጡ። እነሱን ለመመለስ እንደገና ይንቀጠቀጡ።</string>
+    <string name="call_shake_hint">ለአፍታ ለማቆም ይንቀጠቀጡ። ረዳቱ የአሁኑን ምላሽ ጨርሷል፣ ከዚያ ዝም ይላል። ለመቀጠል እንደገና ይንቀጠቀጡ።</string>
     <string name="voice_catalog_loading">ለቋንቋዎ ድምጾችን በመጫን ላይ።</string>
     <string name="voice_catalog_empty">ካታሎጉ ለቋንቋዎ መለያ የተደረገባቸው ድምፆች የሉትም። መደበኛ ድምጾች ይገኛሉ።</string>
     <string name="voice_catalog_error">የድምጽ ካታሎግ መጫን አልተቻለም። መደበኛ ድምጾች ይገኛሉ።</string>
@@ -222,4 +222,6 @@
     <string name="rayban_failed">ከብርጭቆቹ ጋር መገናኘት አልተቻለም። Meta AIን ይፈትሹ እና እንደገና ይሞክሩ።</string>
     <string name="rayban_unavailable">ከመስታወት ወይም ከስልክ ካሜራ ምንም ቪዲዮ የለም።</string>
     <string name="rayban_bluetooth">መነጽርዎን ለማገናኘት በአቅራቢያ ላሉ መሳሪያዎች መዳረሻ ይፍቀዱ።</string>
+    <string name="call_switch_camera">ካሜራ ቀይር</string>
+    <string name="call_toggle_transcript">የቀጥታ ግልባጭ ቀያይር</string>
 </resources>

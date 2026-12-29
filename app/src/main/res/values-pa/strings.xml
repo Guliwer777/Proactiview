@@ -97,10 +97,10 @@
     <string name="flashlight_enable">ਫਲੈਸ਼ਲਾਈਟ ਚਾਲੂ ਕਰੋ</string>
     <string name="flashlight_disable">ਫਲੈਸ਼ਲਾਈਟ ਬੰਦ ਕਰੋ</string>
     <string name="light_unavailable">ਰੋਸ਼ਨੀ ਉਪਲਬਧ ਨਹੀਂ ਹੈ ਜਾਂ ਵਰਤੋਂ ਵਿੱਚ ਹੈ।</string>
-    <string name="call_media_paused">ਮਾਈਕ੍ਰੋਫ਼ੋਨ, ਕੈਮਰਾ ਅਤੇ ਲਾਈਟਾਂ ਬੰਦ।</string>
+    <string name="call_media_paused">ਮਾਈਕ੍ਰੋਫ਼ੋਨ, ਵੀਡੀਓ ਅਤੇ ਲਾਈਟਾਂ ਬੰਦ। ਸਹਾਇਕ ਆਪਣਾ ਮੌਜੂਦਾ ਜਵਾਬ ਪੂਰਾ ਕਰੇਗਾ, ਫਿਰ ਚੁੱਪ ਰਹੇਗਾ।</string>
     <string name="call_media_resumed">ਮੁੜ ਸ਼ੁਰੂ ਕੀਤਾ ਜਾ ਰਿਹਾ ਹੈ।</string>
     <string name="call_pause_light_error">ਮਾਈਕ੍ਰੋਫ਼ੋਨ ਅਤੇ ਕੈਮਰਾ ਬੰਦ। ਫਲੈਸ਼ਲਾਈਟ ਬੰਦ ਨਹੀਂ ਕੀਤੀ ਜਾ ਸਕੀ।</string>
-    <string name="call_shake_hint">ਮਾਈਕ੍ਰੋਫੋਨ, ਕੈਮਰਾ ਅਤੇ ਲਾਈਟਾਂ ਨੂੰ ਬੰਦ ਕਰਨ ਲਈ ਹਿਲਾਓ। ਉਹਨਾਂ ਨੂੰ ਬਹਾਲ ਕਰਨ ਲਈ ਦੁਬਾਰਾ ਹਿਲਾਓ।</string>
+    <string name="call_shake_hint">ਵਿਰਾਮ ਕਰਨ ਲਈ ਹਿਲਾਓ। ਸਹਾਇਕ ਆਪਣਾ ਮੌਜੂਦਾ ਜਵਾਬ ਪੂਰਾ ਕਰਦਾ ਹੈ, ਫਿਰ ਚੁੱਪ ਰਹਿੰਦਾ ਹੈ। ਮੁੜ ਸ਼ੁਰੂ ਕਰਨ ਲਈ ਦੁਬਾਰਾ ਹਿਲਾਓ।</string>
     <string name="voice_catalog_loading">ਤੁਹਾਡੀ ਭਾਸ਼ਾ ਲਈ ਆਵਾਜ਼ਾਂ ਨੂੰ ਲੋਡ ਕੀਤਾ ਜਾ ਰਿਹਾ ਹੈ।</string>
     <string name="voice_catalog_empty">ਕੈਟਾਲਾਗ ਵਿੱਚ ਤੁਹਾਡੀ ਭਾਸ਼ਾ ਲਈ ਟੈਗ ਕੀਤੀਆਂ ਕੋਈ ਆਵਾਜ਼ਾਂ ਨਹੀਂ ਹਨ। ਮਿਆਰੀ ਆਵਾਜ਼ਾਂ ਉਪਲਬਧ ਹਨ।</string>
     <string name="voice_catalog_error">ਵੌਇਸ ਕੈਟਾਲਾਗ ਲੋਡ ਨਹੀਂ ਕੀਤਾ ਜਾ ਸਕਿਆ। ਮਿਆਰੀ ਆਵਾਜ਼ਾਂ ਉਪਲਬਧ ਹਨ।</string>
@@ -222,4 +222,6 @@
     <string name="rayban_failed">ਐਨਕਾਂ ਨਾਲ ਕਨੈਕਟ ਨਹੀਂ ਕੀਤਾ ਜਾ ਸਕਿਆ। Meta AI ਦੀ ਜਾਂਚ ਕਰੋ ਅਤੇ ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ।</string>
     <string name="rayban_unavailable">ਐਨਕਾਂ ਜਾਂ ਫ਼ੋਨ ਕੈਮਰੇ ਤੋਂ ਕੋਈ ਵੀਡੀਓ ਨਹੀਂ।</string>
     <string name="rayban_bluetooth">ਆਪਣੇ ਐਨਕਾਂ ਨੂੰ ਕਨੈਕਟ ਕਰਨ ਲਈ ਨੇੜਲੇ ਡਿਵਾਈਸਾਂ ਤੱਕ ਪਹੁੰਚ ਦੀ ਆਗਿਆ ਦਿਓ।</string>
+    <string name="call_switch_camera">ਕੈਮਰਾ ਬਦਲੋ</string>
+    <string name="call_toggle_transcript">ਲਾਈਵ ਪ੍ਰਤੀਲਿਪੀ ਨੂੰ ਟੌਗਲ ਕਰੋ</string>
 </resources>

@@ -97,10 +97,10 @@
     <string name="flashlight_enable">Washa tochi</string>
     <string name="flashlight_disable">Zima tochi</string>
     <string name="light_unavailable">Mwangaza haupatikani au unatumika.</string>
-    <string name="call_media_paused">Maikrofoni, kamera na taa zimezimwa.</string>
+    <string name="call_media_paused">Maikrofoni, video na taa zimezimwa. Mratibu atamaliza jibu lake la sasa, kisha akae kimya.</string>
     <string name="call_media_resumed">Inaanza tena.</string>
     <string name="call_pause_light_error">Maikrofoni na kamera zimezimwa. Haikuweza kuzima tochi.</string>
-    <string name="call_shake_hint">Tikisa ili kuzima maikrofoni, kamera na taa. Tikisa tena ili kuzirejesha.</string>
+    <string name="call_shake_hint">Tikisa ili kusitisha. Mratibu anamaliza jibu lake la sasa, kisha anakaa kimya. Tikisa tena ili kuendelea.</string>
     <string name="voice_catalog_loading">Inapakia sauti za lugha yako.</string>
     <string name="voice_catalog_empty">Katalogi haina sauti zilizotambulishwa kwa lugha yako. Sauti za kawaida zinapatikana.</string>
     <string name="voice_catalog_error">Haikuweza kupakia katalogi ya sauti. Sauti za kawaida zinapatikana.</string>
@@ -222,4 +222,6 @@
     <string name="rayban_failed">Haikuweza kuunganisha kwenye miwani. Angalia Meta AI na ujaribu tena.</string>
     <string name="rayban_unavailable">Hakuna video kutoka kwa glasi au kamera ya simu.</string>
     <string name="rayban_bluetooth">Ruhusu ufikiaji wa vifaa vilivyo karibu ili kuunganisha miwani yako.</string>
+    <string name="call_switch_camera">Badilisha kamera</string>
+    <string name="call_toggle_transcript">Geuza manukuu ya moja kwa moja</string>
 </resources>

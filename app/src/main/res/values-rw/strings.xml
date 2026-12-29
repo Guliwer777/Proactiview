@@ -97,10 +97,10 @@
     <string name="flashlight_enable">Cana itara</string>
     <string name="flashlight_disable">Zimya itara</string>
     <string name="light_unavailable">Umucyo ntushobora kuboneka cyangwa gukoreshwa.</string>
-    <string name="call_media_paused">Microphone, kamera n\'amatara.</string>
+    <string name="call_media_paused">Microphone, videwo n\'amatara. Umufasha azarangiza igisubizo cyubu, hanyuma uceceke.</string>
     <string name="call_media_resumed">Gukomeza.</string>
     <string name="call_pause_light_error">Microphone na kamera bizimye. Ntushobora kuzimya itara.</string>
-    <string name="call_shake_hint">Shake kuzimya mikoro, kamera n\'amatara. Ongera uhindure kugirango ubagarure.</string>
+    <string name="call_shake_hint">Shyira akanya. Umufasha arangije igisubizo cyubu, hanyuma araceceka. Ongera uhindure umushyitsi.</string>
     <string name="voice_catalog_loading">Gupakira amajwi y\'ururimi rwawe.</string>
     <string name="voice_catalog_empty">Cataloge nta majwi yashizwe kururimi rwawe. Amajwi asanzwe arahari.</string>
     <string name="voice_catalog_error">Ntushobora kwipakurura amajwi. Amajwi asanzwe arahari.</string>
@@ -222,4 +222,6 @@
     <string name="rayban_failed">Ntushobora guhuza ibirahure. Reba Meta AI hanyuma ugerageze.</string>
     <string name="rayban_unavailable">Nta videwo yo mu kirahure cyangwa kamera ya terefone.</string>
     <string name="rayban_bluetooth">Emera kugera kubikoresho byegeranye kugirango uhuze ibirahure byawe.</string>
+    <string name="call_switch_camera">Hindura kamera</string>
+    <string name="call_toggle_transcript">Hindura inyandiko mvugo nzima</string>
 </resources>

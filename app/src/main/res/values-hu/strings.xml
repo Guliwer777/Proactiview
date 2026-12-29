@@ -97,10 +97,10 @@
     <string name="flashlight_enable">Kapcsolja be a zseblámpát</string>
     <string name="flashlight_disable">Kapcsolja ki a zseblámpát</string>
     <string name="light_unavailable">A lámpa nem elérhető vagy használatban van.</string>
-    <string name="call_media_paused">Mikrofon, kamera és világítás kikapcsolva.</string>
+    <string name="call_media_paused">Mikrofon, videó és világítás kikapcsolva. Az asszisztens befejezi az aktuális válaszát, majd csendben marad.</string>
     <string name="call_media_resumed">Folytatás.</string>
     <string name="call_pause_light_error">Mikrofon és kamera kikapcsolva. Nem lehetett kikapcsolni a zseblámpát.</string>
-    <string name="call_shake_hint">Rázza meg a mikrofon, a kamera és a lámpák kikapcsolásához. Rázza meg újra, hogy helyreállítsa őket.</string>
+    <string name="call_shake_hint">Rázza meg a szünethez. Az asszisztens befejezi aktuális válaszát, majd csendben marad. A folytatáshoz rázza meg újra.</string>
     <string name="voice_catalog_loading">Hangok betöltése az Ön nyelvéhez.</string>
     <string name="voice_catalog_empty">A katalógusban nincsenek az Ön nyelvére címkézett hangok. Normál hangok állnak rendelkezésre.</string>
     <string name="voice_catalog_error">Nem sikerült betölteni a hangkatalógust. Normál hangok állnak rendelkezésre.</string>
@@ -222,4 +222,6 @@
     <string name="rayban_failed">Nem sikerült csatlakozni a szemüveghez. Ellenőrizze a Meta AI-t, és próbálja újra.</string>
     <string name="rayban_unavailable">Nincs videó a szemüvegről vagy a telefon kamerájáról.</string>
     <string name="rayban_bluetooth">A szemüveg csatlakoztatásához engedélyezze a közeli eszközökhöz való hozzáférést.</string>
+    <string name="call_switch_camera">Kamerát váltani</string>
+    <string name="call_toggle_transcript">Az élő átirat be- és kikapcsolása</string>
 </resources>

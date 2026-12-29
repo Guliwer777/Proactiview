@@ -97,10 +97,10 @@
     <string name="flashlight_enable">Kytke taskulamppu päälle</string>
     <string name="flashlight_disable">Sammuta taskulamppu</string>
     <string name="light_unavailable">Valo ei ole käytettävissä tai on käytössä.</string>
-    <string name="call_media_paused">Mikrofoni, kamera ja valot pois päältä.</string>
+    <string name="call_media_paused">Mikrofoni, video ja valot pois päältä. Assistentti päättää nykyisen vastauksensa ja pysyy sitten hiljaa.</string>
     <string name="call_media_resumed">Jatketaan.</string>
     <string name="call_pause_light_error">Mikrofoni ja kamera pois päältä. Taskulamppua ei voitu sammuttaa.</string>
-    <string name="call_shake_hint">Sammuta mikrofoni, kamera ja valot ravistamalla. Ravista uudelleen palauttaaksesi ne.</string>
+    <string name="call_shake_hint">Keskeytä ravistamalla. Assistentti päättää nykyisen vastauksensa ja pysyy sitten hiljaa. Ravista uudelleen jatkaaksesi.</string>
     <string name="voice_catalog_loading">Ladataan ääniä kielellesi.</string>
     <string name="voice_catalog_empty">Luettelossa ei ole kielellesi merkittyjä ääniä. Vakioäänet ovat saatavilla.</string>
     <string name="voice_catalog_error">Puheluetteloa ei voitu ladata. Vakioäänet ovat saatavilla.</string>
@@ -222,4 +222,6 @@
     <string name="rayban_failed">Ei saatu yhteyttä laseihin. Tarkista Meta AI ja yritä uudelleen.</string>
     <string name="rayban_unavailable">Ei videota laseista tai puhelimen kamerasta.</string>
     <string name="rayban_bluetooth">Salli lähellä olevien laitteiden käyttö silmälasien yhdistämiseksi.</string>
+    <string name="call_switch_camera">Vaihda kameraa</string>
+    <string name="call_toggle_transcript">Vaihda live-transkriptio</string>
 </resources>

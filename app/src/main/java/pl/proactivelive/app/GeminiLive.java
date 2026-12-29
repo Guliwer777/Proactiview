@@ -88,6 +88,8 @@ final class GeminiLive extends LiveSession {
         void onInterrupted();
         void onTranscript(boolean gemini, String text);
         void onTurnComplete();
+        default void onReplyFinished() { }
+        default String duplexCommand(String text) { return null; }
         LightStatus lightStatus();
         String onLightRequested(boolean enabled);
         void onCaptureRequested(boolean screenshot, String name, boolean userNamed, Consumer<CallPhoto.Result> complete);

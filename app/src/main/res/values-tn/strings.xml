@@ -97,10 +97,10 @@
     <string name="flashlight_enable">Tobetsa lebone</string>
     <string name="flashlight_disable">Tima lebone</string>
     <string name="light_unavailable">Lesedi ga le yo kgotsa le a dirisiwa.</string>
-    <string name="call_media_paused">Maekerofouno, khamera le dipone di timilwe.</string>
+    <string name="call_media_paused">Maekerofouno, bidio le dipone di timilwe. Mothusi o tla fetsa karabo ya gagwe ya ga jaana, a bo a didimala.</string>
     <string name="call_media_resumed">Go simolola gape.</string>
     <string name="call_pause_light_error">Maekerofouno le khamera di timilwe. Ga e a kgona go tima lebone.</string>
-    <string name="call_shake_hint">Tlhatlhamolola go tima maekerofouno, khamera le mabone. Tlhatlhoba gape go di busetsa.</string>
+    <string name="call_shake_hint">Tlhatlhama go ema go sekae. Mothusi o fetsa karabo ya gagwe ya ga jaana, a bo a didimala. Tlhatlhama gape go simolola gape.</string>
     <string name="voice_catalog_loading">Go laisa mantswe a puo ya gago.</string>
     <string name="voice_catalog_empty">Khathaloko ga e na mantswe a a tshwailweng a puo ya gago. Mantswe a tlwaelehileng a fumaneha.</string>
     <string name="voice_catalog_error">Ga e kgone go laisa lenaane la lentswe. Mantswe a tlwaelehileng a fumaneha.</string>
@@ -222,4 +222,6 @@
     <string name="rayban_failed">Ga e kgone go golagana le digalase. Tlhola Meta AI mme o leke gape.</string>
     <string name="rayban_unavailable">Ga go na bidio e e tswang mo digalaseng kgotsa mo khamera ya founo.</string>
     <string name="rayban_bluetooth">Letla phitlhelelo ya didiriswa tse di gaufi go golaganya digalase tsa gago.</string>
+    <string name="call_switch_camera">Fetola khamera</string>
+    <string name="call_toggle_transcript">Fetola sekwalwa se se tlhamaletseng</string>
 </resources>

@@ -97,10 +97,10 @@
     <string name="flashlight_enable">Taalal làmp-tors</string>
     <string name="flashlight_disable">Fatt làmp-tors</string>
     <string name="light_unavailable">Leer gi amul wala ñu ngi koy jëfandikoo.</string>
-    <string name="call_media_paused">Mikro, kamera ak làmp yi fay.</string>
+    <string name="call_media_paused">Mikro, wideo ak làmp yi fay. Jàppalekat bi dina jeexal tontu bi mu def ba noppi noppi.</string>
     <string name="call_media_resumed">Dellu ci.</string>
     <string name="call_pause_light_error">Mikro bi ak kamera bi dañu tëju. Mënu ñu fay làmp-tors bi.</string>
-    <string name="call_shake_hint">Yëngal ngir fay mikro bi, kamera bi ak làmp yi. yëngal leen ngir defaraat leen.</string>
+    <string name="call_shake_hint">Yëngal ngir noppalu. Jàppalekat bi dafa jeexal tontu bi mu def ba noppi noppi. Yëngalaat ngir tàmbaliwaat.</string>
     <string name="voice_catalog_loading">Loaging ay baat ngir sa làkk.</string>
     <string name="voice_catalog_empty">Catalog bi amul etiketu baat ngir sa làkk. Amna ay baat yuñ miin.</string>
     <string name="voice_catalog_error">Mënu ñu sarse katalogu baat bi. Amna ay baat yuñ miin.</string>
@@ -222,4 +222,6 @@
     <string name="rayban_failed">Mënu ñu ko boole ak lonet yi. Saytu Meta AI nga jéemaat.</string>
     <string name="rayban_unavailable">Amul wideo bu bawoo ci weer yi wala ci kameraa telefon bi.</string>
     <string name="rayban_bluetooth">May aparey yi la gëna jege ngir boole say lonet.</string>
+    <string name="call_switch_camera">wecci kamera</string>
+    <string name="call_toggle_transcript">Soppi transkripsioŋ bi ci saasi</string>
 </resources>

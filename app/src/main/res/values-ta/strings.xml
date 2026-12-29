@@ -97,10 +97,10 @@
     <string name="flashlight_enable">ஒளிரும் விளக்கை இயக்கவும்</string>
     <string name="flashlight_disable">ஒளிரும் விளக்கை அணைக்கவும்</string>
     <string name="light_unavailable">வெளிச்சம் கிடைக்கவில்லை அல்லது பயன்பாட்டில் உள்ளது.</string>
-    <string name="call_media_paused">மைக்ரோஃபோன், கேமரா மற்றும் விளக்குகள் அணைக்கப்பட்டுள்ளன.</string>
+    <string name="call_media_paused">மைக்ரோஃபோன், வீடியோ மற்றும் விளக்குகள் அணைக்கப்பட்டுள்ளன. அசிஸ்டண்ட் தனது தற்போதைய பதிலை முடித்துவிட்டு அமைதியாக இருப்பார்.</string>
     <string name="call_media_resumed">மீண்டும் தொடர்கிறது.</string>
     <string name="call_pause_light_error">மைக்ரோஃபோன் மற்றும் கேமரா ஆஃப். மின்விளக்கை அணைக்க முடியவில்லை.</string>
-    <string name="call_shake_hint">மைக்ரோஃபோன், கேமரா மற்றும் விளக்குகளை அணைக்க குலுக்கவும். அவற்றை மீட்டெடுக்க மீண்டும் குலுக்கவும்.</string>
+    <string name="call_shake_hint">இடைநிறுத்த குலுக்கல். உதவியாளர் தனது தற்போதைய பதிலை முடித்துவிட்டு அமைதியாக இருக்கிறார். மீண்டும் தொடங்க மீண்டும் குலுக்கவும்.</string>
     <string name="voice_catalog_loading">உங்கள் மொழிக்கான குரல்களை ஏற்றுகிறது.</string>
     <string name="voice_catalog_empty">பட்டியலில் உங்கள் மொழிக்கான குரல்கள் எதுவும் குறியிடப்படவில்லை. நிலையான குரல்கள் கிடைக்கின்றன.</string>
     <string name="voice_catalog_error">குரல் பட்டியலை ஏற்ற முடியவில்லை. நிலையான குரல்கள் கிடைக்கின்றன.</string>
@@ -222,4 +222,6 @@
     <string name="rayban_failed">கண்ணாடியுடன் இணைக்க முடியவில்லை. Meta AIஐச் சரிபார்த்து மீண்டும் முயலவும்.</string>
     <string name="rayban_unavailable">கண்ணாடிகள் அல்லது தொலைபேசி கேமராவிலிருந்து வீடியோ இல்லை.</string>
     <string name="rayban_bluetooth">உங்கள் கண்ணாடிகளை இணைக்க அருகிலுள்ள சாதனங்களை அணுக அனுமதிக்கவும்.</string>
+    <string name="call_switch_camera">கேமராவை மாற்றவும்</string>
+    <string name="call_toggle_transcript">நேரடி டிரான்ஸ்கிரிப்டை நிலைமாற்று</string>
 </resources>

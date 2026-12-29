@@ -97,10 +97,10 @@
     <string name="flashlight_enable">Acende a lanterna</string>
     <string name="flashlight_disable">Apague a lanterna</string>
     <string name="light_unavailable">A luz non está dispoñible ou está en uso.</string>
-    <string name="call_media_paused">Micrófono, cámara e luces apagadas.</string>
+    <string name="call_media_paused">Micrófono, vídeo e luces apagadas. O asistente rematará a súa resposta actual e despois permanecerá calado.</string>
     <string name="call_media_resumed">Retomando.</string>
     <string name="call_pause_light_error">Micrófono e cámara desactivados. Non se puido apagar a lanterna.</string>
-    <string name="call_shake_hint">Axita para apagar o micrófono, a cámara e as luces. Axita de novo para restauralos.</string>
+    <string name="call_shake_hint">Axita para facer unha pausa. O asistente remata a súa resposta actual e despois permanece calado. Axita de novo para retomar.</string>
     <string name="voice_catalog_loading">Cargando voces para o teu idioma.</string>
     <string name="voice_catalog_empty">O catálogo non ten voces etiquetadas para o teu idioma. As voces estándar están dispoñibles.</string>
     <string name="voice_catalog_error">Non se puido cargar o catálogo de voz. As voces estándar están dispoñibles.</string>
@@ -222,4 +222,6 @@
     <string name="rayban_failed">Non se puido conectar ás lentes. Comproba Meta AI e téntao de novo.</string>
     <string name="rayban_unavailable">Non hai vídeo das lentes nin da cámara do teléfono.</string>
     <string name="rayban_bluetooth">Permite o acceso aos dispositivos próximos para conectar as túas lentes.</string>
+    <string name="call_switch_camera">Cambia de cámara</string>
+    <string name="call_toggle_transcript">Cambiar a transcrición en directo</string>
 </resources>

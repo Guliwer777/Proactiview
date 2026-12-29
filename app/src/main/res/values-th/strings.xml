@@ -97,10 +97,10 @@
     <string name="flashlight_enable">เปิดไฟฉาย</string>
     <string name="flashlight_disable">ปิดไฟฉาย</string>
     <string name="light_unavailable">ไฟไม่พร้อมใช้งานหรือใช้งานอยู่</string>
-    <string name="call_media_paused">ไมโครโฟน กล้อง และไฟดับลง</string>
+    <string name="call_media_paused">ไมโครโฟน วิดีโอ และไฟปิดอยู่ ผู้ช่วยจะตอบกลับปัจจุบันให้เสร็จสิ้น จากนั้นจึงเงียบไว้</string>
     <string name="call_media_resumed">กำลังดำเนินการต่อ</string>
     <string name="call_pause_light_error">ปิดไมโครโฟนและกล้องแล้ว ไม่สามารถปิดไฟฉายได้</string>
-    <string name="call_shake_hint">เขย่าเพื่อปิดไมโครโฟน กล้อง และไฟ เขย่าอีกครั้งเพื่อคืนค่า</string>
+    <string name="call_shake_hint">เขย่าเพื่อหยุดชั่วคราว ผู้ช่วยตอบคำถามปัจจุบันเสร็จแล้วก็เงียบไป เขย่าอีกครั้งเพื่อดำเนินการต่อ</string>
     <string name="voice_catalog_loading">กำลังโหลดเสียงสำหรับภาษาของคุณ</string>
     <string name="voice_catalog_empty">แค็ตตาล็อกไม่มีเสียงที่แท็กไว้สำหรับภาษาของคุณ เสียงมาตรฐานที่มีอยู่</string>
     <string name="voice_catalog_error">ไม่สามารถโหลดแคตตาล็อกเสียงได้ เสียงมาตรฐานที่มีอยู่</string>
@@ -222,4 +222,6 @@
     <string name="rayban_failed">ไม่สามารถเชื่อมต่อกับแว่นตาได้ ตรวจสอบ Meta AI แล้วลองอีกครั้ง</string>
     <string name="rayban_unavailable">ไม่มีวิดีโอจากแว่นตาหรือกล้องโทรศัพท์</string>
     <string name="rayban_bluetooth">อนุญาตให้เข้าถึงอุปกรณ์ใกล้เคียงเพื่อเชื่อมต่อแว่นตาของคุณ</string>
+    <string name="call_switch_camera">สลับกล้อง</string>
+    <string name="call_toggle_transcript">สลับการถอดเสียงสด</string>
 </resources>

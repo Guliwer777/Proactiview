@@ -97,10 +97,10 @@
     <string name="flashlight_enable">Шамды қосыңыз</string>
     <string name="flashlight_disable">Шамды өшіріңіз</string>
     <string name="light_unavailable">Жарық қолжетімсіз немесе пайдаланылуда.</string>
-    <string name="call_media_paused">Микрофон, камера және шамдар өшірулі.</string>
+    <string name="call_media_paused">Микрофон, бейне және шамдар өшірулі. Көмекші ағымдағы жауабын аяқтайды, содан кейін үндемейді.</string>
     <string name="call_media_resumed">Жалғастыруда.</string>
     <string name="call_pause_light_error">Микрофон мен камера өшірулі. Шамды өшіру мүмкін болмады.</string>
-    <string name="call_shake_hint">Микрофонды, камераны және шамдарды өшіру үшін шайқаңыз. Оларды қалпына келтіру үшін қайтадан шайқаңыз.</string>
+    <string name="call_shake_hint">Кідірту үшін шайқаңыз. Көмекші ағымдағы жауабын аяқтайды, содан кейін үнсіз қалады. Жалғастыру үшін қайтадан шайқаңыз.</string>
     <string name="voice_catalog_loading">Тіліңіз үшін дауыстар жүктелуде.</string>
     <string name="voice_catalog_empty">Каталогта тіліңіз үшін тегтелген дауыстар жоқ. Стандартты дауыстар бар.</string>
     <string name="voice_catalog_error">Дауыс каталогын жүктеу мүмкін болмады. Стандартты дауыстар бар.</string>
@@ -222,4 +222,6 @@
     <string name="rayban_failed">Көзілдірікке қосылу мүмкін болмады. Meta AI тексеріп, әрекетті қайталаңыз.</string>
     <string name="rayban_unavailable">Көзілдіріктен немесе телефон камерасынан бейне жоқ.</string>
     <string name="rayban_bluetooth">Көзілдірікті қосу үшін жақын маңдағы құрылғыларға кіруге рұқсат беріңіз.</string>
+    <string name="call_switch_camera">Камераны ауыстырыңыз</string>
+    <string name="call_toggle_transcript">Тікелей транскриптті ауыстырып-қосқыш</string>
 </resources>

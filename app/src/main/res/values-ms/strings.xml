@@ -97,10 +97,10 @@
     <string name="flashlight_enable">Hidupkan lampu suluh</string>
     <string name="flashlight_disable">Matikan lampu suluh</string>
     <string name="light_unavailable">Lampu tidak tersedia atau sedang digunakan.</string>
-    <string name="call_media_paused">Mikrofon, kamera dan lampu padam.</string>
+    <string name="call_media_paused">Mikrofon, video dan lampu dimatikan. Pembantu akan menyelesaikan balasan semasanya, kemudian berdiam diri.</string>
     <string name="call_media_resumed">Menyambung semula.</string>
     <string name="call_pause_light_error">Mikrofon dan kamera dimatikan. Tidak dapat mematikan lampu suluh.</string>
-    <string name="call_shake_hint">Goncang untuk mematikan mikrofon, kamera dan lampu. Goncang lagi untuk memulihkannya.</string>
+    <string name="call_shake_hint">Goncang untuk berhenti seketika. Pembantu menyelesaikan balasan semasanya, kemudian diam. Goncang lagi untuk menyambung semula.</string>
     <string name="voice_catalog_loading">Memuatkan suara untuk bahasa anda.</string>
     <string name="voice_catalog_empty">Katalog tidak mempunyai suara yang ditandakan untuk bahasa anda. Suara standard tersedia.</string>
     <string name="voice_catalog_error">Tidak dapat memuatkan katalog suara. Suara standard tersedia.</string>
@@ -222,4 +222,6 @@
     <string name="rayban_failed">Tidak dapat menyambung ke cermin mata. Semak Meta AI dan cuba lagi.</string>
     <string name="rayban_unavailable">Tiada video dari cermin mata atau kamera telefon.</string>
     <string name="rayban_bluetooth">Benarkan akses kepada peranti berdekatan untuk menyambungkan cermin mata anda.</string>
+    <string name="call_switch_camera">Tukar kamera</string>
+    <string name="call_toggle_transcript">Togol transkrip langsung</string>
 </resources>

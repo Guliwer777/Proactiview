@@ -97,10 +97,10 @@
     <string name="flashlight_enable">ဓာတ်မီးဖွင့်ပါ။</string>
     <string name="flashlight_disable">ဓာတ်မီးပိတ်ပါ။</string>
     <string name="light_unavailable">မီးအား မရရှိနိုင်ပါ သို့မဟုတ် အသုံးပြုနေပါသည်။</string>
-    <string name="call_media_paused">မိုက်ခရိုဖုန်း၊ ကင်မရာနှင့် မီးများပိတ်ပါ။</string>
+    <string name="call_media_paused">မိုက်ခရိုဖုန်း၊ ဗီဒီယိုနှင့် မီးပိတ်ပါ။ လက်ထောက်သည် ၎င်း၏ လက်ရှိပြန်ကြားချက်ကို အပြီးသတ်မည်ဖြစ်ပြီး နှုတ်ဆိတ်နေပါ။</string>
     <string name="call_media_resumed">ပြန်လည်စတင်နေပါသည်။</string>
     <string name="call_pause_light_error">မိုက်ခရိုဖုန်းနှင့် ကင်မရာကို ပိတ်ထားသည်။ ဓာတ်မီးကို မပိတ်နိုင်ပါ။</string>
-    <string name="call_shake_hint">မိုက်ခရိုဖုန်း၊ ကင်မရာနှင့် မီးများကို ပိတ်ရန် လှုပ်ခါပါ။ ၎င်းတို့ကို ပြန်လည်ရယူရန် နောက်တစ်ကြိမ် လှုပ်ယမ်းပါ။</string>
+    <string name="call_shake_hint">ခဏရပ်ရန် လှုပ်ခါပါ။ လက်ထောက်သည် ၎င်း၏ လက်ရှိပြန်ကြားချက်ကို အပြီးသတ်ပြီးနောက် တိတ်ဆိတ်စွာနေပါ။ ပြန်လည်စတင်ရန် နောက်တစ်ကြိမ်လှုပ်ပါ။</string>
     <string name="voice_catalog_loading">သင့်ဘာသာစကားအတွက် အသံများကို တင်နေပါသည်။</string>
     <string name="voice_catalog_empty">ကတ်တလောက်တွင် သင့်ဘာသာစကားအတွက် တဂ်လုပ်ထားသော အသံများ မရှိပါ။ ပုံမှန်အသံများ ရရှိနိုင်ပါပြီ။</string>
     <string name="voice_catalog_error">အသံကတ်တလောက်ကို တင်၍မရပါ။ ပုံမှန်အသံများ ရရှိနိုင်ပါပြီ။</string>
@@ -222,4 +222,6 @@
     <string name="rayban_failed">မျက်မှန်နှင့် ချိတ်ဆက်၍မရပါ။ Meta AI ကိုစစ်ဆေးပြီး ထပ်စမ်းကြည့်ပါ။</string>
     <string name="rayban_unavailable">မျက်မှန် သို့မဟုတ် ဖုန်းကင်မရာမှ ဗီဒီယိုမရှိပါ။</string>
     <string name="rayban_bluetooth">သင့်မျက်မှန်ကို ချိတ်ဆက်ရန် အနီးနားရှိ စက်ပစ္စည်းများသို့ ဝင်ရောက်ခွင့်ပြုပါ။</string>
+    <string name="call_switch_camera">ကင်မရာပြောင်းပါ။</string>
+    <string name="call_toggle_transcript">တိုက်ရိုက်စာသားမှတ်တမ်းကို ပြောင်းပါ။</string>
 </resources>

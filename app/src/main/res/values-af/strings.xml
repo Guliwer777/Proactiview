@@ -97,10 +97,10 @@
     <string name="flashlight_enable">Skakel die flitslig aan</string>
     <string name="flashlight_disable">Skakel flitslig af</string>
     <string name="light_unavailable">Die lig is nie beskikbaar of in gebruik nie.</string>
-    <string name="call_media_paused">Mikrofoon, kamera en ligte af.</string>
+    <string name="call_media_paused">Mikrofoon, video en ligte af. Die assistent sal sy huidige antwoord voltooi en dan stilbly.</string>
     <string name="call_media_resumed">Hervat.</string>
     <string name="call_pause_light_error">Mikrofoon en kamera af. Kon nie die flitslig afskakel nie.</string>
-    <string name="call_shake_hint">Skud om die mikrofoon, kamera en ligte af te skakel. Skud weer om hulle te herstel.</string>
+    <string name="call_shake_hint">Skud om te breek. Die assistent voltooi sy huidige antwoord en bly dan stil. Skud weer om te hervat.</string>
     <string name="voice_catalog_loading">Laai stemme vir jou taal.</string>
     <string name="voice_catalog_empty">Die katalogus het geen stemme wat vir jou taal gemerk is nie. Standaardstemme is beskikbaar.</string>
     <string name="voice_catalog_error">Kon nie die stemkatalogus laai nie. Standaardstemme is beskikbaar.</string>
@@ -222,4 +222,6 @@
     <string name="rayban_failed">Kon nie aan die bril koppel nie. Gaan Meta AI na en probeer weer.</string>
     <string name="rayban_unavailable">Geen video van die bril of die foonkamera nie.</string>
     <string name="rayban_bluetooth">Laat toegang tot nabygeleë toestelle toe om jou bril te koppel.</string>
+    <string name="call_switch_camera">Skakel kamera</string>
+    <string name="call_toggle_transcript">Wissel regstreekse transkripsie</string>
 </resources>

@@ -97,10 +97,10 @@
     <string name="flashlight_enable">Elçyrany ýakyň</string>
     <string name="flashlight_disable">Elçyrany öçüriň</string>
     <string name="light_unavailable">Lightagtylyk elýeterli däl ýa-da ulanylýar.</string>
-    <string name="call_media_paused">Mikrofon, kamera we yşyklar.</string>
+    <string name="call_media_paused">Mikrofon, wideo we yşyklar. Kömekçi häzirki jogabyny gutarar, soň bolsa dymyň.</string>
     <string name="call_media_resumed">Dowam etmek.</string>
     <string name="call_pause_light_error">Mikrofon we kamera öçürildi. Elçyrany öçürip bolmady</string>
-    <string name="call_shake_hint">Mikrofony, kamerany we yşyklary öçürmek üçin silkäň. Olary dikeltmek üçin ýene sarsyň.</string>
+    <string name="call_shake_hint">Arakesme üçin silkmek. Kömekçi häzirki jogabyny gutarýar, soň bolsa dymýar. Dowam etmek üçin ýene sarsyň.</string>
     <string name="voice_catalog_loading">Diliňiz üçin sesleri ýüklemek</string>
     <string name="voice_catalog_empty">Katalogda diliňiz üçin bellik edilen ses ýok. Adaty sesler bar.</string>
     <string name="voice_catalog_error">Ses katalogyny ýükläp bolmady Adaty sesler bar.</string>
@@ -222,4 +222,6 @@
     <string name="rayban_failed">Stakana birigip bilmedim. Meta AI-ni barlaň we gaýtadan synanyşyň.</string>
     <string name="rayban_unavailable">Aýnadan ýa-da telefon kamerasyndan wideo ýok.</string>
     <string name="rayban_bluetooth">Stakanyňyzy birikdirmek üçin ýakyn enjamlara girmäge rugsat beriň.</string>
+    <string name="call_switch_camera">Kamerany çalyş</string>
+    <string name="call_toggle_transcript">Göni transkripsiýany üýtgediň</string>
 </resources>

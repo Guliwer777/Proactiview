@@ -97,10 +97,10 @@
     <string name="flashlight_enable">Укључите батеријску лампу</string>
     <string name="flashlight_disable">Искључите батеријску лампу</string>
     <string name="light_unavailable">Светло је недоступно или се користи.</string>
-    <string name="call_media_paused">Микрофон, камера и светла искључени.</string>
+    <string name="call_media_paused">Микрофон, видео и светла искључени. Помоћник ће завршити свој тренутни одговор, а затим ћути.</string>
     <string name="call_media_resumed">Наставак.</string>
     <string name="call_pause_light_error">Микрофон и камера искључени. Није могуће искључити батеријску лампу.</string>
-    <string name="call_shake_hint">Протресите да бисте искључили микрофон, камеру и светла. Поново протресите да бисте их вратили.</string>
+    <string name="call_shake_hint">Протресите да бисте паузирали. Помоћник завршава свој тренутни одговор, а затим ћути. Поново протресите да бисте наставили.</string>
     <string name="voice_catalog_loading">Учитавање гласова за ваш језик.</string>
     <string name="voice_catalog_empty">Каталог нема гласове означене за ваш језик. Доступни су стандардни гласови.</string>
     <string name="voice_catalog_error">Није могуће учитати гласовни каталог. Доступни су стандардни гласови.</string>
@@ -222,4 +222,6 @@
     <string name="rayban_failed">Повезивање са наочарима није успело. Проверите Мета АИ и покушајте поново.</string>
     <string name="rayban_unavailable">Нема видеа са наочара или камере телефона.</string>
     <string name="rayban_bluetooth">Дозволите приступ уређајима у близини да бисте повезали наочаре.</string>
+    <string name="call_switch_camera">Замени камеру</string>
+    <string name="call_toggle_transcript">Укључите транскрипт уживо</string>
 </resources>

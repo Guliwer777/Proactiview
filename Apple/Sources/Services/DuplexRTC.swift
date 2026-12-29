@@ -42,6 +42,7 @@ final class DuplexRTC: NSObject, WKScriptMessageHandler, WKUIDelegate, WKNavigat
         config.mediaTypesRequiringUserActionForPlayback = []
         config.allowsInlineMediaPlayback = true
         config.userContentController.add(self, name: "duplex")
+        try OpenAiLiveTransport.installReplyPause(on: config)
         let view = WKWebView(frame: CGRect(x: 0, y: 0, width: 1, height: 1), configuration: config)
         view.navigationDelegate = self
         view.uiDelegate = self
@@ -130,6 +131,7 @@ final class DuplexRTC: NSObject, WKScriptMessageHandler, WKUIDelegate, WKNavigat
             output.yield(.connected)
         case "event": if let event = value["event"] as? [String: Any] { handle(event) }
         case "dropped": output.yield(.mediaDropped("wideo", 1))
+        case "reply-muted": output.yield(.replyFinished)
         case "failure": fail(GeminiLiveError.disconnected)
         default: break
         }
@@ -138,8 +140,9 @@ final class DuplexRTC: NSObject, WKScriptMessageHandler, WKUIDelegate, WKNavigat
     private func handle(_ event: [String: Any]) {
         switch event["event_type"] as? String {
         case "output.transcript.start":
-            guard let id = event["transcript_id"] as? String else { return }
-            duplexTranscripts[id] = (event["source"] as? String == "model", "")
+            guard let id = event["transcript_id"] as? String, let source = event["source"] as? String,
+                  source == "user" || source == "model" else { return }
+            duplexTranscripts[id] = (source == "model", "")
         case "output.transcript.delta":
             guard event["transcription_type"] as? String != "interim",
                   let id = event["transcript_id"] as? String,
@@ -151,10 +154,9 @@ final class DuplexRTC: NSObject, WKScriptMessageHandler, WKUIDelegate, WKNavigat
             output.yield(entry.model ? .outputTranscript(entry.text) : .inputTranscript(entry.text))
             output.yield(.turnComplete)
         case "function_call":
-            guard let id = event["call_id"] as? String, let name = event["name"] as? String else { return }
-            let args = event["arguments"] as? [String: Any]
-            output.yield(.toolRequested(.init(id: id, name: name,
-                target: args?["target"] as? String, enabled: args?["enabled"] as? Bool)))
+            if let call = DuplexProtocol.toolCall(event) { output.yield(.toolRequested(call)) }
+        case "output.audio.stop":
+            output.yield(.replyFinished)
         case "interaction.completed", "interaction.cancelled":
             output.yield(.ended)
             return
@@ -175,6 +177,9 @@ final class DuplexRTC: NSObject, WKScriptMessageHandler, WKUIDelegate, WKNavigat
 
     func microphone(_ value: Bool) { enabled = value; syncAudio() }
     func suspend(_ value: Bool) { paused = value; syncAudio() }
+    func setReplyPaused(_ paused: Bool) {
+        if ready { post(["kind": "reply-pause", "paused": paused]) }
+    }
     private func syncAudio() {
         if ready { post(["kind": "audio", "enabled": enabled, "paused": paused]) }
     }

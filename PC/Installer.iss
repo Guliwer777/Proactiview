@@ -1,5 +1,5 @@
 #ifndef MyAppVersion
-  #define MyAppVersion "5.3.4.6"
+  #define MyAppVersion "5.3.4.7"
 #endif
 #ifndef PublishDir
   #define PublishDir "bin\Release\net10.0-windows10.0.19041.0\win-x64\publish"

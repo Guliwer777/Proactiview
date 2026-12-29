@@ -97,10 +97,10 @@
     <string name="flashlight_enable">Дурахшро фурӯзон кунед</string>
     <string name="flashlight_disable">Дурахшро хомӯш кунед</string>
     <string name="light_unavailable">Чароғ дастрас нест ё дар истифода аст.</string>
-    <string name="call_media_paused">Микрофон, камера ва чароғҳо хомӯш.</string>
+    <string name="call_media_paused">Микрофон, видео ва чароғҳо хомӯш. Ёрдамчӣ ҷавоби ҳозираи худро анҷом медиҳад ва баъд хомӯш мемонад.</string>
     <string name="call_media_resumed">Давом дода мешавад.</string>
     <string name="call_pause_light_error">Микрофон ва камера хомӯш. Дурахшро хомӯш карда натавонист.</string>
-    <string name="call_shake_hint">Барои хомӯш кардани микрофон, камера ва чароғҳо ҷунбиш кунед. Барои барқарор кардани онҳо бори дигар ҷунбонда.</string>
+    <string name="call_shake_hint">Барои таваққуф такон диҳед. Ёрдамчӣ ҷавоби ҳозираи худро анҷом медиҳад ва баъд хомӯш мемонад. Барои идома додан боз такон диҳед.</string>
     <string name="voice_catalog_loading">Овозҳо барои забони шумо бор карда мешавад.</string>
     <string name="voice_catalog_empty">Дар феҳрист ягон овозе барои забони шумо нишон дода нашудааст. Овозҳои стандартӣ мавҷуданд.</string>
     <string name="voice_catalog_error">Каталоги овозиро бор карда натавонист. Овозҳои стандартӣ мавҷуданд.</string>
@@ -222,4 +222,6 @@
     <string name="rayban_failed">Ба айнак пайваст шуда натавонист. Meta AI-ро санҷед ва бори дигар кӯшиш кунед.</string>
     <string name="rayban_unavailable">Видео аз айнак ё камераи телефон нест.</string>
     <string name="rayban_bluetooth">Барои пайваст кардани айнакҳои худ дастрасӣ ба дастгоҳҳои наздикро иҷозат диҳед.</string>
+    <string name="call_switch_camera">Камераро иваз кунед</string>
+    <string name="call_toggle_transcript">Гузаронидани транскрипти зинда</string>
 </resources>

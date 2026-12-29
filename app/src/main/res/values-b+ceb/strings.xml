@@ -97,10 +97,10 @@
     <string name="flashlight_enable">I-on ang flashlight</string>
     <string name="flashlight_disable">Palonga ang flashlight</string>
     <string name="light_unavailable">Ang suga dili magamit o gigamit.</string>
-    <string name="call_media_paused">Gipatay ang mikropono, camera ug suga.</string>
+    <string name="call_media_paused">Gipatay ang mikropono, video ug suga. Tapuson sa katabang ang kasamtangang tubag niini, dayon magpakahilom.</string>
     <string name="call_media_resumed">Nagpadayon.</string>
     <string name="call_pause_light_error">Gipatay ang mikropono ug kamera. Dili mapalong ang flashlight.</string>
-    <string name="call_shake_hint">Pag-uyog aron mapalong ang mikropono, camera ug suga. Pag-uyog pag-usab aron mapasig-uli kini.</string>
+    <string name="call_shake_hint">Pag-uyog aron mohunong. Gihuman sa katabang ang kasamtangang tubag niini, dayon nagpakahilom. Pag-uyog pag-usab aron ipadayon.</string>
     <string name="voice_catalog_loading">Nagkarga og mga tingog para sa imong pinulongan.</string>
     <string name="voice_catalog_empty">Ang katalogo walay mga tingog nga gi-tag para sa imong pinulongan. Ang standard nga mga tingog anaa.</string>
     <string name="voice_catalog_error">Dili makarga ang voice catalog. Ang standard nga mga tingog anaa.</string>
@@ -222,4 +222,6 @@
     <string name="rayban_failed">Dili makakonektar sa mga baso. Susiha ang Meta AI ug sulayi pag-usab.</string>
     <string name="rayban_unavailable">Walay video gikan sa baso o sa camera sa telepono.</string>
     <string name="rayban_bluetooth">Tugoti ang pag-access sa duol nga mga aparato aron makonektar ang imong mga baso.</string>
+    <string name="call_switch_camera">Ibalhin ang camera</string>
+    <string name="call_toggle_transcript">I-toggle ang live transcript</string>
 </resources>

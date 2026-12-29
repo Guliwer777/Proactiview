@@ -97,10 +97,10 @@
     <string name="flashlight_enable">Zaklamp aanzetten</string>
     <string name="flashlight_disable">Zaklamp uitschakelen</string>
     <string name="light_unavailable">Het licht is niet beschikbaar of in gebruik.</string>
-    <string name="call_media_paused">Microfoon, camera en lichten uit.</string>
+    <string name="call_media_paused">Microfoon, video en lichten uit. De assistent voltooit het huidige antwoord en blijft dan stil.</string>
     <string name="call_media_resumed">Hervatten.</string>
     <string name="call_pause_light_error">Microfoon en camera uit. Kon de zaklamp niet uitschakelen.</string>
-    <string name="call_shake_hint">Schud om de microfoon, camera en verlichting uit te schakelen. Schud opnieuw om ze te herstellen.</string>
+    <string name="call_shake_hint">Schud om te pauzeren. De assistent voltooit zijn huidige antwoord en blijft dan stil. Schud opnieuw om door te gaan.</string>
     <string name="voice_catalog_loading">Stemmen voor uw taal laden.</string>
     <string name="voice_catalog_empty">De catalogus bevat geen stemmen die zijn getagd voor uw taal. Standaardstemmen zijn beschikbaar.</string>
     <string name="voice_catalog_error">Kan de spraakcatalogus niet laden. Standaardstemmen zijn beschikbaar.</string>
@@ -222,4 +222,6 @@
     <string name="rayban_failed">Kan geen verbinding maken met de bril. Controleer Meta AI en probeer het opnieuw.</string>
     <string name="rayban_unavailable">Geen video van de bril of de telefooncamera.</string>
     <string name="rayban_bluetooth">Geef toegang tot apparaten in de buurt om uw bril te verbinden.</string>
+    <string name="call_switch_camera">Camera wisselen</string>
+    <string name="call_toggle_transcript">Schakel live transcriptie in</string>
 </resources>

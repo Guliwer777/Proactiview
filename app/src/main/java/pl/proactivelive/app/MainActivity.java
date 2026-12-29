@@ -101,7 +101,8 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
     private static final String CALL_PREPARED_MESSAGE = "call_prepared_message";
     private static final String DEFAULT_CALL_COMMANDS = "photo,flashlight,screen,message,model,echo";
     private static final List<String> ALL_CALL_COMMANDS = List.of(
-            "photo", "flashlight", "screen", "message", "prepared", "model", "echo");
+            "photo", "flashlight", "screen", "message", "prepared", "model", "echo",
+            "microphone", "camera", "lens", "transcript", "end");
     private static final String ALLOW_GOOGLE_SEARCH = "allow_google_search";
     private static final String SETTINGS_MIGRATED = "app_settings_migrated";
     private static final String OPEN_AI_SEARCH_DEFAULT_MIGRATED = "open_ai_search_default_enabled_v1";
@@ -2038,10 +2039,7 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
 
             @Override
             public boolean performAccessibilityAction(View host, int action, Bundle arguments) {
-                if (action == R.id.call_option_photo || action == R.id.call_option_flashlight
-                        || action == R.id.call_option_screen || action == R.id.call_option_message
-                        || action == R.id.call_option_prepared_message
-                        || action == R.id.call_option_model || action == R.id.call_option_echo_protection) {
+                if (call != null && callOptions(true).stream().anyMatch(option -> option.id() == action)) {
                     ActiveCall source = call;
                     host.post(() -> {
                         if (!host.isAttachedToWindow()) return;
@@ -2052,9 +2050,9 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
                 return super.performAccessibilityAction(host, action, arguments);
             }
         });
-        add(content, callOptions, 8);
         transcriptButton = button(R.string.show_transcript, ButtonStyle.SECONDARY, this::toggleTranscript);
-        add(content, transcriptButton, 10);
+        add(content, transcriptButton, 8);
+        add(content, callOptions, 10);
         transcriptPanel = column();
         transcriptPanel.setVisibility(View.GONE);
         add(content, transcriptPanel, 16);
@@ -2075,10 +2073,10 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
                         call.isSharingScreen() ? R.string.screen_share_stop : R.string.screen_share_start,
                         available && (call.isSharingScreen() || call.canShareScreen()), this::toggleScreenSharing),
                 new CallOption(R.id.call_option_message, R.string.call_message_open, R.string.call_message_open,
-                        true, () -> showMessageComposer(null)),
+                        available, () -> showMessageComposer(null)),
                 new CallOption(R.id.call_option_prepared_message, R.string.call_prepared_message_send,
                         R.string.call_prepared_message_send,
-                        !preferences.getString(CALL_PREPARED_MESSAGE, "").trim().isEmpty(), () -> {
+                        available && !preferences.getString(CALL_PREPARED_MESSAGE, "").trim().isEmpty(), () -> {
                     String message = preferences.getString(CALL_PREPARED_MESSAGE, "").trim();
                     if (!message.isEmpty() && !call.sendText(message)) setNotice(R.string.call_message_error);
                 }),
@@ -2089,12 +2087,33 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
                     || option.id() == R.id.call_option_prepared_message
                     || option.id() == R.id.call_option_echo_protection);
         }
+        int microphone = call.wantsMicrophone() ? R.string.mic_mute : R.string.mic_unmute;
+        int camera = call.wantsCamera() ? R.string.camera_disable : R.string.camera_enable;
+        int lens = call.frontCamera ? R.string.switch_to_back : R.string.switch_to_front;
+        int transcript = transcriptPanel.getVisibility() == View.VISIBLE ? R.string.hide_transcript : R.string.show_transcript;
+        options.add(new CallOption(R.id.call_option_microphone, microphone, microphone, available,
+                () -> activatePrimaryControl(microphoneButton)));
+        options.add(new CallOption(R.id.call_option_camera, camera, camera, available,
+                () -> activatePrimaryControl(cameraButton)));
+        options.add(new CallOption(R.id.call_option_lens, lens, lens, cameraLens.isEnabled(),
+                () -> activatePrimaryControl(cameraLens)));
+        options.add(new CallOption(R.id.call_option_transcript, transcript, transcript, true,
+                () -> activatePrimaryControl(transcriptButton)));
+        options.add(new CallOption(R.id.call_option_end, R.string.call_end, R.string.call_end, true, () -> {
+            if (callControlsMenu != null) callControlsMenu.dismiss();
+            finishCall(R.string.call_ended);
+        }));
         if (call.canSwitchModel()) options.add(new CallOption(R.id.call_option_model, R.string.switch_model,
-                R.string.switch_model, true, () -> {
+                R.string.switch_model, available, () -> {
                     if (callControlsMenu != null) callControlsMenu.dismiss();
                     call.switchModel();
                 }));
         return options;
+    }
+
+    private void activatePrimaryControl(View control) {
+        if (callControlsMenu != null) callControlsMenu.dismiss();
+        control.performClick();
     }
 
     private List<CallOption> callOptions(boolean actions) {
@@ -2129,6 +2148,11 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
         if (id == R.id.call_option_message) return "message";
         if (id == R.id.call_option_prepared_message) return "prepared";
         if (id == R.id.call_option_model) return "model";
+        if (id == R.id.call_option_microphone) return "microphone";
+        if (id == R.id.call_option_camera) return "camera";
+        if (id == R.id.call_option_lens) return "lens";
+        if (id == R.id.call_option_transcript) return "transcript";
+        if (id == R.id.call_option_end) return "end";
         return "echo";
     }
 
@@ -2140,6 +2164,11 @@ public final class MainActivity extends Activity implements ActiveCall.Listener 
             case "message" -> R.string.call_message_open;
             case "prepared" -> R.string.call_prepared_message_send;
             case "model" -> R.string.switch_model;
+            case "microphone" -> R.string.call_toggle_microphone;
+            case "camera" -> R.string.call_toggle_camera;
+            case "lens" -> R.string.call_switch_camera;
+            case "transcript" -> R.string.call_toggle_transcript;
+            case "end" -> R.string.call_end;
             default -> R.string.call_toggle_echo_protection;
         };
     }

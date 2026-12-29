@@ -97,10 +97,10 @@
     <string name="flashlight_enable">Chiroqni yoqing</string>
     <string name="flashlight_disable">Chiroqni o\'chiring</string>
     <string name="light_unavailable">Chiroq mavjud emas yoki foydalanilmayapti.</string>
-    <string name="call_media_paused">Mikrofon, kamera va chiroqlar o\'chdi.</string>
+    <string name="call_media_paused">Mikrofon, video va chiroqlar o\'chirilgan. Yordamchi hozirgi javobini tugatadi, keyin jim bo\'ladi.</string>
     <string name="call_media_resumed">Davom etilmoqda.</string>
     <string name="call_pause_light_error">Mikrofon va kamera o\'chirilgan. Chiroqni o‘chirib bo‘lmadi.</string>
-    <string name="call_shake_hint">Mikrofon, kamera va chiroqlarni o\'chirish uchun silkiting. Ularni tiklash uchun yana silkiting.</string>
+    <string name="call_shake_hint">To\'xtatib turish uchun silkiting. Yordamchi hozirgi javobini tugatadi, keyin jim turadi. Davom etish uchun yana silkiting.</string>
     <string name="voice_catalog_loading">Tilingiz uchun ovozlar yuklanmoqda.</string>
     <string name="voice_catalog_empty">Katalogda tilingiz uchun teglangan ovozlar yo\'q. Standart ovozlar mavjud.</string>
     <string name="voice_catalog_error">Ovozli katalogni yuklab bo‘lmadi. Standart ovozlar mavjud.</string>
@@ -222,4 +222,6 @@
     <string name="rayban_failed">Ko‘zoynakga ulanib bo‘lmadi. Meta AI-ni tekshiring va qaytadan urinib ko\'ring.</string>
     <string name="rayban_unavailable">Ko\'zoynak yoki telefon kamerasidan video yo\'q.</string>
     <string name="rayban_bluetooth">Ko\'zoynakni ulash uchun yaqin-atrofdagi qurilmalarga kirishga ruxsat bering.</string>
+    <string name="call_switch_camera">Kamerani almashtiring</string>
+    <string name="call_toggle_transcript">Jonli transkripsiyani yoqish/o‘chirish</string>
 </resources>

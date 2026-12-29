@@ -140,7 +140,7 @@
 "call.state_ended" = "Perbualan tamat.";
 "call.microphone_permission_error" = "Benarkan akses mikrofon dalam Tetapan untuk memulakan perbualan.";
 "call.media_resumed" = "Menyambung semula.";
-"call.media_paused" = "Mikrofon, kamera dan lampu padam.";
+"call.media_paused" = "Mikrofon, video dan lampu dimatikan. Pembantu akan menyelesaikan balasan semasanya, kemudian berdiam diri.";
 "call.default_name" = "Perbualan";
 "call.state_failed" = "Ralat: %@";
 "call.screen_start" = "Kongsi skrin utama";
@@ -184,7 +184,7 @@
 "openai_api_key" = "kunci API";
 "welcome_start" = "Mari mula";
 "call.options" = "Lebih banyak kawalan perbualan";
-"release_notes" = "Pada iPhone, Gemini Live Duplex kini menggunakan WebRTC untuk mengurangkan kelewatan audio. Pada iOS dan Android, anda boleh menyambungkan cermin mata Ray-Ban Meta dalam Tetapan dan menggunakan kamera mereka semasa panggilan. Akses memerlukan jemputan ke Meta beta. Terima kasih kepada Guliwer777 kerana melaksanakan WebRTC untuk Gemini Live Duplex dan sokongan untuk cermin mata Ray-Ban Meta pada iOS.\n\nMulakan perbualan tanpa menyimpannya dalam sejarah, walaupun anda menukar model. Nama model aktif dipaparkan dahulu. Satu butang menukar kamera telefon.\n\nLaporkan masalah melalui e-mel. Anda boleh mengecualikan log dan tetapan. Log setempat menunjukkan perlindungan gema dan masa hingga saat, maksimum 24 jam dan 1 MB.\n\nAndroid mempunyai tab sejarah tersendiri. Windows juga mengesan binaan lebih baharu bagi versi yang sama.\n\nVersi dan pencipta apl kini disenaraikan dalam bahagian Bantuan dan hubungan.";
+"release_notes" = "Gemini Live Duplex kini mengendalikan arahan yang dituturkan dengan lebih dipercayai. Cuba sebut \"Tamatkan perbualan\" atau \"Ambil foto\". Pada Android dan iOS, anda juga boleh menyebut \"Hidupkan lampu suluh\" atau \"Matikan lampu suluh\".\n\nPada Android, iPhone dan iPad, transkrip langsung dan Lagi kawalan perbualan telah bertukar tempat. Dalam Tetapan, anda boleh menambah mikrofon, kamera, penukaran kamera, transkrip langsung dan menamatkan perbualan pada menu dan tindakan pembaca skrin. Pilihan sedia ada anda kekal pada tempatnya.\n\nGoncang untuk menghentikan perbualan. Pembantu menyelesaikan balasan semasanya dan kekal senyap sehingga anda bergegar lagi.\n\nPada iPhone, Gemini Live Duplex kini menggunakan WebRTC untuk mengurangkan kelewatan audio. Pada iOS dan Android, anda boleh menyambungkan cermin mata Ray-Ban Meta dalam Tetapan dan menggunakan kamera mereka semasa panggilan. Akses memerlukan jemputan ke Meta beta. Terima kasih kepada Guliwer777 kerana melaksanakan WebRTC untuk Gemini Live Duplex dan sokongan untuk cermin mata Ray-Ban Meta pada iOS.\n\nMulakan perbualan tanpa menyimpannya dalam sejarah, walaupun anda menukar model. Nama model aktif dipaparkan dahulu. Satu butang menukar kamera telefon.\n\nLaporkan masalah melalui e-mel. Anda boleh mengecualikan log dan tetapan. Log setempat menunjukkan perlindungan gema dan masa hingga saat, maksimum 24 jam dan 1 MB.\n\nAndroid mempunyai tab sejarah tersendiri. Windows juga mengesan binaan lebih baharu bagi versi yang sama.\n\nVersi dan pencipta apl kini disenaraikan dalam bahagian Bantuan dan hubungan.";
 "welcome.description" = "Berbual secara langsung dengan pembantu dan dengar penerangan tentang apa yang dilihat kamera. Bergantung pada model, anda juga boleh mendengar tentang perubahan penting tanpa bertanya.";
 "call.toggle_microphone" = "Redam mikrofon / Nyahredam mikrofon";
 "call.toggle_camera" = "Hidupkan kamera / Matikan kamera";

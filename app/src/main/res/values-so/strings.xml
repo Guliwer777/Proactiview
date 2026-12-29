@@ -97,10 +97,10 @@
     <string name="flashlight_enable">Daar toosh</string>
     <string name="flashlight_disable">Dami toosh</string>
     <string name="light_unavailable">Iftiinku lama heli karo ama waa la isticmaalayaa.</string>
-    <string name="call_media_paused">Makarafoonka, kamarada iyo nalka damsan</string>
+    <string name="call_media_paused">Makarafoonka, muqaalka iyo nalka damsan Kaaliyaha ayaa dhamayn doona jawaabtiisa hadda, ka dibna iska aamus.</string>
     <string name="call_media_resumed">Dib u bilaabaya</string>
     <string name="call_pause_light_error">Makarafoonka iyo kamarada ayaa dansan. Waa dami kari waayay tooshashka</string>
-    <string name="call_shake_hint">Rux si aad u damiso makarafoonka, kamarada iyo nalalka. Mar kale rux si aad u soo celiso.</string>
+    <string name="call_shake_hint">Rux si aad u hakiso Kaaliyaha wuxuu dhammeeyaa jawaabtiisa hadda, ka dibna iska aamusa. Mar kale rux si aad dib ugu bilowdo.</string>
     <string name="voice_catalog_loading">U soo shubaya codadka luqadaada</string>
     <string name="voice_catalog_empty">Buug-yaraha ma laha codad loogu calaamadeeyay luqadaada. Codadka caadiga ah waa la heli karaa.</string>
     <string name="voice_catalog_error">Waa la rari waayay liiska codka Codadka caadiga ah waa la heli karaa.</string>
@@ -222,4 +222,6 @@
     <string name="rayban_failed">Waa lagu xidhi waayey muraayadaha Hubi Meta AI oo isku day mar kale.</string>
     <string name="rayban_unavailable">Ma jiro muuqaal ka soo baxay muraayadaha ama kamarada taleefanka.</string>
     <string name="rayban_bluetooth">Oggolow gelitaanka aaladaha kuu dhow si aad ugu xidho muraayadahaaga.</string>
+    <string name="call_switch_camera">Bedel kamarada</string>
+    <string name="call_toggle_transcript">Beddel qoraalka tooska ah</string>
 </resources>

@@ -97,10 +97,10 @@
     <string name="flashlight_enable">Slå på ficklampan</string>
     <string name="flashlight_disable">Stäng av ficklampan</string>
     <string name="light_unavailable">Lampan är inte tillgänglig eller används.</string>
-    <string name="call_media_paused">Mikrofon, kamera och lampor släckta.</string>
+    <string name="call_media_paused">Mikrofon, video och lampor släckta. Assistenten avslutar sitt nuvarande svar och håller sedan tyst.</string>
     <string name="call_media_resumed">Återupptar.</string>
     <string name="call_pause_light_error">Mikrofon och kamera avstängda. Det gick inte att stänga av ficklampan.</string>
-    <string name="call_shake_hint">Skaka för att stänga av mikrofonen, kameran och lamporna. Skaka igen för att återställa dem.</string>
+    <string name="call_shake_hint">Skaka för att pausa. Assistenten avslutar sitt nuvarande svar och är sedan tyst. Skaka igen för att fortsätta.</string>
     <string name="voice_catalog_loading">Laddar röster för ditt språk.</string>
     <string name="voice_catalog_empty">Katalogen har inga röster taggade för ditt språk. Standardröster är tillgängliga.</string>
     <string name="voice_catalog_error">Det gick inte att ladda röstkatalogen. Standardröster är tillgängliga.</string>
@@ -222,4 +222,6 @@
     <string name="rayban_failed">Kunde inte ansluta till glasögonen. Kontrollera Meta AI och försök igen.</string>
     <string name="rayban_unavailable">Ingen video från glasögonen eller telefonkameran.</string>
     <string name="rayban_bluetooth">Tillåt åtkomst till enheter i närheten för att ansluta dina glasögon.</string>
+    <string name="call_switch_camera">Byt kamera</string>
+    <string name="call_toggle_transcript">Växla direktavskrift</string>
 </resources>

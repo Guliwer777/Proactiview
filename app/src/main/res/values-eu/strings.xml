@@ -97,10 +97,10 @@
     <string name="flashlight_enable">Piztu linterna</string>
     <string name="flashlight_disable">Itzali linterna</string>
     <string name="light_unavailable">Argia ez dago erabilgarri edo erabiltzen ari.</string>
-    <string name="call_media_paused">Mikrofonoa, kamera eta argiak itzalita.</string>
+    <string name="call_media_paused">Mikrofonoa, bideoa eta argiak itzalita. Laguntzaileak uneko erantzuna amaituko du, eta isilik geratuko da.</string>
     <string name="call_media_resumed">Berrekiten.</string>
     <string name="call_pause_light_error">Mikrofonoa eta kamera itzalita. Ezin izan da linterna itzali.</string>
-    <string name="call_shake_hint">Astindu mikrofonoa, kamera eta argiak itzaltzeko. Astindu berriro haiek leheneratzeko.</string>
+    <string name="call_shake_hint">Astindu eteteko. Laguntzaileak uneko erantzuna amaitzen du, eta isilik geratzen da. Berriro astindu berriro hasteko.</string>
     <string name="voice_catalog_loading">Zure hizkuntzarako ahotsak kargatzen.</string>
     <string name="voice_catalog_empty">Katalogoak ez du zure hizkuntzarako etiketatutako ahotsik. Ahots estandarrak eskuragarri daude.</string>
     <string name="voice_catalog_error">Ezin izan da ahots-katalogoa kargatu. Ahots estandarrak eskuragarri daude.</string>
@@ -222,4 +222,6 @@
     <string name="rayban_failed">Ezin izan da betaurrekoetara konektatu. Egiaztatu Meta AI eta saiatu berriro.</string>
     <string name="rayban_unavailable">Ez dago betaurrekoetatik edo telefonoko kameratik ateratako bideorik.</string>
     <string name="rayban_bluetooth">Baimendu inguruko gailuetara sarbidea betaurrekoak konektatzeko.</string>
+    <string name="call_switch_camera">Aldatu kamera</string>
+    <string name="call_toggle_transcript">Aldatu zuzeneko transkripzioa</string>
 </resources>

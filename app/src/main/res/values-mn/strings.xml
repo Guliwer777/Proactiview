@@ -97,10 +97,10 @@
     <string name="flashlight_enable">Гар чийдэн асаана уу</string>
     <string name="flashlight_disable">Гар чийдэнг унтраа</string>
     <string name="light_unavailable">Гэрэл байхгүй эсвэл ашиглаж байна.</string>
-    <string name="call_media_paused">Микрофон, камер, гэрэл унтарсан.</string>
+    <string name="call_media_paused">Микрофон, видео, гэрэл унтарсан. Туслах одоогийн хариултаа дуусгаад чимээгүй байх болно.</string>
     <string name="call_media_resumed">Үргэлжлүүлж байна.</string>
     <string name="call_pause_light_error">Микрофон, камер унтарсан. Гар чийдэнг унтрааж чадсангүй.</string>
-    <string name="call_shake_hint">Микрофон, камер, гэрлийг унтраахын тулд сэгсэрнэ үү. Тэднийг сэргээхийн тулд дахин сэгсэрнэ үү.</string>
+    <string name="call_shake_hint">Түр зогсоохын тулд сэгсэрнэ үү. Туслах одоогийн хариултаа дуусгаад чимээгүй байна. Үргэлжлүүлэхийн тулд дахин сэгсэрнэ үү.</string>
     <string name="voice_catalog_loading">Таны хэлэнд зориулсан дуу хоолойг ачаалж байна.</string>
     <string name="voice_catalog_empty">Каталогт таны хэлээр тэмдэглэсэн дуу хоолой байхгүй. Стандарт дуу хоолой боломжтой.</string>
     <string name="voice_catalog_error">Дуут каталогийг ачаалж чадсангүй. Стандарт дуу хоолой боломжтой.</string>
@@ -222,4 +222,6 @@
     <string name="rayban_failed">Нүдний шилтэй холбогдож чадсангүй. Meta AI-г шалгаад дахин оролдоно уу.</string>
     <string name="rayban_unavailable">Нүдний шил эсвэл утасны камераас ямар ч видео байхгүй.</string>
     <string name="rayban_bluetooth">Нүдний шилээ холбохын тулд ойролцоох төхөөрөмжүүдэд хандахыг зөвшөөрнө үү.</string>
+    <string name="call_switch_camera">Камер солих</string>
+    <string name="call_toggle_transcript">Шууд хуулбарыг асаах/унтраах</string>
 </resources>

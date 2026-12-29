@@ -97,10 +97,10 @@
     <string name="flashlight_enable">Bật đèn pin</string>
     <string name="flashlight_disable">Tắt đèn pin</string>
     <string name="light_unavailable">Đèn không có sẵn hoặc đang được sử dụng.</string>
-    <string name="call_media_paused">Microphone, camera và đèn tắt.</string>
+    <string name="call_media_paused">Tắt micro, video và đèn. Trợ lý sẽ hoàn thành câu trả lời hiện tại rồi giữ im lặng.</string>
     <string name="call_media_resumed">Đang tiếp tục.</string>
     <string name="call_pause_light_error">Tắt micrô và camera. Không thể tắt đèn pin.</string>
-    <string name="call_shake_hint">Lắc để tắt micro, camera và đèn. Lắc lại để khôi phục chúng.</string>
+    <string name="call_shake_hint">Lắc để tạm dừng. Trợ lý hoàn thành câu trả lời hiện tại rồi giữ im lặng. Lắc lại để tiếp tục.</string>
     <string name="voice_catalog_loading">Đang tải giọng nói cho ngôn ngữ của bạn.</string>
     <string name="voice_catalog_empty">Danh mục không có giọng nói nào được gắn thẻ cho ngôn ngữ của bạn. Giọng nói tiêu chuẩn có sẵn.</string>
     <string name="voice_catalog_error">Không thể tải danh mục giọng nói. Giọng nói tiêu chuẩn có sẵn.</string>
@@ -222,4 +222,6 @@
     <string name="rayban_failed">Không thể kết nối với kính. Hãy kiểm tra Meta AI và thử lại.</string>
     <string name="rayban_unavailable">Không có video từ kính hoặc camera điện thoại.</string>
     <string name="rayban_bluetooth">Cho phép truy cập vào các thiết bị lân cận để kết nối kính của bạn.</string>
+    <string name="call_switch_camera">Chuyển đổi máy ảnh</string>
+    <string name="call_toggle_transcript">Chuyển đổi bản ghi trực tiếp</string>
 </resources>

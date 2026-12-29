@@ -106,6 +106,9 @@ async function open(withoutDevices = false) {
         remotePlayback.muted = !isWebKit;
         remotePlayback.srcObject = stream;
         if (isWebKit) {
+            replyPause = makeReplyPause(remotePlayback, () => tell("reply-muted"));
+            replyPause.attach(stream, context);
+            replyPause.set(replyPaused);
             try {
                 await remotePlayback.play();
                 if (!closing) tell("playback-ready");
@@ -256,7 +259,7 @@ async function resumeAudio(token) {
     track.enabled = true;
     microphoneAttached = true;
     if (remotePlayback) {
-        remotePlayback.muted = false;
+        remotePlayback.muted = replyPause?.muted ?? false;
         await remotePlayback.play().catch(() => {});
     }
     sendEvent({ type: "session.input_audio.unmute" });
@@ -302,6 +305,7 @@ document.addEventListener("visibilitychange", () => {
     if (document.visibilityState === "visible") recoverMicrophone();
 });
 
+let replyPause, replyPaused = false;
 function pauseSessionAudio(token) {
     resetAudio(token);
     if (remotePlayback) remotePlayback.muted = true;
@@ -414,6 +418,7 @@ function dispose() {
     disposed = true;
     close();
     if (remotePlayback) {
+        replyPause?.detach();
         remotePlayback.pause();
         remotePlayback.srcObject = null;
     }
@@ -430,6 +435,10 @@ host.addEventListener("message", async ({ data: command }) => {
             case "answer": await peer.setRemoteDescription({ type: "answer", sdp: command.sdp }); break;
             case "reset-audio": resetAudio(command.token); break;
             case "pause-session-audio": pauseSessionAudio(command.token); break;
+            case "reply-pause":
+                replyPaused = command.paused;
+                replyPause?.set(replyPaused);
+                break;
             case "resume-audio": await resumeAudio(command.token); break;
             case "reset-video": resetVideo(command.token); break;
             case "audio": pushAudio(command.token, command.data); break;

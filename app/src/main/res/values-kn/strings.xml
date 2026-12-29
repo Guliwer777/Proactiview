@@ -97,10 +97,10 @@
     <string name="flashlight_enable">ಬ್ಯಾಟರಿ ದೀಪವನ್ನು ಆನ್ ಮಾಡಿ</string>
     <string name="flashlight_disable">ಬ್ಯಾಟರಿ ದೀಪವನ್ನು ಆಫ್ ಮಾಡಿ</string>
     <string name="light_unavailable">ಬೆಳಕು ಲಭ್ಯವಿಲ್ಲ ಅಥವಾ ಬಳಕೆಯಲ್ಲಿದೆ.</string>
-    <string name="call_media_paused">ಮೈಕ್ರೊಫೋನ್, ಕ್ಯಾಮರಾ ಮತ್ತು ದೀಪಗಳು ಆಫ್.</string>
+    <string name="call_media_paused">ಮೈಕ್ರೊಫೋನ್, ವಿಡಿಯೋ ಮತ್ತು ಲೈಟ್‌ಗಳು ಆಫ್. ಅಸಿಸ್ಟೆಂಟ್ ತನ್ನ ಪ್ರಸ್ತುತ ಪ್ರತ್ಯುತ್ತರವನ್ನು ಮುಗಿಸುತ್ತಾನೆ, ನಂತರ ಮೌನವಾಗಿರಿ.</string>
     <string name="call_media_resumed">ಪುನರಾರಂಭಿಸಲಾಗುತ್ತಿದೆ.</string>
     <string name="call_pause_light_error">ಮೈಕ್ರೊಫೋನ್ ಮತ್ತು ಕ್ಯಾಮರಾ ಆಫ್ ಆಗಿದೆ. ಬ್ಯಾಟರಿ ದೀಪವನ್ನು ಆಫ್ ಮಾಡಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ.</string>
-    <string name="call_shake_hint">ಮೈಕ್ರೊಫೋನ್, ಕ್ಯಾಮರಾ ಮತ್ತು ದೀಪಗಳನ್ನು ಆಫ್ ಮಾಡಲು ಅಲ್ಲಾಡಿಸಿ. ಅವುಗಳನ್ನು ಪುನಃಸ್ಥಾಪಿಸಲು ಮತ್ತೆ ಅಲ್ಲಾಡಿಸಿ.</string>
+    <string name="call_shake_hint">ವಿರಾಮಗೊಳಿಸಲು ಅಲ್ಲಾಡಿಸಿ. ಸಹಾಯಕ ತನ್ನ ಪ್ರಸ್ತುತ ಪ್ರತ್ಯುತ್ತರವನ್ನು ಮುಗಿಸುತ್ತಾನೆ, ನಂತರ ಮೌನವಾಗಿರುತ್ತಾನೆ. ಪುನರಾರಂಭಿಸಲು ಮತ್ತೆ ಅಲ್ಲಾಡಿಸಿ.</string>
     <string name="voice_catalog_loading">ನಿಮ್ಮ ಭಾಷೆಗೆ ಧ್ವನಿಗಳನ್ನು ಲೋಡ್ ಮಾಡಲಾಗುತ್ತಿದೆ.</string>
     <string name="voice_catalog_empty">ಕ್ಯಾಟಲಾಗ್ ನಿಮ್ಮ ಭಾಷೆಗೆ ಯಾವುದೇ ಧ್ವನಿಗಳನ್ನು ಟ್ಯಾಗ್ ಮಾಡಿಲ್ಲ. ಪ್ರಮಾಣಿತ ಧ್ವನಿಗಳು ಲಭ್ಯವಿದೆ.</string>
     <string name="voice_catalog_error">ಧ್ವನಿ ಕ್ಯಾಟಲಾಗ್ ಅನ್ನು ಲೋಡ್ ಮಾಡಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ. ಪ್ರಮಾಣಿತ ಧ್ವನಿಗಳು ಲಭ್ಯವಿದೆ.</string>
@@ -222,4 +222,6 @@
     <string name="rayban_failed">ಕನ್ನಡಕಕ್ಕೆ ಸಂಪರ್ಕಿಸಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ. Meta AI ಪರಿಶೀಲಿಸಿ ಹಾಗೂ ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ.</string>
     <string name="rayban_unavailable">ಕನ್ನಡಕ ಅಥವಾ ಫೋನ್ ಕ್ಯಾಮರಾದಿಂದ ಯಾವುದೇ ವೀಡಿಯೊ ಇಲ್ಲ.</string>
     <string name="rayban_bluetooth">ನಿಮ್ಮ ಕನ್ನಡಕವನ್ನು ಸಂಪರ್ಕಿಸಲು ಹತ್ತಿರದ ಸಾಧನಗಳಿಗೆ ಪ್ರವೇಶವನ್ನು ಅನುಮತಿಸಿ.</string>
+    <string name="call_switch_camera">ಕ್ಯಾಮರಾ ಬದಲಿಸಿ</string>
+    <string name="call_toggle_transcript">ಲೈವ್ ಪ್ರತಿಲೇಖನವನ್ನು ಟಾಗಲ್ ಮಾಡಿ</string>
 </resources>

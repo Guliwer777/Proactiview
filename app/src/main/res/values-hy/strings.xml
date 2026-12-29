@@ -97,10 +97,10 @@
     <string name="flashlight_enable">Միացրեք լապտերը</string>
     <string name="flashlight_disable">Անջատեք լապտերը</string>
     <string name="light_unavailable">Լույսը հասանելի չէ կամ օգտագործվում է:</string>
-    <string name="call_media_paused">Խոսափող, տեսախցիկ և լույսերն անջատված են։</string>
+    <string name="call_media_paused">Խոսափող, վիդեո և լույսերն անջատված են: Օգնականը կավարտի իր ընթացիկ պատասխանը, ապա լռի:</string>
     <string name="call_media_resumed">Վերսկսվում է.</string>
     <string name="call_pause_light_error">Խոսափողն ու տեսախցիկը անջատված են։ Չհաջողվեց անջատել լապտերը:</string>
-    <string name="call_shake_hint">Թափահարեք՝ խոսափողը, տեսախցիկը և լույսերն անջատելու համար: Կրկին թափահարեք դրանք վերականգնելու համար:</string>
+    <string name="call_shake_hint">Թափահարել դադարի համար: Օգնականն ավարտում է իր ընթացիկ պատասխանը, այնուհետև լռում է: Կրկին թափահարեք՝ վերսկսելու համար:</string>
     <string name="voice_catalog_loading">Ձայների բեռնում ձեր լեզվի համար:</string>
     <string name="voice_catalog_empty">Կատալոգը չունի ձեր լեզվի համար հատկորոշված ​​ձայներ: Ստանդարտ ձայները հասանելի են:</string>
     <string name="voice_catalog_error">Չհաջողվեց բեռնել ձայնային կատալոգը: Ստանդարտ ձայները հասանելի են:</string>
@@ -222,4 +222,6 @@
     <string name="rayban_failed">Չհաջողվեց միանալ ակնոցներին: Ստուգեք Meta AI-ն և նորից փորձեք:</string>
     <string name="rayban_unavailable">Ակնոցներից կամ հեռախոսի տեսախցիկից տեսագրություն չկա:</string>
     <string name="rayban_bluetooth">Թույլ տվեք մուտք գործել մոտակա սարքեր՝ ձեր ակնոցները միացնելու համար:</string>
+    <string name="call_switch_camera">Փոխարկել տեսախցիկը</string>
+    <string name="call_toggle_transcript">Միացնել ուղիղ հեռարձակումը</string>
 </resources>

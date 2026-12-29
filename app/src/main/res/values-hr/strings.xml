@@ -97,10 +97,10 @@
     <string name="flashlight_enable">Uključi svjetiljku</string>
     <string name="flashlight_disable">Isključi svjetiljku</string>
     <string name="light_unavailable">Svjetlo nije dostupno ili se koristi.</string>
-    <string name="call_media_paused">Mikrofon, kamera i svjetla isključeni.</string>
+    <string name="call_media_paused">Mikrofon, video i svjetla isključeni. Pomoćnik će završiti svoj trenutni odgovor, a zatim će šutjeti.</string>
     <string name="call_media_resumed">Nastavak.</string>
     <string name="call_pause_light_error">Mikrofon i kamera isključeni. Nije moguće isključiti svjetiljku.</string>
-    <string name="call_shake_hint">Protresite kako biste isključili mikrofon, kameru i svjetla. Ponovno protresite kako biste ih obnovili.</string>
+    <string name="call_shake_hint">Protresite za pauzu. Pomoćnik završava svoj trenutni odgovor, a zatim ostaje tih. Ponovno protresite za nastavak.</string>
     <string name="voice_catalog_loading">Učitavanje glasova za vaš jezik.</string>
     <string name="voice_catalog_empty">U katalogu nema glasova označenih za vaš jezik. Dostupni su standardni glasovi.</string>
     <string name="voice_catalog_error">Nije moguće učitati glasovni katalog. Dostupni su standardni glasovi.</string>
@@ -222,4 +222,6 @@
     <string name="rayban_failed">Nije moguće povezati se s naočalama. Provjerite Meta AI i pokušajte ponovno.</string>
     <string name="rayban_unavailable">Nema videa s naočala ili kamere telefona.</string>
     <string name="rayban_bluetooth">Dopustite pristup uređajima u blizini za povezivanje naočala.</string>
+    <string name="call_switch_camera">Promijeni kameru</string>
+    <string name="call_toggle_transcript">Uključi/isključi transkript uživo</string>
 </resources>

@@ -2,19 +2,20 @@ import Foundation
 
 enum CallControlCommand: String, Codable, CaseIterable, Identifiable, Sendable {
     case photo, flashlight, screen, message, preparedMessage, model, echoProtection
+    case microphone, camera, lens, transcript, end
 
     var id: String { rawValue }
 
     static var platformCommands: [Self] {
         #if os(macOS) || os(iOS)
-        [.photo, .flashlight, .screen, .message, .preparedMessage, .model, .echoProtection]
+        allCases
         #else
-        [.photo, .flashlight, .message, .preparedMessage, .model, .echoProtection]
+        allCases.filter { $0 != .screen }
         #endif
     }
 
     static var defaultCommands: [Self] {
-        platformCommands.filter { $0 != .preparedMessage }
+        platformCommands.filter { [.photo, .flashlight, .screen, .message, .model, .echoProtection].contains($0) }
     }
 }
 

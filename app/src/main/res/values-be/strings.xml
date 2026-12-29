@@ -97,10 +97,10 @@
     <string name="flashlight_enable">Уключыце ліхтарык</string>
     <string name="flashlight_disable">Выключыць ліхтарык</string>
     <string name="light_unavailable">Святло недаступнае або выкарыстоўваецца.</string>
-    <string name="call_media_paused">Мікрафон, камера і святло выключаны.</string>
+    <string name="call_media_paused">Выключаны мікрафон, відэа і святло. Памочнік скончыць свой бягучы адказ, затым маўчыць.</string>
     <string name="call_media_resumed">Аднаўленне.</string>
     <string name="call_pause_light_error">Мікрафон і камера выключаны. Не атрымалася выключыць ліхтарык.</string>
-    <string name="call_shake_hint">Страсяніце, каб выключыць мікрафон, камеру і святло. Падтрасіце яшчэ раз, каб аднавіць іх.</string>
+    <string name="call_shake_hint">Страсянуць, каб зрабіць паўзу. Памочнік завяршае свой бягучы адказ, затым маўчыць. Падтрасіце яшчэ раз, каб працягнуць.</string>
     <string name="voice_catalog_loading">Загрузка галасоў для вашай мовы.</string>
     <string name="voice_catalog_empty">У каталогу няма галасоў, пазначаных для вашай мовы. Даступныя стандартныя галасы.</string>
     <string name="voice_catalog_error">Не атрымалася загрузіць галасавы каталог. Даступныя стандартныя галасы.</string>
@@ -222,4 +222,6 @@
     <string name="rayban_failed">Не ўдалося падключыцца да акуляраў. Праверце Meta AI і паўтарыце спробу.</string>
     <string name="rayban_unavailable">Няма відэа з акуляраў і камеры тэлефона.</string>
     <string name="rayban_bluetooth">Дазвольце доступ да прылад паблізу, каб падключыць акуляры.</string>
+    <string name="call_switch_camera">Пераключыць камеру</string>
+    <string name="call_toggle_transcript">Пераключыць жывую расшыфроўку</string>
 </resources>

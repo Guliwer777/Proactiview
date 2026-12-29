@@ -97,10 +97,10 @@
     <string name="flashlight_enable">फ्लॅशलाइट चालू करा</string>
     <string name="flashlight_disable">फ्लॅशलाइट बंद करा</string>
     <string name="light_unavailable">प्रकाश अनुपलब्ध किंवा वापरात आहे.</string>
-    <string name="call_media_paused">मायक्रोफोन, कॅमेरा आणि दिवे बंद.</string>
+    <string name="call_media_paused">मायक्रोफोन, व्हिडिओ आणि दिवे बंद. सहाय्यक त्याचे वर्तमान उत्तर पूर्ण करेल, नंतर शांत रहा.</string>
     <string name="call_media_resumed">पुन्हा सुरू करत आहे.</string>
     <string name="call_pause_light_error">मायक्रोफोन आणि कॅमेरा बंद. फ्लॅशलाइट बंद करू शकलो नाही.</string>
-    <string name="call_shake_hint">मायक्रोफोन, कॅमेरा आणि दिवे बंद करण्यासाठी शेक करा. त्यांना पुनर्संचयित करण्यासाठी पुन्हा हलवा.</string>
+    <string name="call_shake_hint">विराम देण्यासाठी हलवा. सहाय्यक त्याचे वर्तमान उत्तर पूर्ण करतो, नंतर शांत राहतो. पुन्हा सुरू करण्यासाठी पुन्हा हलवा.</string>
     <string name="voice_catalog_loading">तुमच्या भाषेसाठी आवाज लोड करत आहे.</string>
     <string name="voice_catalog_empty">कॅटलॉगमध्ये तुमच्या भाषेसाठी कोणतेही आवाज टॅग केलेले नाहीत. मानक आवाज उपलब्ध आहेत.</string>
     <string name="voice_catalog_error">व्हॉइस कॅटलॉग लोड करू शकलो नाही. मानक आवाज उपलब्ध आहेत.</string>
@@ -222,4 +222,6 @@
     <string name="rayban_failed">चष्मा जोडू शकलो नाही. Meta AI तपासा आणि पुन्हा प्रयत्न करा.</string>
     <string name="rayban_unavailable">चष्मा किंवा फोन कॅमेऱ्यातील कोणताही व्हिडिओ नाही.</string>
     <string name="rayban_bluetooth">तुमचा चष्मा जोडण्यासाठी जवळपासच्या डिव्हाइसेसना प्रवेश द्या.</string>
+    <string name="call_switch_camera">कॅमेरा स्विच करा</string>
+    <string name="call_toggle_transcript">थेट प्रतिलेख टॉगल करा</string>
 </resources>

@@ -97,10 +97,10 @@
     <string name="flashlight_enable">Įjunkite žibintuvėlį</string>
     <string name="flashlight_disable">Išjunkite žibintuvėlį</string>
     <string name="light_unavailable">Šviestuvas neprieinamas arba yra naudojamas.</string>
-    <string name="call_media_paused">Mikrofonas, kamera ir apšvietimas išjungtas.</string>
+    <string name="call_media_paused">Mikrofonas, vaizdo įrašas ir lemputės išjungtos. Padėjėjas baigs dabartinį atsakymą, tada tylės.</string>
     <string name="call_media_resumed">Tęsiama.</string>
     <string name="call_pause_light_error">Mikrofonas ir kamera išjungti. Nepavyko išjungti žibintuvėlio.</string>
-    <string name="call_shake_hint">Pakratykite, kad išjungtumėte mikrofoną, kamerą ir šviesas. Dar kartą pakratykite, kad juos atkurtumėte.</string>
+    <string name="call_shake_hint">Papurtykite, kad pristabdytumėte. Padėjėjas baigia dabartinį atsakymą, tada tyli. Dar kartą pakratykite, kad tęstumėte.</string>
     <string name="voice_catalog_loading">Įkeliami jūsų kalbos balsai.</string>
     <string name="voice_catalog_empty">Kataloge nėra balsų, pažymėtų jūsų kalba. Galimi standartiniai balsai.</string>
     <string name="voice_catalog_error">Nepavyko įkelti balso katalogo. Galimi standartiniai balsai.</string>
@@ -222,4 +222,6 @@
     <string name="rayban_failed">Nepavyko prisijungti prie akinių. Patikrinkite Meta AI ir bandykite dar kartą.</string>
     <string name="rayban_unavailable">Nėra vaizdo iš akinių ar telefono kameros.</string>
     <string name="rayban_bluetooth">Leiskite pasiekti netoliese esančius įrenginius, kad galėtumėte prijungti akinius.</string>
+    <string name="call_switch_camera">Perjungti kamerą</string>
+    <string name="call_toggle_transcript">Perjungti tiesioginį nuorašą</string>
 </resources>

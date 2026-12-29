@@ -42,6 +42,7 @@ internal sealed partial class MainWindow : Window
     private bool closingRequested;
     private bool pendingCall;
     private bool preparingReport;
+    private readonly ReportMail.Composer? reportComposer;
     private bool transferringBackup;
     private Window? dialog;
     private Action? back;
@@ -52,8 +53,9 @@ internal sealed partial class MainWindow : Window
     private Conversation? pendingConversation;
     private bool pendingFavorites;
 
-    public MainWindow(bool startCall, LocalStore? store = null)
+    public MainWindow(bool startCall, LocalStore? store = null, ReportMail.Composer? reportComposer = null)
     {
+        this.reportComposer = reportComposer;
         this.store = store ?? new LocalStore();
         this.store.Diagnostics.Record(DiagnosticEvent.AppStarted);
         var readFailed = false;
@@ -275,7 +277,9 @@ internal sealed partial class MainWindow : Window
         if (releaseNotesPending) ShowWhatsNew(true);
     }
 
-    private void ShowHelp()
+    private void ShowHelp() => ShowHelpPage(false);
+
+    private void ShowHelpPage(bool focusReport)
     {
         var content = Column();
         content.Children.Add(Heading(strings["help_contact"]));
@@ -283,9 +287,7 @@ internal sealed partial class MainWindow : Window
         content.Children.Add(tips);
         content.Children.Add(Button("whats_new", () => ShowWhatsNew(false)));
         const string support = "paulinagajoch@gmail.com";
-        var report = Button("help_report_problem");
-        AutomationProperties.SetHelpText(report, strings["help_report_hint"]);
-        report.Click += async (_, _) => await PrepareReportAsync(report, support);
+        var report = Button("help_report_problem", () => ShowReportEditor(support));
         content.Children.Add(report);
         content.Children.Add(Button("help_github", () => OpenUrl("https://github.com/paoscripts/Proactiview")));
         content.Children.Add(Button("help_telegram", () => OpenUrl("https://t.me/proactiview")));
@@ -300,7 +302,7 @@ internal sealed partial class MainWindow : Window
         AddContact(strings.Format("settings_author", "Paulina Gajoch"), support);
         AddContact(strings["apple_credit"] + " · Kazimierz Parzych", "kazek5p@gmail.com");
         content.Children.Add(Button("back", ShowHome));
-        Display(Scroll(content), tips, ShowHome);
+        Display(Scroll(content), focusReport ? report : tips, ShowHome);
 
         void AddContact(string credit, string address)
         {
@@ -310,29 +312,81 @@ internal sealed partial class MainWindow : Window
         }
     }
 
-    private async Task PrepareReportAsync(Button source, string recipient)
+    private void ShowReportEditor(string recipient)
     {
-        if (preparingReport) return;
-        preparingReport = true;
-        SetStatus("");
-        try
+        var content = Column();
+        content.Children.Add(Heading(strings["help_report_problem"]));
+        var details = new TextBox
         {
-            var path = await store.Diagnostics.PrepareReportAsync(settings);
-            if (!source.IsLoaded || closingRequested) return;
-            var subject = $"Proactiview · Windows · {ReleaseUpdater.DisplayVersion(ReleaseUpdater.CurrentVersion)}";
-            if (!ReportMail.Compose(new WindowInteropHelper(this).Handle, recipient, subject,
-                    strings["help_report_body"] + "\r\n\r\n", path))
-                Announce("help_report_error");
+            AcceptsReturn = true, TextWrapping = TextWrapping.Wrap, MinLines = 5, MaxLines = 10,
+            VerticalScrollBarVisibility = ScrollBarVisibility.Auto, Padding = new Thickness(6),
+            Margin = new Thickness(0, 0, 0, 8)
+        };
+        content.Children.Add(FieldLabel(strings["help_report_description"], details));
+        AutomationProperties.SetName(details, strings["help_report_description"]);
+        AutomationProperties.SetHelpText(details, strings["help_report_body"]);
+        content.Children.Add(details);
+        var logs = SettingsCheckBox(content, "help_report_include_logs", true);
+        var mail = Button("help_report_mail");
+        var cancel = Button("cancel", Leave);
+        content.Children.Add(mail);
+        content.Children.Add(cancel);
+        var editor = Scroll(content);
+        details.TextChanged += (_, _) => UpdateControls();
+        logs.Checked += (_, _) => UpdateControls();
+        logs.Unchecked += (_, _) => UpdateControls();
+        mail.Click += async (_, _) => await PrepareAsync();
+        UpdateControls();
+        Display(editor, details, Leave, Leave);
+
+        void Leave()
+        {
+            if (!preparingReport) ShowHelpPage(true);
         }
-        catch (Exception ex) when (LocalStore.IsStorageError(ex) || ex is DllNotFoundException
-            or EntryPointNotFoundException or BadImageFormatException or ExternalException)
+
+        void UpdateControls()
         {
-            if (source.IsLoaded) Announce("help_report_error");
+            mail.IsEnabled = !preparingReport && !string.IsNullOrWhiteSpace(details.Text);
+            AutomationProperties.SetHelpText(mail, logs.IsChecked == true ? strings["help_report_hint"] : "");
+            logs.IsEnabled = cancel.IsEnabled = !preparingReport;
+            details.IsReadOnly = preparingReport;
         }
-        finally
+
+        async Task PrepareAsync()
         {
-            store.Diagnostics.DeleteAttachment();
-            preparingReport = false;
+            if (!mail.IsEnabled || preparingReport) return;
+            var includeLogs = logs.IsChecked == true;
+            var description = details.Text;
+            var result = ReportMail.Outcome.Failed;
+            preparingReport = true;
+            UpdateControls();
+            SetStatus("");
+            try
+            {
+                var file = includeLogs ? await store.Diagnostics.PrepareReportAsync(settings) : null;
+                if (page.Content != editor || closingRequested) return;
+                var subject = $"Proactiview · Windows · {ReleaseUpdater.DisplayVersion(ReleaseUpdater.CurrentVersion)}";
+                result = ReportMail.Compose(new WindowInteropHelper(this).Handle, recipient, subject,
+                    description, file, reportComposer);
+            }
+            catch (Exception ex) when (LocalStore.IsStorageError(ex) || ex is DllNotFoundException
+                or EntryPointNotFoundException or BadImageFormatException or ExternalException)
+            {
+                result = ReportMail.Outcome.Failed;
+            }
+            finally
+            {
+                if (includeLogs) store.Diagnostics.DeleteAttachment();
+                preparingReport = false;
+                UpdateControls();
+            }
+            if (page.Content != editor || closingRequested) return;
+            if (result == ReportMail.Outcome.Completed) Leave();
+            else
+            {
+                details.Focus();
+                if (result == ReportMail.Outcome.Failed) Announce("help_report_error");
+            }
         }
     }
 

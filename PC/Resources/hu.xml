@@ -166,7 +166,7 @@
     <string name="whats_new">Újdonságok</string>
     <string name="whats_new_version">A {0} újdonságai</string>
     <string name="help_voice_examples">„Fejezd be a hívást.”&#10;„Most készíts egy fotót.”&#10;„Készíts fotót, amikor az egész arcom látszik a képen.”&#10;„Készíts képernyőképet.”&#10;„Szólj, amikor felvillan a képernyő.”&#10;„Keresd meg az interneten, hol vehetek ilyesmit.”</string>
-    <string name="release_notes">A beszélgetés az előzményekbe mentés nélkül is indítható. Ez modellváltáskor is érvényes. Az aktív modell neve az első elem. Telefonon egy gomb vált kamerát.&#10;&#10;A problémákat e-mailben jelezheti. Telefonon a napló és a beállítások kihagyhatók. A helyi napló mutatja a visszhangvédelem működését és az időt másodperc pontossággal. Legfeljebb 24 órát és 1 MB-ot tárol.&#10;&#10;Androidon külön lapot kaptak az előzmények. A Windows az azonos verzió újabb buildjeit is felismeri.&#10;&#10;Az alkalmazás verziója és készítői mostantól a Súgó és kapcsolat részben találhatók.</string>
+    <string name="release_notes">A beszélgetés az előzményekbe mentés nélkül is indítható. Ez modellváltáskor is érvényes. Az aktív modell neve az első elem. Telefonon egy gomb vált kamerát.&#10;&#10;A problémákat e-mailben jelezheti. A napló és a beállítások kihagyhatók. A helyi napló mutatja a visszhangvédelem működését és az időt másodperc pontossággal. Legfeljebb 24 órát és 1 MB-ot tárol.&#10;&#10;Androidon külön lapot kaptak az előzmények. A Windows az azonos verzió újabb buildjeit is felismeri.&#10;&#10;Az alkalmazás verziója és készítői mostantól a Súgó és kapcsolat részben találhatók.</string>
     <string name="call_message">Üzenet a modellnek</string>
     <string name="call_message_send">Elküld</string>
     <string name="call_message_error">Az üzenetet nem sikerült elküldeni.</string>
@@ -196,7 +196,10 @@
     <string name="help_report_problem">Hiba bejelentése</string>
     <string name="help_report_hint">Megnyit egy e-mailt az alkalmazás csatolt műszaki naplóival.</string>
     <string name="help_report_body">Írja le, mi történt és mikor.</string>
-    <string name="help_report_error">Nem sikerült előkészíteni a naplókat tartalmazó e-mailt. Ellenőrizze a levelezési beállításokat.</string>
+    <string name="help_report_description">A probléma leírása</string>
+    <string name="help_report_include_logs">Technikai naplók csatolása</string>
+    <string name="help_report_mail">Tovább az e-mailhez</string>
+    <string name="help_report_error">Nem sikerült előkészíteni az e-mailt. Ellenőrizze a levelezési beállításokat.</string>
     <string name="start_without_history">Beszélgetés indítása mentés nélkül</string>
     <string name="talking_to">Most a következő modellel beszél: {0}.</string>
     <string name="switch_to_front">Váltás az előlapi kamerára</string>

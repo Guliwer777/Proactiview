@@ -5,8 +5,8 @@ on:
     inputs:
       marketing_version:
         description: App Store marketing version
-        required: true
-        default: "1.0.0"
+        required: false
+        default: ""
       existing_build_number:
         description: Existing build number to assign without uploading again
         required: false
@@ -47,6 +47,11 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
           fetch-depth: 0
+
+      - name: Sprawdź zatwierdzoną wersję przed podpisaniem
+        env:
+          INPUT_MARKETING_VERSION: ${{ inputs.marketing_version }}
+        run: python3 .github/scripts/release_version.py
 
       - name: Select and verify Xcode 27
         if: ${{ inputs.existing_build_number == '' }}
@@ -195,37 +200,19 @@ jobs:
               plistlib.dump(mac, handle)
           PY
 
-      - name: Select version and build from tag
-        if: github.ref_type == 'tag'
-        run: python3 .github/scripts/release_version.py "$GITHUB_REF_NAME"
-
       - name: Select build and marketing versions
         shell: bash
         env:
-          INPUT_MARKETING_VERSION: ${{ inputs.marketing_version }}
           EXISTING_BUILD_NUMBER: ${{ inputs.existing_build_number }}
           NEW_BUILD_NUMBER: ${{ inputs.new_build_number }}
         run: |
-          if [[ -n "$EXISTING_BUILD_NUMBER" ]]; then
-            [[ "$EXISTING_BUILD_NUMBER" =~ ^[0-9]+$ ]]
-            echo "BUILD_NUMBER=$EXISTING_BUILD_NUMBER" >> "$GITHUB_ENV"
-          elif [[ -n "$NEW_BUILD_NUMBER" ]]; then
-            [[ "$NEW_BUILD_NUMBER" =~ ^[0-9]+$ ]]
-            echo "BUILD_NUMBER=$NEW_BUILD_NUMBER" >> "$GITHUB_ENV"
+          build_number="${EXISTING_BUILD_NUMBER:-${NEW_BUILD_NUMBER:-$((GITHUB_RUN_NUMBER + 1000))}}"
+          [[ "$build_number" =~ ^[1-9][0-9]*$ ]]
+          echo "BUILD_NUMBER=$build_number" >> "$GITHUB_ENV"
+          if [[ "$APPLE_USE_STORE_NUMBER" == "1" ]]; then
+            echo "APP_BUILD=$build_number" >> "$GITHUB_ENV"
           else
-            echo "BUILD_NUMBER=$((GITHUB_RUN_NUMBER + 1000))" >> "$GITHUB_ENV"
-          fi
-          if [[ "$GITHUB_REF_TYPE" == "tag" ]]; then
-            release_version="$RELEASE_VERSION"
-            [[ "$release_version" =~ ^[0-9]+\.[0-9]+(\.[0-9]+)?$ ]]
-            if [[ "$release_version" =~ ^([0-9]+)\.0([0-9]+)$ ]]; then
-              release_version="${BASH_REMATCH[1]}.0.$((10#${BASH_REMATCH[2]}))"
-            fi
-            echo "MARKETING_VERSION=$release_version" >> "$GITHUB_ENV"
-          elif [[ -n "$INPUT_MARKETING_VERSION" ]]; then
-            echo "MARKETING_VERSION=$INPUT_MARKETING_VERSION" >> "$GITHUB_ENV"
-          else
-            echo "MARKETING_VERSION=1.0.0" >> "$GITHUB_ENV"
+            echo "APP_BUILD=$RELEASE_BUILD" >> "$GITHUB_ENV"
           fi
 
       - name: Przygotuj polski i angielski opis testów
@@ -251,6 +238,7 @@ jobs:
             -authenticationKeyID "$APP_STORE_CONNECT_KEY_ID" \
             -authenticationKeyIssuerID "$APP_STORE_CONNECT_ISSUER_ID" \
             CURRENT_PROJECT_VERSION="$BUILD_NUMBER" \
+            PROACTIVIEW_RELEASE_BUILD="$APP_BUILD" \
             MARKETING_VERSION="$MARKETING_VERSION" \
             IOS_APP_PROFILE_NAME="$IOS_APP_PROFILE_NAME" \
             IOS_WIDGET_PROFILE_NAME="$IOS_WIDGET_PROFILE_NAME" \
@@ -286,6 +274,7 @@ jobs:
             -authenticationKeyID "$APP_STORE_CONNECT_KEY_ID" \
             -authenticationKeyIssuerID "$APP_STORE_CONNECT_ISSUER_ID" \
             CURRENT_PROJECT_VERSION="$BUILD_NUMBER" \
+            PROACTIVIEW_RELEASE_BUILD="$APP_BUILD" \
             MARKETING_VERSION="$MARKETING_VERSION" \
             MAC_APP_PROFILE_NAME="$MAC_APP_PROFILE_NAME" \
             archive
@@ -321,6 +310,7 @@ jobs:
             echo
             echo "Marketing version: $MARKETING_VERSION"
             echo "Build number: $BUILD_NUMBER"
+            echo "Numer w aplikacji: $APP_BUILD"
             echo "Platforms: iOS and macOS"
             echo "Groups: wewnetrzni, Testerzy zewnętrzni"
             echo

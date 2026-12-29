@@ -184,7 +184,7 @@
 "openai_api_key" = "API sleutel";
 "welcome_start" = "Kom ons begin";
 "call.options" = "Meer gesprekkontroles";
-"release_notes" = "Jy kan ’n gesprek uit die geskiedenis hou, selfs as jy van model verander. Die aktiewe model verskyn eerste. Op jou foon wissel een knoppie tussen kameras.\n\nMeld probleme per e-pos aan. Op jou foon kan jy die logboek en instellings weglaat. Plaaslike logboeke wys eggo-onderdrukking en tye tot op die sekonde, hoogstens 24 uur en 1 MB.\n\nAndroid het ’n geskiedenisoortjie. Windows bespeur ook nuwer bounommers van dieselfde weergawe.\n\nDie weergawe en outeurs verskyn nou onder Hulp en kontak.";
+"release_notes" = "Jy kan ’n gesprek uit die geskiedenis hou, selfs as jy van model verander. Die aktiewe model verskyn eerste. Op jou foon wissel een knoppie tussen kameras.\n\nMeld probleme per e-pos aan. Jy kan die logboek en instellings weglaat. Plaaslike logboeke wys eggo-onderdrukking en tye tot op die sekonde, hoogstens 24 uur en 1 MB.\n\nAndroid het ’n geskiedenisoortjie. Windows bespeur ook nuwer bounommers van dieselfde weergawe.\n\nDie weergawe en outeurs verskyn nou onder Hulp en kontak.";
 "welcome.description" = "Gesels regstreeks met 'n assistent en hoor beskrywings van wat die kamera sien. Afhangende van die model, kan jy ook hoor van belangrike veranderinge sonder om te vra.";
 "call.toggle_microphone" = "Demp mikrofoon / Ontdemp mikrofoon";
 "call.toggle_camera" = "Skakel kamera aan / Skakel kamera af";

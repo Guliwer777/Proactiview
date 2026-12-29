@@ -166,7 +166,7 @@
     <string name="whats_new">Kini tuntun</string>
     <string name="whats_new_version">Kini tuntun ni {0}</string>
     <string name="help_voice_examples">"Pari ipe yii."&#10;"Ya fọto ni bayi."&#10;“Ya fọ́tò nígbà tí gbogbo ojú mi bá hàn nínú àwòrán.”&#10;"Ya sikirinifoto."&#10;"Sọ fun mi nigbati iboju ba tan."&#10;"Ṣawari aaye ayelujara fun ibiti mo ti le ra nkan bii eyi."</string>
-    <string name="release_notes">O lè bẹ̀rẹ̀ ìjíròrò láìfi pamọ́ sínú ìtàn. Orúkọ àwòṣe tí o ń lò ló kọ́kọ́ hàn. Bọ́tìnì kan ṣoṣo ló ń yí kámẹ́rà padà lórí fóònù.&#10;&#10;Fi ìṣòro ránṣẹ́ ní ímeèlì. Lórí fóònù o lè má fi àkọsílẹ̀ àti ètò kún un. Àkọsílẹ̀ lórí ẹ̀rọ fi àkókò hàn dé ìṣẹ́jú àáyá, ó sì ní ààlà wákàtí 24 àti 1 MB.&#10;&#10;Android ní àyè tirẹ̀ fún ìtàn. Windows tún rí àwọn ìkọ́lé tuntun ti ẹ̀yà kan náà.&#10;&#10;Ẹ̀yà ìṣàfilọ́lẹ̀ náà àti orúkọ àwọn tó ṣe é wà ní apá Ìrànlọ́wọ́ àti ìbánisọ̀rọ̀ báyìí.</string>
+    <string name="release_notes">O lè bẹ̀rẹ̀ ìjíròrò láìfi pamọ́ sínú ìtàn. Orúkọ àwòṣe tí o ń lò ló kọ́kọ́ hàn. Bọ́tìnì kan ṣoṣo ló ń yí kámẹ́rà padà lórí fóònù.&#10;&#10;Fi ìṣòro ránṣẹ́ ní ímeèlì. O lè má fi àkọsílẹ̀ àti ètò kún un. Àkọsílẹ̀ lórí ẹ̀rọ fi àkókò hàn dé ìṣẹ́jú àáyá, ó sì ní ààlà wákàtí 24 àti 1 MB.&#10;&#10;Android ní àyè tirẹ̀ fún ìtàn. Windows tún rí àwọn ìkọ́lé tuntun ti ẹ̀yà kan náà.&#10;&#10;Ẹ̀yà ìṣàfilọ́lẹ̀ náà àti orúkọ àwọn tó ṣe é wà ní apá Ìrànlọ́wọ́ àti ìbánisọ̀rọ̀ báyìí.</string>
     <string name="call_message">Ifiranṣẹ si awoṣe</string>
     <string name="call_message_send">Firanṣẹ</string>
     <string name="call_message_error">A ko le fi ifiranṣẹ ranṣẹ.</string>
@@ -196,7 +196,10 @@
     <string name="help_report_problem">Fi ìṣòro kan tó wa létí</string>
     <string name="help_report_hint">Ó ń ṣí ímeèlì tí a so àwọn àkọsílẹ̀ ìmọ̀ ẹ̀rọ ìṣàfilọ́lẹ̀ náà mọ́.</string>
     <string name="help_report_body">Ṣàlàyé ohun tó ṣẹlẹ̀ àti ìgbà tó ṣẹlẹ̀.</string>
-    <string name="help_report_error">Kò ṣeé ṣe láti pèsè ímeèlì pẹ̀lú àwọn àkọsílẹ̀. Ṣàyẹ̀wò àwọn ààtò ímeèlì rẹ.</string>
+    <string name="help_report_description">Àlàyé ìṣòro</string>
+    <string name="help_report_include_logs">So àwọn àkọsílẹ̀ ìmọ̀ ẹ̀rọ mọ́ ọn</string>
+    <string name="help_report_mail">Lọ sí ímeèlì</string>
+    <string name="help_report_error">Kò ṣeé ṣe láti pèsè ímeèlì. Ṣàyẹ̀wò àwọn ààtò ímeèlì rẹ.</string>
     <string name="start_without_history">Bẹ̀rẹ̀ ìjíròrò láì fi í pamọ́</string>
     <string name="talking_to">O ń bá {0} sọ̀rọ̀.</string>
     <string name="switch_to_front">Yí padà sí kámẹ́rà iwájú</string>

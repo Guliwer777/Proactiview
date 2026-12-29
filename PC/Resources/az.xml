@@ -166,7 +166,7 @@
     <string name="whats_new">Yeni nə var</string>
     <string name="whats_new_version">{0}-də yeniliklər</string>
     <string name="help_voice_examples">"Bu zəngi bitir."&#10;"İndi şəkil çəkdirin."&#10;“Üzümün hər yeri kadrda görünəndə şəkil çək.”&#10;"Skrinşot çəkin."&#10;"Ekran işıqlananda mənə deyin."&#10;"Belə bir şey ala biləcəyim yer üçün internetdə axtarın."</string>
-    <string name="release_notes">Söhbəti tarixçədə saxlamadan başlada bilərsiniz. Əvvəlcə aktiv modelin adı göstərilir. Telefonda bir düymə ilə kameranı dəyişin.&#10;&#10;Problemi e-poçtla bildirin. Telefonda jurnalları və parametrləri əlavə etməyə bilərsiniz. Yerli jurnallar əks-sədadan qorunmanı və vaxtı saniyəyədək göstərir. Hədd 24 saat və 1 MB-dır.&#10;&#10;Android-də tarixçənin ayrıca vərəqi var. Windows eyni versiyanın daha yeni yığımlarını da aşkar edir.&#10;&#10;Tətbiqin versiyası və müəllifləri indi Yardım və əlaqə bölməsində göstərilir.</string>
+    <string name="release_notes">Söhbəti tarixçədə saxlamadan başlada bilərsiniz. Əvvəlcə aktiv modelin adı göstərilir. Telefonda bir düymə ilə kameranı dəyişin.&#10;&#10;Problemi e-poçtla bildirin. Jurnalları və parametrləri əlavə etməyə bilərsiniz. Yerli jurnallar əks-sədadan qorunmanı və vaxtı saniyəyədək göstərir. Hədd 24 saat və 1 MB-dır.&#10;&#10;Android-də tarixçənin ayrıca vərəqi var. Windows eyni versiyanın daha yeni yığımlarını da aşkar edir.&#10;&#10;Tətbiqin versiyası və müəllifləri indi Yardım və əlaqə bölməsində göstərilir.</string>
     <string name="call_message">Modelə mesaj</string>
     <string name="call_message_send">Göndər</string>
     <string name="call_message_error">Mesaj göndərilə bilmədi.</string>
@@ -196,7 +196,10 @@
     <string name="help_report_problem">Problem bildir</string>
     <string name="help_report_hint">Tətbiqin texniki jurnallarının əlavə olunduğu e-poçt məktubunu açır.</string>
     <string name="help_report_body">Nə baş verdiyini və nə vaxt baş verdiyini təsvir edin.</string>
-    <string name="help_report_error">Jurnallarla birlikdə e-poçt məktubunu hazırlamaq mümkün olmadı. E-poçt ayarlarını yoxlayın.</string>
+    <string name="help_report_description">Problemin təsviri</string>
+    <string name="help_report_include_logs">Texniki jurnalları əlavə et</string>
+    <string name="help_report_mail">E-poçta keç</string>
+    <string name="help_report_error">E-poçt məktubunu hazırlamaq mümkün olmadı. E-poçt ayarlarını yoxlayın.</string>
     <string name="start_without_history">Saxlamadan söhbətə başla</string>
     <string name="talking_to">{0} ilə danışırsınız.</string>
     <string name="switch_to_front">Ön kameraya keç</string>

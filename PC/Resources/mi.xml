@@ -166,7 +166,7 @@
     <string name="whats_new">He aha te mea hou</string>
     <string name="whats_new_version">He aha nga mea hou i roto i te {0}</string>
     <string name="help_voice_examples">"Whakamutua tenei waea."&#10;"Tangohia he whakaahua inaianei."&#10;"Tangohia he whakaahua ina ko toku mata katoa kei roto i te anga."&#10;“Hopukina he whakaahua o te mata.”&#10;"Korero mai ki ahau ina whiti te mata."&#10;"Rapuhia te paetukutuku mo te waahi ka taea e au te hoko i tetahi mea penei."</string>
-    <string name="release_notes">Ka taea te tīmata kōrero me te kore e tiaki ki te hītori. Ka puta tuatahi te ingoa o te tauira hohe. Kotahi te pātene hei whakawhiti kāmera i te waea.&#10;&#10;Tukuna he pūrongo raru mā te īmēra. I te waea ka taea te waiho i ngā rangitaki me ngā tautuhinga. Ka whakaatu ngā rangitaki paetata i te wā ki te hēkona, tae atu ki te 24 hāora me te 1 MB.&#10;&#10;He ripa hītori tō Android. Ka kitea e Windows ngā hanga hou o taua putanga.&#10;&#10;Kei te wāhanga Āwhina me te whakapā te putanga o te taupānga me ngā ingoa o ngā kaihanga.</string>
+    <string name="release_notes">Ka taea te tīmata kōrero me te kore e tiaki ki te hītori. Ka puta tuatahi te ingoa o te tauira hohe. Kotahi te pātene hei whakawhiti kāmera i te waea.&#10;&#10;Tukuna he pūrongo raru mā te īmēra. Ka taea te waiho i ngā rangitaki me ngā tautuhinga. Ka whakaatu ngā rangitaki paetata i te wā ki te hēkona, tae atu ki te 24 hāora me te 1 MB.&#10;&#10;He ripa hītori tō Android. Ka kitea e Windows ngā hanga hou o taua putanga.&#10;&#10;Kei te wāhanga Āwhina me te whakapā te putanga o te taupānga me ngā ingoa o ngā kaihanga.</string>
     <string name="call_message">Karere ki te tauira</string>
     <string name="call_message_send">Tukua</string>
     <string name="call_message_error">Kāore i taea te tuku te karere.</string>
@@ -196,7 +196,10 @@
     <string name="help_report_problem">Pūrongo raruraru</string>
     <string name="help_report_hint">Ka huaki i tētahi īmēra me ngā rangitaki hangarau o te taupānga kua āpitihia.</string>
     <string name="help_report_body">Whakamāramatia te mea i tūpono me te wā i tūpono ai.</string>
-    <string name="help_report_error">Kāore i taea te whakarite i te īmēra me ngā rangitaki. Tirohia ō tautuhinga īmēra.</string>
+    <string name="help_report_description">Whakaahuatanga o te raruraru</string>
+    <string name="help_report_include_logs">Āpitihia ngā rangitaki hangarau</string>
+    <string name="help_report_mail">Haere ki te īmēra</string>
+    <string name="help_report_error">Kāore i taea te whakarite i te īmēra. Tirohia ō tautuhinga īmēra.</string>
     <string name="start_without_history">Tīmatahia he kōrerorero me te kore e tiaki</string>
     <string name="talking_to">Kei te kōrero koe ki a {0}.</string>
     <string name="switch_to_front">Huri ki te kāmera o mua</string>

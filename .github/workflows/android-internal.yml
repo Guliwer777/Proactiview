@@ -24,6 +24,9 @@ jobs:
         with:
           fetch-depth: 0
 
+      - name: Sprawdź zatwierdzoną wersję przed podpisaniem
+        run: python3 .github/scripts/release_version.py
+
       - name: Set up Java
         uses: actions/setup-java@d1374f8ac74474200d16ef8ecee22c7ae7a51880
         with:
@@ -42,10 +45,6 @@ jobs:
           printf '%s' "$ANDROID_UPLOAD_KEYSTORE_BASE64" | base64 --decode > "$RUNNER_TEMP/proactiview-upload.p12"
           chmod 600 "$RUNNER_TEMP/proactiview-upload.p12"
 
-      - name: Select version and build
-        if: github.ref_type == 'tag'
-        run: python3 .github/scripts/release_version.py "$GITHUB_REF_NAME"
-
       - name: Build signed Android bundle
         env:
           PROACTIVIEW_UPLOAD_STORE_FILE: ${{ runner.temp }}/proactiview-upload.p12
@@ -55,13 +54,9 @@ jobs:
           PROACTIVIEW_REPORT_ENDPOINT: ${{ vars.PROACTIVIEW_REPORT_ENDPOINT }}
         shell: bash
         run: |
-          version_args=()
-          if [[ "$GITHUB_REF_TYPE" == "tag" ]]; then
-            version_args+=("-PproactiviewVersionName=$RELEASE_VERSION" "-PproactiviewReleaseBuild=$RELEASE_BUILD")
-          fi
           ./gradlew lintRelease bundleRelease \
             "-PproactiviewVersionCode=$((GITHUB_RUN_NUMBER + 1000))" \
-            "${version_args[@]}"
+            "-PproactiviewVersionName=$RELEASE_VERSION" "-PproactiviewReleaseBuild=$RELEASE_BUILD"
 
       - name: Prepare release notes
         shell: bash
@@ -71,7 +66,7 @@ jobs:
             echo "## Google Play internal test"
             echo
             echo "Build code: $((GITHUB_RUN_NUMBER + 1000))"
-            if [[ "$GITHUB_REF_TYPE" == "tag" ]]; then echo "Version: ${GITHUB_REF_NAME#v}"; fi
+            echo "Wersja w aplikacji: $RELEASE_VERSION ($RELEASE_BUILD)"
             echo
             for locale in pl-PL en-US; do
               echo "### $locale"

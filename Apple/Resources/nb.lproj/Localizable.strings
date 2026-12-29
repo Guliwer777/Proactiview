@@ -184,7 +184,7 @@
 "openai_api_key" = "API-nøkkel";
 "welcome_start" = "La oss komme i gang";
 "call.options" = "Flere samtalekontroller";
-"release_notes" = "Start en samtale uten å lagre den i historikken, selv om du bytter modell. Navnet på den aktive modellen står først. På mobilen bytter én knapp kamera.\n\nMeld fra om problemer på e-post. På mobilen kan du utelate logger og innstillinger. Lokale logger viser ekkobeskyttelse og tid i hele sekunder, opptil 24 timer og 1 MB.\n\nAndroid har en egen historikkfane. Windows finner også nyere bygg av samme versjon.\n\nDu finner nå appversjonen og utviklerne under Hjelp og kontakt.";
+"release_notes" = "Start en samtale uten å lagre den i historikken, selv om du bytter modell. Navnet på den aktive modellen står først. På mobilen bytter én knapp kamera.\n\nMeld fra om problemer på e-post. Du kan utelate logger og innstillinger. Lokale logger viser ekkobeskyttelse og tid i hele sekunder, opptil 24 timer og 1 MB.\n\nAndroid har en egen historikkfane. Windows finner også nyere bygg av samme versjon.\n\nDu finner nå appversjonen og utviklerne under Hjelp og kontakt.";
 "welcome.description" = "Snakk direkte med en assistent, og hør beskrivelser av det kameraet ser. Avhengig av modell kan du også høre om viktige endringer uten å spørre.";
 "call.toggle_microphone" = "Demp mikrofonen / Slå på mikrofonen";
 "call.toggle_camera" = "Slå på kameraet / Slå av kameraet";

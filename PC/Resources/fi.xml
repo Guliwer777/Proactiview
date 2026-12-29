@@ -166,7 +166,7 @@
     <string name="whats_new">Mitä uutta</string>
     <string name="whats_new_version">Mitä uutta {0}:ssä</string>
     <string name="help_voice_examples">”Lopeta puhelu.”&#10;”Ota kuva nyt.”&#10;”Ota kuva, kun koko kasvoni näkyvät kuvassa.”&#10;”Ota kuvakaappaus.”&#10;”Kerro, kun näyttö syttyy.”&#10;”Etsi netistä, mistä voisin ostaa jotain tällaista.”</string>
-    <string name="release_notes">Voit aloittaa keskustelun tallentamatta sitä historiaan, vaikka vaihtaisit mallia. Käytössä olevan mallin nimi näkyy ensin. Puhelimessa kameraa vaihdetaan yhdellä painikkeella.&#10;&#10;Ilmoita ongelmasta sähköpostilla. Puhelimessa voit jättää lokit ja asetukset pois. Paikallinen loki näyttää kaiuneston toiminnan ja ajan sekunnin tarkkuudella. Rajat ovat 24 tuntia ja 1 Mt.&#10;&#10;Androidissa historialla on oma välilehti. Windows löytää myös saman version uudemmat koontiversiot.&#10;&#10;Sovelluksen versio ja tekijät näkyvät nyt Ohje ja yhteystiedot -osiossa.</string>
+    <string name="release_notes">Voit aloittaa keskustelun tallentamatta sitä historiaan, vaikka vaihtaisit mallia. Käytössä olevan mallin nimi näkyy ensin. Puhelimessa kameraa vaihdetaan yhdellä painikkeella.&#10;&#10;Ilmoita ongelmasta sähköpostilla. Voit jättää lokit ja asetukset pois. Paikallinen loki näyttää kaiuneston toiminnan ja ajan sekunnin tarkkuudella. Rajat ovat 24 tuntia ja 1 Mt.&#10;&#10;Androidissa historialla on oma välilehti. Windows löytää myös saman version uudemmat koontiversiot.&#10;&#10;Sovelluksen versio ja tekijät näkyvät nyt Ohje ja yhteystiedot -osiossa.</string>
     <string name="call_message">Viesti mallille</string>
     <string name="call_message_send">Lähetä</string>
     <string name="call_message_error">Viestiä ei voitu lähettää.</string>
@@ -196,7 +196,10 @@
     <string name="help_report_problem">Ilmoita ongelmasta</string>
     <string name="help_report_hint">Avaa sähköpostiviestin, jonka liitteenä ovat sovelluksen tekniset lokit.</string>
     <string name="help_report_body">Kuvaile, mitä tapahtui ja milloin.</string>
-    <string name="help_report_error">Lokit sisältävän sähköpostiviestin luominen epäonnistui. Tarkista sähköpostiasetukset.</string>
+    <string name="help_report_description">Ongelman kuvaus</string>
+    <string name="help_report_include_logs">Liitä tekniset lokit</string>
+    <string name="help_report_mail">Siirry sähköpostiin</string>
+    <string name="help_report_error">Sähköpostiviestin luominen epäonnistui. Tarkista sähköpostiasetukset.</string>
     <string name="start_without_history">Aloita keskustelu tallentamatta sitä</string>
     <string name="talking_to">Keskustelet mallin {0} kanssa.</string>
     <string name="switch_to_front">Vaihda etukameraan</string>

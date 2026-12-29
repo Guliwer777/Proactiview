@@ -166,7 +166,7 @@
     <string name="whats_new">새로운 소식</string>
     <string name="whats_new_version">{0}의 새로운 기능</string>
     <string name="help_voice_examples">“통화를 끝내 줘.”&#10;“지금 사진을 찍어 줘.”&#10;“내 얼굴이 화면에 다 들어오면 사진을 찍어 줘.”&#10;“화면을 캡처해 줘.”&#10;“화면이 켜지면 알려 줘.”&#10;“이런 물건을 어디서 살 수 있는지 인터넷에서 찾아 줘.”</string>
-    <string name="release_notes">시작 버튼을 길게 누르거나 상황에 맞는 메뉴 또는 화면 읽기 프로그램의 동작을 사용해 기록을 남기지 않고 대화를 시작할 수 있습니다. 모델을 바꾸거나 다시 연결해도 유지되며 다음 일반 대화는 저장됩니다.&#10;&#10;대화 화면 맨 앞에 현재 모델 이름이 표시됩니다. Android, iPhone, iPad에서는 버튼 하나로 카메라를 전환하며 버튼에 전환할 카메라가 표시됩니다.&#10;&#10;도움말에서 문제를 신고할 수 있습니다. 모바일에서는 설명을 입력하고 로그와 설정을 포함할지 선택합니다. 컴퓨터에서는 텍스트 파일이 첨부된 이메일 초안이 열립니다. 내용을 확인한 뒤 직접 전송하세요.&#10;&#10;기기에 저장되는 로그는 최대 24시간, 1 MB이며 에코 방지 기능의 작동 상태가 표시됩니다. 날짜는 UTC 기준으로 하루에 한 번, 시간은 초 단위로 표시됩니다. API 키, 대화 내용, 녹음은 포함되지 않습니다.&#10;&#10;Apple 기기에서 VoiceOver 탐색, 탭 이름 표시, Duplex 사용 후 대화 이름 변경을 개선했습니다. Mac에서 앱을 다시 열면 창이 복원됩니다.&#10;&#10;앱 버전, 빌드 번호와 제작자 정보가 도움말 및 연락처로 이동했습니다. Android에서는 대화 기록이 별도 탭에 표시됩니다. Windows에서는 같은 버전의 새 빌드도 감지합니다.</string>
+    <string name="release_notes">시작 버튼을 길게 누르거나 상황에 맞는 메뉴 또는 화면 읽기 프로그램의 동작을 사용해 기록을 남기지 않고 대화를 시작할 수 있습니다. 모델을 바꾸거나 다시 연결해도 유지되며 다음 일반 대화는 저장됩니다.&#10;&#10;대화 화면 맨 앞에 현재 모델 이름이 표시됩니다. Android, iPhone, iPad에서는 버튼 하나로 카메라를 전환하며 버튼에 전환할 카메라가 표시됩니다.&#10;&#10;도움말에서 문제를 신고할 수 있습니다. 설명을 입력하고 로그와 설정을 포함할지 선택합니다. Mac과 Windows에서는 선택에 따라 텍스트 파일이 첨부되거나 설명만 있는 이메일 초안이 열립니다. 내용을 확인한 뒤 직접 전송하세요.&#10;&#10;기기에 저장되는 로그는 최대 24시간, 1 MB이며 에코 방지 기능의 작동 상태가 표시됩니다. 날짜는 UTC 기준으로 하루에 한 번, 시간은 초 단위로 표시됩니다. API 키, 대화 내용, 녹음은 포함되지 않습니다.&#10;&#10;Apple 기기에서 VoiceOver 탐색, 탭 이름 표시, Duplex 사용 후 대화 이름 변경을 개선했습니다. Mac에서 앱을 다시 열면 창이 복원됩니다.&#10;&#10;앱 버전, 빌드 번호와 제작자 정보가 도움말 및 연락처로 이동했습니다. Android에서는 대화 기록이 별도 탭에 표시됩니다. Windows에서는 같은 버전의 새 빌드도 감지합니다.</string>
     <string name="call_message">모델에게 보내는 메시지</string>
     <string name="call_message_send">보내기</string>
     <string name="call_message_error">메시지를 보낼 수 없습니다.</string>
@@ -196,7 +196,10 @@
     <string name="help_report_problem">문제 신고</string>
     <string name="help_report_hint">앱의 기술 로그가 첨부된 이메일을 엽니다.</string>
     <string name="help_report_body">언제 어떤 일이 있었는지 설명해 주세요.</string>
-    <string name="help_report_error">로그가 첨부된 이메일을 작성할 수 없습니다. 이메일 설정을 확인하세요.</string>
+    <string name="help_report_description">문제 설명</string>
+    <string name="help_report_include_logs">기술 로그 첨부</string>
+    <string name="help_report_mail">이메일 작성으로 이동</string>
+    <string name="help_report_error">이메일을 작성할 수 없습니다. 이메일 설정을 확인하세요.</string>
     <string name="start_without_history">저장하지 않고 대화 시작</string>
     <string name="talking_to">현재 대화 중인 모델은 {0}입니다.</string>
     <string name="switch_to_front">전면 카메라로 전환</string>

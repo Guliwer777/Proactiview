@@ -184,7 +184,7 @@
 "openai_api_key" = "API võti";
 "welcome_start" = "Alustame";
 "call.options" = "Rohkem vestluse juhtelemente";
-"release_notes" = "Vestlust saab alustada seda ajalukku salvestamata, ka mudeli vahetamisel. Aktiivse mudeli nimi on esimene. Telefonis vahetab kaamerat üks nupp.\n\nTeata probleemist e-postiga. Telefonis võid logid ja seaded välja jätta. Kohalikud logid näitavad kajakaitse tööd ja kellaaega sekundilise täpsusega. Piirang on 24 tundi ja 1 MB.\n\nAndroidis on ajalool oma vahekaart. Windows leiab ka sama versiooni uuemad järgud.\n\nRakenduse versioon ja autorid on nüüd jaotises Abi ja kontakt.";
+"release_notes" = "Vestlust saab alustada seda ajalukku salvestamata, ka mudeli vahetamisel. Aktiivse mudeli nimi on esimene. Telefonis vahetab kaamerat üks nupp.\n\nTeata probleemist e-postiga. Võid logid ja seaded välja jätta. Kohalikud logid näitavad kajakaitse tööd ja kellaaega sekundilise täpsusega. Piirang on 24 tundi ja 1 MB.\n\nAndroidis on ajalool oma vahekaart. Windows leiab ka sama versiooni uuemad järgud.\n\nRakenduse versioon ja autorid on nüüd jaotises Abi ja kontakt.";
 "welcome.description" = "Vestle reaalajas abilisega ja kuula, mida kaamera näeb. Olenevalt mudelist saad olulistest muudatustest kuulda ka küsimata.";
 "call.toggle_microphone" = "Mikrofoni vaigistamine / Tühista mikrofoni vaigistus";
 "call.toggle_camera" = "Lülitage kaamera sisse / Lülitage kaamera välja";

@@ -166,7 +166,7 @@
     <string name="whats_new">Hvat er nýtt</string>
     <string name="whats_new_version">Hvat er nýtt í {0}</string>
     <string name="help_voice_examples">„Enda hetta samrøðuna.“&#10;„Tak eina mynd nú.“&#10;“Tak eina mynd, tá alt andlitið hjá mær er í rammuni.”&#10;„Tak eina skermmynd.“&#10;„Sig mær, tá skermurin tendrar.“&#10;“Leita á netinum eftir, hvar eg kann keypa okkurt sovorðið.”</string>
-    <string name="release_notes">Tú kanst byrja eina samrøðu uttan at goyma hana í søguni. Navnið á virkna modellinum stendur fyrst. Á telefonini skiftir ein knappur myndatól.&#10;&#10;Boða frá trupulleikum við telduposti. Á telefonini kanst tú sleppa loggum og stillingum undan. Lokalu loggarnir vísa tíðina í sekundum og fevna í mesta lagi um 24 tímar og 1 MB.&#10;&#10;Android hevur ein serligan teig til søguna. Windows finnur eisini nýggjari byggingar av somu útgávu.&#10;&#10;Útgávan og høvundarnir eru nú undir Hjálp og samband.</string>
+    <string name="release_notes">Tú kanst byrja eina samrøðu uttan at goyma hana í søguni. Navnið á virkna modellinum stendur fyrst. Á telefonini skiftir ein knappur myndatól.&#10;&#10;Boða frá trupulleikum við telduposti. Tú kanst sleppa loggum og stillingum undan. Lokalu loggarnir vísa tíðina í sekundum og fevna í mesta lagi um 24 tímar og 1 MB.&#10;&#10;Android hevur ein serligan teig til søguna. Windows finnur eisini nýggjari byggingar av somu útgávu.&#10;&#10;Útgávan og høvundarnir eru nú undir Hjálp og samband.</string>
     <string name="call_message">Boð til fyrimyndina</string>
     <string name="call_message_send">Senda</string>
     <string name="call_message_error">Boðini kundu ikki sendast.</string>
@@ -196,7 +196,10 @@
     <string name="help_report_problem">Boða frá einum trupulleika</string>
     <string name="help_report_hint">Letur upp ein teldupost við tøkniligu loggskránum hjá forritinum viðheftum.</string>
     <string name="help_report_body">Greið frá, hvat hendi og nær.</string>
-    <string name="help_report_error">Tað bar ikki til at gera teldupostin við loggskránum kláran. Kanna teldupoststillingarnar.</string>
+    <string name="help_report_description">Lýsing av trupulleikanum</string>
+    <string name="help_report_include_logs">Legg tekniskar loggskrár við</string>
+    <string name="help_report_mail">Far til teldupost</string>
+    <string name="help_report_error">Tað bar ikki til at gera teldupostin kláran. Kanna teldupoststillingarnar.</string>
     <string name="start_without_history">Byrja samrøðu uttan at goyma hana</string>
     <string name="talking_to">Tú tosar við {0}.</string>
     <string name="switch_to_front">Skift til myndatólið framman</string>

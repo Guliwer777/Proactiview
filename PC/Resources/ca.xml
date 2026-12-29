@@ -166,7 +166,7 @@
     <string name="whats_new">Què hi ha de nou</string>
     <string name="whats_new_version">Novetats a {0}</string>
     <string name="help_voice_examples">«Acaba la trucada.»&#10;«Fes una foto ara.»&#10;«Fes una foto quan se’m vegi tota la cara a la imatge.»&#10;«Fes una captura de pantalla.»&#10;«Avisa’m quan s’encengui la pantalla.»&#10;«Busca a Internet on puc comprar una cosa semblant.»</string>
-    <string name="release_notes">Pots iniciar una conversa sense desar-la a l’historial, fins i tot si canvies de model. El nom del model actiu apareix primer. Al mòbil, un sol botó canvia la càmera.&#10;&#10;Informa d’un problema per correu. Al mòbil pots ometre els registres i la configuració. Els registres locals mostren la protecció contra l’eco i l’hora en segons, fins a 24 hores i 1 MB.&#10;&#10;Android té una pestanya d’historial. Windows detecta compilacions més noves de la mateixa versió.&#10;&#10;Ara trobaràs la versió i els autors de l’aplicació a Ajuda i contacte.</string>
+    <string name="release_notes">Pots iniciar una conversa sense desar-la a l’historial, fins i tot si canvies de model. El nom del model actiu apareix primer. Al mòbil, un sol botó canvia la càmera.&#10;&#10;Informa d’un problema per correu. Pots ometre els registres i la configuració. Els registres locals mostren la protecció contra l’eco i l’hora en segons, fins a 24 hores i 1 MB.&#10;&#10;Android té una pestanya d’historial. Windows detecta compilacions més noves de la mateixa versió.&#10;&#10;Ara trobaràs la versió i els autors de l’aplicació a Ajuda i contacte.</string>
     <string name="call_message">Missatge al model</string>
     <string name="call_message_send">Enviar</string>
     <string name="call_message_error">No s'ha pogut enviar el missatge.</string>
@@ -196,7 +196,10 @@
     <string name="help_report_problem">Informa d’un problema</string>
     <string name="help_report_hint">Obre un correu electrònic amb els registres tècnics de l’aplicació adjunts.</string>
     <string name="help_report_body">Descriu què ha passat i quan.</string>
-    <string name="help_report_error">No s’ha pogut preparar el correu amb els registres. Comprova la configuració del correu.</string>
+    <string name="help_report_description">Descripció del problema</string>
+    <string name="help_report_include_logs">Adjunta els registres tècnics</string>
+    <string name="help_report_mail">Ves al correu</string>
+    <string name="help_report_error">No s’ha pogut preparar el correu. Comprova la configuració del correu.</string>
     <string name="start_without_history">Inicia una conversa sense desar-la</string>
     <string name="talking_to">Estàs parlant amb {0}.</string>
     <string name="switch_to_front">Canvia a la càmera frontal</string>

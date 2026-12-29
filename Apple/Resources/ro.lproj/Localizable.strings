@@ -184,7 +184,7 @@
 "openai_api_key" = "cheie API";
 "welcome_start" = "Să începem";
 "call.options" = "Mai multe controale pentru conversație";
-"release_notes" = "Poți începe o conversație fără a o salva în istoric, chiar dacă schimbi modelul. Numele modelului activ apare primul. Pe telefon schimbi camera cu un singur buton.\n\nRaportează o problemă prin e-mail. Pe telefon poți omite jurnalele și setările. Jurnalele locale arată cum funcționează protecția împotriva ecoului și ora la secundă. Limitele sunt 24 de ore și 1 MB.\n\nAndroid are o filă separată pentru istoric. Windows detectează și compilările mai noi ale aceleiași versiuni.\n\nVersiunea și autorii aplicației apar acum în secțiunea Ajutor și contact.";
+"release_notes" = "Poți începe o conversație fără a o salva în istoric, chiar dacă schimbi modelul. Numele modelului activ apare primul. Pe telefon schimbi camera cu un singur buton.\n\nRaportează o problemă prin e-mail. Poți omite jurnalele și setările. Jurnalele locale arată cum funcționează protecția împotriva ecoului și ora la secundă. Limitele sunt 24 de ore și 1 MB.\n\nAndroid are o filă separată pentru istoric. Windows detectează și compilările mai noi ale aceleiași versiuni.\n\nVersiunea și autorii aplicației apar acum în secțiunea Ajutor și contact.";
 "welcome.description" = "Vorbește în timp real cu un asistent și ascultă descrieri ale lucrurilor pe care le vede camera. În funcție de model, puteți auzi și despre schimbări importante fără să întrebați.";
 "call.toggle_microphone" = "Dezactivați microfonul / Activați microfonul";
 "call.toggle_camera" = "Porniți camera / Opriți camera";

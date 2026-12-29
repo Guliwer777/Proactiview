@@ -34,7 +34,17 @@ public sealed class CallControlsTests
         var store = new LocalStore(folder);
         var settings = new Settings { Language = "pl", ApiKey = "test", WelcomeCompleted = true };
         store.SaveSettings(settings);
-        var window = new MainWindow(false, store);
+        var mailRequests = 0;
+        uint SimulateMail(nuint session, nint owner, in ReportMail.Message message, uint options, uint reserved)
+        {
+            mailRequests++;
+            Assert.Equal(0u, message.AttachmentCount);
+            Assert.Equal(nint.Zero, message.Attachments);
+            Assert.Equal("Opis próby\r\nDrugi wiersz", message.Body);
+            Assert.NotEqual(0u, options & 8u);
+            return mailRequests == 1 ? 2u : mailRequests == 2 ? 1u : 0u;
+        }
+        var window = new MainWindow(false, store, SimulateMail);
         try
         {
             var strings = new Strings("pl");
@@ -50,7 +60,47 @@ public sealed class CallControlsTests
             var report = new ButtonAutomationPeer(Find("help_report_problem"));
             Assert.Equal(AutomationControlType.Button, report.GetAutomationControlType());
             Assert.Equal("Zgłoś problem", report.GetName());
-            Assert.Equal(strings["help_report_hint"], report.GetHelpText());
+            Assert.True(string.IsNullOrEmpty(report.GetHelpText()));
+            Find("help_report_problem").RaiseEvent(new RoutedEventArgs(Button.ClickEvent));
+            StackPanel Editor() => Assert.IsType<StackPanel>(Assert.IsType<ScrollViewer>(page.Content).Content);
+            var editor = Editor();
+            var description = Assert.Single(editor.Children.OfType<TextBox>());
+            var logs = Assert.Single(editor.Children.OfType<CheckBox>());
+            var mail = Find("help_report_mail");
+            Assert.Equal("Opis problemu", AutomationProperties.GetName(description));
+            Assert.True(description.AcceptsReturn);
+            Assert.False(description.AcceptsTab);
+            Assert.Equal("Dołącz logi techniczne", AutomationProperties.GetName(logs));
+            Assert.True(logs.IsChecked);
+            Assert.Equal(strings["help_report_hint"], AutomationProperties.GetHelpText(mail));
+            Assert.True(editor.Children.IndexOf(description) < editor.Children.IndexOf(logs));
+            Assert.True(editor.Children.IndexOf(logs) < editor.Children.IndexOf(mail));
+            Assert.True(editor.Children.IndexOf(mail) < editor.Children.IndexOf(Find("cancel")));
+            Assert.False(mail.IsEnabled);
+            description.Text = " \t\r\n";
+            Assert.False(mail.IsEnabled);
+            description.Text = "Opis próby\r\nDrugi wiersz";
+            Assert.True(mail.IsEnabled);
+            logs.IsChecked = false;
+            Assert.Equal("", AutomationProperties.GetHelpText(mail));
+            // Ani błąd poczty, ani anulowanie szkicu nie powinny usuwać opisu.
+            for (int attempt = 1; attempt <= 2; attempt++)
+            {
+                mail.RaiseEvent(new RoutedEventArgs(Button.ClickEvent));
+                Assert.Equal(attempt, mailRequests);
+                Assert.Same(editor, Editor());
+                Assert.Equal("Opis próby\r\nDrugi wiersz", description.Text);
+                Assert.False(logs.IsChecked);
+                Assert.True(mail.IsEnabled);
+            }
+            mail.RaiseEvent(new RoutedEventArgs(Button.ClickEvent));
+            Assert.Equal(3, mailRequests);
+            Find("help_report_problem").RaiseEvent(new RoutedEventArgs(Button.ClickEvent));
+            Assert.True(Assert.Single(Editor().Children.OfType<CheckBox>()).IsChecked);
+            Assert.Empty(Assert.Single(Editor().Children.OfType<TextBox>()).Text);
+            Find("cancel").RaiseEvent(new RoutedEventArgs(Button.ClickEvent));
+            Assert.NotNull(Find("help_report_problem"));
+            Assert.Equal(3, mailRequests);
 
             var conversation = Conversation.New(keepHistory: false);
             using var output = new CallOutput();

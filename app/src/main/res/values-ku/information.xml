@@ -11,7 +11,7 @@
     <string name="help_voice">Di dema bangekê de fermanên deng</string>
     <string name="help_voice_examples">\"Dawî li vê bangê bînin.\"\n\"Niha wêneyek bikişînin.\"\n\"Gava ku tevahiya rûyê min di çarçoveyê de ye wêneyek bigire.\"\n\"Screenshotek bikişîne.\"\n\"Kengî ekran ronî bibe ji min re bêje.\"\n\"Ji bo ku ez dikarim tiştek bi vî rengî bikirim li tevnê bigerim.\"</string>
     <string name="help_voice_light">\"Fronê veke.\"\n\"Fronê veke.\"</string>
-    <string name="release_notes">Tu dikarî axaftinê bêyî tomarkirina di dîrokê de dest pê bikî. Navê modela çalak pêşî tê. Li ser telefonê bi bişkokekê kamerayê biguherîne.\n\nPirsgirêkê bi e-nameyê ragihîne. Li ser telefonê tu dikarî tomar û mîhengan venekî. Tomarên herêmî demê bi çirkeyan nîşan didin, herî zêde 24 saet û 1 MB.\n\nDi Android de dîrok di hilpekîna xwe de ye. Windows avakirina nûtir a heman guhertoyê jî dibîne.\n\nGuherto û nivîskarên sepanê niha di beşa Alîkarî û têkilî de ne.</string>
+    <string name="release_notes">Tu dikarî axaftinê bêyî tomarkirina di dîrokê de dest pê bikî. Navê modela çalak pêşî tê. Li ser telefonê bi bişkokekê kamerayê biguherîne.\n\nPirsgirêkê bi e-nameyê ragihîne. Tu dikarî tomar û mîhengan venekî. Tomarên herêmî demê bi çirkeyan nîşan didin, herî zêde 24 saet û 1 MB.\n\nDi Android de dîrok di hilpekîna xwe de ye. Windows avakirina nûtir a heman guhertoyê jî dibîne.\n\nGuherto û nivîskarên sepanê niha di beşa Alîkarî û têkilî de ne.</string>
     <string name="call_message_open">Peyamek binivîse</string>
     <string name="call_message">Peyam ji modelê re</string>
     <string name="call_message_send">Şandin</string>

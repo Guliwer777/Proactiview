@@ -166,7 +166,7 @@
     <string name="whats_new">Hva er nytt</string>
     <string name="whats_new_version">Hva er nytt i {0}</string>
     <string name="help_voice_examples">“Avslutt samtalen.”&#10;“Ta et bilde nå.”&#10;“Ta et bilde når hele ansiktet mitt er med i bildet.”&#10;“Ta et skjermbilde.”&#10;“Si fra når skjermen lyser opp.”&#10;“Søk på nettet etter hvor jeg kan kjøpe noe lignende.”</string>
-    <string name="release_notes">Start en samtale uten å lagre den i historikken, selv om du bytter modell. Navnet på den aktive modellen står først. På mobilen bytter én knapp kamera.&#10;&#10;Meld fra om problemer på e-post. På mobilen kan du utelate logger og innstillinger. Lokale logger viser ekkobeskyttelse og tid i hele sekunder, opptil 24 timer og 1 MB.&#10;&#10;Android har en egen historikkfane. Windows finner også nyere bygg av samme versjon.&#10;&#10;Du finner nå appversjonen og utviklerne under Hjelp og kontakt.</string>
+    <string name="release_notes">Start en samtale uten å lagre den i historikken, selv om du bytter modell. Navnet på den aktive modellen står først. På mobilen bytter én knapp kamera.&#10;&#10;Meld fra om problemer på e-post. Du kan utelate logger og innstillinger. Lokale logger viser ekkobeskyttelse og tid i hele sekunder, opptil 24 timer og 1 MB.&#10;&#10;Android har en egen historikkfane. Windows finner også nyere bygg av samme versjon.&#10;&#10;Du finner nå appversjonen og utviklerne under Hjelp og kontakt.</string>
     <string name="call_message">Melding til modellen</string>
     <string name="call_message_send">Sende</string>
     <string name="call_message_error">Meldingen kunne ikke sendes.</string>
@@ -196,7 +196,10 @@
     <string name="help_report_problem">Rapporter et problem</string>
     <string name="help_report_hint">Åpner en e-post med appens tekniske logger vedlagt.</string>
     <string name="help_report_body">Beskriv hva som skjedde og når.</string>
-    <string name="help_report_error">Kunne ikke klargjøre e-posten med loggene. Kontroller e-postinnstillingene.</string>
+    <string name="help_report_description">Beskrivelse av problemet</string>
+    <string name="help_report_include_logs">Legg ved tekniske logger</string>
+    <string name="help_report_mail">Gå til e-post</string>
+    <string name="help_report_error">Kunne ikke klargjøre e-posten. Kontroller e-postinnstillingene.</string>
     <string name="start_without_history">Start en samtale uten å lagre den</string>
     <string name="talking_to">Du snakker med {0}.</string>
     <string name="switch_to_front">Bytt til frontkameraet</string>

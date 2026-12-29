@@ -11,7 +11,7 @@
     <string name="help_voice">Zəng zamanı səsli əmrlər</string>
     <string name="help_voice_examples">\"Bu zəngi bitir.\"\n\"İndi şəkil çəkdirin.\"\n“Üzümün hər yeri kadrda görünəndə şəkil çək.”\n\"Skrinşot çəkin.\"\n\"Ekran işıqlananda mənə deyin.\"\n\"Belə bir şey ala biləcəyim yer üçün internetdə axtarın.\"</string>
     <string name="help_voice_light">\"Fənəri yandırın.\"\n\"Fənəri söndürün.\"</string>
-    <string name="release_notes">Söhbəti tarixçədə saxlamadan başlada bilərsiniz. Əvvəlcə aktiv modelin adı göstərilir. Telefonda bir düymə ilə kameranı dəyişin.\n\nProblemi e-poçtla bildirin. Telefonda jurnalları və parametrləri əlavə etməyə bilərsiniz. Yerli jurnallar əks-sədadan qorunmanı və vaxtı saniyəyədək göstərir. Hədd 24 saat və 1 MB-dır.\n\nAndroid-də tarixçənin ayrıca vərəqi var. Windows eyni versiyanın daha yeni yığımlarını da aşkar edir.\n\nTətbiqin versiyası və müəllifləri indi Yardım və əlaqə bölməsində göstərilir.</string>
+    <string name="release_notes">Söhbəti tarixçədə saxlamadan başlada bilərsiniz. Əvvəlcə aktiv modelin adı göstərilir. Telefonda bir düymə ilə kameranı dəyişin.\n\nProblemi e-poçtla bildirin. Jurnalları və parametrləri əlavə etməyə bilərsiniz. Yerli jurnallar əks-sədadan qorunmanı və vaxtı saniyəyədək göstərir. Hədd 24 saat və 1 MB-dır.\n\nAndroid-də tarixçənin ayrıca vərəqi var. Windows eyni versiyanın daha yeni yığımlarını da aşkar edir.\n\nTətbiqin versiyası və müəllifləri indi Yardım və əlaqə bölməsində göstərilir.</string>
     <string name="call_message_open">Mesaj yazın</string>
     <string name="call_message">Modelə mesaj</string>
     <string name="call_message_send">Göndər</string>

@@ -166,7 +166,7 @@
     <string name="whats_new">Wat is nij</string>
     <string name="whats_new_version">Wat is nij yn {0}</string>
     <string name="help_voice_examples">"Beëinigje dizze oprop."&#10;"Nim in foto no."&#10;"Nim in foto as myn hiele gesicht yn it frame is."&#10;"Nim in skermôfbylding."&#10;"Fertel my as it skerm opljochtet."&#10;"Sykje op it web wêr't ik sa'n ding kin keapje."</string>
-    <string name="release_notes">Begjin in petear sûnder it yn de skiednis te bewarjen. De namme fan it aktive model stiet foaroan. Op de telefoan wikselest mei ien knop fan kamera.&#10;&#10;Meld in probleem fia e-mail. Op de telefoan kinst logboeken en ynstellingen weilitte. Lokale logboeken litte de tiid yn sekonden en de wurking fan de echobeskerming sjen, maksimaal 24 oeren en 1 MB.&#10;&#10;Android hat in apart ljepblêd foar de skiednis. Windows fynt nijere builds fan deselde ferzje.&#10;&#10;De ferzje en de makkers fan de app steane no ûnder Help en kontakt.</string>
+    <string name="release_notes">Begjin in petear sûnder it yn de skiednis te bewarjen. De namme fan it aktive model stiet foaroan. Op de telefoan wikselest mei ien knop fan kamera.&#10;&#10;Meld in probleem fia e-mail. Do kinst logboeken en ynstellingen weilitte. Lokale logboeken litte de tiid yn sekonden en de wurking fan de echobeskerming sjen, maksimaal 24 oeren en 1 MB.&#10;&#10;Android hat in apart ljepblêd foar de skiednis. Windows fynt nijere builds fan deselde ferzje.&#10;&#10;De ferzje en de makkers fan de app steane no ûnder Help en kontakt.</string>
     <string name="call_message">Berjocht oan it model</string>
     <string name="call_message_send">Stjoere</string>
     <string name="call_message_error">It berjocht koe net ferstjoerd wurde.</string>
@@ -196,7 +196,10 @@
     <string name="help_report_problem">In probleem melde</string>
     <string name="help_report_hint">Iepenet in e-mail mei de technyske logboeken fan de app as bylage.</string>
     <string name="help_report_body">Beskriuw wat der bard is en wannear.</string>
-    <string name="help_report_error">De e-mail mei de logboeken koe net opsteld wurde. Kontrolearje dyn e-mailynstellingen.</string>
+    <string name="help_report_description">Beskriuwing fan it probleem</string>
+    <string name="help_report_include_logs">Technyske logboeken tafoegje</string>
+    <string name="help_report_mail">Gean nei e-mail</string>
+    <string name="help_report_error">De e-mail koe net opsteld wurde. Kontrolearje dyn e-mailynstellingen.</string>
     <string name="start_without_history">In petear begjinne sûnder it op te slaan</string>
     <string name="talking_to">Do praatst mei {0}.</string>
     <string name="switch_to_front">Oerskeakelje nei de kamera oan de foarkant</string>

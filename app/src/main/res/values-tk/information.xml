@@ -11,7 +11,7 @@
     <string name="help_voice">Çagyryş wagtynda ses buýruklary</string>
     <string name="help_voice_examples">\"Bu jaňy bes ediň.\"\n\"Indi surata düşüň\"\n\"Faceüzüm çarçuwada bolanda surata düşüň.\"\n\"Skrinshot alyň.\"\n\"Ekranyň ýakylanda aýdyň.\"\n\"Şuňa meňzeş zady satyn alyp boljak ýerimi internetden gözläň.\"</string>
     <string name="help_voice_light">Elçyrany ýakyň. \"\nElçyrany öçüriň. \"</string>
-    <string name="release_notes">Söhbeti taryha ýazdyrman başlap bilersiňiz. Işjeň modeliň ady ilki görkezilýär. Telefonda bir düwme bilen kamerany çalşyň.\n\nMesele barada e-poçta arkaly habar beriň. Telefonda ýazgylary we sazlamalary goşman bilersiňiz. Ýerli ýazgylar ýaňdan goragy we wagty sekunda çenli görkezýär. Çägi 24 sagat we 1 MB.\n\nAndroid-de taryh üçin aýratyn goýma bar. Windows şol bir wersiýanyň täze gurluşlaryny hem tapýar.\n\nProgramma wersiýasy we awtorlary indi Kömek we aragatnaşyk bölüminde görkezilýär.</string>
+    <string name="release_notes">Söhbeti taryha ýazdyrman başlap bilersiňiz. Işjeň modeliň ady ilki görkezilýär. Telefonda bir düwme bilen kamerany çalşyň.\n\nMesele barada e-poçta arkaly habar beriň. Ýazgylary we sazlamalary goşman bilersiňiz. Ýerli ýazgylar ýaňdan goragy we wagty sekunda çenli görkezýär. Çägi 24 sagat we 1 MB.\n\nAndroid-de taryh üçin aýratyn goýma bar. Windows şol bir wersiýanyň täze gurluşlaryny hem tapýar.\n\nProgramma wersiýasy we awtorlary indi Kömek we aragatnaşyk bölüminde görkezilýär.</string>
     <string name="call_message_open">Habar ýazyň</string>
     <string name="call_message">Modeliň habary</string>
     <string name="call_message_send">Iber</string>

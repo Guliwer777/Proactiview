@@ -161,10 +161,10 @@ public sealed class DiagnosticTests : IDisposable
     }
 
     [Theory]
-    [InlineData(0U, true)]
-    [InlineData(1U, true)]
-    [InlineData(2U, false)]
-    public void ComposeOpensOneEditableMessageAndTreatsCancellationAsNormal(uint code, bool normal)
+    [InlineData(0U, "Completed")]
+    [InlineData(1U, "Cancelled")]
+    [InlineData(2U, "Failed")]
+    public void ComposeOpensOneEditableMessageAndDistinguishesCancellation(uint code, string outcome)
     {
         const string address = "test@example.invalid";
         const string subject = "Proactiview · Windows · 1.0.0 (1)";
@@ -188,7 +188,7 @@ public sealed class DiagnosticTests : IDisposable
             Assert.Equal("załącznik.txt", file.Name);
             return code;
         }
-        Assert.Equal(normal, ReportMail.Compose(0, address, subject, body, path, Simulate));
+        Assert.Equal(outcome, ReportMail.Compose(0, address, subject, body, path, Simulate).ToString());
         Assert.Equal(1, requests);
     }
 

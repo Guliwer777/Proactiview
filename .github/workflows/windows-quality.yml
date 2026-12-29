@@ -28,6 +28,14 @@ jobs:
     steps:
       - name: Check out source
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          fetch-depth: 0
+
+      - name: Sprawdź zgodność wersji na wszystkich platformach
+        run: python .github/scripts/release_version.py --check
+
+      - name: Przetestuj zabezpieczenie numeru wersji
+        run: python -B .github/scripts/test_release_version.py
 
       - name: Validate accessibility contracts
         shell: pwsh

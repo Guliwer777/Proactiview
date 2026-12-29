@@ -184,7 +184,7 @@
 "openai_api_key" = "API gakoa";
 "welcome_start" = "Has gaitezen";
 "call.options" = "Elkarrizketa-kontrol gehiago";
-"release_notes" = "Elkarrizketa historian gorde gabe has dezakezu, baita eredua aldatuta ere. Eredu aktiboaren izena agertzen da lehenik. Mugikorrean botoi bakarrak aldatzen du kamera.\n\nJakinarazi arazoak posta elektronikoz. Mugikorrean erregistroak eta ezarpenak bazter ditzakezu. Tokiko erregistroek oihartzunaren aurkako babesaren jarduera eta ordua segundotan erakusten dituzte, gehienez 24 ordu eta 1 MB.\n\nAndroiden historiak bere fitxa du. Windowsek bertsio beraren konpilazio berriagoak ere aurkitzen ditu.\n\nAplikazioaren bertsioa eta egileak Laguntza eta kontaktua atalean daude orain.";
+"release_notes" = "Elkarrizketa historian gorde gabe has dezakezu, baita eredua aldatuta ere. Eredu aktiboaren izena agertzen da lehenik. Mugikorrean botoi bakarrak aldatzen du kamera.\n\nJakinarazi arazoak posta elektronikoz. Erregistroak eta ezarpenak bazter ditzakezu. Tokiko erregistroek oihartzunaren aurkako babesaren jarduera eta ordua segundotan erakusten dituzte, gehienez 24 ordu eta 1 MB.\n\nAndroiden historiak bere fitxa du. Windowsek bertsio beraren konpilazio berriagoak ere aurkitzen ditu.\n\nAplikazioaren bertsioa eta egileak Laguntza eta kontaktua atalean daude orain.";
 "welcome.description" = "Hitz egin zuzenean laguntzaile batekin eta entzun kamerak ikusten duenaren deskribapena. Ereduaren arabera, aldaketa garrantzitsuen berri ere entzun dezakezu galdetu gabe.";
 "call.toggle_microphone" = "Isilarazi mikrofonoa / Aktibatu mikrofonoa berriro";
 "call.toggle_camera" = "Piztu kamera / Itzali kamera";

@@ -166,7 +166,7 @@
     <string name="whats_new">Vad är nytt</string>
     <string name="whats_new_version">Vad är nytt i {0}</string>
     <string name="help_voice_examples">”Avsluta samtalet.”&#10;”Ta ett foto nu.”&#10;”Ta ett foto när hela mitt ansikte är med i bilden.”&#10;”Ta en skärmdump.”&#10;”Säg till när skärmen tänds.”&#10;”Sök på nätet efter var jag kan köpa något liknande.”</string>
-    <string name="release_notes">Starta ett samtal utan att spara det i historiken, även om du byter modell. Namnet på den aktiva modellen står först. På mobilen växlar en enda knapp kamera.&#10;&#10;Rapportera problem via e-post. På mobilen kan du utelämna loggar och inställningar. Lokala loggar visar hur ekoskyddet fungerar och tiden i hela sekunder, högst 24 timmar och 1 MB.&#10;&#10;Android har en egen historikflik. Windows hittar också nyare byggen av samma version.&#10;&#10;Du hittar nu appversionen och upphovspersonerna under Hjälp och kontakt.</string>
+    <string name="release_notes">Starta ett samtal utan att spara det i historiken, även om du byter modell. Namnet på den aktiva modellen står först. På mobilen växlar en enda knapp kamera.&#10;&#10;Rapportera problem via e-post. Du kan utelämna loggar och inställningar. Lokala loggar visar hur ekoskyddet fungerar och tiden i hela sekunder, högst 24 timmar och 1 MB.&#10;&#10;Android har en egen historikflik. Windows hittar också nyare byggen av samma version.&#10;&#10;Du hittar nu appversionen och upphovspersonerna under Hjälp och kontakt.</string>
     <string name="call_message">Meddelande till modellen</string>
     <string name="call_message_send">Skicka</string>
     <string name="call_message_error">Meddelandet kunde inte skickas.</string>
@@ -196,7 +196,10 @@
     <string name="help_report_problem">Rapportera ett problem</string>
     <string name="help_report_hint">Öppnar ett mejl med appens tekniska loggar bifogade.</string>
     <string name="help_report_body">Beskriv vad som hände och när.</string>
-    <string name="help_report_error">Det gick inte att förbereda mejlet med loggarna. Kontrollera dina e-postinställningar.</string>
+    <string name="help_report_description">Beskrivning av problemet</string>
+    <string name="help_report_include_logs">Bifoga tekniska loggar</string>
+    <string name="help_report_mail">Gå till e-post</string>
+    <string name="help_report_error">Det gick inte att förbereda mejlet. Kontrollera dina e-postinställningar.</string>
     <string name="start_without_history">Starta en konversation utan att spara den</string>
     <string name="talking_to">Du pratar med {0}.</string>
     <string name="switch_to_front">Växla till den främre kameran</string>

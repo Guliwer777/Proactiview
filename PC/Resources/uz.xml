@@ -166,7 +166,7 @@
     <string name="whats_new">Nima yangiliklar</string>
     <string name="whats_new_version">{0}-da nima yangiliklar</string>
     <string name="help_voice_examples">"Ushbu qo'ng'iroqni tugating."&#10;"Hozir suratga oling."&#10;"Mening butun yuzim ramkada bo'lganda suratga oling."&#10;"Skrinshot oling."&#10;"Ekran qachon yonadi, menga ayting."&#10;"Shunday narsalarni qaerdan sotib olishim mumkinligini Internetda qidiring."</string>
-    <string name="release_notes">Suhbatni tarixga saqlamasdan boshlashingiz mumkin, hatto modelni almashtirsangiz ham. Faol model nomi birinchi ko‘rinadi. Telefonda kamerani bitta tugma bilan almashtiring.&#10;&#10;Muammo haqida elektron pochta orqali xabar bering. Telefonda jurnal va sozlamalarni qo‘shmaslik mumkin. Mahalliy jurnalda aks sadodan himoya va vaqt soniyagacha ko‘rsatiladi. Chegara 24 soat va 1 MB.&#10;&#10;Android tizimida tarix uchun alohida varaq bor. Windows bir xil versiyaning yangi tuzilmalarini ham topadi.&#10;&#10;Ilova versiyasi va mualliflari endi Yordam va aloqa bo‘limida ko‘rsatiladi.</string>
+    <string name="release_notes">Suhbatni tarixga saqlamasdan boshlashingiz mumkin, hatto modelni almashtirsangiz ham. Faol model nomi birinchi ko‘rinadi. Telefonda kamerani bitta tugma bilan almashtiring.&#10;&#10;Muammo haqida elektron pochta orqali xabar bering. Jurnal va sozlamalarni qo‘shmaslik mumkin. Mahalliy jurnalda aks sadodan himoya va vaqt soniyagacha ko‘rsatiladi. Chegara 24 soat va 1 MB.&#10;&#10;Android tizimida tarix uchun alohida varaq bor. Windows bir xil versiyaning yangi tuzilmalarini ham topadi.&#10;&#10;Ilova versiyasi va mualliflari endi Yordam va aloqa bo‘limida ko‘rsatiladi.</string>
     <string name="call_message">Modelga xabar</string>
     <string name="call_message_send">Yuborish</string>
     <string name="call_message_error">Xabarni jo‘natib bo‘lmadi.</string>
@@ -196,7 +196,10 @@
     <string name="help_report_problem">Muammo haqida xabar berish</string>
     <string name="help_report_hint">Ilovaning texnik jurnallari biriktirilgan elektron xatni ochadi.</string>
     <string name="help_report_body">Nima va qachon sodir bo‘lganini yozing.</string>
-    <string name="help_report_error">Jurnallar biriktirilgan xatni tayyorlab bo‘lmadi. Elektron pochta sozlamalarini tekshiring.</string>
+    <string name="help_report_description">Muammo tavsifi</string>
+    <string name="help_report_include_logs">Texnik jurnallarni biriktirish</string>
+    <string name="help_report_mail">Elektron pochtaga oʻtish</string>
+    <string name="help_report_error">Xatni tayyorlab bo‘lmadi. Elektron pochta sozlamalarini tekshiring.</string>
     <string name="start_without_history">Saqlamasdan suhbatni boshlash</string>
     <string name="talking_to">Siz {0} bilan gaplashyapsiz.</string>
     <string name="switch_to_front">Old kameraga o‘tish</string>

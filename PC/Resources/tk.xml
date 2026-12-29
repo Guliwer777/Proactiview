@@ -166,7 +166,7 @@
     <string name="whats_new">Täzelik</string>
     <string name="whats_new_version">{0}-de täzelik</string>
     <string name="help_voice_examples">"Bu jaňy bes ediň."&#10;"Indi surata düşüň"&#10;"Faceüzüm çarçuwada bolanda surata düşüň."&#10;"Skrinshot alyň."&#10;"Ekranyň ýakylanda aýdyň."&#10;"Şuňa meňzeş zady satyn alyp boljak ýerimi internetden gözläň."</string>
-    <string name="release_notes">Söhbeti taryha ýazdyrman başlap bilersiňiz. Işjeň modeliň ady ilki görkezilýär. Telefonda bir düwme bilen kamerany çalşyň.&#10;&#10;Mesele barada e-poçta arkaly habar beriň. Telefonda ýazgylary we sazlamalary goşman bilersiňiz. Ýerli ýazgylar ýaňdan goragy we wagty sekunda çenli görkezýär. Çägi 24 sagat we 1 MB.&#10;&#10;Android-de taryh üçin aýratyn goýma bar. Windows şol bir wersiýanyň täze gurluşlaryny hem tapýar.&#10;&#10;Programma wersiýasy we awtorlary indi Kömek we aragatnaşyk bölüminde görkezilýär.</string>
+    <string name="release_notes">Söhbeti taryha ýazdyrman başlap bilersiňiz. Işjeň modeliň ady ilki görkezilýär. Telefonda bir düwme bilen kamerany çalşyň.&#10;&#10;Mesele barada e-poçta arkaly habar beriň. Ýazgylary we sazlamalary goşman bilersiňiz. Ýerli ýazgylar ýaňdan goragy we wagty sekunda çenli görkezýär. Çägi 24 sagat we 1 MB.&#10;&#10;Android-de taryh üçin aýratyn goýma bar. Windows şol bir wersiýanyň täze gurluşlaryny hem tapýar.&#10;&#10;Programma wersiýasy we awtorlary indi Kömek we aragatnaşyk bölüminde görkezilýär.</string>
     <string name="call_message">Modeliň habary</string>
     <string name="call_message_send">Iber</string>
     <string name="call_message_error">Habar iberilip bilinmedi</string>
@@ -196,7 +196,10 @@
     <string name="help_report_problem">Mesele barada habar ber</string>
     <string name="help_report_hint">Programmanyň tehniki ýazgylary goşulan e-poçta hatyny açýar.</string>
     <string name="help_report_body">Näme bolandygyny we haçan bolandygyny düşündiriň.</string>
-    <string name="help_report_error">Ýazgylar goşulan haty taýýarlap bolmady. E-poçta sazlamalaryňyzy barlaň.</string>
+    <string name="help_report_description">Meseläniň beýany</string>
+    <string name="help_report_include_logs">Tehniki ýazgylary goş</string>
+    <string name="help_report_mail">E-poçta geç</string>
+    <string name="help_report_error">Haty taýýarlap bolmady. E-poçta sazlamalaryňyzy barlaň.</string>
     <string name="start_without_history">Ýatda saklamazdan söhbetdeşlige başla</string>
     <string name="talking_to">Siz {0} bilen gürleşýärsiňiz.</string>
     <string name="switch_to_front">Öňki kamera geç</string>

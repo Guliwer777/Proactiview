@@ -166,7 +166,7 @@
     <string name="whats_new">Ce este nou</string>
     <string name="whats_new_version">Ce este nou în {0}</string>
     <string name="help_voice_examples">„Încheie apelul.”&#10;„Fă o fotografie acum.”&#10;„Fă o fotografie când toată fața mea este în cadru.”&#10;„Fă o captură de ecran.”&#10;„Spune-mi când se aprinde ecranul.”&#10;„Caută pe internet unde pot cumpăra ceva asemănător.”</string>
-    <string name="release_notes">Poți începe o conversație fără a o salva în istoric, chiar dacă schimbi modelul. Numele modelului activ apare primul. Pe telefon schimbi camera cu un singur buton.&#10;&#10;Raportează o problemă prin e-mail. Pe telefon poți omite jurnalele și setările. Jurnalele locale arată cum funcționează protecția împotriva ecoului și ora la secundă. Limitele sunt 24 de ore și 1 MB.&#10;&#10;Android are o filă separată pentru istoric. Windows detectează și compilările mai noi ale aceleiași versiuni.&#10;&#10;Versiunea și autorii aplicației apar acum în secțiunea Ajutor și contact.</string>
+    <string name="release_notes">Poți începe o conversație fără a o salva în istoric, chiar dacă schimbi modelul. Numele modelului activ apare primul. Pe telefon schimbi camera cu un singur buton.&#10;&#10;Raportează o problemă prin e-mail. Poți omite jurnalele și setările. Jurnalele locale arată cum funcționează protecția împotriva ecoului și ora la secundă. Limitele sunt 24 de ore și 1 MB.&#10;&#10;Android are o filă separată pentru istoric. Windows detectează și compilările mai noi ale aceleiași versiuni.&#10;&#10;Versiunea și autorii aplicației apar acum în secțiunea Ajutor și contact.</string>
     <string name="call_message">Mesaj pentru model</string>
     <string name="call_message_send">Trimite</string>
     <string name="call_message_error">Mesajul nu a putut fi trimis.</string>
@@ -196,7 +196,10 @@
     <string name="help_report_problem">Raportează o problemă</string>
     <string name="help_report_hint">Deschide un e-mail cu jurnalele tehnice ale aplicației atașate.</string>
     <string name="help_report_body">Descrie ce s-a întâmplat și când.</string>
-    <string name="help_report_error">Nu s-a putut pregăti e-mailul cu jurnalele. Verifică setările de e-mail.</string>
+    <string name="help_report_description">Descrierea problemei</string>
+    <string name="help_report_include_logs">Atașează jurnalele tehnice</string>
+    <string name="help_report_mail">Continuă la e-mail</string>
+    <string name="help_report_error">Nu s-a putut pregăti e-mailul. Verifică setările de e-mail.</string>
     <string name="start_without_history">Începe o conversație fără a o salva</string>
     <string name="talking_to">Vorbești cu {0}.</string>
     <string name="switch_to_front">Comută la camera frontală</string>

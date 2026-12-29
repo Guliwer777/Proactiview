@@ -184,7 +184,7 @@
 "openai_api_key" = "API kaliti";
 "welcome_start" = "Boshlaymiz";
 "call.options" = "Koʻproq suhbat boshqaruvlari";
-"release_notes" = "Suhbatni tarixga saqlamasdan boshlashingiz mumkin, hatto modelni almashtirsangiz ham. Faol model nomi birinchi ko‘rinadi. Telefonda kamerani bitta tugma bilan almashtiring.\n\nMuammo haqida elektron pochta orqali xabar bering. Telefonda jurnal va sozlamalarni qo‘shmaslik mumkin. Mahalliy jurnalda aks sadodan himoya va vaqt soniyagacha ko‘rsatiladi. Chegara 24 soat va 1 MB.\n\nAndroid tizimida tarix uchun alohida varaq bor. Windows bir xil versiyaning yangi tuzilmalarini ham topadi.\n\nIlova versiyasi va mualliflari endi Yordam va aloqa bo‘limida ko‘rsatiladi.";
+"release_notes" = "Suhbatni tarixga saqlamasdan boshlashingiz mumkin, hatto modelni almashtirsangiz ham. Faol model nomi birinchi ko‘rinadi. Telefonda kamerani bitta tugma bilan almashtiring.\n\nMuammo haqida elektron pochta orqali xabar bering. Jurnal va sozlamalarni qo‘shmaslik mumkin. Mahalliy jurnalda aks sadodan himoya va vaqt soniyagacha ko‘rsatiladi. Chegara 24 soat va 1 MB.\n\nAndroid tizimida tarix uchun alohida varaq bor. Windows bir xil versiyaning yangi tuzilmalarini ham topadi.\n\nIlova versiyasi va mualliflari endi Yordam va aloqa bo‘limida ko‘rsatiladi.";
 "welcome.description" = "Yordamchi bilan jonli suhbatlashing va kamera koʻrayotgan narsalar tavsifini tinglang. Modelga qarab, muhim o'zgarishlar haqida so'ramasdan ham eshitishingiz mumkin.";
 "call.toggle_microphone" = "Mikrofon ovozini o'chirish / Mikrofon ovozini yoqish";
 "call.toggle_camera" = "Kamerani yoqing / Kamerani o'chiring";

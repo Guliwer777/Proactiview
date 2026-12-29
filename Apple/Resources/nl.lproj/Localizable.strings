@@ -184,7 +184,7 @@
 "openai_api_key" = "API-sleutel";
 "welcome_start" = "Aan de slag";
 "call.options" = "Meer gespreksbediening";
-"release_notes" = "Je kunt een gesprek beginnen zonder het in de geschiedenis op te slaan, ook als je van model wisselt. De naam van het actieve model staat vooraan. Op je telefoon wissel je met één knop van camera.\n\nMeld problemen per e-mail. Op je telefoon kun je de logboeken en instellingen weglaten. De lokale logboeken tonen de echobeveiliging en de tijd tot op de seconde, maximaal 24 uur en 1 MB.\n\nAndroid heeft een eigen tabblad voor de geschiedenis. De navigatie met VoiceOver is verbeterd op Apple apparaten. Windows herkent ook nieuwere builds van dezelfde versie.\n\nJe vindt de appversie en de makers nu onder Help en contact.";
+"release_notes" = "Je kunt een gesprek beginnen zonder het in de geschiedenis op te slaan, ook als je van model wisselt. De naam van het actieve model staat vooraan. Op je telefoon wissel je met één knop van camera.\n\nMeld problemen per e-mail. Je kunt de logboeken en instellingen weglaten. De lokale logboeken tonen de echobeveiliging en de tijd tot op de seconde, maximaal 24 uur en 1 MB.\n\nAndroid heeft een eigen tabblad voor de geschiedenis. De navigatie met VoiceOver is verbeterd op Apple apparaten. Windows herkent ook nieuwere builds van dezelfde versie.\n\nJe vindt de appversie en de makers nu onder Help en contact.";
 "welcome.description" = "Praat live met een assistent en hoor beschrijvingen van wat de camera ziet. Afhankelijk van het model kunt u ook zonder vragen over belangrijke wijzigingen horen.";
 "call.toggle_microphone" = "Microfoon dempen / Microfoon weer inschakelen";
 "call.toggle_camera" = "Zet de camera aan / Schakel de camera uit";

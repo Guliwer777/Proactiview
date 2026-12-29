@@ -166,7 +166,7 @@
     <string name="whats_new">Co je nového</string>
     <string name="whats_new_version">Co je nového v {0}</string>
     <string name="help_voice_examples">„Ukonči hovor.“&#10;„Vyfoť to teď.“&#10;„Pořiď fotku, až bude celý můj obličej v záběru.“&#10;„Pořiď snímek obrazovky.“&#10;„Dej mi vědět, až se rozsvítí obrazovka.“&#10;„Najdi na internetu, kde se dá koupit něco podobného.“</string>
-    <string name="release_notes">Rozhovor můžete spustit bez uložení do historie i při změně modelu nebo opětovném připojení. Název aktivního modelu je na prvním místě. Na telefonu přepíná fotoaparát jediné tlačítko.&#10;&#10;Problém můžete nahlásit e-mailem. Na telefonu lze vynechat protokoly i nastavení. Místní protokol ukazuje činnost ochrany proti ozvěně a čas na sekundy. Uchovává až 24 hodin a nejvýše 1 MB dat.&#10;&#10;Android má samostatnou kartu historie. Zařízení Apple mají přehlednější navigaci s VoiceOver. Windows rozpozná i novější sestavení téže verze.&#10;&#10;Verzi aplikace a její autory nyní najdete v části Nápověda a kontakt.</string>
+    <string name="release_notes">Rozhovor můžete spustit bez uložení do historie i při změně modelu nebo opětovném připojení. Název aktivního modelu je na prvním místě. Na telefonu přepíná fotoaparát jediné tlačítko.&#10;&#10;Problém můžete nahlásit e-mailem. Lze vynechat protokoly i nastavení. Místní protokol ukazuje činnost ochrany proti ozvěně a čas na sekundy. Uchovává až 24 hodin a nejvýše 1 MB dat.&#10;&#10;Android má samostatnou kartu historie. Zařízení Apple mají přehlednější navigaci s VoiceOver. Windows rozpozná i novější sestavení téže verze.&#10;&#10;Verzi aplikace a její autory nyní najdete v části Nápověda a kontakt.</string>
     <string name="call_message">Zpráva pro modelku</string>
     <string name="call_message_send">Poslat</string>
     <string name="call_message_error">Zprávu nebylo možné odeslat.</string>
@@ -196,7 +196,10 @@
     <string name="help_report_problem">Nahlásit problém</string>
     <string name="help_report_hint">Otevře e-mail s přiloženými technickými protokoly aplikace.</string>
     <string name="help_report_body">Popište, co se stalo a kdy.</string>
-    <string name="help_report_error">E-mail s protokoly se nepodařilo připravit. Zkontrolujte nastavení e-mailu.</string>
+    <string name="help_report_description">Popis problému</string>
+    <string name="help_report_include_logs">Přiložit technické protokoly</string>
+    <string name="help_report_mail">Přejít do e-mailu</string>
+    <string name="help_report_error">E-mail se nepodařilo připravit. Zkontrolujte nastavení e-mailu.</string>
     <string name="start_without_history">Zahájit konverzaci bez uložení</string>
     <string name="talking_to">Mluvíte s modelem {0}.</string>
     <string name="switch_to_front">Přepnout na přední fotoaparát</string>

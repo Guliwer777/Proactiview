@@ -413,7 +413,9 @@ private struct WhatsNewView: View {
 
 private var installedAppVersion: String {
     let version = Bundle.main.object(forInfoDictionaryKey: "CFBundleShortVersionString") as? String ?? "5.3.4"
-    guard let build = Bundle.main.object(forInfoDictionaryKey: "CFBundleVersion") as? String else { return version }
+    let releaseBuild = Bundle.main.object(forInfoDictionaryKey: "ProactiviewReleaseBuild") as? String
+    guard let build = releaseBuild ?? Bundle.main.object(forInfoDictionaryKey: "CFBundleVersion") as? String,
+          !build.isEmpty else { return version }
     return "\(version) (\(build))"
 }
 

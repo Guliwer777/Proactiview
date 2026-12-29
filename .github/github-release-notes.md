@@ -9,8 +9,8 @@
 
 ### Reporting problems and privacy
 
-- In Help and contact, choose Report a problem. On Android, iPhone and iPad, enter a description and choose whether to include technical logs. The description field receives focus, and the mail button becomes available after you enter text. If preparation fails, you can retry without retyping the description.
-- Turning off logs also omits the settings summary. Android attaches the report as a text file. On iPhone and iPad, short reports go in the email body and longer ones use the share sheet. On macOS and Windows, the app opens an editable draft with a text attachment. You decide whether to send it.
+- In Help and contact, choose Report a problem. On all platforms, including macOS and Windows, enter a description and choose whether to include technical logs. The description field receives focus, and the mail button becomes available after you enter text. If preparation fails, you can retry without retyping the description.
+- Turning off logs also omits the settings summary. The choice applies to one report. If you include logs, Android, macOS and Windows attach a text file. On iPhone and iPad, short reports go in the email body and longer ones use the share sheet. You decide whether to send the message.
 - Local logs cover up to 24 hours and take up to 1 MB. Dates appear once per UTC day. Times use whole seconds, including in older entries, while timing measurements retain their precision.
 - Reports show selected settings and events for models, the microphone, cameras, audio playback, voice previews and errors. They distinguish saved echo protection preferences from the active call setting and actual microphone blocking, including differences between audio paths. Logs exclude API keys, conversation content, photos and recordings.
 - Updated the Android and Apple privacy information to cover OpenAI, local diagnostics and voluntary reports. Updated links to privacy and data deletion information.

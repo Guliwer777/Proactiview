@@ -184,7 +184,7 @@
 "openai_api_key" = "API klíč";
 "welcome_start" = "Začínáme";
 "call.options" = "Více ovládacích prvků konverzace";
-"release_notes" = "Rozhovor můžete spustit bez uložení do historie i při změně modelu nebo opětovném připojení. Název aktivního modelu je na prvním místě. Na telefonu přepíná fotoaparát jediné tlačítko.\n\nProblém můžete nahlásit e-mailem. Na telefonu lze vynechat protokoly i nastavení. Místní protokol ukazuje činnost ochrany proti ozvěně a čas na sekundy. Uchovává až 24 hodin a nejvýše 1 MB dat.\n\nAndroid má samostatnou kartu historie. Zařízení Apple mají přehlednější navigaci s VoiceOver. Windows rozpozná i novější sestavení téže verze.\n\nVerzi aplikace a její autory nyní najdete v části Nápověda a kontakt.";
+"release_notes" = "Rozhovor můžete spustit bez uložení do historie i při změně modelu nebo opětovném připojení. Název aktivního modelu je na prvním místě. Na telefonu přepíná fotoaparát jediné tlačítko.\n\nProblém můžete nahlásit e-mailem. Lze vynechat protokoly i nastavení. Místní protokol ukazuje činnost ochrany proti ozvěně a čas na sekundy. Uchovává až 24 hodin a nejvýše 1 MB dat.\n\nAndroid má samostatnou kartu historie. Zařízení Apple mají přehlednější navigaci s VoiceOver. Windows rozpozná i novější sestavení téže verze.\n\nVerzi aplikace a její autory nyní najdete v části Nápověda a kontakt.";
 "welcome.description" = "Mluvte živě s asistentem a poslechněte si popis toho, co vidí kamera. V závislosti na modelu můžete také bez ptaní slyšet o důležitých změnách.";
 "call.toggle_microphone" = "Ztlumit mikrofon / Zapnout mikrofon";
 "call.toggle_camera" = "Zapněte fotoaparát / Vypněte fotoaparát";

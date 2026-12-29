@@ -166,7 +166,7 @@
     <string name="whats_new">Tse ncha ke life</string>
     <string name="whats_new_version">Ke eng e ncha ho {0}</string>
     <string name="help_voice_examples">"Khaola mohala ona."&#10;"Nka senepe hona joale."&#10;"Nka senepe ha sefahleho sa ka kaofela se le foreiming."&#10;"Nka skrini."&#10;"Mpolelle ha skrine e khantša."&#10;“Batla tepong moo nka rekang ntho e kang ena.”</string>
-    <string name="release_notes">U ka qala moqoqo ntle le ho o boloka nalaneng. Lebitso la mofuta o sebetsang le hlaha pele. Fonong konopo e le ’ngoe e fetola khamera.&#10;&#10;Tlaleha bothata ka imeile. Fonong u ka siea lirekoto le litlhophiso. Lirekoto tsa sesebelisoa li bontša nako ho isa motsotsoaneng, ho fihlela lihora tse 24 le 1 MB.&#10;&#10;Android e na le leqephe la nalane. Windows e fumana le likaho tse ncha tsa mofuta o tšoanang.&#10;&#10;Mofuta oa app le baetsi ba eona ba se ba le karolong ea Thuso le ho ikopanya.</string>
+    <string name="release_notes">U ka qala moqoqo ntle le ho o boloka nalaneng. Lebitso la mofuta o sebetsang le hlaha pele. Fonong konopo e le ’ngoe e fetola khamera.&#10;&#10;Tlaleha bothata ka imeile. U ka siea lirekoto le litlhophiso. Lirekoto tsa sesebelisoa li bontša nako ho isa motsotsoaneng, ho fihlela lihora tse 24 le 1 MB.&#10;&#10;Android e na le leqephe la nalane. Windows e fumana le likaho tse ncha tsa mofuta o tšoanang.&#10;&#10;Mofuta oa app le baetsi ba eona ba se ba le karolong ea Thuso le ho ikopanya.</string>
     <string name="call_message">Molaetsa ho mohlala</string>
     <string name="call_message_send">Romela</string>
     <string name="call_message_error">Molaetsa ha oa khona ho romelloa.</string>
@@ -196,7 +196,10 @@
     <string name="help_report_problem">Tlaleha bothata</string>
     <string name="help_report_hint">E bula imeile e nang le lirekoto tsa tekheniki tsa app tse hoketsoeng.</string>
     <string name="help_report_body">Hlalosa se etsahetseng le hore na se etsahetse neng.</string>
-    <string name="help_report_error">Imeile e nang le lirekoto ha ea ka ea lokisoa. Hlahloba litlhophiso tsa imeile ea hao.</string>
+    <string name="help_report_description">Tlhaloso ea bothata</string>
+    <string name="help_report_include_logs">Hokela lirekoto tsa tekheniki</string>
+    <string name="help_report_mail">E-ea ho imeile</string>
+    <string name="help_report_error">Imeile ha ea ka ea lokisoa. Hlahloba litlhophiso tsa imeile ea hao.</string>
     <string name="start_without_history">Qala puisano ntle le ho e boloka</string>
     <string name="talking_to">U ntse u bua le {0}.</string>
     <string name="switch_to_front">Fetohela khamereng e ka pele</string>

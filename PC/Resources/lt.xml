@@ -166,7 +166,7 @@
     <string name="whats_new">Kas naujo</string>
     <string name="whats_new_version">Kas naujo {0}</string>
     <string name="help_voice_examples">„Baik skambutį.“&#10;„Nufotografuok dabar.“&#10;„Nufotografuok, kai kadre bus visas mano veidas.“&#10;„Padaryk ekrano nuotrauką.“&#10;„Pranešk, kai ekranas įsijungs.“&#10;„Paieškok internete, kur galėčiau nusipirkti ką nors panašaus.“</string>
-    <string name="release_notes">Pokalbį galite pradėti neįrašydami jo į istoriją, net jei pakeisite modelį. Pirmiausia rodomas aktyvaus modelio pavadinimas. Telefone kameros perjungiamos vienu mygtuku.&#10;&#10;Praneškite apie problemą el. paštu. Telefone galite nepridėti žurnalų ir nustatymų. Vietiniai žurnalai rodo apsaugos nuo aido veikimą ir laiką sekundžių tikslumu. Ribos – 24 valandos ir 1 MB.&#10;&#10;„Android“ turi atskirą istorijos kortelę. „Windows“ randa ir naujesnes tos pačios versijos komponuotes.&#10;&#10;Programos versiją ir autorius dabar rasite skiltyje „Pagalba ir kontaktai“.</string>
+    <string name="release_notes">Pokalbį galite pradėti neįrašydami jo į istoriją, net jei pakeisite modelį. Pirmiausia rodomas aktyvaus modelio pavadinimas. Telefone kameros perjungiamos vienu mygtuku.&#10;&#10;Praneškite apie problemą el. paštu. Galite nepridėti žurnalų ir nustatymų. Vietiniai žurnalai rodo apsaugos nuo aido veikimą ir laiką sekundžių tikslumu. Ribos – 24 valandos ir 1 MB.&#10;&#10;„Android“ turi atskirą istorijos kortelę. „Windows“ randa ir naujesnes tos pačios versijos komponuotes.&#10;&#10;Programos versiją ir autorius dabar rasite skiltyje „Pagalba ir kontaktai“.</string>
     <string name="call_message">Žinutė modeliui</string>
     <string name="call_message_send">Siųsti</string>
     <string name="call_message_error">Pranešimo išsiųsti nepavyko.</string>
@@ -196,7 +196,10 @@
     <string name="help_report_problem">Pranešti apie problemą</string>
     <string name="help_report_hint">Atveria el. laišką su pridėtais programėlės techniniais žurnalais.</string>
     <string name="help_report_body">Aprašykite, kas ir kada nutiko.</string>
-    <string name="help_report_error">Nepavyko paruošti el. laiško su žurnalais. Patikrinkite el. pašto nustatymus.</string>
+    <string name="help_report_description">Problemos aprašymas</string>
+    <string name="help_report_include_logs">Pridėti techninius žurnalus</string>
+    <string name="help_report_mail">Pereiti prie el. laiško</string>
+    <string name="help_report_error">Nepavyko paruošti el. laiško. Patikrinkite el. pašto nustatymus.</string>
     <string name="start_without_history">Pradėti pokalbį jo neišsaugant</string>
     <string name="talking_to">Kalbatės su {0}.</string>
     <string name="switch_to_front">Perjungti į priekinę kamerą</string>

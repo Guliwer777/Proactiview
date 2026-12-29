@@ -166,7 +166,7 @@
     <string name="whats_new">Beth sy'n newydd</string>
     <string name="whats_new_version">Beth sy'n newydd yn {0}</string>
     <string name="help_voice_examples">“Dod â’r alwad hon i ben.”&#10;“Tynnwch lun nawr.”&#10;“Tynnwch lun pan fydd fy wyneb cyfan yn y ffrâm.”&#10;“Cymerwch sgrinlun.”&#10;“Dywedwch wrthyf pan fydd y sgrin yn goleuo.”&#10;“Chwiliwch ar y we am le alla i brynu rhywbeth fel hyn.”</string>
-    <string name="release_notes">Gallwch ddechrau sgwrs heb ei chadw yn yr hanes. Enw’r model gweithredol sydd gyntaf. Un botwm sy’n newid y camera ar y ffôn.&#10;&#10;Rhowch wybod am broblem drwy e-bost. Ar y ffôn gallwch hepgor y cofnodion a’r gosodiadau. Mae cofnodion lleol yn dangos yr amser i’r eiliad a’r amddiffyniad rhag atsain, hyd at 24 awr ac 1 MB.&#10;&#10;Mae tab hanes ar wahân ar Android. Mae Windows yn canfod adeiladau mwy diweddar o’r un fersiwn.&#10;&#10;Mae fersiwn yr ap a’i awduron bellach yn yr adran Cymorth a chyswllt.</string>
+    <string name="release_notes">Gallwch ddechrau sgwrs heb ei chadw yn yr hanes. Enw’r model gweithredol sydd gyntaf. Un botwm sy’n newid y camera ar y ffôn.&#10;&#10;Rhowch wybod am broblem drwy e-bost. Gallwch hepgor y cofnodion a’r gosodiadau. Mae cofnodion lleol yn dangos yr amser i’r eiliad a’r amddiffyniad rhag atsain, hyd at 24 awr ac 1 MB.&#10;&#10;Mae tab hanes ar wahân ar Android. Mae Windows yn canfod adeiladau mwy diweddar o’r un fersiwn.&#10;&#10;Mae fersiwn yr ap a’i awduron bellach yn yr adran Cymorth a chyswllt.</string>
     <string name="call_message">Neges i'r model</string>
     <string name="call_message_send">Anfon</string>
     <string name="call_message_error">Nid oedd modd anfon y neges.</string>
@@ -196,7 +196,10 @@
     <string name="help_report_problem">Rhoi gwybod am broblem</string>
     <string name="help_report_hint">Yn agor e-bost gyda logiau technegol yr ap ynghlwm.</string>
     <string name="help_report_body">Disgrifiwch beth ddigwyddodd a phryd.</string>
-    <string name="help_report_error">Doedd dim modd paratoi’r e-bost gyda’r logiau. Gwiriwch eich gosodiadau e-bost.</string>
+    <string name="help_report_description">Disgrifiad o’r broblem</string>
+    <string name="help_report_include_logs">Cynnwys logiau technegol</string>
+    <string name="help_report_mail">Mynd i’r e-bost</string>
+    <string name="help_report_error">Doedd dim modd paratoi’r e-bost. Gwiriwch eich gosodiadau e-bost.</string>
     <string name="start_without_history">Dechrau sgwrs heb ei chadw</string>
     <string name="talking_to">Rydych chi’n siarad â {0}.</string>
     <string name="switch_to_front">Newid i’r camera blaen</string>

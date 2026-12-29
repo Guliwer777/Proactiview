@@ -166,7 +166,7 @@
     <string name="whats_new">Kaj je novega</string>
     <string name="whats_new_version">Kaj je novega v {0}</string>
     <string name="help_voice_examples">»Končaj klic.«&#10;»Zdaj posnemi fotografijo.«&#10;»Posnemi fotografijo, ko bo moj obraz v celoti v kadru.«&#10;»Zajemi posnetek zaslona.«&#10;»Povej mi, ko zaslon zasveti.«&#10;»Poišči na spletu, kje lahko kupim kaj podobnega.«</string>
-    <string name="release_notes">Pogovor lahko začnete brez shranjevanja v zgodovino, tudi če zamenjate model. Ime dejavnega modela je na prvem mestu. Na telefonu kamero preklopite z enim gumbom.&#10;&#10;Težavo prijavite po e-pošti. Na telefonu lahko izpustite dnevnike in nastavitve. Krajevni dnevniki prikazujejo zaščito pred odmevom in čas na sekundo natančno, do 24 ur in 1 MB.&#10;&#10;Android ima ločen zavihek za zgodovino. Windows zazna tudi novejše graditve iste različice.&#10;&#10;Različico in avtorje aplikacije najdete v razdelku Pomoč in stik.</string>
+    <string name="release_notes">Pogovor lahko začnete brez shranjevanja v zgodovino, tudi če zamenjate model. Ime dejavnega modela je na prvem mestu. Na telefonu kamero preklopite z enim gumbom.&#10;&#10;Težavo prijavite po e-pošti. Lahko izpustite dnevnike in nastavitve. Krajevni dnevniki prikazujejo zaščito pred odmevom in čas na sekundo natančno, do 24 ur in 1 MB.&#10;&#10;Android ima ločen zavihek za zgodovino. Windows zazna tudi novejše graditve iste različice.&#10;&#10;Različico in avtorje aplikacije najdete v razdelku Pomoč in stik.</string>
     <string name="call_message">Sporočilo modelu</string>
     <string name="call_message_send">Pošlji</string>
     <string name="call_message_error">Sporočila ni bilo mogoče poslati.</string>
@@ -196,7 +196,10 @@
     <string name="help_report_problem">Prijavi težavo</string>
     <string name="help_report_hint">Odpre e-poštno sporočilo s priloženimi tehničnimi dnevniki aplikacije.</string>
     <string name="help_report_body">Opišite, kaj in kdaj se je zgodilo.</string>
-    <string name="help_report_error">E-poštnega sporočila z dnevniki ni bilo mogoče pripraviti. Preverite nastavitve e-pošte.</string>
+    <string name="help_report_description">Opis težave</string>
+    <string name="help_report_include_logs">Priloži tehnične dnevnike</string>
+    <string name="help_report_mail">Odpri e-pošto</string>
+    <string name="help_report_error">E-poštnega sporočila ni bilo mogoče pripraviti. Preverite nastavitve e-pošte.</string>
     <string name="start_without_history">Začni pogovor brez shranjevanja</string>
     <string name="talking_to">Pogovarjate se z modelom {0}.</string>
     <string name="switch_to_front">Preklopi na sprednjo kamero</string>

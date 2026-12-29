@@ -184,7 +184,7 @@
 "openai_api_key" = "API ključ";
 "welcome_start" = "Začnimo";
 "call.options" = "Več kontrolnikov za pogovor";
-"release_notes" = "Pogovor lahko začnete brez shranjevanja v zgodovino, tudi če zamenjate model. Ime dejavnega modela je na prvem mestu. Na telefonu kamero preklopite z enim gumbom.\n\nTežavo prijavite po e-pošti. Na telefonu lahko izpustite dnevnike in nastavitve. Krajevni dnevniki prikazujejo zaščito pred odmevom in čas na sekundo natančno, do 24 ur in 1 MB.\n\nAndroid ima ločen zavihek za zgodovino. Windows zazna tudi novejše graditve iste različice.\n\nRazličico in avtorje aplikacije najdete v razdelku Pomoč in stik.";
+"release_notes" = "Pogovor lahko začnete brez shranjevanja v zgodovino, tudi če zamenjate model. Ime dejavnega modela je na prvem mestu. Na telefonu kamero preklopite z enim gumbom.\n\nTežavo prijavite po e-pošti. Lahko izpustite dnevnike in nastavitve. Krajevni dnevniki prikazujejo zaščito pred odmevom in čas na sekundo natančno, do 24 ur in 1 MB.\n\nAndroid ima ločen zavihek za zgodovino. Windows zazna tudi novejše graditve iste različice.\n\nRazličico in avtorje aplikacije najdete v razdelku Pomoč in stik.";
 "welcome.description" = "Pogovarjajte se v živo s pomočnikom in poslušajte opise tega, kar vidi kamera. Odvisno od modela lahko o pomembnih spremembah slišite tudi brez vprašanja.";
 "call.toggle_microphone" = "Izklopi mikrofon / Vklopi mikrofon";
 "call.toggle_camera" = "Vklopi kamero / Izklopi fotoaparat";

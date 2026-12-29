@@ -184,7 +184,7 @@
 "openai_api_key" = "API bọtini";
 "welcome_start" = "Ẹ jẹ́ ká bẹ̀rẹ̀";
 "call.options" = "Awọn iṣakoso ibaraẹnisọrọ diẹ sii";
-"release_notes" = "O lè bẹ̀rẹ̀ ìjíròrò láìfi pamọ́ sínú ìtàn. Orúkọ àwòṣe tí o ń lò ló kọ́kọ́ hàn. Bọ́tìnì kan ṣoṣo ló ń yí kámẹ́rà padà lórí fóònù.\n\nFi ìṣòro ránṣẹ́ ní ímeèlì. Lórí fóònù o lè má fi àkọsílẹ̀ àti ètò kún un. Àkọsílẹ̀ lórí ẹ̀rọ fi àkókò hàn dé ìṣẹ́jú àáyá, ó sì ní ààlà wákàtí 24 àti 1 MB.\n\nAndroid ní àyè tirẹ̀ fún ìtàn. Windows tún rí àwọn ìkọ́lé tuntun ti ẹ̀yà kan náà.\n\nẸ̀yà ìṣàfilọ́lẹ̀ náà àti orúkọ àwọn tó ṣe é wà ní apá Ìrànlọ́wọ́ àti ìbánisọ̀rọ̀ báyìí.";
+"release_notes" = "O lè bẹ̀rẹ̀ ìjíròrò láìfi pamọ́ sínú ìtàn. Orúkọ àwòṣe tí o ń lò ló kọ́kọ́ hàn. Bọ́tìnì kan ṣoṣo ló ń yí kámẹ́rà padà lórí fóònù.\n\nFi ìṣòro ránṣẹ́ ní ímeèlì. O lè má fi àkọsílẹ̀ àti ètò kún un. Àkọsílẹ̀ lórí ẹ̀rọ fi àkókò hàn dé ìṣẹ́jú àáyá, ó sì ní ààlà wákàtí 24 àti 1 MB.\n\nAndroid ní àyè tirẹ̀ fún ìtàn. Windows tún rí àwọn ìkọ́lé tuntun ti ẹ̀yà kan náà.\n\nẸ̀yà ìṣàfilọ́lẹ̀ náà àti orúkọ àwọn tó ṣe é wà ní apá Ìrànlọ́wọ́ àti ìbánisọ̀rọ̀ báyìí.";
 "welcome.description" = "Bá olùrànlọ́wọ́ sọ̀rọ̀ lójú ẹsẹ̀, kí o sì gbọ́ àpèjúwe ohun tí kámẹ́rà rí. Ti o da lori awoṣe, o tun le gbọ nipa awọn ayipada pataki lai beere.";
 "call.toggle_microphone" = "Pa gbohungbohun dakẹ / Tan gbohungbohun padà";
 "call.toggle_camera" = "Tan kamẹra / Pa kamẹra kuro";

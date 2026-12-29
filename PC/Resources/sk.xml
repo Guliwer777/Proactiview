@@ -166,7 +166,7 @@
     <string name="whats_new">Čo je nové</string>
     <string name="whats_new_version">Čo je nové v {0}</string>
     <string name="help_voice_examples">„Ukonči hovor.“&#10;„Odfoť to teraz.“&#10;„Urob fotku, keď bude celá moja tvár v zábere.“&#10;„Urob snímku obrazovky.“&#10;„Daj mi vedieť, keď sa rozsvieti obrazovka.“&#10;„Nájdi na internete, kde sa dá kúpiť niečo podobné.“</string>
-    <string name="release_notes">Rozhovor môžete začať bez uloženia do histórie aj pri zmene modelu. Názov aktívneho modelu je na prvom mieste. Na telefóne prepínate fotoaparát jedným tlačidlom.&#10;&#10;Nahláste problém e-mailom. Na telefóne môžete vynechať denníky a nastavenia. Miestne záznamy ukazujú činnosť ochrany pred ozvenou a čas na sekundy. Limity sú 24 hodín a 1 MB.&#10;&#10;Android má samostatnú kartu histórie. Windows rozpozná aj novšie zostavy rovnakej verzie.&#10;&#10;Verziu aplikácie a jej autorov teraz nájdete v časti Pomoc a kontakt.</string>
+    <string name="release_notes">Rozhovor môžete začať bez uloženia do histórie aj pri zmene modelu. Názov aktívneho modelu je na prvom mieste. Na telefóne prepínate fotoaparát jedným tlačidlom.&#10;&#10;Nahláste problém e-mailom. Môžete vynechať denníky a nastavenia. Miestne záznamy ukazujú činnosť ochrany pred ozvenou a čas na sekundy. Limity sú 24 hodín a 1 MB.&#10;&#10;Android má samostatnú kartu histórie. Windows rozpozná aj novšie zostavy rovnakej verzie.&#10;&#10;Verziu aplikácie a jej autorov teraz nájdete v časti Pomoc a kontakt.</string>
     <string name="call_message">Správa pre modelku</string>
     <string name="call_message_send">Odoslať</string>
     <string name="call_message_error">Správu nebolo možné odoslať.</string>
@@ -196,7 +196,10 @@
     <string name="help_report_problem">Nahlásiť problém</string>
     <string name="help_report_hint">Otvorí e-mail s priloženými technickými záznamami aplikácie.</string>
     <string name="help_report_body">Opíšte, čo a kedy sa stalo.</string>
-    <string name="help_report_error">E-mail so záznamami sa nepodarilo pripraviť. Skontrolujte nastavenia pošty.</string>
+    <string name="help_report_description">Opis problému</string>
+    <string name="help_report_include_logs">Priložiť technické záznamy</string>
+    <string name="help_report_mail">Prejsť na e-mail</string>
+    <string name="help_report_error">E-mail sa nepodarilo pripraviť. Skontrolujte nastavenia pošty.</string>
     <string name="start_without_history">Začať rozhovor bez uloženia</string>
     <string name="talking_to">Rozprávate sa s modelom {0}.</string>
     <string name="switch_to_front">Prepnúť na predný fotoaparát</string>

@@ -7,51 +7,19 @@ import AppKit
 
 struct ProblemReportButton: View {
     let version: String
-    #if os(iOS)
     @State private var showingEditor = false
     @AccessibilityFocusState private var reportFocused: Bool
-    #else
-    @EnvironmentObject private var model: AppModel
-    @State private var preparing = false
-    @State private var composer: MacReportComposer?
-    #endif
 
     var body: some View {
-        #if os(iOS)
         Button(L("help_report_problem")) { showingEditor = true }
             .accessibilityFocused($reportFocused)
             .sheet(isPresented: $showingEditor, onDismiss: { reportFocused = true }) {
                 ReportEditor(version: version)
+                    #if os(macOS)
+                    .frame(minWidth: 400, idealWidth: 520, minHeight: 360, idealHeight: 460)
+                    #endif
             }
-        #else
-        Button(L("help_report_problem")) {
-            guard !preparing else { return }
-            preparing = true
-            Task { await prepare() }
-        }
-        .accessibilityHint(L("help_report_hint"))
-        .disabled(preparing)
-        #endif
     }
-
-    #if os(macOS)
-    @MainActor private func prepare() async {
-        do {
-            let settings = DiagnosticSettings(model.settings)
-            let mail = ReportDraft(version: version, data: try await DiagnosticLog.shared.report(settings: settings))
-            let service = MacReportComposer()
-            composer = service
-            try service.open(mail) { failed in
-                preparing = false
-                composer = nil
-                if failed { model.presentedError = L("help_report_error") }
-            }
-        } catch {
-            preparing = false
-            model.presentedError = L("help_report_error")
-        }
-    }
-    #endif
 }
 
 private enum ReportError: Error { case unavailable }
@@ -60,10 +28,17 @@ struct ReportDraft: Identifiable {
     let id = UUID()
     let version: String
     let data: Data
-    #if os(iOS)
     let body: String
-    #endif
-    let filename = "Proactiview.txt"
+
+    static let attachment = DiagnosticLog.directory.appendingPathComponent("Proactiview.txt")
+    var attachmentURL: URL? { data.isEmpty ? nil : Self.attachment }
+
+    static func prepare(version: String, body: String, includeLogs: Bool,
+                        loadLogs: () async throws -> Data) async throws -> ReportDraft {
+        let data = includeLogs ? try await loadLogs() : Data()
+        return ReportDraft(version: version, data: data, body: body)
+    }
+
     var subject: String {
         #if os(iOS)
         let platform = "iOS"
@@ -74,7 +49,6 @@ struct ReportDraft: Identifiable {
     }
 }
 
-#if os(iOS)
 private struct ReportEditor: View {
     let version: String
     @EnvironmentObject private var model: AppModel
@@ -82,8 +56,12 @@ private struct ReportEditor: View {
     @State private var details = ""
     @State private var includeLogs = true
     @State private var preparing = false
+    #if os(iOS)
     @State private var draft: ReportDraft?
     @State private var sharingResult: SharingResult = .cancelled
+    #else
+    @State private var composer: MacReportComposer?
+    #endif
     @State private var showError = false
     @FocusState private var writing: Bool
     @AccessibilityFocusState(for: .voiceOver) private var editorFocused: Bool
@@ -100,7 +78,13 @@ private struct ReportEditor: View {
                         .scrollContentBackground(.hidden)
                         .padding(8)
                         .frame(height: max(96, min(320, area.size.height - 266)))
+                        #if os(iOS)
                         .background(Color(uiColor: .secondarySystemBackground), in: RoundedRectangle(cornerRadius: 12))
+                        #else
+                        .background(Color(nsColor: .textBackgroundColor), in: RoundedRectangle(cornerRadius: 12))
+                        .overlay(RoundedRectangle(cornerRadius: 12).stroke(Color(nsColor: .separatorColor)))
+                        .disabled(preparing)
+                        #endif
                         .overlay(alignment: .topLeading) {
                             if details.isEmpty {
                                 Text(L("help_report_body"))
@@ -119,7 +103,10 @@ private struct ReportEditor: View {
                         .frame(minHeight: 44)
                         .disabled(preparing)
                     Button {
-                        guard !preparing, draft == nil else { return }
+                        guard !preparing else { return }
+                        #if os(iOS)
+                        guard draft == nil else { return }
+                        #endif
                         preparing = true
                         Task { await prepare() }
                     } label: {
@@ -138,7 +125,9 @@ private struct ReportEditor: View {
                 }
                 .padding(20)
             }
+            #if os(iOS)
             .scrollDismissesKeyboard(.interactively)
+            #endif
         }
         .onAppear { focusEditor() }
         .interactiveDismissDisabled(preparing)
@@ -150,12 +139,14 @@ private struct ReportEditor: View {
         } message: {
             Text(L("help_report_error"))
         }
+        #if os(iOS)
         .sheet(item: $draft, onDismiss: finishSharing) { mail in
             ReportShare(draft: mail) { outcome in
                 sharingResult = outcome
                 draft = nil
             }
         }
+        #endif
     }
 
     private func focusEditor() {
@@ -164,12 +155,15 @@ private struct ReportEditor: View {
     }
 
     @MainActor private func prepare() async {
+        #if os(iOS)
         defer { preparing = false }
+        #endif
         do {
             let message = try await ReportDraft.prepare(version: version, body: details, includeLogs: includeLogs) {
                 try await DiagnosticLog.shared.report(settings: DiagnosticSettings(model.settings))
             }
             writing = false
+            #if os(iOS)
             if let url = message.mailLink {
                 guard await UIApplication.shared.open(url) else { throw ReportError.unavailable }
                 dismiss()
@@ -180,14 +174,33 @@ private struct ReportEditor: View {
             }
             sharingResult = .cancelled
             draft = message
+            #else
+            let service = MacReportComposer()
+            composer = service
+            try service.open(message) { result in
+                composer = nil
+                preparing = false
+                finish(result)
+            }
+            #endif
         } catch {
+            #if os(macOS)
+            composer = nil
+            preparing = false
+            #endif
             showError = true
         }
     }
 
+    #if os(iOS)
     private func finishSharing() {
         if includeLogs { try? FileManager.default.removeItem(at: ReportDraft.attachment) }
-        switch sharingResult {
+        finish(sharingResult)
+    }
+    #endif
+
+    private func finish(_ result: SharingResult) {
+        switch result {
         case .completed: dismiss()
         case .cancelled: focusEditor()
         case .failed: showError = true
@@ -197,16 +210,8 @@ private struct ReportEditor: View {
 
 private enum SharingResult { case completed, cancelled, failed }
 
+#if os(iOS)
 extension ReportDraft {
-    static let attachment = DiagnosticLog.directory.appendingPathComponent("Proactiview.txt")
-    var attachmentURL: URL? { data.isEmpty ? nil : Self.attachment }
-
-    static func prepare(version: String, body: String, includeLogs: Bool,
-                        loadLogs: () async throws -> Data) async throws -> ReportDraft {
-        let data = includeLogs ? try await loadLogs() : Data()
-        return ReportDraft(version: version, data: data, body: body)
-    }
-
     // Własny próg zgodności z klientami poczty. Po przekroczeniu przekazujemy pełny plik.
     private static let linkLimit = 16_000
 
@@ -272,18 +277,20 @@ private struct ReportShare: UIViewControllerRepresentable {
 private final class MacReportComposer: NSObject, NSSharingServiceDelegate {
     private var service: NSSharingService?
     private var attachment: URL?
-    private var completion: ((Bool) -> Void)?
+    private var completion: ((SharingResult) -> Void)?
 
-    func open(_ mail: ReportDraft, completed: @escaping (Bool) -> Void) throws {
+    func open(_ mail: ReportDraft, completed: @escaping (SharingResult) -> Void) throws {
         guard let service = NSSharingService(named: .composeEmail) else { throw ReportError.unavailable }
-        let url = DiagnosticLog.directory.appendingPathComponent(mail.filename)
-        try mail.data.write(to: url, options: .atomic)
-        let items: [Any] = [L("help_report_body") + "\n\n", url]
+        var items: [Any] = [mail.body]
+        if let file = mail.attachmentURL {
+            try mail.data.write(to: file, options: .atomic)
+            items.append(file)
+        }
         guard service.canPerform(withItems: items) else {
-            try? FileManager.default.removeItem(at: url)
+            if let file = mail.attachmentURL { try? FileManager.default.removeItem(at: file) }
             throw ReportError.unavailable
         }
-        attachment = url
+        attachment = mail.attachmentURL
         completion = completed
         self.service = service
         service.delegate = self
@@ -293,18 +300,18 @@ private final class MacReportComposer: NSObject, NSSharingServiceDelegate {
     }
 
     func sharingService(_ sharingService: NSSharingService, didShareItems items: [Any]) {
-        finish(failed: false)
+        finish(.completed)
     }
 
     func sharingService(_ sharingService: NSSharingService, didFailToShareItems items: [Any], error: Error) {
-        finish(failed: (error as NSError).code != NSUserCancelledError)
+        finish((error as NSError).code == NSUserCancelledError ? .cancelled : .failed)
     }
 
-    private func finish(failed: Bool) {
+    private func finish(_ result: SharingResult) {
         if let attachment { try? FileManager.default.removeItem(at: attachment) }
         self.attachment = nil
         service = nil
-        completion?(failed)
+        completion?(result)
         completion = nil
     }
 }

@@ -166,7 +166,7 @@
     <string name="whats_new">Što je novo</string>
     <string name="whats_new_version">Što je novo u {0}</string>
     <string name="help_voice_examples">„Završi poziv.”&#10;„Fotografiraj sada.”&#10;„Fotografiraj kad mi cijelo lice bude u kadru.”&#10;„Napravi snimku zaslona.”&#10;„Javi mi kad se zaslon upali.”&#10;„Potraži na internetu gdje mogu kupiti nešto slično.”</string>
-    <string name="release_notes">Razgovor možete pokrenuti bez spremanja u povijest, čak i ako promijenite model. Naziv aktivnog modela prikazuje se prvi. Na telefonu jedna tipka prebacuje kamere.&#10;&#10;Prijavite problem e-poštom. Na telefonu možete izostaviti zapisnike i postavke. Lokalni zapisi prikazuju zaštitu od jeke i vrijeme u sekundama, do 24 sata i 1 MB.&#10;&#10;Android ima karticu povijesti. Windows pronalazi i novije međuverzije istog izdanja.&#10;&#10;Verzija i autori aplikacije sada su u odjeljku Pomoć i kontakt.</string>
+    <string name="release_notes">Razgovor možete pokrenuti bez spremanja u povijest, čak i ako promijenite model. Naziv aktivnog modela prikazuje se prvi. Na telefonu jedna tipka prebacuje kamere.&#10;&#10;Prijavite problem e-poštom. Možete izostaviti zapisnike i postavke. Lokalni zapisi prikazuju zaštitu od jeke i vrijeme u sekundama, do 24 sata i 1 MB.&#10;&#10;Android ima karticu povijesti. Windows pronalazi i novije međuverzije istog izdanja.&#10;&#10;Verzija i autori aplikacije sada su u odjeljku Pomoć i kontakt.</string>
     <string name="call_message">Poruka modelu</string>
     <string name="call_message_send">Poslati</string>
     <string name="call_message_error">Poruka nije mogla biti poslana.</string>
@@ -196,7 +196,10 @@
     <string name="help_report_problem">Prijavi problem</string>
     <string name="help_report_hint">Otvara e-poruku s priloženim tehničkim zapisima aplikacije.</string>
     <string name="help_report_body">Opišite što se dogodilo i kada.</string>
-    <string name="help_report_error">Nije moguće pripremiti e-poruku sa zapisima. Provjerite postavke e-pošte.</string>
+    <string name="help_report_description">Opis problema</string>
+    <string name="help_report_include_logs">Priloži tehničke zapise</string>
+    <string name="help_report_mail">Otvori e-poštu</string>
+    <string name="help_report_error">Nije moguće pripremiti e-poruku. Provjerite postavke e-pošte.</string>
     <string name="start_without_history">Započni razgovor bez spremanja</string>
     <string name="talking_to">Razgovarate s modelom {0}.</string>
     <string name="switch_to_front">Prebaci na prednju kameru</string>

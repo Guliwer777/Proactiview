@@ -166,7 +166,7 @@
     <string name="whats_new">Wat is er nieuw</string>
     <string name="whats_new_version">Wat is er nieuw in de {0}</string>
     <string name="help_voice_examples">“Beëindig dit gesprek.”&#10;“Maak nu een foto.”&#10;“Maak een foto zodra mijn hele gezicht in beeld is.”&#10;“Maak een schermafbeelding.”&#10;“Laat het me weten als het scherm oplicht.”&#10;“Zoek op internet waar ik zoiets kan kopen.”</string>
-    <string name="release_notes">Je kunt een gesprek beginnen zonder het in de geschiedenis op te slaan, ook als je van model wisselt. De naam van het actieve model staat vooraan. Op je telefoon wissel je met één knop van camera.&#10;&#10;Meld problemen per e-mail. Op je telefoon kun je de logboeken en instellingen weglaten. De lokale logboeken tonen de echobeveiliging en de tijd tot op de seconde, maximaal 24 uur en 1 MB.&#10;&#10;Android heeft een eigen tabblad voor de geschiedenis. De navigatie met VoiceOver is verbeterd op Apple apparaten. Windows herkent ook nieuwere builds van dezelfde versie.&#10;&#10;Je vindt de appversie en de makers nu onder Help en contact.</string>
+    <string name="release_notes">Je kunt een gesprek beginnen zonder het in de geschiedenis op te slaan, ook als je van model wisselt. De naam van het actieve model staat vooraan. Op je telefoon wissel je met één knop van camera.&#10;&#10;Meld problemen per e-mail. Je kunt de logboeken en instellingen weglaten. De lokale logboeken tonen de echobeveiliging en de tijd tot op de seconde, maximaal 24 uur en 1 MB.&#10;&#10;Android heeft een eigen tabblad voor de geschiedenis. De navigatie met VoiceOver is verbeterd op Apple apparaten. Windows herkent ook nieuwere builds van dezelfde versie.&#10;&#10;Je vindt de appversie en de makers nu onder Help en contact.</string>
     <string name="call_message">Bericht aan het model</string>
     <string name="call_message_send">Versturen</string>
     <string name="call_message_error">Het bericht kon niet worden verzonden.</string>
@@ -196,7 +196,10 @@
     <string name="help_report_problem">Een probleem melden</string>
     <string name="help_report_hint">Opent een e-mail met de technische logboeken van de app als bijlage.</string>
     <string name="help_report_body">Beschrijf wat er is gebeurd en wanneer.</string>
-    <string name="help_report_error">De e-mail met de logboeken kon niet worden opgesteld. Controleer je e-mailinstellingen.</string>
+    <string name="help_report_description">Beschrijving van het probleem</string>
+    <string name="help_report_include_logs">Technische logboeken bijvoegen</string>
+    <string name="help_report_mail">Ga naar e-mail</string>
+    <string name="help_report_error">De e-mail kon niet worden opgesteld. Controleer je e-mailinstellingen.</string>
     <string name="start_without_history">Een gesprek starten zonder het op te slaan</string>
     <string name="talking_to">Je praat met {0}.</string>
     <string name="switch_to_front">Overschakelen naar de camera aan de voorkant</string>

@@ -184,7 +184,7 @@
 "openai_api_key" = "Ċavetta API";
 "welcome_start" = "Nibdew";
 "call.options" = "Aktar kontrolli tal-konversazzjoni";
-"release_notes" = "Tista’ tibda konversazzjoni mingħajr ma tissejvja fl-istorja. L-isem tal-mudell attiv jidher l-ewwel. Fuq it-telefown buttuna waħda taqleb il-kamera.\n\nIrrapporta problema bl-email. Fuq it-telefown tista’ tħalli barra r-reġistri u s-settings. Ir-reġistri lokali juru l-protezzjoni mill-eku u l-ħin sas-sekonda, sa 24 siegħa u 1 MB.\n\nAndroid għandu tab apposta għall-istorja. Windows jagħraf ukoll builds aktar ġodda tal-istess verżjoni.\n\nIl-verżjoni u l-awturi tal-app issa jinsabu fit-taqsima Għajnuna u kuntatt.";
+"release_notes" = "Tista’ tibda konversazzjoni mingħajr ma tissejvja fl-istorja. L-isem tal-mudell attiv jidher l-ewwel. Fuq it-telefown buttuna waħda taqleb il-kamera.\n\nIrrapporta problema bl-email. Tista’ tħalli barra r-reġistri u s-settings. Ir-reġistri lokali juru l-protezzjoni mill-eku u l-ħin sas-sekonda, sa 24 siegħa u 1 MB.\n\nAndroid għandu tab apposta għall-istorja. Windows jagħraf ukoll builds aktar ġodda tal-istess verżjoni.\n\nIl-verżjoni u l-awturi tal-app issa jinsabu fit-taqsima Għajnuna u kuntatt.";
 "welcome.description" = "Tkellem direttament ma’ assistent u isma’ deskrizzjonijiet ta’ dak li tara l-kamera. Skont il-mudell, tista 'wkoll tisma' dwar bidliet importanti mingħajr ma tistaqsi.";
 "call.toggle_microphone" = "Mikrofonu mute / Attiva l-mikrofonu";
 "call.toggle_camera" = "Ixgħel il-kamera / Itfi l-kamera";

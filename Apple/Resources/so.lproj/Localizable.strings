@@ -184,7 +184,7 @@
 "openai_api_key" = "Furaha API";
 "welcome_start" = "Aan bilowno";
 "call.options" = "Koontaroolada wada hadalka oo badan";
-"release_notes" = "Wada hadal bilow adigoon ku kaydin taariikhda. Magaca moodeelka shaqaynaya ayaa ugu horreeya. Hal badhan ayaa kamaradda taleefanka beddela.\n\nDhibaato ku soo sheeg iimayl. Taleefanka waxaad kaga tagi kartaa diiwaannada iyo dejimaha. Diiwaannada qalabka waxay muujiyaan waqtiga ilaa ilbiriqsiga, ugu badnaan 24 saac iyo 1 MB.\n\nAndroid wuxuu leeyahay bog u gaar ah taariikhda. Windows wuxuu helaa dhismayaasha cusub ee isla nooca.\n\nNooca abka iyo magacyada dadka sameeyay hadda waxay ku jiraan qaybta Caawimaad iyo xiriir.";
+"release_notes" = "Wada hadal bilow adigoon ku kaydin taariikhda. Magaca moodeelka shaqaynaya ayaa ugu horreeya. Hal badhan ayaa kamaradda taleefanka beddela.\n\nDhibaato ku soo sheeg iimayl. Waxaad kaga tagi kartaa diiwaannada iyo dejimaha. Diiwaannada qalabka waxay muujiyaan waqtiga ilaa ilbiriqsiga, ugu badnaan 24 saac iyo 1 MB.\n\nAndroid wuxuu leeyahay bog u gaar ah taariikhda. Windows wuxuu helaa dhismayaasha cusub ee isla nooca.\n\nNooca abka iyo magacyada dadka sameeyay hadda waxay ku jiraan qaybta Caawimaad iyo xiriir.";
 "welcome.description" = "Si toos ah ula hadal kaaliye oo dhegayso sharraxaadda waxa kamaraddu aragto. Iyadoo ku xiran qaabka, waxaad sidoo kale maqli kartaa isbeddellada muhiimka ah adigoon weydiin.";
 "call.toggle_microphone" = "Aamus makarafoonka / Daar makarafoonka mar kale";
 "call.toggle_camera" = "Daar kamarada / Dami kamarada";

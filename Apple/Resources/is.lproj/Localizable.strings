@@ -184,7 +184,7 @@
 "openai_api_key" = "API lykill";
 "welcome_start" = "Byrjum";
 "call.options" = "Fleiri samtalsstýringar";
-"release_notes" = "Hægt er að hefja samtal án þess að vista það í ferlinum. Heiti virka líkansins birtist fyrst. Einn hnappur skiptir um myndavél í símanum.\n\nTilkynntu vandamál með tölvupósti. Í símanum má sleppa skrám og stillingum. Staðbundnar skrár sýna bergmálsvörn og tíma upp á sekúndu, að hámarki 24 klukkustundir og 1 MB.\n\nAndroid er með sérstakan flipa fyrir feril. Windows finnur einnig nýrri smíðar af sömu útgáfu.\n\nÚtgáfa forritsins og höfundar þess eru nú undir Hjálp og samband.";
+"release_notes" = "Hægt er að hefja samtal án þess að vista það í ferlinum. Heiti virka líkansins birtist fyrst. Einn hnappur skiptir um myndavél í símanum.\n\nTilkynntu vandamál með tölvupósti. Má sleppa skrám og stillingum. Staðbundnar skrár sýna bergmálsvörn og tíma upp á sekúndu, að hámarki 24 klukkustundir og 1 MB.\n\nAndroid er með sérstakan flipa fyrir feril. Windows finnur einnig nýrri smíðar af sömu útgáfu.\n\nÚtgáfa forritsins og höfundar þess eru nú undir Hjálp og samband.";
 "welcome.description" = "Talaðu í beinni við aðstoðarmann og fáðu lýsingar á því sem myndavélin sér. Það fer eftir líkaninu, þú getur líka heyrt um mikilvægar breytingar án þess að spyrja.";
 "call.toggle_microphone" = "Slökkva á hljóðnema / Kveikja á hljóðnema";
 "call.toggle_camera" = "Kveiktu á myndavélinni / Slökktu á myndavélinni";

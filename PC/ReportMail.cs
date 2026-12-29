@@ -49,14 +49,16 @@ internal static class ReportMail
 
     internal delegate uint Composer(nuint session, nint owner, in Message message, uint flags, uint reserved);
 
-    public static bool Compose(nint owner, string address, string subject, string body, string path,
+    internal enum Outcome { Completed, Cancelled, Failed }
+
+    public static Outcome Compose(nint owner, string address, string subject, string body, string? path,
         Composer? composer = null)
     {
         using var recipient = new Native<Recipient>(new Recipient
         {
             RecipientClass = MapiTo, Name = address, Address = "SMTP:" + address
         });
-        using var attachment = new Native<Attachment>(new Attachment
+        using var attachment = path is null ? null : new Native<Attachment>(new Attachment
         {
             Position = uint.MaxValue, Path = path, Name = Path.GetFileName(path)
         });
@@ -64,11 +66,16 @@ internal static class ReportMail
         {
             Subject = subject, Body = body,
             RecipientCount = 1, Recipients = recipient.Pointer,
-            AttachmentCount = 1, Attachments = attachment.Pointer
+            AttachmentCount = attachment is null ? 0u : 1u, Attachments = attachment?.Pointer ?? 0
         };
         // Brak tego znacznika oznaczałby wysłanie bez przeglądu przez użytkownika.
         var result = (composer ?? MAPISendMailW)(0, owner, in message, MapiDialog | MapiLogonUi, 0);
-        return result is 0 or UserAbort;
+        return result switch
+        {
+            0 => Outcome.Completed,
+            UserAbort => Outcome.Cancelled,
+            _ => Outcome.Failed
+        };
     }
 
     private sealed class Native<T> : IDisposable where T : struct

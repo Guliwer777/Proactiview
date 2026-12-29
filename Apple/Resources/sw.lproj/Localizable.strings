@@ -184,7 +184,7 @@
 "openai_api_key" = "Kitufe cha API";
 "welcome_start" = "Tuanze";
 "call.options" = "Vidhibiti zaidi vya mazungumzo";
-"release_notes" = "Unaweza kuanza mazungumzo bila kuyahifadhi kwenye historia, hata ukibadili modeli. Jina la modeli inayotumika huonekana kwanza. Kitufe kimoja hubadili kamera kwenye simu.\n\nRipoti tatizo kwa barua pepe. Kwenye simu unaweza kuacha kumbukumbu na mipangilio. Kumbukumbu za kifaa zinaonyesha ulinzi dhidi ya mwangwi na muda hadi sekunde, hadi saa 24 na MB 1.\n\nAndroid ina kichupo cha historia. Windows hutambua pia miundo mipya ya toleo lilelile.\n\nToleo la programu na majina ya watengenezaji sasa yanapatikana katika sehemu ya Usaidizi na mawasiliano.";
+"release_notes" = "Unaweza kuanza mazungumzo bila kuyahifadhi kwenye historia, hata ukibadili modeli. Jina la modeli inayotumika huonekana kwanza. Kitufe kimoja hubadili kamera kwenye simu.\n\nRipoti tatizo kwa barua pepe. Unaweza kuacha kumbukumbu na mipangilio. Kumbukumbu za kifaa zinaonyesha ulinzi dhidi ya mwangwi na muda hadi sekunde, hadi saa 24 na MB 1.\n\nAndroid ina kichupo cha historia. Windows hutambua pia miundo mipya ya toleo lilelile.\n\nToleo la programu na majina ya watengenezaji sasa yanapatikana katika sehemu ya Usaidizi na mawasiliano.";
 "welcome.description" = "Zungumza moja kwa moja na msaidizi na usikilize maelezo ya kile kamera inachoona. Kulingana na mfano, unaweza pia kusikia kuhusu mabadiliko muhimu bila kuuliza.";
 "call.toggle_microphone" = "Zima maikrofoni / Washa maikrofoni";
 "call.toggle_camera" = "Washa kamera / Zima kamera";

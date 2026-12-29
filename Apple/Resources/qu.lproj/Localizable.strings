@@ -184,7 +184,7 @@
 "openai_api_key" = "API llave";
 "welcome_start" = "Qallarisun";
 "call.options" = "Aswan rimanakuy kamachiy";
-"release_notes" = "Rimanakuyta qallariy atinki mana willaykunapi waqaychaspa. Kunan llamk’achisqa modelopa sutin ñawpaqta rikurin. Telefonopi huk ñit’inallawan kamerata tikray.\n\nSasachakuyta correo electrónicowan willay. Telefonopi registrokunata, tupachiykunatapas ama kachaychu munaspaqa. Dispositivopi registrokuna 24 horakama, 1 MB kama waqaychakun, segundokama pachata rikuchin.\n\nAndroidpi rimanakuna huk raphipi kachkan. Windows kaq versiónmanta aswan musuq buildkunatapas tarin.\n\nApppa versiyonninta hinaspa ruwaqkunata Kallpanchaywan tupay nisqapi tarinki.";
+"release_notes" = "Rimanakuyta qallariy atinki mana willaykunapi waqaychaspa. Kunan llamk’achisqa modelopa sutin ñawpaqta rikurin. Telefonopi huk ñit’inallawan kamerata tikray.\n\nSasachakuyta correo electrónicowan willay. Registrokunata, tupachiykunatapas ama kachaychu munaspaqa. Dispositivopi registrokuna 24 horakama, 1 MB kama waqaychakun, segundokama pachata rikuchin.\n\nAndroidpi rimanakuna huk raphipi kachkan. Windows kaq versiónmanta aswan musuq buildkunatapas tarin.\n\nApppa versiyonninta hinaspa ruwaqkunata Kallpanchaywan tupay nisqapi tarinki.";
 "welcome.description" = "yanapakuqwan kikin pachapi rimay, hinaspa imatachus cámara rikun chaypa willakuyninta uyariy. Modeloman hinataqmi uyariwaq importante cambiokunamanta mana tapuspalla.";
 "call.toggle_microphone" = "Micrófono upallachiy / Micrófonota mana upallachiy";
 "call.toggle_camera" = "Camarata llank’achiy / Camarata wañuchiy";

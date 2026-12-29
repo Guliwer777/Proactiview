@@ -184,7 +184,7 @@
 "openai_api_key" = "Clav API";
 "welcome_start" = "Cumenzain";
 "call.options" = "Elements supplementars per diriger il discurs";
-"release_notes" = "Ins po cumenzar in discurs senza al memorisar en la cronologia. Il num dal model activ cumpara l’emprim. Sin il telefon mida in sulet buttun la camera.\n\nAnnunzia problems per e-mail. Sin il telefon pos ti tralaschar ils protocols e las configuraziuns. Ils protocols locals mussan il temp fin a la secunda, maximalmain 24 uras ed 1 MB.\n\nAndroid ha in agen register per la cronologia. Windows chatta er novas cumpilaziuns da la medema versiun.\n\nLa versiun e las auturas ed ils auturs da l’app èn ussa sut Agid e contact.";
+"release_notes" = "Ins po cumenzar in discurs senza al memorisar en la cronologia. Il num dal model activ cumpara l’emprim. Sin il telefon mida in sulet buttun la camera.\n\nAnnunzia problems per e-mail. Ti pos tralaschar ils protocols e las configuraziuns. Ils protocols locals mussan il temp fin a la secunda, maximalmain 24 uras ed 1 MB.\n\nAndroid ha in agen register per la cronologia. Windows chatta er novas cumpilaziuns da la medema versiun.\n\nLa versiun e las auturas ed ils auturs da l’app èn ussa sut Agid e contact.";
 "welcome.description" = "Discurra directamain cun in assistent e ta lascha descriver quai che la camera vesa. Tut tenor il model audas ti era da midadas impurtantas senza dumandar.";
 "call.toggle_microphone" = "Deactivar il microfon / Activar il microfon";
 "call.toggle_camera" = "Envidar la camera. / Envidai la camera.";

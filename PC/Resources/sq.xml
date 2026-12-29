@@ -166,7 +166,7 @@
     <string name="whats_new">Çfarë ka të re</string>
     <string name="whats_new_version">Çfarë ka të re në {0}</string>
     <string name="help_voice_examples">"Përfundoni këtë telefonatë."&#10;"Bëni një foto tani."&#10;"Bëni një foto kur e gjithë fytyra ime është në kornizë."&#10;"Bëni një pamje nga ekrani."&#10;"Më thuaj kur të ndizet ekrani."&#10;"Kërko në ueb se ku mund të blej diçka të tillë."</string>
-    <string name="release_notes">Mund të fillosh bisedën pa e ruajtur në historik, edhe kur ndërron modelin. Emri i modelit aktiv shfaqet i pari. Në telefon një buton ndërron kamerën.&#10;&#10;Raporto problemin me email. Në telefon mund të mos përfshish regjistrat dhe cilësimet. Regjistrat vendorë tregojnë mbrojtjen nga jehona dhe kohën deri në sekondë, deri në 24 orë dhe 1 MB.&#10;&#10;Android ka skedë më vete për historikun. Windows zbulon edhe ndërtimet më të reja të të njëjtit version.&#10;&#10;Versionin dhe autorët e aplikacionit tani i gjeni te Ndihma dhe kontakti.</string>
+    <string name="release_notes">Mund të fillosh bisedën pa e ruajtur në historik, edhe kur ndërron modelin. Emri i modelit aktiv shfaqet i pari. Në telefon një buton ndërron kamerën.&#10;&#10;Raporto problemin me email. Mund të mos përfshish regjistrat dhe cilësimet. Regjistrat vendorë tregojnë mbrojtjen nga jehona dhe kohën deri në sekondë, deri në 24 orë dhe 1 MB.&#10;&#10;Android ka skedë më vete për historikun. Windows zbulon edhe ndërtimet më të reja të të njëjtit version.&#10;&#10;Versionin dhe autorët e aplikacionit tani i gjeni te Ndihma dhe kontakti.</string>
     <string name="call_message">Mesazh modeles</string>
     <string name="call_message_send">Dërgo</string>
     <string name="call_message_error">Mesazhi nuk mund të dërgohej.</string>
@@ -196,7 +196,10 @@
     <string name="help_report_problem">Raporto një problem</string>
     <string name="help_report_hint">Hap një email me regjistrat teknikë të aplikacionit të bashkëngjitur.</string>
     <string name="help_report_body">Përshkruaj çfarë ndodhi dhe kur.</string>
-    <string name="help_report_error">Nuk u përgatit dot emaili me regjistrat. Kontrollo cilësimet e emailit.</string>
+    <string name="help_report_description">Përshkrimi i problemit</string>
+    <string name="help_report_include_logs">Bashkëngjit regjistrat teknikë</string>
+    <string name="help_report_mail">Shko te emaili</string>
+    <string name="help_report_error">Nuk u përgatit dot emaili. Kontrollo cilësimet e emailit.</string>
     <string name="start_without_history">Fillo një bisedë pa e ruajtur</string>
     <string name="talking_to">Po flet me {0}.</string>
     <string name="switch_to_front">Kalo te kamera e përparme</string>

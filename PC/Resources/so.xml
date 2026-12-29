@@ -166,7 +166,7 @@
     <string name="whats_new">Maxaa cusub</string>
     <string name="whats_new_version">Maxaa ka cusub {0}</string>
     <string name="help_voice_examples">"Dhamee wicitaankan."&#10;"Hadda sawir qaad."&#10;"Sawir ka qaad marka wejigayga oo dhan uu ku dhex jiro qaabka."&#10;“Ka qaad sawir shaashadda.”&#10;"Ii sheeg marka ay shaashadu iftiimiso."&#10;"Ka raadi shabakada meesha aan ka iibsan karo wax sidan oo kale ah."</string>
-    <string name="release_notes">Wada hadal bilow adigoon ku kaydin taariikhda. Magaca moodeelka shaqaynaya ayaa ugu horreeya. Hal badhan ayaa kamaradda taleefanka beddela.&#10;&#10;Dhibaato ku soo sheeg iimayl. Taleefanka waxaad kaga tagi kartaa diiwaannada iyo dejimaha. Diiwaannada qalabka waxay muujiyaan waqtiga ilaa ilbiriqsiga, ugu badnaan 24 saac iyo 1 MB.&#10;&#10;Android wuxuu leeyahay bog u gaar ah taariikhda. Windows wuxuu helaa dhismayaasha cusub ee isla nooca.&#10;&#10;Nooca abka iyo magacyada dadka sameeyay hadda waxay ku jiraan qaybta Caawimaad iyo xiriir.</string>
+    <string name="release_notes">Wada hadal bilow adigoon ku kaydin taariikhda. Magaca moodeelka shaqaynaya ayaa ugu horreeya. Hal badhan ayaa kamaradda taleefanka beddela.&#10;&#10;Dhibaato ku soo sheeg iimayl. Waxaad kaga tagi kartaa diiwaannada iyo dejimaha. Diiwaannada qalabka waxay muujiyaan waqtiga ilaa ilbiriqsiga, ugu badnaan 24 saac iyo 1 MB.&#10;&#10;Android wuxuu leeyahay bog u gaar ah taariikhda. Windows wuxuu helaa dhismayaasha cusub ee isla nooca.&#10;&#10;Nooca abka iyo magacyada dadka sameeyay hadda waxay ku jiraan qaybta Caawimaad iyo xiriir.</string>
     <string name="call_message">Fariinta ku socota qaabka</string>
     <string name="call_message_send">Dir</string>
     <string name="call_message_error">Fariinta waa la diri waayay</string>
@@ -196,7 +196,10 @@
     <string name="help_report_problem">Soo sheeg dhibaato</string>
     <string name="help_report_hint">Waxay furaysaa iimayl ay ku lifaaqan yihiin diiwaannada farsamo ee abka.</string>
     <string name="help_report_body">Sharax wixii dhacay iyo goorta ay dhaceen.</string>
-    <string name="help_report_error">Lama diyaarin karin iimaylka diiwaannada wata. Hubi dejimaha iimaylkaaga.</string>
+    <string name="help_report_description">Sharaxaadda dhibaatada</string>
+    <string name="help_report_include_logs">Ku lifaaq diiwaannada farsamada</string>
+    <string name="help_report_mail">Tag iimaylka</string>
+    <string name="help_report_error">Lama diyaarin karin iimaylka. Hubi dejimaha iimaylkaaga.</string>
     <string name="start_without_history">Bilow wada sheekaysi adigoon kaydin</string>
     <string name="talking_to">Waxaad la hadlaysaa {0}.</string>
     <string name="switch_to_front">U beddel kamaradda hore</string>
